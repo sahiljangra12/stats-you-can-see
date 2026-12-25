@@ -1,0 +1,239 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Python for data science: 12 free lessons</title><meta name="description" content="Twelve short lessons, from your first line to a small research project. Press Run in any box. It runs in your browser, so you can’t break anything."><link rel="canonical" href="https://sahiljangra12.github.io/stats-you-can-see/learn/python/"><meta property="og:title" content="Python for data science: 12 free lessons"><meta property="og:description" content="Twelve short lessons, from your first line to a small research project. Press Run in any box. It runs in your browser, so you can’t break anything."><meta property="og:type" content="website"><meta property="og:url" content="https://sahiljangra12.github.io/stats-you-can-see/learn/python/"><meta property="og:image" content="https://sahiljangra12.github.io/stats-you-can-see/assets/img/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff"><link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml"><link rel="preload" href="../../assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/css/site.css"><link rel="stylesheet" href="../../assets/vendor/codemirror/codemirror.css"></head><body class=""><a class="skip" href="#main">Skip to the lesson</a><header class="top"><div class="wrap"><a class="brand" href="../../index.html">Stats You Can See</a><nav aria-label="Main" id="nav"><a href="../../index.html#episodes">Episodes</a><a href="../../learn/python/index.html" aria-current=page>Python</a><a href="../../learn/r/index.html">R</a><a href="../../learn/excel/index.html">Excel</a><a href="../../data/index.html">Data</a></nav><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header><main id="main"><div class="lesson" data-track="python"><nav class="rail" aria-label="Lessons"><ol><li><a href="#lesson-1" data-name="Your first lines"><i>1</i><span>Your first lines</span></a></li><li><a href="#lesson-2" data-name="Lists and loops"><i>2</i><span>Lists and loops</span></a></li><li><a href="#lesson-3" data-name="Open a real table"><i>3</i><span>Open a real table</span></a></li><li><a href="#lesson-4" data-name="Look before you calculate"><i>4</i><span>Look before you calculate</span></a></li><li><a href="#lesson-5" data-name="Choose rows and columns"><i>5</i><span>Choose rows and columns</span></a></li><li><a href="#lesson-6" data-name="Make a new column"><i>6</i><span>Make a new column</span></a></li><li><a href="#lesson-7" data-name="Group and summarise"><i>7</i><span>Group and summarise</span></a></li><li><a href="#lesson-8" data-name="Draw it"><i>8</i><span>Draw it</span></a></li><li><a href="#lesson-9" data-name="Missing values"><i>9</i><span>Missing values</span></a></li><li><a href="#lesson-10" data-name="Join two tables"><i>10</i><span>Join two tables</span></a></li><li><a href="#lesson-11" data-name="Write your own tool"><i>11</i><span>Write your own tool</span></a></li><li><a href="#lesson-12" data-name="Mini project: did lives get longer?"><i>12</i><span>Mini project: did lives get longer?</span></a></li></ol></nav><div><header class="lhead"><h1>Python for data science</h1><p class="lead">Twelve short lessons, from your first line to a small research project. Press Run in any box. It runs in your browser, so you can’t break anything.</p></header><section class="tl step" id="lesson-1"><p class="eyebrow">Lesson 1 of 12</p><h2>Your first lines</h2><p>Code is a list of instructions, read from top to bottom. <code>=</code> stores a value under a name. <code>print()</code> shows it.</p><p>Change a number below and press <b>Run</b>.</p><div class="lab" data-lang="python" data-files="" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+price = 240
+quantity = 3
+cost = price * quantity
+
+print(&quot;Three phones cost&quot;, cost)</textarea></div><h3>Your turn</h3><p class="task">A train ticket costs 18. Six friends travel. Store the total cost in <code>total</code>.</p><div class="lab" data-lang="python" data-files="" data-check="total == 108" data-solution="ticket = 18
+friends = 6
+total = ticket * friends
+
+print(total)"><textarea spellcheck="false" aria-label="python code">
+# write your line here
+total = 
+
+print(total)</textarea></div><div class="nextprev"><span></span><a class="btn" href="#lesson-2">Next lesson</a></div></section><section class="tl step" id="lesson-2"><p class="eyebrow">Lesson 2 of 12</p><h2>Lists and loops</h2><p>A <b>list</b> holds many values. A <b>loop</b> visits them one by one. <code>sum()</code> adds them and <code>len()</code> counts them, so the average is <code>sum(x) / len(x)</code>.</p><p>These are real life expectancies in 2007: Brazil, China, India, Japan, Nigeria.</p><div class="lab" data-lang="python" data-files="" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+years = [72.390, 72.961, 64.698, 82.603, 46.859]
+
+for y in years:
+    print(y)
+
+print(&quot;Average:&quot;, sum(years) / len(years))</textarea></div><h3>Your turn</h3><p class="task">Count how many of the five are above 70. Store it in <code>above</code>.</p><div class="lab" data-lang="python" data-files="" data-check="above == 3" data-solution="years = [72.390, 72.961, 64.698, 82.603, 46.859]
+above = 0
+
+for y in years:
+    if y &gt; 70:
+        above = above + 1
+
+print(above)"><textarea spellcheck="false" aria-label="python code">
+years = [72.390, 72.961, 64.698, 82.603, 46.859]
+above = 0
+
+for y in years:
+    if y &gt; 70:
+        pass   # replace this line: add 1 to above
+
+print(above)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-1">Previous</a><a class="btn" href="#lesson-3">Next lesson</a></div></section><section class="tl step" id="lesson-3"><p class="eyebrow">Lesson 3 of 12</p><h2>Open a real table</h2><p><b>pandas</b> is the Python tool for tables. <code>read_csv</code> opens a file. <code>head()</code> shows the first rows.</p><p>This file has one row for each country in each year, from 1952 to 2007.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+world.head()</textarea></div><h3>Your turn</h3><p class="task">How many rows does the table have? Store it in <code>rows</code>. (<code>world.shape</code> gives rows, then columns.)</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="rows == 1704" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+rows = world.shape[0]
+print(rows)"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+rows = 
+print(rows)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-2">Previous</a><a class="btn" href="#lesson-4">Next lesson</a></div></section><section class="tl step" id="lesson-4"><p class="eyebrow">Lesson 4 of 12</p><h2>Look before you calculate</h2><p>Before any maths, ask four things: What is one row? What are the columns? What values are normal? Is anything missing?</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+print(world.dtypes)
+print()
+print(&quot;Years:&quot;, world[&quot;year&quot;].unique())
+print(&quot;Empty cells:&quot;, world.isna().sum().sum())
+world.describe().round(1)</textarea></div><h3>Your turn</h3><p class="task">How many different countries are in the table? Store it in <code>countries</code>. (Try <code>.nunique()</code>.)</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="countries == 142" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+countries = world[&quot;country&quot;].nunique()
+print(countries)"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+countries = 
+print(countries)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-3">Previous</a><a class="btn" href="#lesson-5">Next lesson</a></div></section><section class="tl step" id="lesson-5"><p class="eyebrow">Lesson 5 of 12</p><h2>Choose rows and columns</h2><p>Put a condition in square brackets to keep only the rows you want. Two equals signs, <code>==</code>, ask a question: is it equal?</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+latest = world[world[&quot;year&quot;] == 2007]
+top = latest.sort_values(&quot;life_expectancy&quot;, ascending=False)
+top[[&quot;country&quot;, &quot;life_expectancy&quot;, &quot;gdp_per_person&quot;]].head(5)</textarea></div><h3>Your turn</h3><p class="task">Which country had the <b>lowest</b> life expectancy in 2007? Store its name in <code>lowest</code>.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="lowest == &#x27;Swaziland&#x27;" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+order = latest.sort_values(&quot;life_expectancy&quot;)
+lowest = order[&quot;country&quot;].iloc[0]
+print(lowest)"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+order = latest.sort_values(&quot;life_expectancy&quot;)
+lowest = 
+print(lowest)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-4">Previous</a><a class="btn" href="#lesson-6">Next lesson</a></div></section><section class="tl step" id="lesson-6"><p class="eyebrow">Lesson 6 of 12</p><h2>Make a new column</h2><p>You can do maths with whole columns at once. Here, people × money per person gives the size of each economy.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+world[&quot;economy_billion&quot;] = world[&quot;population&quot;] * world[&quot;gdp_per_person&quot;] / 1e9
+
+latest = world[world[&quot;year&quot;] == 2007]
+latest.sort_values(&quot;economy_billion&quot;, ascending=False)[[&quot;country&quot;, &quot;economy_billion&quot;]].head(6).round(0)</textarea></div><h3>Your turn</h3><p class="task">Add a column <code>population_million</code> to <code>world</code>.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="&#x27;population_million&#x27; in world and abs(world[&#x27;population_million&#x27;].iloc[0]*1e6 - world[&#x27;population&#x27;].iloc[0]) &lt; 1" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+world[&quot;population_million&quot;] = world[&quot;population&quot;] / 1e6
+
+world.head()"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+# add the new column here
+
+world.head()</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-5">Previous</a><a class="btn" href="#lesson-7">Next lesson</a></div></section><section class="tl step" id="lesson-7"><p class="eyebrow">Lesson 7 of 12</p><h2>Group and summarise</h2><p><code>groupby</code> splits the table into groups, does the same sum in each group, and puts the answers together.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+latest.groupby(&quot;continent&quot;)[&quot;life_expectancy&quot;].agg([&quot;count&quot;, &quot;mean&quot;, &quot;min&quot;, &quot;max&quot;]).round(1)</textarea></div><h3>Your turn</h3><p class="task">Find the <b>median</b> <code>gdp_per_person</code> of each continent in 2007. Store it in <code>typical</code>.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="abs(typical[&#x27;Asia&#x27;] - latest[latest.continent==&#x27;Asia&#x27;].gdp_per_person.median()) &lt; 0.01" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+typical = latest.groupby(&quot;continent&quot;)[&quot;gdp_per_person&quot;].median()
+typical"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+typical = 
+typical</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-6">Previous</a><a class="btn" href="#lesson-8">Next lesson</a></div></section><section class="tl step" id="lesson-8"><p class="eyebrow">Lesson 8 of 12</p><h2>Draw it</h2><p>A picture shows what a table hides. Each dot is one country. The money axis is stretched (a log scale) so that poor and rich countries both fit.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+import matplotlib.pyplot as plt
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+for name, part in latest.groupby(&quot;continent&quot;):
+    plt.scatter(part[&quot;gdp_per_person&quot;], part[&quot;life_expectancy&quot;], s=40, alpha=0.75, label=name)
+
+plt.xscale(&quot;log&quot;)
+plt.xlabel(&quot;Income per person (dollars)&quot;)
+plt.ylabel(&quot;Life expectancy (years)&quot;)
+plt.title(&quot;Richer countries live longer, 2007&quot;)
+plt.legend()
+plt.show()</textarea></div><h3>Your turn</h3><p class="task">Put all years for one country in <code>mine</code>, then draw its life expectancy as a line. Any country works.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="len(mine) == 12 and mine[&#x27;country&#x27;].nunique() == 1" data-solution="import pandas as pd
+import matplotlib.pyplot as plt
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+mine = world[world[&quot;country&quot;] == &quot;India&quot;]
+
+plt.plot(mine[&quot;year&quot;], mine[&quot;life_expectancy&quot;], marker=&quot;o&quot;)
+plt.show()"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+import matplotlib.pyplot as plt
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+mine = world[world[&quot;country&quot;] == &quot;&quot;]   # write a country
+
+plt.plot(mine[&quot;year&quot;], mine[&quot;life_expectancy&quot;], marker=&quot;o&quot;)
+plt.show()</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-7">Previous</a><a class="btn" href="#lesson-9">Next lesson</a></div></section><section class="tl step" id="lesson-9"><p class="eyebrow">Lesson 9 of 12</p><h2>Missing values</h2><p>Real tables have holes. pandas writes them as <code>NaN</code> and quietly skips them when it averages. So always ask: <b>who is missing?</b></p><p>This table is about 2022. For some places, nobody recorded the income.</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+c = pd.read_csv(&quot;countries_2022.csv&quot;)
+
+print(&quot;Missing income:&quot;, c[&quot;gdp_per_person&quot;].isna().sum(), &quot;of&quot;, len(c))
+
+missing = c[c[&quot;gdp_per_person&quot;].isna()]
+print(&quot;Median population if missing:&quot;, missing[&quot;population&quot;].median())
+print(&quot;Median population if known:  &quot;, c[c[&quot;gdp_per_person&quot;].notna()][&quot;population&quot;].median())</textarea></div><h3>Your turn</h3><p class="task">Which continent has the most missing incomes? Store its name in <code>answer</code>. (<code>value_counts()</code> helps.)</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="answer.strip().lower() == missing[&#x27;continent&#x27;].value_counts().index[0].lower()" data-solution="import pandas as pd
+c = pd.read_csv(&quot;countries_2022.csv&quot;)
+missing = c[c[&quot;gdp_per_person&quot;].isna()]
+
+print(missing[&quot;continent&quot;].value_counts())
+answer = &quot;North America&quot;"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+c = pd.read_csv(&quot;countries_2022.csv&quot;)
+missing = c[c[&quot;gdp_per_person&quot;].isna()]
+
+print(missing[&quot;continent&quot;].value_counts())
+answer = &quot;&quot;</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-8">Previous</a><a class="btn" href="#lesson-10">Next lesson</a></div></section><section class="tl step" id="lesson-10"><p class="eyebrow">Lesson 10 of 12</p><h2>Join two tables</h2><p>Questions often need two tables. <code>merge</code> matches rows by a shared column. <code>indicator=True</code> tells you which rows found no partner. Check it every time.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv,python/countries_2022.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+life = pd.read_csv(&quot;gapminder.csv&quot;)
+life = life[life[&quot;year&quot;] == 2007][[&quot;country&quot;, &quot;life_expectancy&quot;]]
+carbon = pd.read_csv(&quot;countries_2022.csv&quot;)[[&quot;country&quot;, &quot;co2_per_person&quot;]]
+
+both = life.merge(carbon, on=&quot;country&quot;, how=&quot;left&quot;, indicator=True)
+print(both[&quot;_merge&quot;].value_counts())
+both[both[&quot;_merge&quot;] == &quot;left_only&quot;][[&quot;country&quot;]]</textarea></div><h3>Your turn</h3><p class="task">Some names do not match, such as <code>Swaziland</code> and <code>Eswatini</code>. Rename it in <code>life</code>, join again, and store the number of countries still without a partner in <code>left</code>.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv,python/countries_2022.csv" data-check="&#x27;Eswatini&#x27; in set(life[&#x27;country&#x27;]) and left == (both[&#x27;_merge&#x27;]==&#x27;left_only&#x27;).sum()" data-solution="import pandas as pd
+life = pd.read_csv(&quot;gapminder.csv&quot;)
+life = life[life[&quot;year&quot;] == 2007][[&quot;country&quot;, &quot;life_expectancy&quot;]]
+carbon = pd.read_csv(&quot;countries_2022.csv&quot;)[[&quot;country&quot;, &quot;co2_per_person&quot;]]
+
+life[&quot;country&quot;] = life[&quot;country&quot;].replace({&quot;Swaziland&quot;: &quot;Eswatini&quot;})
+both = life.merge(carbon, on=&quot;country&quot;, how=&quot;left&quot;, indicator=True)
+left = (both[&quot;_merge&quot;] == &quot;left_only&quot;).sum()
+print(left)"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+life = pd.read_csv(&quot;gapminder.csv&quot;)
+life = life[life[&quot;year&quot;] == 2007][[&quot;country&quot;, &quot;life_expectancy&quot;]]
+carbon = pd.read_csv(&quot;countries_2022.csv&quot;)[[&quot;country&quot;, &quot;co2_per_person&quot;]]
+
+life[&quot;country&quot;] = life[&quot;country&quot;].replace({&quot;Swaziland&quot;: &quot;&quot;})
+both = life.merge(carbon, on=&quot;country&quot;, how=&quot;left&quot;, indicator=True)
+left = (both[&quot;_merge&quot;] == &quot;left_only&quot;).sum()
+print(left)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. Write it once and use it many times. This one takes a spoon: a random sample from any table.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+latest = world[world[&quot;year&quot;] == 2007]
+
+def spoon(table, column, n):
+    picked = table.sample(n)
+    return picked[column].mean()
+
+print(&quot;Truth:&quot;, round(latest[&quot;life_expectancy&quot;].mean(), 1))
+for i in range(5):
+    print(&quot;Spoon:&quot;, round(spoon(latest, &quot;life_expectancy&quot;, 30), 1))</textarea></div><h3>Your turn</h3><p class="task">Write a function <code>gap(numbers)</code> that returns the biggest value minus the smallest.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="gap([4,9,2]) == 7 and gap([10,-5]) == 15" data-solution="def gap(numbers):
+    return max(numbers) - min(numbers)
+
+print(gap([4, 9, 2]))"><textarea spellcheck="false" aria-label="python code">
+def gap(numbers):
+    return 
+
+print(gap([4, 9, 2]))</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-10">Previous</a><a class="btn" href="#lesson-12">Next lesson</a></div></section><section class="tl step" id="lesson-12"><p class="eyebrow">Lesson 12 of 12</p><h2>Mini project: did lives get longer?</h2><p>Now a whole question, from start to finish: <b>Between 1952 and 2007, where did life expectancy rise the most?</b></p><p>One row will be one country. Notice what we do at the end: we look for the exceptions.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+import matplotlib.pyplot as plt
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+wide = world.pivot(index=&quot;country&quot;, columns=&quot;year&quot;, values=&quot;life_expectancy&quot;)
+wide[&quot;gain&quot;] = wide[2007] - wide[1952]
+wide = wide.join(world.drop_duplicates(&quot;country&quot;).set_index(&quot;country&quot;)[&quot;continent&quot;])
+
+wide.boxplot(column=&quot;gain&quot;, by=&quot;continent&quot;, grid=False)
+plt.suptitle(&quot;&quot;)
+plt.title(&quot;Extra years of life, 1952 to 2007&quot;)
+plt.ylabel(&quot;Years gained&quot;)
+plt.show()
+
+wide.sort_values(&quot;gain&quot;)[[&quot;continent&quot;, &quot;gain&quot;]].round(1).head(4)</textarea></div><h3>Your turn</h3><p class="task">Two countries went backwards. Store how many countries have a negative gain in <code>worse</code>, then write one sentence of your own about what you would ask next.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="worse == 2" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+wide = world.pivot(index=&quot;country&quot;, columns=&quot;year&quot;, values=&quot;life_expectancy&quot;)
+wide[&quot;gain&quot;] = wide[2007] - wide[1952]
+
+worse = (wide[&quot;gain&quot;] &lt; 0).sum()
+print(worse)
+# My next question: what happened in those two countries?"><textarea spellcheck="false" aria-label="python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+wide = world.pivot(index=&quot;country&quot;, columns=&quot;year&quot;, values=&quot;life_expectancy&quot;)
+wide[&quot;gain&quot;] = wide[2007] - wide[1952]
+
+worse = 
+print(worse)
+# My next question:</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-11">Previous</a><a class="btn" href="../r/index.html">Next: try R</a></div></section></div></div></main><footer><div class="wrap"><img src="../../assets/img/sahil-lab.png" alt="Sahil Lab" width="150" height="49" loading="lazy"><p style="margin:0">Free to use and learn from. <a href="../../data/index.html">Data and credits</a></p><p style="margin:0"><a href="https://www.instagram.com/research.sahil/">@research.sahil</a> · <a href="https://github.com/sahiljangra12/stats-you-can-see">GitHub</a></p></div></footer><script defer src="../../assets/vendor/codemirror/codemirror.min.js"></script><script defer src="../../assets/js/runner.js"></script><script defer src="../../assets/js/site.js"></script></body></html>

@@ -1,0 +1,167 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R for data science: 12 free lessons</title><meta name="description" content="Twelve short lessons in the language built for statistics. Press Run in any box. It runs in your browser, so you can’t break anything."><link rel="canonical" href="https://sahiljangra12.github.io/stats-you-can-see/learn/r/"><meta property="og:title" content="R for data science: 12 free lessons"><meta property="og:description" content="Twelve short lessons in the language built for statistics. Press Run in any box. It runs in your browser, so you can’t break anything."><meta property="og:type" content="website"><meta property="og:url" content="https://sahiljangra12.github.io/stats-you-can-see/learn/r/"><meta property="og:image" content="https://sahiljangra12.github.io/stats-you-can-see/assets/img/share.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffffff"><link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml"><link rel="preload" href="../../assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/css/site.css"><link rel="stylesheet" href="../../assets/vendor/codemirror/codemirror.css"></head><body class=""><a class="skip" href="#main">Skip to the lesson</a><header class="top"><div class="wrap"><a class="brand" href="../../index.html">Stats You Can See</a><nav aria-label="Main" id="nav"><a href="../../index.html#episodes">Episodes</a><a href="../../learn/python/index.html">Python</a><a href="../../learn/r/index.html" aria-current=page>R</a><a href="../../learn/excel/index.html">Excel</a><a href="../../data/index.html">Data</a></nav><button class="menu" aria-expanded="false" aria-controls="nav">Menu</button></div></header><main id="main"><div class="lesson" data-track="r"><nav class="rail" aria-label="Lessons"><ol><li><a href="#lesson-1" data-name="Your first lines"><i>1</i><span>Your first lines</span></a></li><li><a href="#lesson-2" data-name="Many numbers at once"><i>2</i><span>Many numbers at once</span></a></li><li><a href="#lesson-3" data-name="Open a real table"><i>3</i><span>Open a real table</span></a></li><li><a href="#lesson-4" data-name="Look before you calculate"><i>4</i><span>Look before you calculate</span></a></li><li><a href="#lesson-5" data-name="Choose rows and columns"><i>5</i><span>Choose rows and columns</span></a></li><li><a href="#lesson-6" data-name="Missing values"><i>6</i><span>Missing values</span></a></li><li><a href="#lesson-7" data-name="Make a new column"><i>7</i><span>Make a new column</span></a></li><li><a href="#lesson-8" data-name="Group and summarise"><i>8</i><span>Group and summarise</span></a></li><li><a href="#lesson-9" data-name="Draw it"><i>9</i><span>Draw it</span></a></li><li><a href="#lesson-10" data-name="Data over time"><i>10</i><span>Data over time</span></a></li><li><a href="#lesson-11" data-name="Write your own tool"><i>11</i><span>Write your own tool</span></a></li><li><a href="#lesson-12" data-name="Mini project: a trap in the data"><i>12</i><span>Mini project: a trap in the data</span></a></li></ol></nav><div><header class="lhead"><h1>R for data science</h1><p class="lead">Twelve short lessons in the language built for statistics. Press Run in any box. It runs in your browser, so you can’t break anything.</p></header><section class="tl step" id="lesson-1"><p class="eyebrow">Lesson 1 of 12</p><h2>Your first lines</h2><p>R was made for statistics. The arrow <code>&lt;-</code> stores a value under a name. Write the name alone to see it.</p><div class="lab" data-lang="r" data-files="" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+price &lt;- 240
+quantity &lt;- 3
+cost &lt;- price * quantity
+
+cost</textarea></div><h3>Your turn</h3><p class="task">A bus seats 45 people. A school hires 4 buses. Store the number of seats in <code>seats</code>.</p><div class="lab" data-lang="r" data-files="" data-check="seats == 180" data-solution="seats &lt;- 45 * 4
+
+seats"><textarea spellcheck="false" aria-label="r code">
+# write your line here
+seats &lt;- 
+
+seats</textarea></div><div class="nextprev"><span></span><a class="btn" href="#lesson-2">Next lesson</a></div></section><section class="tl step" id="lesson-2"><p class="eyebrow">Lesson 2 of 12</p><h2>Many numbers at once</h2><p><code>c()</code> combines values into a <b>vector</b>. R works on the whole vector in one go, with no loop.</p><p>These are the body masses, in grams, of six real penguins.</p><div class="lab" data-lang="r" data-files="" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+mass &lt;- c(3750, 3800, 3250, 3450, 3650, 3625)
+
+mass / 1000        # every value, in kilograms
+mean(mass)
+length(mass)</textarea></div><h3>Your turn</h3><p class="task">How many of the six are heavier than 3500 grams? Store it in <code>heavy</code>. (<code>sum(mass &gt; 3500)</code> counts the TRUEs.)</p><div class="lab" data-lang="r" data-files="" data-check="heavy == 4" data-solution="mass &lt;- c(3750, 3800, 3250, 3450, 3650, 3625)
+
+heavy &lt;- sum(mass &gt; 3500)
+heavy"><textarea spellcheck="false" aria-label="r code">
+mass &lt;- c(3750, 3800, 3250, 3450, 3650, 3625)
+
+heavy &lt;- 
+heavy</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-1">Previous</a><a class="btn" href="#lesson-3">Next lesson</a></div></section><section class="tl step" id="lesson-3"><p class="eyebrow">Lesson 3 of 12</p><h2>Open a real table</h2><p><code>read.csv</code> opens a file as a <b>data frame</b>, R's word for a table. One row here is one penguin, measured near Palmer Station in Antarctica.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+head(penguins)
+dim(penguins)      # rows, then columns</textarea></div><h3>Your turn</h3><p class="task">Store the number of penguins in <code>n</code>. (<code>nrow()</code> counts rows.)</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="n == 344" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+n &lt;- nrow(penguins)
+n"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+n &lt;- 
+n</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-2">Previous</a><a class="btn" href="#lesson-4">Next lesson</a></div></section><section class="tl step" id="lesson-4"><p class="eyebrow">Lesson 4 of 12</p><h2>Look before you calculate</h2><p><code>str</code> shows what each column is. <code>summary</code> shows normal values and counts the missing ones, written as <code>NA</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+str(penguins)
+summary(penguins$body_mass_g)
+table(penguins$species)</textarea></div><h3>Your turn</h3><p class="task">How many penguins come from the island <code>Dream</code>? Store it in <code>dream</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="dream == 124" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+dream &lt;- sum(penguins$island == &quot;Dream&quot;)
+dream"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+dream &lt;- 
+dream</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-3">Previous</a><a class="btn" href="#lesson-5">Next lesson</a></div></section><section class="tl step" id="lesson-5"><p class="eyebrow">Lesson 5 of 12</p><h2>Choose rows and columns</h2><p>Square brackets mean <code>[rows, columns]</code>. Leave one side empty to keep everything. <code>subset</code> says the same thing in friendlier words.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+penguins[1:3, c(&quot;species&quot;, &quot;body_mass_g&quot;)]
+
+big &lt;- subset(penguins, body_mass_g &gt; 5800)
+big[, c(&quot;species&quot;, &quot;island&quot;, &quot;body_mass_g&quot;)]</textarea></div><h3>Your turn</h3><p class="task">Keep only the species <code>Gentoo</code> and store the smaller table in <code>gentoo</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="nrow(gentoo) == 124 &amp;&amp; unique(gentoo$species) == &#x27;Gentoo&#x27;" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+gentoo &lt;- subset(penguins, species == &quot;Gentoo&quot;)
+nrow(gentoo)"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+gentoo &lt;- 
+nrow(gentoo)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-4">Previous</a><a class="btn" href="#lesson-6">Next lesson</a></div></section><section class="tl step" id="lesson-6"><p class="eyebrow">Lesson 6 of 12</p><h2>Missing values</h2><p>R is strict. If one value is missing, the average is <code>NA</code> too. That is R asking you: did you notice? <code>na.rm = TRUE</code> means “yes, leave them out”.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+mean(penguins$body_mass_g)
+mean(penguins$body_mass_g, na.rm = TRUE)
+colSums(is.na(penguins))</textarea></div><h3>Your turn</h3><p class="task">How many penguins have no recorded <code>sex</code>? Store it in <code>unknown</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="unknown == 11" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+unknown &lt;- sum(is.na(penguins$sex))
+unknown"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+unknown &lt;- 
+unknown</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-5">Previous</a><a class="btn" href="#lesson-7">Next lesson</a></div></section><section class="tl step" id="lesson-7"><p class="eyebrow">Lesson 7 of 12</p><h2>Make a new column</h2><p>Use <code>$</code> and a new name to add a column.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+penguins$mass_kg &lt;- penguins$body_mass_g / 1000
+penguins$bill_ratio &lt;- penguins$bill_length_mm / penguins$bill_depth_mm
+
+head(penguins[, c(&quot;species&quot;, &quot;mass_kg&quot;, &quot;bill_ratio&quot;)])</textarea></div><h3>Your turn</h3><p class="task">Add a column <code>flipper_cm</code>: the flipper length in centimetres.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="isTRUE(all.equal(penguins$flipper_cm, penguins$flipper_length_mm / 10))" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+penguins$flipper_cm &lt;- penguins$flipper_length_mm / 10
+
+head(penguins)"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+# add the column here
+
+head(penguins)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-6">Previous</a><a class="btn" href="#lesson-8">Next lesson</a></div></section><section class="tl step" id="lesson-8"><p class="eyebrow">Lesson 8 of 12</p><h2>Group and summarise</h2><p>Read the squiggle <code>~</code> as “by”. This line says: average body mass <b>by</b> species.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+aggregate(body_mass_g ~ species, data = penguins, FUN = mean)
+aggregate(body_mass_g ~ species + sex, data = penguins, FUN = mean)</textarea></div><h3>Your turn</h3><p class="task">Find the <b>median</b> flipper length by species. Store the table in <code>typical</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="nrow(typical) == 3 &amp;&amp; typical[typical$species == &#x27;Gentoo&#x27;, 2] == 216" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+typical &lt;- aggregate(flipper_length_mm ~ species, data = penguins, FUN = median)
+typical"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+typical &lt;- 
+typical</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-7">Previous</a><a class="btn" href="#lesson-9">Next lesson</a></div></section><section class="tl step" id="lesson-9"><p class="eyebrow">Lesson 9 of 12</p><h2>Draw it</h2><p>R can draw with one line. A <b>box plot</b> compares groups: the thick line is the middle penguin, and the box holds the middle half.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+boxplot(body_mass_g ~ species, data = penguins,
+        col = c(&quot;#ffd9b0&quot;, &quot;#bfe8da&quot;, &quot;#c8d9ff&quot;),
+        main = &quot;Gentoo penguins are heavier&quot;,
+        xlab = &quot;&quot;, ylab = &quot;Body mass (grams)&quot;)</textarea></div><h3>Your turn</h3><p class="task">Draw flipper length against body mass as dots, one dot per penguin. Store the number of dots that could be drawn in <code>dots</code>.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="dots == 342" data-solution="penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+plot(penguins$flipper_length_mm, penguins$body_mass_g,
+     pch = 19, col = &quot;#1257d6&quot;)
+
+dots &lt;- sum(complete.cases(penguins[, c(&quot;flipper_length_mm&quot;, &quot;body_mass_g&quot;)]))
+dots"><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+
+plot(penguins$flipper_length_mm, penguins$body_mass_g,
+     pch = 19, col = &quot;#1257d6&quot;)
+
+dots &lt;- sum(complete.cases(penguins[, c(&quot;flipper_length_mm&quot;, &quot;&quot;)]))   # finish the name
+dots</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-8">Previous</a><a class="btn" href="#lesson-10">Next lesson</a></div></section><section class="tl step" id="lesson-10"><p class="eyebrow">Lesson 10 of 12</p><h2>Data over time</h2><p>A new dataset: the temperature of the whole Earth each year since 1850. Each value says how much warmer or cooler a year was than the 1961–1990 average.</p><div class="lab" data-lang="r" data-files="r/global_temperature.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+temp &lt;- read.csv(&quot;global_temperature.csv&quot;)
+
+plot(temp$year, temp$warming_c, type = &quot;l&quot;, lwd = 2, col = &quot;#c2410c&quot;,
+     main = &quot;The Earth is warming&quot;,
+     xlab = &quot;&quot;, ylab = &quot;Degrees C above the 1961-1990 average&quot;)
+abline(h = 0, lty = 2, col = &quot;grey50&quot;)
+
+tail(temp, 3)</textarea></div><h3>Your turn</h3><p class="task">Which year was the warmest? Store it in <code>warmest</code>. (<code>which.max()</code> gives the position of the biggest value.)</p><div class="lab" data-lang="r" data-files="r/global_temperature.csv" data-check="warmest == 2024" data-solution="temp &lt;- read.csv(&quot;global_temperature.csv&quot;)
+
+warmest &lt;- temp$year[which.max(temp$warming_c)]
+warmest"><textarea spellcheck="false" aria-label="r code">
+temp &lt;- read.csv(&quot;global_temperature.csv&quot;)
+
+warmest &lt;- 
+warmest</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. This one takes a random spoon of penguins and returns the average mass. <code>replicate</code> repeats it 1,000 times.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+penguins &lt;- read.csv(&quot;penguins.csv&quot;)
+mass &lt;- na.omit(penguins$body_mass_g)
+
+spoon &lt;- function(n) mean(sample(mass, n))
+
+many &lt;- replicate(1000, spoon(30))
+hist(many, breaks = 25, col = &quot;#c8d9ff&quot;, border = &quot;white&quot;,
+     main = &quot;1,000 spoons of 30 penguins&quot;, xlab = &quot;Average mass (grams)&quot;)
+abline(v = mean(mass), lwd = 3, col = &quot;#0b7d58&quot;)</textarea></div><h3>Your turn</h3><p class="task">Write a function <code>gap(x)</code> that returns the biggest value minus the smallest.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="gap(c(4,9,2)) == 7 &amp;&amp; gap(c(10,-5)) == 15" data-solution="gap &lt;- function(x) max(x) - min(x)
+
+gap(c(4, 9, 2))"><textarea spellcheck="false" aria-label="r code">
+gap &lt;- function(x) 
+
+gap(c(4, 9, 2))</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-10">Previous</a><a class="btn" href="#lesson-12">Next lesson</a></div></section><section class="tl step" id="lesson-12"><p class="eyebrow">Lesson 12 of 12</p><h2>Mini project: a trap in the data</h2><p>A whole question: <b>Do penguins with longer bills have shallower bills?</b></p><p>Look at all penguins together. The line goes <b>down</b>. Then look inside each species.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+p &lt;- na.omit(read.csv(&quot;penguins.csv&quot;))
+colours &lt;- c(Adelie = &quot;#c9580a&quot;, Chinstrap = &quot;#0b7d58&quot;, Gentoo = &quot;#1257d6&quot;)
+
+plot(p$bill_length_mm, p$bill_depth_mm, pch = 19, col = colours[p$species],
+     xlab = &quot;Bill length (mm)&quot;, ylab = &quot;Bill depth (mm)&quot;)
+abline(lm(bill_depth_mm ~ bill_length_mm, data = p), lwd = 2, lty = 2)
+for (s in names(colours))
+  abline(lm(bill_depth_mm ~ bill_length_mm, data = subset(p, species == s)),
+         col = colours[s], lwd = 2)
+legend(&quot;bottomleft&quot;, names(colours), col = colours, pch = 19, bty = &quot;n&quot;)
+
+cor(p$bill_length_mm, p$bill_depth_mm)</textarea></div><h3>Your turn</h3><p class="task">Find the correlation between bill length and depth for <b>Gentoo only</b>. Store it in <code>inside</code>. Is it positive or negative?</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="inside &gt; 0.6 &amp;&amp; inside &lt; 0.7" data-solution="p &lt;- na.omit(read.csv(&quot;penguins.csv&quot;))
+g &lt;- subset(p, species == &quot;Gentoo&quot;)
+
+inside &lt;- cor(g$bill_length_mm, g$bill_depth_mm)
+inside"><textarea spellcheck="false" aria-label="r code">
+p &lt;- na.omit(read.csv(&quot;penguins.csv&quot;))
+g &lt;- subset(p, species == &quot;&quot;)   # finish this
+
+inside &lt;- cor(g$bill_length_mm, g$bill_depth_mm)
+inside</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-11">Previous</a><a class="btn" href="../excel/index.html">Next: try Excel</a></div></section></div></div></main><footer><div class="wrap"><img src="../../assets/img/sahil-lab.png" alt="Sahil Lab" width="150" height="49" loading="lazy"><p style="margin:0">Free to use and learn from. <a href="../../data/index.html">Data and credits</a></p><p style="margin:0"><a href="https://www.instagram.com/research.sahil/">@research.sahil</a> · <a href="https://github.com/sahiljangra12/stats-you-can-see">GitHub</a></p></div></footer><script defer src="../../assets/vendor/codemirror/codemirror.min.js"></script><script defer src="../../assets/js/runner.js"></script><script defer src="../../assets/js/site.js"></script></body></html>

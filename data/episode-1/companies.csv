@@ -1,0 +1,496 @@
+company,industry,fiscal_year_end,revenue_billion,profit_billion,assets_billion
+3M,Industrial Conglomerates,2025-12-31,24.948,3.25,37.733
+A. O. Smith,Building Products,2025-12-31,3.83,0.546,3.143
+Abbott Laboratories,Health Care Equipment,2025-12-31,44.328,6.524,86.713
+AbbVie,Biotechnology,2025-12-31,61.16,4.226,133.96
+Accenture,IT Consulting & Other Services,2026-08-31,74.183,8.367,73.598
+Adobe Inc.,Application Software,2025-11-28,23.769,7.13,29.496
+Advanced Micro Devices,Semiconductors,2025-12-27,34.639,4.335,76.926
+Aflac,Life & Health Insurance,2025-12-31,17.164,3.646,116.47
+Agilent Technologies,Life Sciences Tools & Services,2026-10-31,7.551,1.457,14.353
+Air Products,Industrial Gases,2026-09-30,12.991,0.532,41.21
+Airbnb,"Hotels, Resorts & Cruise Lines",2025-12-31,12.241,2.511,22.208
+Akamai Technologies,Internet Services & Infrastructure,2025-12-31,4.208,0.452,11.48
+Albemarle Corporation,Specialty Chemicals,2025-12-31,5.143,-0.511,16.374
+Alexandria Real Estate Equities,Office REITs,2025-12-31,3.027,-1.43,34.082
+Align Technology,Health Care Supplies,2025-12-31,4.035,0.41,6.234
+Allegion,Building Products,2025-12-31,4.067,0.644,5.224
+Alliant Energy,Electric Utilities,2025-12-31,4.362,0.81,24.991
+Allstate,Property & Casualty Insurance,2025-12-31,67.685,10.282,119.758
+Alphabet Inc. (Class A),Interactive Media & Services,2025-12-31,402.836,132.17,595.281
+Altria,Tobacco,2025-12-31,23.279,6.947,35.017
+Amazon,Broadline Retail,2025-12-31,716.924,77.67,818.042
+Amcor,Paper & Plastic Packaging Products & Materials,2026-06-30,23.506,1.106,37.095
+Ameren,Multi-Utilities,2025-12-31,8.799,1.456,48.476
+American Electric Power,Electric Utilities,2025-12-31,21.876,3.58,114.46
+American Express,Consumer Finance,2025-12-31,72.229,10.833,300.052
+American International Group,Multi-line Insurance,2025-12-31,26.775,3.096,161.254
+American Tower,Telecom Tower REITs,2025-12-31,10.645,2.53,63.19
+American Water Works,Water Utilities,2025-12-31,5.14,1.111,35.442
+Ameriprise Financial,Asset Management & Custody Banks,2025-12-31,18.911,3.563,190.904
+Ametek,Electrical Components & Equipment,2025-12-31,7.401,1.48,16.068
+Amgen,Biotechnology,2025-12-31,36.751,7.711,90.586
+Amphenol,Electronic Components,2025-12-31,23.095,4.27,36.237
+Analog Devices,Semiconductors,2026-10-31,15.179,4.997,51.527
+Aon plc,Insurance Brokers,2025-12-31,17.181,3.695,50.784
+Apollo Global Management,Asset Management & Custody Banks,2025-12-31,32.049,3.492,460.949
+Apple Inc.,"Technology Hardware, Storage & Peripherals",2026-09-26,478.834,132.175,404.548
+Applied Materials,Semiconductor Materials & Equipment,2026-10-25,34.446,10.088,45.4
+AppLovin,Advertising,2025-12-31,5.481,3.334,7.26
+Aptiv,Automotive Parts & Equipment,2025-12-31,20.398,0.165,23.413
+Arch Capital Group,Property & Casualty Insurance,2025-12-31,19.929,4.399,79.241
+Archer Daniels Midland,Agricultural Products & Services,2025-12-31,80.269,1.078,52.389
+Ares Management,Asset Management & Custody Banks,2025-12-31,5.601,0.527,28.633
+Arista Networks,Communications Equipment,2025-12-31,9.006,3.511,19.449
+Arthur J. Gallagher & Co.,Insurance Brokers,2025-12-31,13.942,1.494,70.665
+Assurant,Multi-line Insurance,2025-12-31,12.814,0.873,36.29
+AT&T,Integrated Telecommunication Services,2025-12-31,125.648,21.953,420.198
+Atmos Energy,Gas Utilities,2026-09-30,4.98,1.427,32.438
+Autodesk,Application Software,2026-01-31,7.206,1.124,12.467
+Automatic Data Processing,Human Resource & Employment Services,2026-06-30,21.947,4.414,63.193
+AutoZone,Automotive Retail,2026-08-29,20.339,2.573,21.631
+Avery Dennison,Paper & Plastic Packaging Products & Materials,2025-12-31,8.856,0.688,8.802
+Axon Enterprise,Aerospace & Defense,2025-12-31,2.78,0.125,7.0
+Baker Hughes,Oil & Gas Equipment & Services,2025-12-31,27.733,2.588,40.881
+Ball Corporation,"Metal, Glass & Plastic Containers",2025-12-31,13.161,0.912,19.524
+Bank of America,Diversified Banks,2025-12-31,113.097,30.509,3411.738
+Baxter International,Health Care Equipment,2025-12-31,11.244,-0.957,20.055
+Becton Dickinson,Health Care Equipment,2026-09-30,19.457,1.145,50.791
+Berkshire Hathaway,Multi-Sector Holdings,2025-12-31,371.444,66.968,1222.176
+Best Buy,Computer & Electronics Retail,2026-01-31,41.691,1.069,14.67
+Biogen,Biotechnology,2025-12-31,9.891,1.293,29.44
+BlackRock,Asset Management & Custody Banks,2025-12-31,24.216,5.553,169.998
+Blackstone Inc.,Asset Management & Custody Banks,2025-12-31,14.45,3.019,47.709
+"Block, Inc.",Transaction & Payment Processing Services,2025-12-31,24.194,1.306,39.55
+Bloom Energy,Electrical Components & Equipment,2025-12-31,2.024,-0.088,4.397
+BNY Mellon,Asset Management & Custody Banks,2025-12-31,20.08,5.549,472.3
+Boeing,Aerospace & Defense,2025-12-31,89.463,2.235,168.235
+Booking Holdings,"Hotels, Resorts & Cruise Lines",2025-12-31,26.917,5.404,29.264
+Boston Scientific,Health Care Equipment,2025-12-31,20.074,2.898,43.673
+Bristol Myers Squibb,Pharmaceuticals,2025-12-31,48.194,7.054,90.038
+Broadcom,Semiconductors,2026-11-01,106.531,45.466,203.203
+Broadridge Financial Solutions,Data Processing & Outsourced Services,2026-06-30,7.477,1.124,8.945
+Brown & Brown,Insurance Brokers,2025-12-31,5.902,1.054,29.991
+Brown–Forman,Distillers & Vintners,2026-04-30,3.928,0.715,7.894
+Bunge Global,Agricultural Products & Services,2025-12-31,70.329,0.816,44.528
+"BXP, Inc.",Office REITs,2025-12-31,3.482,0.277,26.166
+C.H. Robinson,Air Freight & Logistics,2025-12-31,16.233,0.587,5.058
+Cadence Design Systems,Application Software,2025-12-31,5.297,1.109,10.153
+Camden Property Trust,Multi-Family Residential REITs,2025-12-31,1.574,0.384,9.043
+Capital One,Consumer Finance,2025-12-31,53.434,2.453,669.009
+Cardinal Health,Health Care Distributors,2026-06-30,254.248,1.714,57.299
+Carnival Corporation,"Hotels, Resorts & Cruise Lines",2025-11-30,26.622,2.76,51.687
+Carrier Global,Building Products,2025-12-31,21.747,1.484,37.19
+Carvana,Automotive Retail,2025-12-31,20.322,1.407,13.201
+Casey's,Food Retail,2026-04-30,17.561,0.714,8.936
+Caterpillar Inc.,Construction Machinery & Heavy Transportation Equipment,2025-12-31,67.589,8.884,98.585
+Cboe Global Markets,Financial Exchanges & Data,2025-12-31,4.714,1.1,9.305
+CBRE Group,Real Estate Services,2025-12-31,40.55,1.157,30.877
+CDW Corporation,Technology Distributors,2025-12-31,22.424,1.067,16.028
+Cencora,Health Care Distributors,2026-09-30,337.397,3.484,87.105
+Centene Corporation,Managed Health Care,2025-12-31,194.777,-6.674,76.747
+CenterPoint Energy,Multi-Utilities,2025-12-31,9.357,1.052,46.534
+CF Industries,Fertilizers & Agricultural Chemicals,2025-12-31,7.084,1.455,14.088
+Charles River Laboratories,Life Sciences Tools & Services,2025-12-27,4.015,-0.144,7.135
+Charles Schwab Corporation,Investment Banking & Brokerage,2025-12-31,23.921,8.852,490.995
+Charter Communications,Cable & Satellite,2025-12-31,54.774,4.987,154.213
+Chevron Corporation,Integrated Oil & Gas,2025-12-31,189.031,12.299,324.012
+Chipotle Mexican Grill,Restaurants,2025-12-31,11.926,1.536,8.995
+Chubb Limited,Property & Casualty Insurance,2025-12-31,59.402,10.31,272.327
+Church & Dwight,Household Products,2025-12-31,6.203,0.737,8.912
+Ciena,Communications Equipment,2026-10-31,6.466,0.849,8.24
+Cigna,Health Care Services,2025-12-31,274.9,5.957,157.919
+Cincinnati Financial,Property & Casualty Insurance,2025-12-31,12.631,2.393,41.002
+Cintas,Diversified Support Services,2026-05-31,11.265,2.0,10.529
+Cisco,Communications Equipment,2026-07-25,63.325,13.267,129.637
+Citigroup,Diversified Banks,2025-12-31,85.225,14.306,2657.202
+Citizens Financial Group,Regional Banks,2025-12-31,8.247,1.831,226.351
+Clorox,Household Products,2025-06-30,7.104,0.81,5.561
+CME Group,Financial Exchanges & Data,2025-12-31,6.521,4.072,198.424
+CMS Energy,Multi-Utilities,2025-12-31,8.539,1.071,39.941
+Coca-Cola Company (The),Soft Drinks & Non-alcoholic Beverages,2025-12-31,47.941,13.107,104.816
+Cognizant,IT Consulting & Other Services,2025-12-31,21.108,2.23,20.692
+Coherent Corp.,Electronic Components,2026-06-30,7.118,0.805,18.3
+Coinbase,Financial Exchanges & Data,2025-12-31,7.181,1.26,29.672
+Colgate-Palmolive,Household Products,2025-12-31,20.382,2.132,16.33
+Comcast,Cable & Satellite,2025-12-31,123.707,19.998,272.631
+Comfort Systems USA,Construction & Engineering,2025-12-31,9.102,1.023,6.441
+ConocoPhillips,Oil & Gas Exploration & Production,2025-12-31,58.944,7.988,121.939
+Consolidated Edison,Multi-Utilities,2025-12-31,16.918,2.023,74.603
+Constellation Brands,Distillers & Vintners,2026-02-28,9.139,1.687,21.9
+Constellation Energy,Electric Utilities,2025-12-31,25.533,2.319,57.249
+Cooper Companies (The),Health Care Supplies,2026-10-31,4.246,0.597,12.632
+Copart,Diversified Support Services,2026-07-31,4.666,1.484,10.028
+Corning Inc.,Electronic Components,2025-12-31,15.629,1.596,30.976
+Corpay,Transaction & Payment Processing Services,2025-12-31,4.528,1.07,26.408
+CoStar Group,Real Estate Services,2025-12-31,3.247,0.007,10.538
+Costco,Consumer Staples Merchandise Retail,2026-08-30,303.154,9.226,89.045
+CRH plc,Construction Materials,2025-12-31,37.447,3.753,58.329
+CrowdStrike,Systems Software,2026-01-31,4.812,-0.163,11.087
+Crown Castle,Telecom Tower REITs,2025-12-31,4.264,0.444,31.518
+CSX Corporation,Rail Transportation,2025-12-31,14.092,2.889,43.682
+Cummins,Construction Machinery & Heavy Transportation Equipment,2025-12-31,33.67,2.843,33.992
+CVS Health,Health Care Services,2025-12-31,402.067,1.768,253.538
+D. R. Horton,Homebuilding,2026-09-30,33.043,2.889,34.818
+Danaher Corporation,Life Sciences Tools & Services,2025-12-31,24.568,3.614,83.464
+Darden Restaurants,Restaurants,2026-05-31,13.211,1.207,12.862
+Datadog,Application Software,2025-12-31,3.427,0.108,6.644
+DaVita,Health Care Services,2025-12-31,13.643,0.747,17.48
+Deckers Brands,Footwear,2026-03-31,5.472,1.024,3.688
+Deere & Company,Agricultural & Farm Machinery,2026-11-01,47.704,4.86,105.568
+Dell Technologies,"Technology Hardware, Storage & Peripherals",2026-01-30,113.538,5.936,101.286
+Delta Air Lines,Passenger Airlines,2025-12-31,63.364,5.005,81.317
+Devon Energy,Oil & Gas Exploration & Production,2025-12-31,17.188,2.642,31.599
+Dexcom,Health Care Equipment,2025-12-31,4.662,0.836,6.34
+Diamondback Energy,Oil & Gas Exploration & Production,2025-12-31,15.026,1.664,71.059
+Digital Realty,Data Center REITs,2025-12-31,6.113,1.309,49.41
+Dollar General,Consumer Staples Merchandise Retail,2026-01-30,42.724,1.512,30.964
+Dollar Tree,Consumer Staples Merchandise Retail,2026-01-31,19.412,1.282,13.466
+Dominion Energy,Multi-Utilities,2025-12-31,16.506,2.998,115.857
+Domino's,Restaurants,2025-12-28,4.94,0.602,1.716
+DoorDash,Specialized Consumer Services,2025-12-31,13.717,0.935,19.659
+Dover Corporation,Industrial Machinery & Supplies & Components,2025-12-31,8.093,1.094,13.422
+Dow Inc.,Commodity Chemicals,2025-12-31,39.968,-2.623,58.538
+DTE Energy,Multi-Utilities,2025-12-31,15.814,1.462,54.066
+Duke Energy,Electric Utilities,2025-12-31,32.237,4.968,195.736
+DuPont,Industrial Conglomerates,2025-12-31,6.849,-0.779,21.575
+Eaton Corporation,Electrical Components & Equipment,2025-12-31,27.448,4.087,41.251
+eBay Inc.,Broadline Retail,2025-12-31,11.1,2.031,17.61
+EchoStar,Wireless Telecommunication Services,2025-12-31,15.005,-14.497,43.016
+Ecolab,Specialty Chemicals,2025-12-31,16.081,2.076,24.696
+Edison International,Electric Utilities,2025-12-31,19.317,4.459,94.026
+Edwards Lifesciences,Health Care Equipment,2025-12-31,6.068,1.074,13.697
+Elevance Health,Managed Health Care,2025-12-31,199.125,5.662,121.494
+Emcor,Construction & Engineering,2025-12-31,16.986,1.273,9.291
+Emerson Electric,Electrical Components & Equipment,2026-09-30,18.982,2.691,41.814
+Entergy,Electric Utilities,2025-12-31,12.947,1.773,71.891
+EOG Resources,Oil & Gas Exploration & Production,2025-12-31,22.632,4.98,51.799
+EQT Corporation,Oil & Gas Exploration & Production,2025-12-31,8.644,2.039,41.793
+Equifax,Research & Consulting Services,2025-12-31,6.074,0.66,11.864
+Equinix,Data Center REITs,2025-12-31,9.217,1.35,40.141
+Erie Indemnity,Insurance Brokers,2025-12-31,4.067,0.559,3.355
+Essex Property Trust,Multi-Family Residential REITs,2025-12-31,1.887,0.67,13.159
+Estée Lauder Companies (The),Personal Care Products,2026-06-30,15.049,0.182,19.762
+Everest Group,Reinsurance,2025-12-31,17.496,1.591,62.514
+Evergy,Electric Utilities,2025-12-31,5.962,0.856,33.948
+Everpure,"Technology Hardware, Storage & Peripherals",2026-02-01,3.663,0.188,4.674
+Eversource Energy,Electric Utilities,2025-12-31,13.547,1.692,63.787
+Exelon,Electric Utilities,2025-12-31,24.258,2.768,116.57
+Expand Energy,Oil & Gas Exploration & Production,2025-12-31,12.124,1.819,28.287
+Expedia Group,"Hotels, Resorts & Cruise Lines",2025-12-31,14.733,1.294,24.452
+Expeditors International,Air Freight & Logistics,2025-12-31,11.069,0.81,4.894
+Extra Space Storage,Self-Storage REITs,2025-12-31,3.378,0.974,29.264
+ExxonMobil,Integrated Oil & Gas,2025-12-31,332.238,28.844,448.98
+"F5, Inc.",Communications Equipment,2026-09-30,3.417,0.722,7.062
+FactSet,Financial Exchanges & Data,2026-08-31,2.476,0.533,4.14
+Fair Isaac,Application Software,2026-09-30,2.535,0.835,2.075
+Fastenal,Trading Companies & Distributors,2025-12-31,8.2,1.258,5.053
+Federal Realty Investment Trust,Retail REITs,2025-12-31,1.279,0.411,9.13
+FedEx,Air Freight & Logistics,2026-05-31,94.72,4.433,98.937
+FedEx Freight,Cargo Ground Transportation,2026-05-31,8.795,0.655,6.884
+Ferguson Enterprises,Trading Companies & Distributors,2025-07-31,30.762,1.856,17.729
+Fidelity National Information Services,Transaction & Payment Processing Services,2025-12-31,10.677,0.382,33.488
+Fifth Third Bancorp,Regional Banks,2025-12-31,9.017,2.522,214.376
+First Solar,Semiconductors,2025-12-31,5.219,1.528,13.321
+FirstEnergy,Electric Utilities,2025-12-31,15.09,1.02,55.904
+Fiserv,Transaction & Payment Processing Services,2025-12-31,21.193,3.48,80.133
+Flex Ltd.,Electronic Manufacturing Services,2026-03-31,27.914,0.88,22.06
+Ford Motor Company,Automobile Manufacturers,2025-12-31,187.267,-8.182,289.16
+Fortinet,Systems Software,2025-12-31,6.8,1.853,10.389
+Fortive,Industrial Machinery & Supplies & Components,2025-12-31,4.159,0.579,11.738
+Fox Corporation (Class A),Broadcasting,2026-06-30,17.126,1.685,22.482
+Franklin Resources,Asset Management & Custody Banks,2026-09-30,9.415,1.075,38.626
+Freeport-McMoRan,Copper,2025-12-31,25.915,2.204,58.167
+Garmin,Consumer Electronics,2025-12-27,7.246,1.664,10.994
+Gartner,IT Consulting & Other Services,2025-12-31,6.497,0.729,8.085
+GE Aerospace,Aerospace & Defense,2025-12-31,45.855,8.704,130.169
+GE HealthCare,Health Care Equipment,2025-12-31,20.625,2.084,36.906
+GE Vernova,Heavy Electrical Equipment,2025-12-31,38.068,4.884,63.016
+Gen Digital,Systems Software,2026-04-03,5.0,0.973,15.589
+Generac,Heavy Electrical Equipment,2025-12-31,4.209,0.16,5.574
+General Dynamics,Aerospace & Defense,2025-12-31,52.55,4.21,57.249
+General Mills,Packaged Foods & Meats,2026-05-31,18.425,-0.088,30.017
+General Motors,Automobile Manufacturers,2025-12-31,185.019,2.697,281.284
+Genuine Parts Company,Distributors,2025-12-31,24.3,0.066,20.796
+Gilead Sciences,Biotechnology,2025-12-31,29.443,8.51,59.023
+Global Payments,Transaction & Payment Processing Services,2025-12-31,7.706,1.4,53.338
+Globe Life,Life & Health Insurance,2025-12-31,5.994,1.161,30.814
+GoDaddy,Internet Services & Infrastructure,2025-12-31,4.951,0.875,8.035
+Goldman Sachs,Investment Banking & Brokerage,2025-12-31,58.283,17.176,1809.32
+Halliburton,Oil & Gas Equipment & Services,2025-12-31,22.184,1.283,25.01
+Hartford (The),Property & Casualty Insurance,2025-12-31,28.368,3.836,85.997
+Hasbro,Leisure Products,2025-12-28,5.366,-0.322,5.552
+HCA Healthcare,Health Care Facilities,2025-12-31,75.6,6.784,60.72
+Healthpeak Properties,Health Care REITs,2025-12-31,2.823,0.071,20.336
+Henry Schein,Health Care Distributors,2025-12-27,13.184,0.398,11.215
+Hershey Company (The),Packaged Foods & Meats,2025-12-31,11.693,0.883,13.741
+Hewlett Packard Enterprise,"Technology Hardware, Storage & Peripherals",2026-10-31,46.739,4.433,88.472
+Hilton Worldwide,"Hotels, Resorts & Cruise Lines",2025-12-31,12.039,1.457,16.774
+Home Depot (The),Home Improvement Retail,2026-02-01,164.683,14.156,105.095
+Honeywell Technologies,Industrial Conglomerates,2025-12-31,37.442,4.729,73.681
+Hormel Foods,Packaged Foods & Meats,2026-10-25,12.063,0.506,13.376
+Host Hotels & Resorts,Hotel & Resort REITs,2025-12-31,6.114,0.765,13.049
+Howmet Aerospace,Aerospace & Defense,2025-12-31,8.252,1.508,11.179
+HP Inc.,"Technology Hardware, Storage & Peripherals",2026-10-31,60.527,2.425,47.553
+Hubbell Incorporated,Industrial Machinery & Supplies & Components,2025-12-31,5.845,0.887,8.229
+Humana,Managed Health Care,2025-12-31,129.664,1.188,48.909
+Huntington Bancshares,Regional Banks,2025-12-31,8.166,2.211,225.106
+Huntington Ingalls Industries,Aerospace & Defense,2025-12-31,12.484,0.605,12.749
+IBM,IT Consulting & Other Services,2025-12-31,67.535,10.593,151.88
+IDEX Corporation,Industrial Machinery & Supplies & Components,2025-12-31,3.458,0.483,6.927
+Idexx Laboratories,Health Care Equipment,2025-12-31,4.304,1.059,3.351
+Illinois Tool Works,Industrial Machinery & Supplies & Components,2025-12-31,16.044,3.066,16.148
+"Illumina, Inc.",Life Sciences Tools & Services,2025-12-28,4.343,0.85,6.644
+Incyte,Biotechnology,2025-12-31,5.141,1.287,6.958
+Ingersoll Rand,Industrial Machinery & Supplies & Components,2025-12-31,7.651,0.581,18.297
+Insulet Corporation,Health Care Equipment,2025-12-31,2.708,0.247,3.19
+Intel,Semiconductors,2025-12-27,52.853,-0.267,211.429
+Interactive Brokers,Investment Banking & Brokerage,2025-12-31,6.205,0.984,203.24
+Intercontinental Exchange,Financial Exchanges & Data,2025-12-31,12.64,3.315,136.887
+International Flavors & Fragrances,Specialty Chemicals,2025-12-31,10.89,-0.361,25.539
+International Paper,Paper & Plastic Packaging Products & Materials,2025-12-31,23.634,-3.516,37.964
+Intuit,Application Software,2026-07-31,21.448,4.566,36.786
+Intuitive Surgical,Health Care Equipment,2025-12-31,10.065,2.856,20.459
+Invesco,Asset Management & Custody Banks,2025-12-31,6.377,-0.282,27.094
+Invitation Homes,Single-Family Residential REITs,2025-12-31,2.729,0.588,18.68
+IQVIA,Life Sciences Tools & Services,2025-12-31,16.31,1.36,29.944
+Iron Mountain,Other Specialized REITs,2025-12-31,6.902,0.145,21.125
+J.B. Hunt,Cargo Ground Transportation,2025-12-31,11.999,0.598,7.927
+J.M. Smucker Company (The),Packaged Foods & Meats,2026-04-30,9.051,-0.139,16.219
+Jabil,Electronic Manufacturing Services,2026-08-31,35.954,1.042,27.435
+Jack Henry & Associates,Transaction & Payment Processing Services,2026-06-30,2.544,0.503,3.146
+Jacobs Solutions,Construction & Engineering,2026-10-02,15.777,0.382,12.024
+Johnson & Johnson,Pharmaceuticals,2025-12-28,94.193,26.804,199.21
+Johnson Controls,Building Products,2026-09-30,25.666,2.853,40.147
+JPMorgan Chase,Diversified Banks,2025-12-31,182.447,57.048,4424.9
+Keurig Dr Pepper,Soft Drinks & Non-alcoholic Beverages,2025-12-31,16.603,2.079,55.459
+KeyCorp,Regional Banks,2025-12-31,7.513,1.829,184.381
+Keysight Technologies,Electronic Equipment & Instruments,2026-10-31,7.157,1.513,12.57
+Kimberly-Clark,Household Products,2025-12-31,16.447,2.021,17.098
+Kimco Realty,Retail REITs,2025-12-31,2.14,0.585,19.688
+Kinder Morgan,Oil & Gas Storage & Transportation,2025-12-31,16.937,3.056,72.748
+KKR & Co.,Asset Management & Custody Banks,2025-12-31,19.464,2.37,410.144
+KLA Corporation,Semiconductor Materials & Equipment,2026-06-30,13.579,4.831,17.952
+Kraft Heinz,Packaged Foods & Meats,2025-12-27,24.942,-5.846,81.786
+Kroger,Food Retail,2026-01-31,147.642,1.016,49.953
+Labcorp,Health Care Services,2025-12-31,13.952,0.876,18.393
+Lam Research,Semiconductor Materials & Equipment,2026-06-28,23.233,7.265,23.53
+Las Vegas Sands,Casinos & Gaming,2025-12-31,13.017,1.627,21.92
+Leidos,Diversified Support Services,2026-01-02,17.174,1.448,13.493
+Lennar,Homebuilding,2025-11-30,34.187,2.078,34.43
+Lennox International,Building Products,2025-12-31,5.195,0.806,4.082
+Lilly (Eli),Pharmaceuticals,2025-12-31,65.179,20.64,112.476
+Linde plc,Industrial Gases,2025-12-31,33.986,6.898,86.817
+Live Nation Entertainment,Movies & Entertainment,2025-12-31,25.201,0.496,22.913
+Lockheed Martin,Aerospace & Defense,2025-12-31,75.048,5.017,59.84
+Loews Corporation,Multi-line Insurance,2025-12-31,18.454,1.667,86.348
+Lowe's,Home Improvement Retail,2026-01-30,86.286,6.654,54.144
+Lululemon Athletica,"Apparel, Accessories & Luxury Goods",2026-02-01,11.103,1.579,8.457
+Lumentum,Communications Equipment,2026-06-27,3.014,-6.935,7.308
+LyondellBasell,Specialty Chemicals,2025-12-31,30.153,-0.738,34.003
+M&T Bank,Regional Banks,2025-12-31,9.69,2.851,213.51
+Marathon Petroleum,Oil & Gas Refining & Marketing,2025-12-31,132.699,4.047,83.955
+Marriott International,"Hotels, Resorts & Cruise Lines",2025-12-31,26.186,2.601,27.54
+Marsh McLennan,Insurance Brokers,2025-12-31,26.981,4.16,58.71
+Martin Marietta Materials,Construction Materials,2025-12-31,6.15,1.137,18.711
+Marvell Technology,Semiconductors,2026-01-31,8.195,2.67,22.285
+Masco,Building Products,2025-12-31,7.562,0.81,5.201
+Mastercard,Transaction & Payment Processing Services,2025-12-31,32.791,14.947,54.157
+McCormick & Company,Packaged Foods & Meats,2025-11-30,6.84,0.789,13.2
+McDonald's,Restaurants,2025-12-31,26.885,8.563,59.515
+McKesson,Health Care Distributors,2026-03-31,403.43,4.762,82.323
+Medtronic,Health Care Equipment,2026-04-24,36.364,4.801,93.028
+Merck & Co.,Pharmaceuticals,2025-12-31,65.011,18.254,136.866
+Meta Platforms,Interactive Media & Services,2025-12-31,200.966,60.458,366.021
+MetLife,Life & Health Insurance,2025-12-31,77.084,3.379,745.166
+Mettler Toledo,Life Sciences Tools & Services,2025-12-31,4.026,0.869,3.713
+MGM Resorts,Casinos & Gaming,2025-12-31,17.538,0.206,41.374
+Microchip Technology,Semiconductors,2026-03-31,4.713,0.23,14.37
+Micron Technology,Semiconductors,2026-09-03,133.188,84.969,195.888
+Microsoft,Systems Software,2026-06-30,331.839,133.749,758.376
+Mid-America Apartment Communities,Multi-Family Residential REITs,2025-12-31,2.209,0.447,11.975
+Moderna,Biotechnology,2025-12-31,1.944,-2.822,12.338
+Mondelez International,Packaged Foods & Meats,2025-12-31,38.537,2.451,71.487
+Monolithic Power Systems,Semiconductors,2025-12-31,2.79,0.621,4.194
+Monster Beverage,Soft Drinks & Non-alcoholic Beverages,2025-12-31,8.294,1.905,9.989
+Moody's Corporation,Financial Exchanges & Data,2025-12-31,7.718,2.459,15.83
+Morgan Stanley,Investment Banking & Brokerage,2025-12-31,70.645,16.861,1420.27
+Mosaic Company (The),Fertilizers & Agricultural Chemicals,2025-12-31,12.052,0.541,24.48
+Motorola Solutions,Communications Equipment,2025-12-31,11.682,2.154,19.389
+MSCI,Financial Exchanges & Data,2025-12-31,3.134,1.202,5.702
+"Nasdaq, Inc.",Financial Exchanges & Data,2025-12-31,8.262,1.788,31.053
+NetApp,"Technology Hardware, Storage & Peripherals",2026-04-24,6.925,1.276,10.744
+Netflix,Movies & Entertainment,2025-12-31,45.183,10.981,55.597
+Newmont,Gold,2025-12-31,22.669,7.085,57.121
+News Corp (Class A),Publishing,2026-06-30,9.028,0.573,15.544
+NextEra Energy,Multi-Utilities,2025-12-31,27.412,6.835,212.721
+"Nike, Inc.","Apparel, Accessories & Luxury Goods",2026-05-31,46.398,3.108,38.41
+NiSource,Multi-Utilities,2025-12-31,6.523,0.93,35.859
+Nordson Corporation,Industrial Machinery & Supplies & Components,2026-10-31,3.076,0.584,6.12
+Norfolk Southern,Rail Transportation,2025-12-31,12.18,2.873,45.236
+Northern Trust,Asset Management & Custody Banks,2025-12-31,8.086,1.737,177.133
+Northrop Grumman,Aerospace & Defense,2025-12-31,41.954,4.182,51.377
+Norwegian Cruise Line Holdings,"Hotels, Resorts & Cruise Lines",2025-12-31,9.828,0.423,22.541
+NRG Energy,Independent Power Producers & Energy Traders,2025-12-31,30.713,0.864,29.14
+Nucor,Steel,2025-12-31,32.494,1.744,35.104
+Nvidia,Semiconductors,2026-01-25,215.938,120.067,206.803
+"NVR, Inc.",Homebuilding,2025-12-31,10.324,1.34,5.857
+NXP Semiconductors,Semiconductors,2025-12-31,12.269,2.021,26.56
+O'Reilly Automotive,Automotive Retail,2025-12-31,17.782,2.538,16.538
+Occidental Petroleum,Oil & Gas Exploration & Production,2025-12-31,21.593,2.326,84.186
+"Okta, Inc.",Application Software,2026-01-31,2.919,0.235,9.71
+Old Dominion,Cargo Ground Transportation,2025-12-31,5.496,1.024,5.47
+Omnicom Group,Advertising,2025-12-31,17.272,-0.054,54.415
+ON Semiconductor,Semiconductors,2025-12-31,5.995,0.121,12.524
+Oneok,Oil & Gas Storage & Transportation,2025-12-31,33.629,3.393,66.641
+Oracle Corporation,Application Software,2026-05-31,67.357,17.087,261.759
+Otis Worldwide,Industrial Machinery & Supplies & Components,2025-12-31,14.431,1.384,10.653
+Paccar,Construction Machinery & Heavy Transportation Equipment,2025-12-31,28.445,2.376,44.336
+Packaging Corporation of America,Paper & Plastic Packaging Products & Materials,2025-12-31,8.989,0.774,10.726
+Palantir Technologies,Application Software,2025-12-31,4.475,1.625,8.9
+Palo Alto Networks,Systems Software,2026-07-31,11.48,0.307,48.46
+Parker Hannifin,Industrial Machinery & Supplies & Components,2026-06-30,21.499,3.648,30.877
+Paychex,Human Resource & Employment Services,2026-05-31,6.512,1.76,16.174
+PayPal,Transaction & Payment Processing Services,2025-12-31,33.172,5.233,80.173
+Pentair,Industrial Machinery & Supplies & Components,2025-12-31,4.176,0.654,6.869
+PepsiCo,Soft Drinks & Non-alcoholic Beverages,2025-12-27,93.925,8.24,107.399
+Pfizer,Pharmaceuticals,2025-12-31,62.579,7.771,208.16
+PG&E Corporation,Multi-Utilities,2025-12-31,24.935,2.703,141.611
+Philip Morris International,Tobacco,2025-12-31,40.648,11.348,69.185
+Phillips 66,Oil & Gas Refining & Marketing,2025-12-31,132.376,4.403,73.68
+Pinnacle West Capital,Multi-Utilities,2025-12-31,5.34,0.617,30.032
+PNC Financial Services,Diversified Banks,2025-12-31,23.099,6.936,573.572
+PPG Industries,Specialty Chemicals,2025-12-31,15.875,1.576,22.098
+PPL Corporation,Electric Utilities,2025-12-31,9.042,1.181,45.244
+Principal Financial Group,Life & Health Insurance,2025-12-31,15.626,1.185,341.376
+Procter & Gamble,Personal Care Products,2026-06-30,87.032,16.046,126.521
+Progressive Corporation,Property & Casualty Insurance,2025-12-31,87.671,11.308,123.039
+Prologis,Industrial REITs,2025-12-31,8.79,3.328,98.724
+Prudential Financial,Life & Health Insurance,2025-12-31,60.774,3.576,773.74
+PTC Inc.,Application Software,2026-09-30,2.733,1.033,6.713
+Public Service Enterprise Group,Electric Utilities,2025-12-31,12.168,2.111,57.576
+Public Storage,Self-Storage REITs,2025-12-31,4.824,1.784,20.209
+PulteGroup,Homebuilding,2025-12-31,17.312,2.219,18.048
+Qnity Electronics,Semiconductor Materials & Equipment,2025-12-31,4.754,0.692,14.07
+Qualcomm,Semiconductors,2026-09-27,43.12,13.628,60.829
+Quanta Services,Construction & Engineering,2025-12-31,28.48,1.028,24.927
+Quest Diagnostics,Health Care Services,2025-12-31,11.035,0.992,16.225
+Ralph Lauren Corporation,"Apparel, Accessories & Luxury Goods",2026-03-28,8.114,0.941,7.74
+Raymond James Financial,Investment Banking & Brokerage,2026-09-30,17.539,2.368,94.43
+Realty Income,Retail REITs,2025-12-31,5.749,1.059,72.796
+Reddit,Interactive Media & Services,2025-12-31,2.203,0.53,3.239
+Regency Centers,Retail REITs,2025-12-31,1.554,0.527,13.001
+Regeneron Pharmaceuticals,Biotechnology,2025-12-31,14.343,4.505,40.559
+Regions Financial Corporation,Regional Banks,2025-12-31,7.526,2.156,158.814
+Republic Services,Environmental & Facilities Services,2025-12-31,19.027,2.139,34.366
+ResMed,Health Care Equipment,2026-06-30,5.653,1.523,8.966
+Revvity,Health Care Equipment,2025-12-28,2.856,0.241,12.168
+Robinhood Markets,Investment Banking & Brokerage,2025-12-31,4.473,1.883,38.137
+Rocket Companies,Commercial & Residential Mortgage Finance,2025-12-31,6.695,-0.068,60.685
+Rockwell Automation,Electrical Components & Equipment,2026-09-30,8.989,1.409,11.268
+"Rollins, Inc.",Environmental & Facilities Services,2025-12-31,3.761,0.527,3.141
+Roper Technologies,Electronic Equipment & Instruments,2025-12-31,7.902,1.536,34.577
+Ross Stores,Apparel Retail,2026-01-31,22.751,2.145,15.549
+Royal Caribbean Group,"Hotels, Resorts & Cruise Lines",2025-12-31,17.935,4.268,41.619
+RTX Corporation,Aerospace & Defense,2025-12-31,88.603,6.732,171.079
+S&P Global,Financial Exchanges & Data,2025-12-31,15.336,4.471,61.2
+Salesforce,Application Software,2026-01-31,41.525,7.457,112.305
+Sandisk,"Technology Hardware, Storage & Peripherals",2026-07-03,20.248,11.433,22.507
+SBA Communications,Telecom Tower REITs,2025-12-31,2.815,1.054,11.575
+Schlumberger,Oil & Gas Equipment & Services,2025-12-31,35.708,3.374,54.868
+Seagate Technology,"Technology Hardware, Storage & Peripherals",2026-07-03,12.195,3.184,9.972
+Sempra,Multi-Utilities,2025-12-31,13.702,1.837,110.878
+ServiceNow,Systems Software,2025-12-31,13.278,1.748,26.038
+SharkNinja,Household Appliances,2025-12-31,6.399,0.701,5.349
+Sherwin-Williams,Specialty Chemicals,2025-12-31,23.574,2.568,25.902
+Simon Property Group,Retail REITs,2025-12-31,6.365,4.628,40.606
+Skydance,Movies & Entertainment,2024-12-31,29.213,-6.19,46.172
+Skyworks Solutions,Semiconductors,2026-10-02,3.96,0.172,9.437
+Smurfit Westrock,Paper & Plastic Packaging Products & Materials,2025-12-31,31.179,0.699,45.157
+Snap-on,Industrial Machinery & Supplies & Components,2026-01-03,5.156,1.017,8.412
+Solventum,Health Care Technology,2025-12-31,8.325,1.556,14.294
+Southern Company,Electric Utilities,2025-12-31,29.553,4.341,155.72
+Southwest Airlines,Passenger Airlines,2025-12-31,28.063,0.441,29.061
+Stanley Black & Decker,Industrial Machinery & Supplies & Components,2026-01-03,15.13,0.402,21.244
+Starbucks,Restaurants,2026-09-27,37.911,2.527,28.39
+State Street Corporation,Asset Management & Custody Banks,2025-12-31,13.944,2.945,366.047
+Steel Dynamics,Steel,2025-12-31,18.177,1.186,16.42
+Steris,Health Care Equipment,2026-03-31,5.936,0.782,10.737
+Stryker Corporation,Health Care Equipment,2025-12-31,25.116,3.246,47.844
+Supermicro,"Technology Hardware, Storage & Peripherals",2026-06-30,39.063,2.23,29.945
+Synchrony Financial,Consumer Finance,2025-12-31,18.986,3.552,119.095
+Synopsys,Application Software,2026-10-31,9.774,0.79,48.074
+T-Mobile US,Wireless Telecommunication Services,2025-12-31,88.309,10.992,219.237
+T. Rowe Price,Asset Management & Custody Banks,2025-12-31,7.315,2.087,14.342
+Take-Two Interactive,Interactive Home Entertainment,2026-03-31,6.656,-0.298,9.383
+"Tapestry, Inc.","Apparel, Accessories & Luxury Goods",2026-06-27,8.004,1.528,6.692
+Targa Resources,Oil & Gas Storage & Transportation,2025-12-31,17.028,1.923,25.218
+Target Corporation,Consumer Staples Merchandise Retail,2026-01-31,104.78,3.705,59.49
+TE Connectivity,Electronic Manufacturing Services,2026-09-25,19.885,3.253,26.672
+Teledyne Technologies,Electronic Equipment & Instruments,2025-12-28,6.115,0.895,15.285
+Teradyne,Semiconductor Materials & Equipment,2025-12-31,3.19,0.554,4.184
+"Tesla, Inc.",Automobile Manufacturers,2025-12-31,94.827,3.794,137.806
+Texas Instruments,Semiconductors,2025-12-31,17.682,5.001,34.585
+Texas Pacific Land Corporation,Oil & Gas Exploration & Production,2025-12-31,0.798,0.481,1.623
+Textron,Aerospace & Defense,2026-01-03,14.799,0.921,18.129
+Thermo Fisher Scientific,Life Sciences Tools & Services,2025-12-31,44.556,6.704,110.343
+TJX Companies,Apparel Retail,2026-01-31,60.372,5.494,35.767
+TKO Group Holdings,Movies & Entertainment,2025-12-31,4.735,0.195,15.496
+Tractor Supply,Other Specialty Retail,2025-12-27,15.524,1.096,10.934
+Trane Technologies,Building Products,2025-12-31,21.322,2.919,21.421
+TransDigm Group,Aerospace & Defense,2026-09-30,10.557,2.107,28.014
+Travelers Companies (The),Property & Casualty Insurance,2025-12-31,48.828,6.288,143.708
+Trimble Inc.,Application Software,2026-01-02,3.587,0.424,9.312
+Truist Financial,Diversified Banks,2025-12-31,20.319,5.307,547.538
+Twilio,Systems Software,2025-12-31,5.067,0.034,9.771
+Tyler Technologies,Application Software,2025-12-31,2.332,0.316,5.639
+Tyson Foods,Packaged Foods & Meats,2026-10-03,56.419,0.453,35.106
+U.S. Bancorp,Diversified Banks,2025-12-31,28.656,7.57,692.345
+Uber,Passenger Ground Transportation,2025-12-31,52.017,10.053,61.802
+"UDR, Inc.",Multi-Family Residential REITs,2025-12-31,1.712,0.378,10.606
+Ulta Beauty,Other Specialty Retail,2026-01-31,12.393,1.153,6.999
+Union Pacific Corporation,Rail Transportation,2025-12-31,24.51,7.138,69.698
+United Airlines Holdings,Passenger Airlines,2025-12-31,59.07,3.353,76.448
+United Parcel Service,Air Freight & Logistics,2025-12-31,88.661,5.572,73.09
+United Rentals,Trading Companies & Distributors,2025-12-31,16.099,2.494,29.866
+UnitedHealth Group,Managed Health Care,2025-12-31,447.567,12.056,309.581
+Universal Health Services,Health Care Facilities,2025-12-31,17.365,1.489,15.528
+Valero Energy,Oil & Gas Refining & Marketing,2025-12-31,122.687,2.348,57.988
+Veeva Systems,Health Care Technology,2026-01-31,3.195,0.909,8.979
+Ventas,Health Care REITs,2025-12-31,5.834,0.251,27.592
+Veralto,Environmental & Facilities Services,2025-12-31,5.503,0.94,7.693
+Verisign,Internet Services & Infrastructure,2025-12-31,1.657,0.826,1.326
+Verisk Analytics,Research & Consulting Services,2025-12-31,3.073,0.908,6.196
+Verizon,Integrated Telecommunication Services,2025-12-31,138.191,17.174,404.258
+Vertex Pharmaceuticals,Biotechnology,2025-12-31,12.001,3.953,25.643
+Vertiv,Electrical Components & Equipment,2025-12-31,10.23,1.333,12.212
+Viatris,Pharmaceuticals,2025-12-31,14.3,-3.515,37.193
+Vici Properties,Hotel & Resort REITs,2025-12-31,4.006,2.775,46.724
+Visa Inc.,Transaction & Payment Processing Services,2026-09-30,45.903,23.504,94.36
+Vistra Corp.,Electric Utilities,2025-12-31,17.738,0.944,41.55
+Vivmark Residential,Multi-Family Residential REITs,2025-12-31,3.094,1.12,20.746
+Vulcan Materials Company,Construction Materials,2025-12-31,7.941,1.077,16.7
+W. R. Berkley Corporation,Property & Casualty Insurance,2025-12-31,14.708,1.779,44.071
+W. W. Grainger,Industrial Machinery & Supplies & Components,2025-12-31,17.942,1.706,8.962
+Wabtec,Construction Machinery & Heavy Transportation Equipment,2025-12-31,11.167,1.17,22.069
+Walmart,Consumer Staples Merchandise Retail,2026-01-31,713.163,21.893,284.668
+Walt Disney Company (The),Movies & Entertainment,2026-10-03,102.344,9.899,206.138
+Waste Management,Environmental & Facilities Services,2025-12-31,25.204,2.708,45.835
+Waters Corporation,Life Sciences Tools & Services,2025-12-31,3.165,0.643,5.077
+WEC Energy Group,Electric Utilities,2025-12-31,9.8,1.559,51.518
+Wells Fargo,Diversified Banks,2025-12-31,83.699,21.338,2148.631
+Welltower,Health Care REITs,2025-12-31,10.838,0.937,67.303
+West Pharmaceutical Services,Health Care Supplies,2025-12-31,3.074,0.494,4.27
+Western Digital,"Technology Hardware, Storage & Peripherals",2026-07-03,12.919,9.424,13.861
+Weyerhaeuser,Timber REITs,2025-12-31,6.905,0.324,16.613
+Williams Companies,Oil & Gas Storage & Transportation,2025-12-31,11.95,2.618,58.573
+"Williams-Sonoma, Inc.",Homefurnishing Retail,2026-02-01,7.807,1.088,5.412
+Willis Towers Watson,Insurance Brokers,2025-12-31,9.708,1.605,29.53
+"Workday, Inc.",Application Software,2026-01-31,9.552,0.693,18.074
+Wynn Resorts,Casinos & Gaming,2025-12-31,7.138,0.327,13.108
+Xcel Energy,Multi-Utilities,2025-12-31,14.669,2.018,81.371
+Xylem Inc.,Industrial Machinery & Supplies & Components,2025-12-31,9.035,0.957,17.634
+Yum! Brands,Restaurants,2025-12-31,8.214,1.559,8.197
+Zebra Technologies,Electronic Equipment & Instruments,2025-12-31,5.396,0.419,8.502
+Zimmer Biomet,Health Care Equipment,2025-12-31,8.232,0.705,23.092
+Zoetis,Pharmaceuticals,2025-12-31,9.467,2.673,15.467
