@@ -1,3 +1,4 @@
+from lesson import shell
 import html
 esc=lambda s:html.escape(s,quote=True)
 PY1='''import pandas as pd
@@ -91,12 +92,9 @@ QUIZ=[
 ("A town of 50,000 and a country of 50 million each poll 1,000 people, picked at random. Which poll is more trustworthy?",["The town’s, by far","The country’s, by far","They are about equally good","It cannot be known"],2,"The size of the sample and how it was picked matter. The size of the population hardly does, as long as the sample is a small part of it."),
 ]
 def EP1(page,lab,film,rail,scripts,head):
-    items=[("watch","Watch"),("understand","Understand"),("formula","Formula"),("ask","Ask"),("research","Research"),("code","Code"),("check","Check yourself")]
     J=lambda q,a,why:f'<div class="q" data-a="{a}" data-why="{esc(why)}"><p>{q}</p><div class="seg"><button data-v="yes" aria-pressed="false">It can</button><button data-v="no" aria-pressed="false">It can’t</button></div><p class="why" role="status" hidden></p></div>'
     quiz="".join(f'<fieldset data-a="{a}" data-why="{esc(w)}"><legend>{i+1}. {q}</legend>'+"".join(f'<label><input type="radio" name="q{i}" value="{j}"><span>{o}</span></label>' for j,o in enumerate(os_))+'<p class="why" role="status" hidden></p></fieldset>' for i,(q,os_,a,w) in enumerate(QUIZ))
-    b=f'''<div class="lesson" data-lesson="1"><nav class="rail" aria-label="Steps in this lesson">{rail(items)}</nav><div>
-<header class="lhead"><p class="eyebrow">Episode 1</p><h1>Population and sample</h1><p class="lead">In 1936, a magazine asked 2.4 million people and still named the wrong president. This lesson shows why, and how a much smaller sample can do better.</p></header>
-<section class="step" id="watch"><h2>Watch the film</h2>{film("../../assets/video/episode-1.mp4","../../assets/img/episode-1.jpg","../../assets/video/episode-1.vtt")}<p style="margin-top:18px">About four minutes. Captions are on the player. Below, you can test the same idea on real data.</p></section>
+    b=f'''<section class="step" id="watch"><h2>Who did you ask?</h2><p class="lead">The 1936 election, 2.4 million answers and the wrong winner.</p><p>About four minutes. Captions are on the player. Then go through the steps and test the same idea on real data. Your place is saved in this browser.</p></section>
 <section class="step" id="understand"><h2>Understand it</h2>
 <p>There are only two words to learn.</p>
 <div class="table" tabindex="0"><table><thead><tr><th>Word</th><th>In 1936</th><th>What it means</th></tr></thead><tbody><tr><td><b style="color:var(--truth)">Population</b></td><td>Every American voter</td><td>Everything you want to know about</td></tr><tr><td><b style="color:var(--sample)">Sample</b></td><td>The 2.4 million who replied</td><td>The part you actually look at</td></tr></tbody></table></div>
@@ -160,6 +158,6 @@ def EP1(page,lab,film,rail,scripts,head):
 <h3>Your turn</h3><p class="task">In the sheet “Your turn”, find the share of your 30 companies that made a loss. Then compare it with the truth. The answer is in the sheet “Answers”.</p><p>The pile leans to the right here, because a few giant companies pull the average. Episode 2 is about exactly this.</p></div></section>
 <section class="step" id="check"><h2>Check yourself</h2><p>Eight questions. You can try as often as you like.</p><form class="quiz" onsubmit="return false">{quiz}</form><div class="row" style="margin-top:28px"><button class="btn" id="quizbtn">Check my answers</button><button class="btn ghost" id="quizreset">Start again</button></div><p class="lead" id="quizres" role="status" style="margin-top:18px;min-height:1.6em"></p>
 <h3 style="margin-top:44px">Write one question of your own</h3><p>Think of something you want to know about your town, your work or your school. Write it so that data could answer it.</p><textarea class="own" aria-label="Your question"></textarea><ul class="checks"><li><label><input type="checkbox"> I say who or what the whole population is.</label></li><li><label><input type="checkbox"> I say what I would measure, and in which unit.</label></li><li><label><input type="checkbox"> Everyone has a fair chance to be picked.</label></li><li><label><input type="checkbox"> I can name one group that might be missing.</label></li></ul><p>It is saved only in this browser.</p>
-<div class="plain" style="margin-top:36px"><b>The whole lesson in one line:</b> more data does not fix a bad sample.</div>
-<div class="nextprev"><a class="btn ghost" href="../../index.html#episodes">All episodes</a><a class="btn" href="../../learn/python/index.html">Learn Python</a></div></section></div></div>'''
+<div class="plain" style="margin-top:36px"><b>The whole lesson in one line:</b> more data does not fix a bad sample.</div></section>'''
+    b=shell(1,"Population and sample","In 1936, a magazine asked 2.4 million people and still named the wrong president. This lesson shows why, and how a much smaller sample can do better.",film("../../assets/video/episode-1.mp4","../../assets/img/episode-1.jpg","../../assets/video/episode-1.vtt"),rail,b,29)
     page("episodes/1/index.html","Episode 1: Population and sample","How can 2.4 million answers be wrong? A documentary, 50,093 football matches to sample, real research, and code in Python, R and Excel.",b,"ep",scripts,head)
