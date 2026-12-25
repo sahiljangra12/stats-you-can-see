@@ -4,8 +4,8 @@ import pandas as pd
 import tracks as T
 from episode1 import EP1
 from lesson import lesson
-import lessons_a,lessons_b,lessons_c,lessons_d,lessons_e,lessons_f
-LESSONS=lessons_a.L+lessons_b.L+lessons_c.L+lessons_d.L+lessons_e.L+lessons_f.L; LAST=max(l["n"] for l in LESSONS); WORDS={23:"23",20:"20",17:"17",9:"nine",8:"eight",7:"seven"}
+import lessons_a,lessons_b,lessons_c,lessons_d,lessons_e,lessons_f,lessons_g,lessons_h
+LESSONS=lessons_a.L+lessons_b.L+lessons_c.L+lessons_d.L+lessons_e.L+lessons_f.L+lessons_g.L+lessons_h.L; LAST=max(l["n"] for l in LESSONS); WORDS={23:"23",20:"20",17:"17",9:"nine",8:"eight",7:"seven"}
 R=pathlib.Path(__file__).resolve().parent.parent; esc=lambda s:html.escape(s,quote=True)
 def page(path,title,desc,body,cur="",scripts=(),head="",cls=""):
     up="../"*path.count("/"); nav=[("index.html#episodes","Episodes","ep"),("learn/python/index.html","Python","py"),("learn/r/index.html","R","r"),("learn/excel/index.html","Excel","xl"),("data/index.html","Data","data")]
@@ -29,7 +29,7 @@ def home():
     body=f'''<section class="hero"><img src="assets/img/hero.jpg" srcset="assets/img/hero-900.jpg 900w,assets/img/hero.jpg 2000w" sizes="100vw" alt="Unemployed men queue outside a soup kitchen in Chicago, 1931" fetchpriority="high"><div class="wrap"><h1>Stats You Can See</h1><p>Learn statistics from true stories and real data, starting from zero. Free, for everyone.</p><div class="row"><a class="btn light" href="episodes/1/index.html">Start Episode 1</a><a class="btn" href="#intro">Watch the introduction</a></div></div></section>
 <section class="band" id="intro"><div class="wrap"><h2>Your day already runs on statistics</h2><p class="lead">A rain forecast. A map that says 24 minutes. A 4.6-star restaurant. This two-minute film shows what the series will teach you, and why it matters now that machines answer so quickly.</p>{film("assets/video/introduction.mp4","assets/img/introduction.jpg","assets/video/introduction.vtt")}</div></section>
 <section class="band wash"><div class="wrap"><h2>Every lesson has seven steps</h2><p class="lead">The question comes first. The formula comes only after you have seen why it is needed.</p><ol class="steps7">{"".join(f"<li><b>{a}</b><span>{b}</span></li>" for a,b in S)}</ol></div></section>
-<section class="band" id="episodes"><div class="wrap"><h2>29 episodes, from zero to neural networks</h2><p class="lead">The first {WORDS[LAST]} are ready, each with a film and a full lesson. Each new one is added here when it is finished.</p><div class="parts">{P}</div></div></section>
+<section class="band" id="episodes"><div class="wrap"><h2>29 episodes, from zero to neural networks</h2><p class="lead">Each one has a film and a full lesson. Start at the top, or jump to the question you have today.</p><div class="parts">{P}</div></div></section>
 <section class="band wash" id="learn"><div class="wrap"><h2>Learn the tools</h2><p class="lead">Never written code? Start here. Each course has 12 short lessons, its own real data, and a task that checks your answer. Nothing to install.</p><div class="tools"><a class="tool" href="learn/python/index.html"><h3>Python</h3><p>Life expectancy and income in 142 countries.</p><pre>latest.groupby("continent")
   ["life_expectancy"].mean()</pre></a><a class="tool" href="learn/r/index.html"><h3>R</h3><p>344 penguins and 176 years of temperature.</p><pre>aggregate(body_mass_g ~ species,
   data = penguins, FUN = mean)</pre></a><a class="tool" href="learn/excel/index.html"><h3>Excel</h3><p>Energy and carbon in 12 large countries.</p><pre>=AVERAGEIF(B2:B13,
@@ -133,7 +133,26 @@ def data_page():
     ('Berkeley admissions, 1973', 'episode-22/berkeley.csv', '12 rows', 'Episode 22, film and Excel', 'Bickel and others, 1975, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/UCBAdmissions.html', 'GPL'),
     ('Scottish hill races', 'episode-23/races.csv', '35 rows', 'Episode 23, Python', 'A. C. Atkinson, 1986, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/hills.html', 'GPL'),
     ('Cherry trees', 'episode-23/trees.csv', '31 rows', 'Episode 23, R', 'Ryan and others, 1976, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/trees.html', 'GPL'),
-    ('Heights and weights', 'episode-23/weights.csv', '15 rows', 'Episode 23, Excel', 'World Almanac, 1975, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/women.html', 'GPL')]
+    ('Heights and weights', 'episode-23/weights.csv', '15 rows', 'Episode 23, Excel', 'World Almanac, 1975, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/women.html', 'GPL'),
+    ('Crash helmet test', 'episode-24/helmet.csv', '133 rows', 'Episode 24, Python', 'Silverman, 1985, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/mcycle.html', 'GPL'),
+    ('Cars, 1970 to 1982', 'episode-24/cars.csv', '392 rows', 'Episode 24, research and R', 'StatLib, Carnegie Mellon, from ISLR', 'https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Auto.html', 'GPL-2'),
+    ('Beer and blood alcohol', 'episode-24/beer.csv', '16 rows', 'Episode 24, Excel', 'Malkevitch and Lesser, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/bac.html', 'GPL-3'),
+    ('Diabetes', 'episode-25/diabetes.csv', '442 rows', 'Episode 25, film, research and Python', 'Efron and others, 2004, from scikit-learn', 'https://scikit-learn.org/stable/datasets/toy_dataset.html', 'BSD-3'),
+    ('Baseball salaries, 1986', 'episode-25/baseball.csv', '263 rows', 'Episode 25, R', 'StatLib, from ISLR', 'https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Hitters.html', 'GPL-2'),
+    ('Heat of cement', 'episode-25/cement.csv', '13 rows', 'Episode 25, Excel', 'Woods and others, 1932, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/cement.html', 'GPL'),
+    ('Answers to job applications', 'episode-26/cv.csv', '4,870 rows', 'Episode 26, Python', 'Bertrand and Mullainathan, 2004, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/resume.html', 'GPL-3'),
+    ('Credit cards (simulated)', 'episode-26/cards.csv', '10,000 rows', 'Episode 26, R', 'James and others, from ISLR', 'https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Default.html', 'GPL-2'),
+    ('Space shuttle seals', 'episode-26/orings.csv', '23 rows', 'Episode 26, film, research and Excel', 'Dalal and others, 1989, from vcd', 'https://vincentarelbundock.github.io/Rdatasets/doc/vcd/SpaceShuttle.html', 'GPL-2'),
+    ('Caravan insurance', 'episode-27/insurance.csv', '5,822 rows', 'Episode 27, Python', 'Sentient Machine Research, 2000, from ISLR', 'https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Caravan.html', 'GPL-2'),
+    ('Spam at Hewlett-Packard', 'episode-27/spam.csv', '4,601 rows', 'Episode 27, R', 'Hopkins and others, 1999, from DAAG', 'https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/spam7.html', 'GPL'),
+    ('Cells under the microscope', 'episode-27/cells.csv', '699 samples', 'Episode 27, research and Excel', 'W. H. Wolberg, University of Wisconsin, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/biopsy.html', 'GPL'),
+    ('Fish of the deep Atlantic', 'episode-28/fish.csv', '147 rows', 'Episode 28, film, research and Python', 'Bailey and others, 2009, from COUNT', 'https://vincentarelbundock.github.io/Rdatasets/doc/COUNT/fishing.html', 'GPL-2'),
+    ('Articles of biochemists', 'episode-28/articles.csv', '915 rows', 'Episode 28, R', 'J. S. Long, 1990, from pscl', 'https://vincentarelbundock.github.io/Rdatasets/doc/pscl/bioChemists.html', 'GPL-2'),
+    ('Damage to ships', 'episode-28/ships.csv', '34 rows', 'Episode 28, Excel', 'McCullagh and Nelder, 1983, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/ships.html', 'GPL'),
+    ('Prussian horse kicks', 'episode-28/horses.csv', '280 rows', 'Episode 28, film and play', 'L. von Bortkiewicz, 1898, from pscl', 'https://vincentarelbundock.github.io/Rdatasets/doc/pscl/prussian.html', 'GPL-2'),
+    ('Handwritten digits', 'episode-29/digits.csv', '1,797 rows', 'Episode 29, film, research and Python', 'Alpaydin and Kaynak, 1998, UCI, from scikit-learn', 'https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits', 'CC BY 4.0'),
+    ('Iris', 'episode-29/iris.csv', '150 rows', 'Episode 29, R', 'E. Anderson, 1935, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/iris.html', 'GPL'),
+    ('Leaves', 'episode-29/leaves.csv', '61 rows', 'Episode 29, Excel', 'King and Maindonald, 1999, from DAAG', 'https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/leafshape17.html', 'GPL')]
     rows="".join(f'<tr><td><b>{n}</b><br>{k}</td><td>{u}</td><td><a href="{l}">{s}</a><br>{c}</td><td><a class="btn small ghost" href="{f}" download>Download</a></td></tr>' for n,f,k,u,s,l,c in S)
     body=f'''<div class="wrap"><header class="lhead"><h1>Data and credits</h1><p class="lead">Every number in the lessons comes from these open files. Download them and check our work.</p></header><div class="table" tabindex="0"><table><thead><tr><th>Dataset</th><th>Used in</th><th>Source and licence</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2>What we changed</h2><p>We removed rows with no result, kept the columns we need, gave them plain names, and joined tables by country code. The global temperature file stops at 2025, the last complete year. The S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices, which has no link with this site.</p>

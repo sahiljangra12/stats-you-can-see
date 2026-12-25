@@ -1,0 +1,333 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:04.043
+Washington, July 1958.
+
+2
+00:00:04.383 --> 00:00:07.762
+A computer that weighs five tons is shown a stack of cards.
+
+3
+00:00:08.102 --> 00:00:09.708
+Some have a mark on the left.
+
+4
+00:00:10.048 --> 00:00:11.655
+Some have a mark on the right.
+
+5
+00:00:11.995 --> 00:00:14.190
+Nobody has told the machine the difference.
+
+6
+00:00:20.390 --> 00:00:22.926
+After fifty cards, it could tell them apart.
+
+7
+00:00:23.266 --> 00:00:24.172
+By itself.
+
+8
+00:00:24.512 --> 00:00:27.969
+Its inventor, Frank Rosenblatt, called it the perceptron.
+
+9
+00:00:28.309 --> 00:00:31.646
+The newspapers promised a machine that would soon walk, talk,
+
+10
+00:00:31.646 --> 00:00:32.193
+and think.
+
+11
+00:00:33.193 --> 00:00:34.469
+How does a machine learn?
+
+12
+00:00:34.809 --> 00:00:35.782
+Look inside.
+
+13
+00:00:36.122 --> 00:00:39.294
+Every spot on the card sends a signal, one or zero.
+
+14
+00:00:39.634 --> 00:00:41.104
+Every signal has a weight.
+
+15
+00:00:41.444 --> 00:00:43.595
+Multiply, and add everything up.
+
+16
+00:00:43.935 --> 00:00:46.856
+If the sum is above zero, the machine says, right.
+
+17
+00:00:47.196 --> 00:00:48.609
+If not, it says, left.
+
+18
+00:00:49.709 --> 00:00:53.050
+In the beginning, all weights are zero, and it only guesses.
+
+19
+00:00:53.390 --> 00:00:55.229
+When it is right, nothing happens.
+
+20
+00:00:55.569 --> 00:00:58.580
+When it is wrong, every weight that took part is moved a
+
+21
+00:00:58.580 --> 00:01:00.301
+little, in the better direction.
+
+22
+00:01:00.641 --> 00:01:01.401
+That is all.
+
+23
+00:01:01.741 --> 00:01:02.786
+Watch the weights.
+
+24
+00:01:03.126 --> 00:01:06.448
+After fifty cards, the left half pulls to the left, and the
+
+25
+00:01:06.448 --> 00:01:08.137
+right half pulls to the right.
+
+26
+00:01:09.337 --> 00:01:10.886
+You know these parts already.
+
+27
+00:01:11.226 --> 00:01:13.053
+A sum of weights is a regression.
+
+28
+00:01:13.393 --> 00:01:17.899
+An answer between no and yes is the S curve from Episode 26.
+
+29
+00:01:18.239 --> 00:01:20.252
+Learning means making the errors smaller.
+
+30
+00:01:20.592 --> 00:01:24.361
+A single artificial neuron is just an old friend, with a new
+
+31
+00:01:24.361 --> 00:01:24.675
+name.
+
+32
+00:01:25.675 --> 00:01:27.333
+Then came the disappointment.
+
+33
+00:01:27.673 --> 00:01:31.885
+In 1969, two mathematicians showed what such a machine can
+
+34
+00:01:31.885 --> 00:01:32.756
+never learn.
+
+35
+00:01:33.096 --> 00:01:33.992
+Four dots.
+
+36
+00:01:34.332 --> 00:01:37.002
+Two orange, two blue, on opposite corners.
+
+37
+00:01:37.342 --> 00:01:39.537
+Now separate them with one straight line.
+
+38
+00:01:39.877 --> 00:01:40.557
+Try it.
+
+39
+00:01:40.897 --> 00:01:42.081
+It is impossible.
+
+40
+00:01:42.421 --> 00:01:45.281
+And one neuron can only draw one straight line.
+
+41
+00:01:46.481 --> 00:01:47.645
+The money dried up.
+
+42
+00:01:47.985 --> 00:01:50.792
+For years, neural networks were almost forgotten.
+
+43
+00:01:51.133 --> 00:01:53.301
+But the solution was already in the room.
+
+44
+00:01:53.641 --> 00:01:56.302
+If one neuron can draw one line, take several.
+
+45
+00:01:56.642 --> 00:01:58.682
+And give their answers to another neuron.
+
+46
+00:01:59.022 --> 00:01:59.995
+A second layer.
+
+47
+00:02:01.095 --> 00:02:02.066
+One line here.
+
+48
+00:02:02.406 --> 00:02:03.502
+Another line there.
+
+49
+00:02:03.842 --> 00:02:06.773
+And a third neuron, that asks, are you between them?
+
+50
+00:02:07.113 --> 00:02:08.734
+Now the four dots are easy.
+
+51
+00:02:09.074 --> 00:02:12.284
+With more neurons, the border can bend into any shape you
+
+52
+00:02:12.284 --> 00:02:12.566
+like.
+
+53
+00:02:13.766 --> 00:02:15.517
+But how do you teach the hidden layer?
+
+54
+00:02:15.857 --> 00:02:17.532
+Nobody tells it what is right.
+
+55
+00:02:17.872 --> 00:02:20.101
+The trick is to send the error backwards.
+
+56
+00:02:20.441 --> 00:02:23.465
+The last neuron says, I was wrong, by this much.
+
+57
+00:02:23.805 --> 00:02:26.943
+And everyone who contributed takes a share of the blame,
+
+58
+00:02:26.943 --> 00:02:28.288
+according to its weight.
+
+59
+00:02:28.628 --> 00:02:30.112
+Then each one moves a little.
+
+60
+00:02:31.312 --> 00:02:34.929
+This little network has seen 1,400 handwritten digits.
+
+61
+00:02:35.269 --> 00:02:37.152
+Here are some that it has never met.
+
+62
+00:02:37.492 --> 00:02:40.280
+It looks at 64 grey squares, and answers.
+
+63
+00:02:40.620 --> 00:02:46.104
+Out of 397 new digits, it reads 389 correctly.
+
+64
+00:02:47.304 --> 00:02:51.252
+Today's largest networks have not forty neurons, but billions
+
+65
+00:02:51.252 --> 00:02:51.964
+of weights.
+
+66
+00:02:52.304 --> 00:02:54.147
+They write, they translate, they see.
+
+67
+00:02:54.487 --> 00:02:56.477
+And yet, underneath, it is still this.
+
+68
+00:02:56.817 --> 00:02:58.101
+Weights, sums, errors.
+
+69
+00:02:58.441 --> 00:03:00.498
+Everything that you have learned in this series.
+
+70
+00:03:01.598 --> 00:03:02.744
+One last warning.
+
+71
+00:03:03.084 --> 00:03:05.822
+A network learns whatever is in its examples.
+
+72
+00:03:06.162 --> 00:03:07.187
+Also the gaps.
+
+73
+00:03:07.527 --> 00:03:08.786
+Also the prejudice.
+
+74
+00:03:09.126 --> 00:03:11.154
+It does not know who was never asked.
+
+75
+00:03:11.494 --> 00:03:12.704
+It does not know why.
+
+76
+00:03:13.044 --> 00:03:16.296
+It gives an answer, even when the honest answer would be, I
+
+77
+00:03:16.296 --> 00:03:16.902
+don't know.
+
+78
+00:03:17.902 --> 00:03:21.076
+So, for every machine that answers, keep three questions.
+
+79
+00:03:21.416 --> 00:03:23.464
+Who was in the data, and who was not?
+
+80
+00:03:23.804 --> 00:03:25.755
+How often is it wrong, and for whom?
+
+81
+00:03:26.095 --> 00:03:27.370
+And how would I notice?
+
+82
+00:03:28.270 --> 00:03:30.449
+Machines have become very good at answers.
+
+83
+00:03:30.789 --> 00:03:32.390
+The questions are still yours.

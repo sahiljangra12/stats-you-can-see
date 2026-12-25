@@ -1,0 +1,301 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:04.040
+Florida, January 1986.
+
+2
+00:00:04.380 --> 00:00:05.739
+It is a freezing night.
+
+3
+00:00:06.079 --> 00:00:07.743
+There is ice on the launch tower.
+
+4
+00:00:08.083 --> 00:00:11.398
+And tomorrow morning, seven people are supposed to fly.
+
+5
+00:00:17.598 --> 00:00:21.047
+The engineers who built the rockets are worried about a small
+
+6
+00:00:21.047 --> 00:00:21.330
+part.
+
+7
+00:00:21.670 --> 00:00:24.682
+A ring of rubber, that seals the hot gas inside.
+
+8
+00:00:25.022 --> 00:00:28.071
+On earlier flights, some of these rings had been damaged.
+
+9
+00:00:28.411 --> 00:00:30.158
+And rubber gets stiff in the cold.
+
+10
+00:00:31.158 --> 00:00:33.923
+That evening, they spoke with NASA by telephone.
+
+11
+00:00:34.263 --> 00:00:35.783
+Is it too cold to launch?
+
+12
+00:00:36.123 --> 00:00:38.922
+They looked at the flights where the rings had been damaged.
+
+13
+00:00:39.262 --> 00:00:40.245
+Seven of them.
+
+14
+00:00:40.585 --> 00:00:41.807
+Some on cold days.
+
+15
+00:00:42.147 --> 00:00:43.651
+But some on warm days too.
+
+16
+00:00:43.991 --> 00:00:45.167
+No clear pattern.
+
+17
+00:00:45.507 --> 00:00:48.632
+The temperature data, said the final message, were not
+
+18
+00:00:48.632 --> 00:00:49.269
+conclusive.
+
+19
+00:00:49.609 --> 00:00:50.800
+The launch went ahead.
+
+20
+00:00:51.900 --> 00:00:55.357
+73 seconds after launch, the shuttle broke apart.
+
+21
+00:00:55.697 --> 00:00:57.690
+All seven people on board died.
+
+22
+00:00:59.890 --> 00:01:01.561
+Look at what they had been looking at.
+
+23
+00:01:01.901 --> 00:01:05.229
+Seven flights with damage, and the temperature on each day.
+
+24
+00:01:05.569 --> 00:01:08.606
+From 53 degrees Fahrenheit, to seventy-five.
+
+25
+00:01:08.946 --> 00:01:10.607
+It really does look like nothing.
+
+26
+00:01:11.707 --> 00:01:13.494
+But there had been 23 flights.
+
+27
+00:01:13.834 --> 00:01:15.238
+Where are the other sixteen?
+
+28
+00:01:15.578 --> 00:01:17.957
+They were left out, because nothing had gone wrong.
+
+29
+00:01:18.297 --> 00:01:19.305
+Now put them in.
+
+30
+00:01:19.645 --> 00:01:20.826
+All of them were warm.
+
+31
+00:01:21.166 --> 00:01:25.259
+And below 65 degrees, every single flight had come back with
+
+32
+00:01:25.259 --> 00:01:25.736
+damage.
+
+33
+00:01:27.036 --> 00:01:28.234
+Now we want a number.
+
+34
+00:01:28.574 --> 00:01:31.178
+How likely is damage, at a given temperature?
+
+35
+00:01:31.518 --> 00:01:33.022
+A straight line will not do.
+
+36
+00:01:33.362 --> 00:01:36.470
+It runs below zero, and above one hundred percent.
+
+37
+00:01:36.810 --> 00:01:38.612
+That makes no sense for a chance.
+
+38
+00:01:39.612 --> 00:01:41.239
+So we bend the line into an S.
+
+39
+00:01:41.579 --> 00:01:43.197
+At one end it settles at zero.
+
+40
+00:01:43.537 --> 00:01:46.379
+At the other end it settles at one hundred percent.
+
+41
+00:01:46.719 --> 00:01:48.178
+In between, it climbs.
+
+42
+00:01:48.518 --> 00:01:50.294
+This is logistic regression.
+
+43
+00:01:50.634 --> 00:01:52.323
+It does not predict a quantity.
+
+44
+00:01:52.663 --> 00:01:54.387
+It predicts the chance of a yes.
+
+45
+00:01:55.487 --> 00:01:56.153
+Read it.
+
+46
+00:01:56.493 --> 00:02:00.696
+At 75 degrees, the chance of damage is about 9 percent.
+
+47
+00:02:01.036 --> 00:02:02.882
+At sixty-five, almost fifty.
+
+48
+00:02:03.222 --> 00:02:07.048
+At fifty-three, the coldest flight so far, 94 percent.
+
+49
+00:02:07.388 --> 00:02:09.259
+And the launch was planned at thirty-one.
+
+50
+00:02:09.599 --> 00:02:11.860
+The curve is already flat against the ceiling.
+
+51
+00:02:13.160 --> 00:02:14.141
+Be careful here.
+
+52
+00:02:14.481 --> 00:02:17.958
+Thirty-one degrees is far outside anything they had ever
+
+53
+00:02:17.958 --> 00:02:18.331
+tried.
+
+54
+00:02:18.671 --> 00:02:20.853
+No curve can promise what happens there.
+
+55
+00:02:21.193 --> 00:02:22.872
+But that is exactly the point.
+
+56
+00:02:23.212 --> 00:02:25.257
+The chart did not say, it is safe.
+
+57
+00:02:25.597 --> 00:02:29.007
+It said, you are leaving the map, in the dangerous direction.
+
+58
+00:02:30.107 --> 00:02:31.713
+You meet this curve every day.
+
+59
+00:02:32.053 --> 00:02:33.999
+Will this customer pay back the loan?
+
+60
+00:02:34.339 --> 00:02:35.634
+Is this message spam?
+
+61
+00:02:35.974 --> 00:02:36.783
+Will it rain?
+
+62
+00:02:37.123 --> 00:02:41.114
+Behind every percentage for a yes or a no, there is usually an
+
+63
+00:02:41.114 --> 00:02:41.242
+S.
+
+64
+00:02:42.242 --> 00:02:44.829
+One warning, and it is fair to the engineers.
+
+65
+00:02:45.169 --> 00:02:47.258
+Several of them did say no that night.
+
+66
+00:02:47.598 --> 00:02:48.928
+They had the right feeling.
+
+67
+00:02:49.268 --> 00:02:51.064
+What they did not have was the picture.
+
+68
+00:02:51.404 --> 00:02:52.440
+The data were there.
+
+69
+00:02:52.780 --> 00:02:56.022
+Sixteen quiet flights, that nobody thought worth showing.
+
+70
+00:02:57.122 --> 00:02:59.653
+So when somebody shows you the failures, ask.
+
+71
+00:02:59.993 --> 00:03:02.148
+Where are the cases when nothing went wrong?
+
+72
+00:03:02.488 --> 00:03:04.812
+How does the chance change, step by step?
+
+73
+00:03:05.152 --> 00:03:06.821
+And are we still inside the data?
+
+74
+00:03:07.721 --> 00:03:11.044
+The most important data are often the ones that nobody
+
+75
+00:03:11.044 --> 00:03:11.598
+mentions.

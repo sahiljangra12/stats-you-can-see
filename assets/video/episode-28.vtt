@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:04.105
+The Prussian army, 1875.
+
+2
+00:00:04.445 --> 00:00:05.724
+Thousands of horses.
+
+3
+00:00:06.064 --> 00:00:09.703
+And every year, somewhere, a soldier is kicked so badly by one
+
+4
+00:00:09.703 --> 00:00:10.935
+of them that he dies.
+
+5
+00:00:17.135 --> 00:00:17.913
+It is rare.
+
+6
+00:00:18.253 --> 00:00:21.844
+In most years, a whole army corps has no such death at all.
+
+7
+00:00:22.184 --> 00:00:23.811
+But then comes a year with three.
+
+8
+00:00:24.151 --> 00:00:24.902
+Or four.
+
+9
+00:00:25.242 --> 00:00:26.456
+Is something wrong there?
+
+10
+00:00:26.796 --> 00:00:27.732
+Bad horses?
+
+11
+00:00:28.072 --> 00:00:29.195
+Careless officers?
+
+12
+00:00:30.195 --> 00:00:34.224
+A statistician named Ladislaus von Bortkiewicz collected the
+
+13
+00:00:34.224 --> 00:00:34.761
+numbers.
+
+14
+00:00:35.101 --> 00:00:36.100
+Fourteen corps.
+
+15
+00:00:36.440 --> 00:00:37.355
+Twenty years.
+
+16
+00:00:37.695 --> 00:00:42.566
+That makes 280 small boxes, with 196 deaths.
+
+17
+00:00:43.566 --> 00:00:44.712
+Count the boxes.
+
+18
+00:00:45.052 --> 00:00:47.924
+Zero deaths, 144 times.
+
+19
+00:00:48.264 --> 00:00:50.164
+One death, ninety-one times.
+
+20
+00:00:50.504 --> 00:00:51.944
+Two, thirty-two times.
+
+21
+00:00:52.284 --> 00:00:53.708
+Three, eleven times.
+
+22
+00:00:54.048 --> 00:00:55.439
+And four, only twice.
+
+23
+00:00:56.538 --> 00:00:57.945
+Now forget the horses.
+
+24
+00:00:58.285 --> 00:01:00.025
+Suppose nobody is to blame.
+
+25
+00:01:00.365 --> 00:01:05.397
+Suppose that death falls on the boxes like rain, blind, at an
+
+26
+00:01:05.397 --> 00:01:07.707
+average of 0.7 for each box.
+
+27
+00:01:08.047 --> 00:01:11.898
+Then the Poisson formula from Episode 8 tells you what to
+
+28
+00:01:11.898 --> 00:01:12.371
+expect.
+
+29
+00:01:12.711 --> 00:01:14.316
+139.
+
+30
+00:01:14.656 --> 00:01:15.589
+Ninety-seven.
+
+31
+00:01:15.929 --> 00:01:16.834
+Thirty-four.
+
+32
+00:01:17.174 --> 00:01:17.763
+Eight.
+
+33
+00:01:18.103 --> 00:01:19.137
+And one or two.
+
+34
+00:01:20.337 --> 00:01:21.897
+It fits almost perfectly.
+
+35
+00:01:22.237 --> 00:01:25.073
+The terrible year with four deaths needed no villain.
+
+36
+00:01:25.413 --> 00:01:27.262
+Blind chance makes such years too.
+
+37
+00:01:27.602 --> 00:01:30.446
+Bortkiewicz called it the law of small numbers.
+
+38
+00:01:31.746 --> 00:01:34.381
+But often, the rate is not the same everywhere.
+
+39
+00:01:34.721 --> 00:01:36.781
+A bigger army has more accidents.
+
+40
+00:01:37.121 --> 00:01:38.738
+A deeper sea has fewer fish.
+
+41
+00:01:39.078 --> 00:01:40.464
+So we ask a new question.
+
+42
+00:01:40.804 --> 00:01:42.599
+What makes the rate go up, or down?
+
+43
+00:01:43.599 --> 00:01:45.230
+A straight line cannot answer.
+
+44
+00:01:45.570 --> 00:01:48.541
+It would sooner or later promise you minus two fish.
+
+45
+00:01:48.881 --> 00:01:50.642
+So here, effects do not add.
+
+46
+00:01:50.982 --> 00:01:52.033
+They multiply.
+
+47
+00:01:52.373 --> 00:01:55.005
+Each step changes the rate by the same factor.
+
+48
+00:01:55.345 --> 00:01:57.080
+This is Poisson regression.
+
+49
+00:01:58.180 --> 00:02:01.555
+Look at real nets, dragged along the floor of the Atlantic.
+
+50
+00:02:01.895 --> 00:02:03.299
+Every dot is one haul.
+
+51
+00:02:03.639 --> 00:02:05.696
+The deeper the net, the fewer the fish.
+
+52
+00:02:06.036 --> 00:02:09.886
+With every additional thousand metres, only about 40 percent
+
+53
+00:02:09.886 --> 00:02:10.336
+remain.
+
+54
+00:02:10.676 --> 00:02:13.538
+And after the next thousand, 40 percent of that.
+
+55
+00:02:14.738 --> 00:02:16.522
+And here is the beautiful part.
+
+56
+00:02:16.862 --> 00:02:18.318
+A straight line for heights.
+
+57
+00:02:18.658 --> 00:02:20.088
+An S for yes and no.
+
+58
+00:02:20.428 --> 00:02:21.570
+A curve for counts.
+
+59
+00:02:21.910 --> 00:02:23.115
+They are one family.
+
+60
+00:02:23.455 --> 00:02:26.831
+Inside each of them, there is the same simple sum, that you
+
+61
+00:02:26.831 --> 00:02:27.575
+already know.
+
+62
+00:02:27.915 --> 00:02:29.624
+Only the last step is different.
+
+63
+00:02:29.964 --> 00:02:33.190
+Mathematicians call it, the generalised linear model.
+
+64
+00:02:34.390 --> 00:02:35.229
+One warning.
+
+65
+00:02:35.569 --> 00:02:37.474
+Blind chance is a strict idea.
+
+66
+00:02:37.814 --> 00:02:40.993
+If the numbers jump around more than it allows, something is
+
+67
+00:02:40.993 --> 00:02:41.417
+missing.
+
+68
+00:02:41.757 --> 00:02:43.753
+Perhaps accidents come in clusters.
+
+69
+00:02:44.093 --> 00:02:46.482
+Perhaps a net sometimes hits a whole shoal.
+
+70
+00:02:46.822 --> 00:02:48.711
+Then the model is too sure of itself.
+
+71
+00:02:49.051 --> 00:02:51.625
+And always ask, how many could it have happened to?
+
+72
+00:02:52.625 --> 00:02:55.181
+So when somebody counts disasters, ask.
+
+73
+00:02:55.521 --> 00:02:57.828
+How many should we expect by blind chance?
+
+74
+00:02:58.168 --> 00:03:00.751
+Out of how many people, or hours, or miles?
+
+75
+00:03:01.091 --> 00:03:02.654
+And what multiplies the rate?
+
+76
+00:03:03.554 --> 00:03:05.462
+Not every cluster has a culprit.
+
+77
+00:03:05.802 --> 00:03:07.369
+But every rate has a reason.

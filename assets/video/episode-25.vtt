@@ -1,0 +1,281 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:02.535
+Two patients.
+
+2
+00:00:02.875 --> 00:00:06.186
+The same tiredness, the same fever, the same pale blood.
+
+3
+00:00:06.526 --> 00:00:07.729
+Both have leukaemia.
+
+4
+00:00:08.069 --> 00:00:09.175
+But not the same one.
+
+5
+00:00:09.515 --> 00:00:11.539
+And the wrong treatment can cost a life.
+
+6
+00:00:17.739 --> 00:00:21.504
+Under the microscope, the two kinds can look almost identical.
+
+7
+00:00:21.844 --> 00:00:25.746
+So in 1999, a team in Boston tried something new.
+
+8
+00:00:26.086 --> 00:00:27.343
+They asked the genes.
+
+9
+00:00:28.343 --> 00:00:31.920
+A small glass chip measured nearly seven thousand genes at
+
+10
+00:00:31.920 --> 00:00:32.228
+once.
+
+11
+00:00:32.568 --> 00:00:33.626
+Bright means busy.
+
+12
+00:00:33.966 --> 00:00:35.155
+Dark means asleep.
+
+13
+00:00:35.495 --> 00:00:38.588
+Somewhere in this pattern was the difference between the two
+
+14
+00:00:38.588 --> 00:00:39.053
+diseases.
+
+15
+00:00:40.052 --> 00:00:41.481
+There was only one problem.
+
+16
+00:00:41.821 --> 00:00:43.372
+Seven thousand suspects.
+
+17
+00:00:43.712 --> 00:00:45.318
+And just 38 patients.
+
+18
+00:00:46.318 --> 00:00:47.572
+Why is that a problem?
+
+19
+00:00:47.912 --> 00:00:51.073
+Because with so many suspects, somebody will always look
+
+20
+00:00:51.073 --> 00:00:51.468
+guilty.
+
+21
+00:00:51.808 --> 00:00:54.809
+Give me enough random numbers, and I will find some that
+
+22
+00:00:54.809 --> 00:00:56.577
+separate your patients perfectly.
+
+23
+00:00:56.917 --> 00:00:59.790
+In Episode 24, we called it overfitting.
+
+24
+00:01:00.790 --> 00:01:03.410
+So we need a rule that makes the model careful.
+
+25
+00:01:03.750 --> 00:01:04.881
+Here is the idea.
+
+26
+00:01:05.221 --> 00:01:07.266
+Every gene that you use has a price.
+
+27
+00:01:07.606 --> 00:01:09.734
+You may use it, but you must pay for it.
+
+28
+00:01:10.074 --> 00:01:12.358
+And you pay more, the more weight you give it.
+
+29
+00:01:13.458 --> 00:01:14.982
+There are two ways to charge.
+
+30
+00:01:15.322 --> 00:01:16.782
+The first is called ridge.
+
+31
+00:01:17.122 --> 00:01:21.388
+Here are ten measurements from 442 people with diabetes, and
+
+32
+00:01:21.388 --> 00:01:24.516
+what a normal regression gives each of them.
+
+33
+00:01:24.856 --> 00:01:26.099
+Now raise the price.
+
+34
+00:01:26.439 --> 00:01:27.597
+Every weight shrinks.
+
+35
+00:01:27.937 --> 00:01:29.359
+All of them become smaller.
+
+36
+00:01:29.700 --> 00:01:31.119
+But nobody is thrown out.
+
+37
+00:01:32.219 --> 00:01:33.938
+The second way is called lasso.
+
+38
+00:01:34.278 --> 00:01:36.166
+Here, the price has a sharp edge.
+
+39
+00:01:36.506 --> 00:01:37.676
+The weights shrink too.
+
+40
+00:01:38.016 --> 00:01:41.107
+But one after the other, they hit zero, and disappear.
+
+41
+00:01:41.447 --> 00:01:43.678
+In the end, only a few are left standing.
+
+42
+00:01:44.018 --> 00:01:44.885
+Body mass.
+
+43
+00:01:45.225 --> 00:01:46.372
+And triglycerides.
+
+44
+00:01:47.572 --> 00:01:48.944
+Now back to the genes.
+
+45
+00:01:49.284 --> 00:01:52.776
+We gave the 38 patients to a lasso, and let it choose.
+
+46
+00:01:53.116 --> 00:01:55.667
+From thousands of genes, it kept twelve.
+
+47
+00:01:56.007 --> 00:01:56.836
+Look at them.
+
+48
+00:01:57.176 --> 00:01:58.668
+Each column is a patient.
+
+49
+00:01:59.008 --> 00:02:00.934
+On the left, one kind of leukaemia.
+
+50
+00:02:01.274 --> 00:02:02.462
+On the right, the other.
+
+51
+00:02:02.802 --> 00:02:04.879
+You can see the difference with your own eyes.
+
+52
+00:02:05.979 --> 00:02:08.543
+But the only honest exam is new patients.
+
+53
+00:02:08.883 --> 00:02:10.396
+There were 34 of them.
+
+54
+00:02:10.736 --> 00:02:13.849
+The twelve genes named the right disease in 31.
+
+55
+00:02:14.189 --> 00:02:15.161
+Not perfect.
+
+56
+00:02:15.501 --> 00:02:18.753
+But better than a guess, with an instrument that had never met
+
+57
+00:02:18.753 --> 00:02:19.015
+them.
+
+58
+00:02:20.215 --> 00:02:21.054
+One warning.
+
+59
+00:02:21.394 --> 00:02:25.022
+If two genes tell the same story, the lasso may pick one of
+
+60
+00:02:25.022 --> 00:02:26.374
+them almost by chance.
+
+61
+00:02:26.714 --> 00:02:29.147
+A gene that was thrown out is not innocent.
+
+62
+00:02:29.487 --> 00:02:32.209
+And a gene that was kept has not caused the disease.
+
+63
+00:02:32.549 --> 00:02:33.679
+These are witnesses.
+
+64
+00:02:34.019 --> 00:02:35.064
+Not culprits.
+
+65
+00:02:36.064 --> 00:02:39.149
+So when somebody shows you the few things that matter, ask.
+
+66
+00:02:39.489 --> 00:02:41.027
+How many did they start with?
+
+67
+00:02:41.367 --> 00:02:43.351
+Would others be chosen from other data?
+
+68
+00:02:43.691 --> 00:02:45.378
+And did it work on new cases?
+
+69
+00:02:46.278 --> 00:02:48.775
+Anyone can explain everything with everything.
+
+70
+00:02:49.115 --> 00:02:51.293
+The art is to explain much, with little.
