@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:04.462
+In many homes there is a door frame like this one.
+
+2
+00:00:04.802 --> 00:00:06.317
+A line for every birthday.
+
+3
+00:00:06.657 --> 00:00:09.038
+And one question that every family asks.
+
+4
+00:00:09.378 --> 00:00:10.938
+How tall will this child be?
+
+5
+00:00:17.138 --> 00:00:20.917
+In the 1880s, Francis Galton set out to answer it with
+
+6
+00:00:20.917 --> 00:00:21.477
+numbers.
+
+7
+00:00:21.817 --> 00:00:24.043
+He started with something easier than people.
+
+8
+00:00:24.383 --> 00:00:25.356
+Sweet peas.
+
+9
+00:00:25.696 --> 00:00:29.033
+He planted big seeds and small seeds, and he measured the
+
+10
+00:00:29.033 --> 00:00:30.731
+seeds of the next generation.
+
+11
+00:00:31.731 --> 00:00:33.452
+The big seeds had big children.
+
+12
+00:00:33.792 --> 00:00:35.616
+But not quite as big as themselves.
+
+13
+00:00:35.956 --> 00:00:38.057
+And the small seeds had small children.
+
+14
+00:00:38.397 --> 00:00:39.564
+But not quite as small.
+
+15
+00:00:39.904 --> 00:00:42.789
+Everything seemed to be drifting back, towards the middle.
+
+16
+00:00:43.129 --> 00:00:44.465
+Would people do the same?
+
+17
+00:00:45.465 --> 00:00:46.841
+So he gathered families.
+
+18
+00:00:47.181 --> 00:00:52.283
+928 grown children, of 205 pairs of parents.
+
+19
+00:00:52.623 --> 00:00:53.424
+Here they are.
+
+20
+00:00:53.764 --> 00:00:55.266
+Each dot is one child.
+
+21
+00:00:55.606 --> 00:00:57.228
+To the right, taller parents.
+
+22
+00:00:57.568 --> 00:00:59.075
+Upwards, a taller child.
+
+23
+00:01:00.175 --> 00:01:02.135
+Now draw a line through the middle of it.
+
+24
+00:01:02.475 --> 00:01:03.373
+But which line?
+
+25
+00:01:03.713 --> 00:01:04.963
+You could turn it a little.
+
+26
+00:01:05.303 --> 00:01:06.634
+You could lift it a little.
+
+27
+00:01:06.974 --> 00:01:08.540
+We need a rule for the best one.
+
+28
+00:01:09.540 --> 00:01:10.540
+Here is the rule.
+
+29
+00:01:10.880 --> 00:01:14.589
+For every dot, measure how far the line misses it, up or down.
+
+30
+00:01:14.929 --> 00:01:16.402
+Turn that miss into a square.
+
+31
+00:01:16.742 --> 00:01:20.020
+Then move the line, until all the squares together are as
+
+32
+00:01:20.020 --> 00:01:21.228
+small as they can be.
+
+33
+00:01:21.568 --> 00:01:23.098
+That is called least squares.
+
+34
+00:01:23.438 --> 00:01:26.357
+It hates one big miss more than several small ones.
+
+35
+00:01:27.457 --> 00:01:30.304
+For Galton's families, the best line says this.
+
+36
+00:01:30.644 --> 00:01:33.693
+When the parents are one inch taller, the child is, on
+
+37
+00:01:33.693 --> 00:01:36.178
+average, about two thirds of an inch taller.
+
+38
+00:01:36.518 --> 00:01:37.600
+Not a whole inch.
+
+39
+00:01:37.940 --> 00:01:38.794
+Two thirds.
+
+40
+00:01:39.894 --> 00:01:41.259
+Look at the tallest parents.
+
+41
+00:01:41.599 --> 00:01:43.874
+They stood about four inches above average.
+
+42
+00:01:44.214 --> 00:01:47.257
+Their children stood tall too, but only about three.
+
+43
+00:01:47.597 --> 00:01:50.675
+And the shortest parents had children taller than themselves.
+
+44
+00:01:51.015 --> 00:01:54.616
+Galton called this regression, a step back towards the middle.
+
+45
+00:01:54.956 --> 00:01:56.619
+And the name stuck to the method.
+
+46
+00:01:57.719 --> 00:01:58.789
+Why does it happen?
+
+47
+00:01:59.129 --> 00:02:02.440
+Because an extreme result is usually two things at once.
+
+48
+00:02:02.780 --> 00:02:04.427
+Something real, and some luck.
+
+49
+00:02:04.767 --> 00:02:06.553
+The real part can be passed on.
+
+50
+00:02:06.893 --> 00:02:07.925
+The luck cannot.
+
+51
+00:02:08.925 --> 00:02:10.372
+You see this every week.
+
+52
+00:02:10.712 --> 00:02:14.274
+The best student in one test is usually a little lower in the
+
+53
+00:02:14.274 --> 00:02:14.566
+next.
+
+54
+00:02:14.906 --> 00:02:17.635
+The worst day at work is followed by a better one.
+
+55
+00:02:17.975 --> 00:02:21.605
+We shout after a bad day, it improves, and we believe that the
+
+56
+00:02:21.605 --> 00:02:22.542
+shouting worked.
+
+57
+00:02:22.882 --> 00:02:24.256
+It was only coming back.
+
+58
+00:02:25.256 --> 00:02:26.095
+One warning.
+
+59
+00:02:26.435 --> 00:02:29.795
+The line speaks about averages, never about one child.
+
+60
+00:02:30.135 --> 00:02:33.594
+Around it, real children were often two inches taller, or
+
+61
+00:02:33.594 --> 00:02:34.079
+shorter.
+
+62
+00:02:34.419 --> 00:02:36.700
+Another warning, about the man himself.
+
+63
+00:02:37.040 --> 00:02:41.085
+Galton also invented the word eugenics, and used numbers like
+
+64
+00:02:41.085 --> 00:02:42.875
+these to rank human beings.
+
+65
+00:02:43.215 --> 00:02:44.522
+It did terrible harm.
+
+66
+00:02:44.862 --> 00:02:46.487
+A line can describe people.
+
+67
+00:02:46.827 --> 00:02:48.835
+It can never tell you what they are worth.
+
+68
+00:02:49.935 --> 00:02:52.570
+So when someone draws a line through dots, ask.
+
+69
+00:02:52.910 --> 00:02:55.051
+What does one step to the right really buy?
+
+70
+00:02:55.391 --> 00:02:57.208
+How far do the dots miss the line?
+
+71
+00:02:57.548 --> 00:03:00.020
+And was this just an extreme, on its way back?
+
+72
+00:03:00.920 --> 00:03:02.961
+The line does not tell you what will happen.
+
+73
+00:03:03.301 --> 00:03:06.603
+It tells you what to expect, and how wrong to be ready to be.

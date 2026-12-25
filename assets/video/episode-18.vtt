@@ -1,0 +1,309 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.374
+Europe, 1943.
+
+2
+00:00:03.714 --> 00:00:07.184
+The Allies are preparing to invade, and one question keeps
+
+3
+00:00:07.184 --> 00:00:07.902
+coming back.
+
+4
+00:00:08.242 --> 00:00:10.434
+How many tanks does Germany really have?
+
+5
+00:00:16.635 --> 00:00:18.142
+Intelligence had an answer.
+
+6
+00:00:18.482 --> 00:00:23.343
+For June, 1941, it reported 1,550 new tanks.
+
+7
+00:00:23.683 --> 00:00:24.806
+In a single month.
+
+8
+00:00:25.146 --> 00:00:28.300
+If that was right, an invasion looked almost hopeless.
+
+9
+00:00:29.300 --> 00:00:30.731
+But there was another witness.
+
+10
+00:00:31.071 --> 00:00:32.283
+The tanks themselves.
+
+11
+00:00:32.623 --> 00:00:34.802
+Every captured vehicle carried numbers.
+
+12
+00:00:35.142 --> 00:00:37.683
+On the chassis, on the gearbox, on the wheels.
+
+13
+00:00:38.023 --> 00:00:40.196
+And the factories had numbered them in order.
+
+14
+00:00:41.196 --> 00:00:42.094
+Imagine it.
+
+15
+00:00:42.434 --> 00:00:45.849
+Tank number one, number two, number three, up to some last
+
+16
+00:00:45.849 --> 00:00:47.498
+number that you do not know.
+
+17
+00:00:47.838 --> 00:00:49.160
+You capture five of them.
+
+18
+00:00:49.500 --> 00:00:50.272
+Fourteen.
+
+19
+00:00:50.612 --> 00:00:51.502
+Fifty-eight.
+
+20
+00:00:51.842 --> 00:00:52.775
+Ninety-seven.
+
+21
+00:00:53.115 --> 00:00:54.710
+One hundred and sixty-one.
+
+22
+00:00:55.050 --> 00:00:56.291
+Two hundred and three.
+
+23
+00:00:56.631 --> 00:00:57.877
+What is the last number?
+
+24
+00:00:58.877 --> 00:00:59.781
+Try a story.
+
+25
+00:01:00.121 --> 00:01:01.704
+Suppose there are a thousand.
+
+26
+00:01:02.044 --> 00:01:05.596
+Then why are all five of your numbers below 204?
+
+27
+00:01:05.936 --> 00:01:06.832
+It could happen.
+
+28
+00:01:07.172 --> 00:01:09.360
+But it would be a very strange coincidence.
+
+29
+00:01:09.700 --> 00:01:10.821
+Try three hundred.
+
+30
+00:01:11.161 --> 00:01:12.120
+Less strange.
+
+31
+00:01:12.460 --> 00:01:14.712
+Now try two hundred and three itself.
+
+32
+00:01:15.052 --> 00:01:18.176
+That is the story in which your five numbers are least
+
+33
+00:01:18.176 --> 00:01:18.813
+surprising.
+
+34
+00:01:19.913 --> 00:01:22.439
+This idea is called maximum likelihood.
+
+35
+00:01:22.780 --> 00:01:24.609
+You do not ask which answer is certain.
+
+36
+00:01:24.949 --> 00:01:28.078
+You ask, which answer would make what I saw most likely?
+
+37
+00:01:29.078 --> 00:01:30.618
+It works for almost anything.
+
+38
+00:01:30.958 --> 00:01:32.063
+Take a bent coin.
+
+39
+00:01:32.403 --> 00:01:34.150
+Ten tosses, seven heads.
+
+40
+00:01:34.490 --> 00:01:36.248
+Which coin would do that most often?
+
+41
+00:01:36.588 --> 00:01:37.786
+Try fifty percent.
+
+42
+00:01:38.126 --> 00:01:39.073
+Try sixty.
+
+43
+00:01:39.413 --> 00:01:41.740
+The curve climbs, and it turns at seventy.
+
+44
+00:01:42.080 --> 00:01:43.529
+That is your best estimate.
+
+45
+00:01:44.529 --> 00:01:47.423
+Now look at the tanks again, because there is a trap.
+
+46
+00:01:47.763 --> 00:01:51.198
+The best fitting answer is simply the largest number that you
+
+47
+00:01:51.198 --> 00:01:51.761
+have seen.
+
+48
+00:01:52.101 --> 00:01:53.540
+That can never be too high.
+
+49
+00:01:53.880 --> 00:01:55.542
+It is nearly always too low.
+
+50
+00:01:55.882 --> 00:01:58.022
+So the statisticians added one thing.
+
+51
+00:01:58.362 --> 00:02:00.228
+The average gap between the numbers.
+
+52
+00:02:01.228 --> 00:02:04.386
+Two hundred and three, divided by five, minus one.
+
+53
+00:02:04.726 --> 00:02:05.640
+About forty.
+
+54
+00:02:05.980 --> 00:02:08.498
+So the estimate is 243.
+
+55
+00:02:08.838 --> 00:02:11.596
+From five numbers, and one line of arithmetic.
+
+56
+00:02:12.696 --> 00:02:15.865
+Then they did it with real numbers, from real vehicles.
+
+57
+00:02:16.205 --> 00:02:19.290
+After the war, the German production records were found.
+
+58
+00:02:19.630 --> 00:02:21.488
+For June, 1941.
+
+59
+00:02:21.828 --> 00:02:24.608
+Intelligence had said 1,550.
+
+60
+00:02:24.948 --> 00:02:27.473
+The arithmetic said 244.
+
+61
+00:02:27.813 --> 00:02:30.249
+The true number was 271.
+
+62
+00:02:31.649 --> 00:02:33.019
+It was not a lucky month.
+
+63
+00:02:33.359 --> 00:02:40.365
+For August, 1942, the arithmetic said 327, and the records
+
+64
+00:02:40.365 --> 00:02:41.452
+said 342.
+
+65
+00:02:41.792 --> 00:02:45.011
+Secret reports were wrong by a factor of four or more.
+
+66
+00:02:45.351 --> 00:02:47.397
+A list of numbers was nearly right.
+
+67
+00:02:48.397 --> 00:02:49.597
+One honest warning.
+
+68
+00:02:49.937 --> 00:02:53.360
+This only works if the numbers really run in order, and if
+
+69
+00:02:53.360 --> 00:02:55.838
+every tank is equally likely to be caught.
+
+70
+00:02:56.178 --> 00:02:59.181
+And the most likely story is not always the true one.
+
+71
+00:02:59.521 --> 00:03:03.008
+It is only the best one you can tell, with what you have seen.
+
+72
+00:03:04.008 --> 00:03:06.341
+So when somebody gives you an estimate, ask.
+
+73
+00:03:06.681 --> 00:03:07.981
+What story does it tell?
+
+74
+00:03:08.321 --> 00:03:10.856
+How surprising would my data be in that story?
+
+75
+00:03:11.196 --> 00:03:13.403
+And which other stories fit almost as well?
+
+76
+00:03:14.303 --> 00:03:16.502
+Every number was a small confession.
+
+77
+00:03:16.842 --> 00:03:18.812
+Together, they told the whole story.

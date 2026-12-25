@@ -6,7 +6,7 @@ def rows(ep,f): return list(csv.reader(open(D/f"episode-{ep}"/f,encoding="utf-8"
 def num(v):
     try: x=float(v); return int(x) if x==int(x) else x
     except ValueError: return v
-def cells(ep,f,cols="ABCDEFG",head=None,n=None):
+def cells(ep,f,cols="ABCDEFGH",head=None,n=None):
     R=rows(ep,f); R=R[:n+1] if n else R; c={}
     for i,r in enumerate(R):
         for a,v in zip(cols,r): c[f"{a}{i+1}"]=(head[cols.index(a)] if head and i==0 else num(v))

@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.913
+California, 1973.
+
+2
+00:00:04.253 --> 00:00:07.369
+The university at Berkeley looks at who applied to its
+
+3
+00:00:07.369 --> 00:00:09.216
+graduate school, and who got in.
+
+4
+00:00:09.556 --> 00:00:10.969
+And the numbers look terrible.
+
+5
+00:00:17.169 --> 00:00:20.283
+Of the men who applied, 44% were admitted.
+
+6
+00:00:20.623 --> 00:00:22.570
+Of the women, 35%.
+
+7
+00:00:22.910 --> 00:00:24.738
+Nearly thirteen thousand people.
+
+8
+00:00:25.078 --> 00:00:26.915
+A gap that size cannot be luck.
+
+9
+00:00:27.255 --> 00:00:28.890
+So it must be discrimination.
+
+10
+00:00:29.230 --> 00:00:30.044
+Mustn't it?
+
+11
+00:00:31.144 --> 00:00:33.687
+The people who checked it asked one more question.
+
+12
+00:00:34.027 --> 00:00:34.991
+Who decides?
+
+13
+00:00:35.331 --> 00:00:36.616
+Not the university.
+
+14
+00:00:36.956 --> 00:00:39.169
+Each department chooses its own students.
+
+15
+00:00:39.509 --> 00:00:42.789
+So if women are being treated unfairly, we should be able to
+
+16
+00:00:42.789 --> 00:00:44.538
+find the doors where it happens.
+
+17
+00:00:45.538 --> 00:00:46.832
+So go door by door.
+
+18
+00:00:47.172 --> 00:00:49.351
+These are the six largest departments.
+
+19
+00:00:49.691 --> 00:00:51.590
+In the first one, women do better.
+
+20
+00:00:51.930 --> 00:00:53.693
+In the second, women do better.
+
+21
+00:00:54.033 --> 00:00:55.693
+In the third, slightly worse.
+
+22
+00:00:56.033 --> 00:00:56.813
+Then better.
+
+23
+00:00:57.153 --> 00:00:57.962
+Then worse.
+
+24
+00:00:58.302 --> 00:00:59.082
+Then better.
+
+25
+00:00:59.422 --> 00:01:02.195
+In four of the six, a woman had the higher chance.
+
+26
+00:01:03.295 --> 00:01:04.620
+Then where did the gap go?
+
+27
+00:01:04.960 --> 00:01:06.468
+Look at where people applied.
+
+28
+00:01:06.808 --> 00:01:09.125
+The first two departments were easy to enter.
+
+29
+00:01:09.465 --> 00:01:11.333
+More than half of the men applied there.
+
+30
+00:01:11.673 --> 00:01:13.612
+But only 7% of the women.
+
+31
+00:01:13.953 --> 00:01:17.645
+Most women applied to departments that turned almost everyone
+
+32
+00:01:17.645 --> 00:01:17.948
+away.
+
+33
+00:01:18.288 --> 00:01:19.560
+Men and women alike.
+
+34
+00:01:20.660 --> 00:01:22.548
+This is called Simpson's paradox.
+
+35
+00:01:22.888 --> 00:01:26.354
+A pattern in the whole can vanish, or even turn around, when
+
+36
+00:01:26.354 --> 00:01:27.914
+you look inside the groups.
+
+37
+00:01:28.254 --> 00:01:29.444
+Nobody has lied.
+
+38
+00:01:29.784 --> 00:01:31.893
+The arithmetic is right both times.
+
+39
+00:01:32.233 --> 00:01:33.653
+The questions are different.
+
+40
+00:01:34.653 --> 00:01:37.187
+Opening every door by hand works for six.
+
+41
+00:01:37.527 --> 00:01:40.714
+But what if there are a hundred doors, and ten other things to
+
+42
+00:01:40.714 --> 00:01:41.125
+compare?
+
+43
+00:01:41.465 --> 00:01:42.833
+Then you let a line do it.
+
+44
+00:01:43.173 --> 00:01:44.475
+Multiple regression.
+
+45
+00:01:44.815 --> 00:01:46.780
+One line, with many ingredients.
+
+46
+00:01:47.121 --> 00:01:48.936
+And each one answers a question.
+
+47
+00:01:49.276 --> 00:01:52.603
+If everything else stays the same, what does this one change?
+
+48
+00:01:53.703 --> 00:01:54.651
+Watch it work.
+
+49
+00:01:54.991 --> 00:01:58.291
+Without the departments, women are fourteen points behind.
+
+50
+00:01:58.631 --> 00:02:00.244
+Now hold the department still.
+
+51
+00:02:00.584 --> 00:02:03.161
+Compare only people who knocked on the same door.
+
+52
+00:02:03.501 --> 00:02:06.665
+The gap slides back, past zero, to two points ahead.
+
+53
+00:02:07.005 --> 00:02:09.099
+And that small lead could easily be luck.
+
+54
+00:02:10.199 --> 00:02:12.455
+It works wherever things are tangled together.
+
+55
+00:02:12.795 --> 00:02:15.728
+Coffee drinkers once seemed to get more lung cancer.
+
+56
+00:02:16.068 --> 00:02:18.247
+But coffee drinkers also smoked more.
+
+57
+00:02:18.587 --> 00:02:21.945
+Hold smoking still, and most of the coffee effect fades.
+
+58
+00:02:22.285 --> 00:02:24.838
+The regression did not know anything about lungs.
+
+59
+00:02:25.178 --> 00:02:26.876
+It only compared like with like.
+
+60
+00:02:27.876 --> 00:02:28.715
+One warning.
+
+61
+00:02:29.055 --> 00:02:31.150
+You can only hold still what you have measured.
+
+62
+00:02:31.490 --> 00:02:33.542
+The model does not know what you forgot.
+
+63
+00:02:33.882 --> 00:02:35.949
+And the answer never ends the story.
+
+64
+00:02:36.289 --> 00:02:37.844
+Berkeley's doors looked fair.
+
+65
+00:02:38.184 --> 00:02:41.671
+But why were the departments that women chose so crowded, and
+
+66
+00:02:41.671 --> 00:02:42.757
+so short of places?
+
+67
+00:02:43.097 --> 00:02:46.256
+That question begins long before the application form.
+
+68
+00:02:47.356 --> 00:02:49.702
+So when somebody compares two groups, ask.
+
+69
+00:02:50.042 --> 00:02:51.906
+Were they knocking on the same doors?
+
+70
+00:02:52.246 --> 00:02:54.305
+What was held still, and what was not?
+
+71
+00:02:54.645 --> 00:02:56.667
+And what would change if I looked inside?
+
+72
+00:02:57.567 --> 00:02:59.467
+Do not compare people with people.
+
+73
+00:02:59.807 --> 00:03:01.068
+Compare like with like.

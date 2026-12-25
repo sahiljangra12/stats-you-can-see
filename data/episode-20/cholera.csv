@@ -1,0 +1,39 @@
+district,height_ft,deaths_per_10000,water
+Newington,-2,144,Battersea
+Rotherhithe,0,205,Battersea
+Bermondsey,0,164,Battersea
+St George Southwark,0,161,Battersea
+St Olave,2,181,Battersea
+St Saviour,2,153,Battersea
+Westminster,2,68,Battersea
+Lambeth,3,120,Battersea
+Camberwell,4,97,Battersea
+Greenwich,8,75,New River
+Poplar,10,71,New River
+Chelsea,12,46,Battersea
+"Hammersmith, Brompton, Kensington and Fulham",12,33,Kew
+St George East,15,42,New River
+Stepney,16,47,New River
+Belgrave,19,28,Battersea
+Wandsworth,22,100,Battersea
+West London,28,96,New River
+Whitechapel,28,64,New River
+Lewisham,28,30,New River
+St Martin-in-the-Fields,35,37,New River
+Bethnal Green,36,90,New River
+London City,38,38,New River
+East London,42,45,New River
+St James Westminster,43,16,Kew
+Shoreditch,48,76,New River
+St Luke,48,34,New River
+Hanover Square & Mayfair,49,8,Kew
+Strand,50,35,New River
+Holborn,53,35,New River
+Hackney,55,25,New River
+Clerkenwell,63,19,New River
+St Giles,68,53,New River
+Paddington,76,8,Kew
+St Pancras,80,22,New River
+Islington,88,22,New River
+Marylebone,100,17,Kew
+Hampstead,350,8,Kew

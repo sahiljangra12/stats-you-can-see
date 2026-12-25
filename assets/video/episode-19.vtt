@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.651
+The Atlantic, 1941.
+
+2
+00:00:03.991 --> 00:00:07.362
+German submarines are sinking the ships that keep Britain
+
+3
+00:00:07.362 --> 00:00:07.717
+alive.
+
+4
+00:00:08.057 --> 00:00:11.647
+Their orders arrive by radio, in a code whose key changes
+
+5
+00:00:11.647 --> 00:00:12.655
+again and again.
+
+6
+00:00:18.855 --> 00:00:21.393
+The code is made by a machine called Enigma.
+
+7
+00:00:21.733 --> 00:00:24.100
+Press a key, and a different letter lights up.
+
+8
+00:00:24.440 --> 00:00:27.049
+Press the same key again, and you get another one.
+
+9
+00:00:27.389 --> 00:00:30.123
+The number of possible settings is astronomical.
+
+10
+00:00:31.123 --> 00:00:34.663
+In a hut at Bletchley Park, Alan Turing knew that his team
+
+11
+00:00:34.663 --> 00:00:36.372
+could not try every setting.
+
+12
+00:00:36.712 --> 00:00:38.460
+They had to know where to look first.
+
+13
+00:00:38.800 --> 00:00:40.806
+So he stopped asking, is it this one?
+
+14
+00:00:41.146 --> 00:00:44.389
+He asked, how much more do I believe it now, than I did a
+
+15
+00:00:44.389 --> 00:00:45.015
+minute ago?
+
+16
+00:00:46.015 --> 00:00:47.094
+Here is the trick.
+
+17
+00:00:47.434 --> 00:00:50.736
+Take two secret messages, and lay one above the other.
+
+18
+00:00:51.076 --> 00:00:54.343
+Now count the places where the same letter stands in both.
+
+19
+00:00:54.683 --> 00:00:58.302
+If the messages have nothing to do with each other, that
+
+20
+00:00:58.302 --> 00:01:00.175
+happens about one time in 26.
+
+21
+00:01:00.515 --> 00:01:03.710
+But if both were made with the same setting, it happens more
+
+22
+00:01:03.710 --> 00:01:04.029
+often.
+
+23
+00:01:04.369 --> 00:01:05.885
+One time in 17.
+
+24
+00:01:06.985 --> 00:01:10.503
+They punched the messages into long sheets of paper, and laid
+
+25
+00:01:10.503 --> 00:01:13.271
+one sheet over another, with a light underneath.
+
+26
+00:01:13.611 --> 00:01:16.470
+Where the light came through both, two letters were the same.
+
+27
+00:01:17.470 --> 00:01:19.453
+Every letter moves your belief a little.
+
+28
+00:01:19.793 --> 00:01:21.035
+A match pushes it up.
+
+29
+00:01:21.375 --> 00:01:24.748
+No match pushes it down, but only by a tiny amount.
+
+30
+00:01:25.088 --> 00:01:26.752
+Turing gave the unit a name.
+
+31
+00:01:27.092 --> 00:01:28.047
+The deciban.
+
+32
+00:01:28.387 --> 00:01:31.878
+It is about the smallest change in belief that a human being
+
+33
+00:01:31.878 --> 00:01:32.402
+can feel.
+
+34
+00:01:33.502 --> 00:01:35.609
+Watch the score run, letter by letter.
+
+35
+00:01:35.949 --> 00:01:38.716
+At first it wanders, and it can point the wrong way.
+
+36
+00:01:39.056 --> 00:01:40.474
+Then the evidence adds up.
+
+37
+00:01:40.814 --> 00:01:42.599
+One pair of messages climbs.
+
+38
+00:01:42.939 --> 00:01:43.886
+The other sinks.
+
+39
+00:01:44.226 --> 00:01:46.784
+Nobody had to be clever at any single step.
+
+40
+00:01:47.124 --> 00:01:48.697
+They only had to keep adding.
+
+41
+00:01:49.797 --> 00:01:51.383
+This is Bayesian updating.
+
+42
+00:01:51.723 --> 00:01:55.211
+What you believed before, times the evidence, gives what you
+
+43
+00:01:55.211 --> 00:01:55.908
+believe now.
+
+44
+00:01:56.248 --> 00:01:59.565
+And then what you believe now becomes the starting point for
+
+45
+00:01:59.565 --> 00:02:01.057
+the next piece of evidence.
+
+46
+00:02:02.057 --> 00:02:03.717
+Here it is with something gentler.
+
+47
+00:02:04.057 --> 00:02:05.984
+How good is this basketball player?
+
+48
+00:02:06.324 --> 00:02:08.015
+You start with an open mind.
+
+49
+00:02:08.355 --> 00:02:09.894
+Every answer is possible.
+
+50
+00:02:10.234 --> 00:02:11.183
+Then he shoots.
+
+51
+00:02:11.523 --> 00:02:12.070
+Hit.
+
+52
+00:02:12.410 --> 00:02:13.023
+Miss.
+
+53
+00:02:13.363 --> 00:02:13.977
+Miss.
+
+54
+00:02:14.317 --> 00:02:17.136
+With each shot the curve moves, and it gets narrower.
+
+55
+00:02:17.476 --> 00:02:21.820
+After 133 shots, there is not much room left for doubt.
+
+56
+00:02:22.920 --> 00:02:24.289
+You do this every day.
+
+57
+00:02:24.629 --> 00:02:25.731
+A friend is late.
+
+58
+00:02:26.071 --> 00:02:27.448
+Five minutes mean nothing.
+
+59
+00:02:27.788 --> 00:02:29.895
+After half an hour, you check your phone.
+
+60
+00:02:30.235 --> 00:02:31.833
+Nobody taught you the formula.
+
+61
+00:02:32.173 --> 00:02:33.612
+You were already keeping score.
+
+62
+00:02:34.512 --> 00:02:35.351
+One warning.
+
+63
+00:02:35.691 --> 00:02:39.376
+If you begin at zero, or at one hundred percent, no evidence
+
+64
+00:02:39.376 --> 00:02:40.482
+can ever move you.
+
+65
+00:02:40.822 --> 00:02:42.905
+Zero times anything is still zero.
+
+66
+00:02:43.245 --> 00:02:45.626
+A closed mind is not a strong opinion.
+
+67
+00:02:45.966 --> 00:02:47.649
+It is a broken calculator.
+
+68
+00:02:48.649 --> 00:02:50.753
+So when new evidence arrives, ask.
+
+69
+00:02:51.093 --> 00:02:52.524
+What did I believe before?
+
+70
+00:02:52.864 --> 00:02:55.816
+How likely is this, if I am right, and if I am wrong?
+
+71
+00:02:56.156 --> 00:02:57.722
+And how far should that move me?
+
+72
+00:02:58.622 --> 00:03:00.059
+Do not ask, am I right?
+
+73
+00:03:00.399 --> 00:03:02.181
+Ask, how far should this move me?
