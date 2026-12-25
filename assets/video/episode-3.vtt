@@ -1,0 +1,285 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:05.721
+Near Chicago, in the early 1920s, one enormous factory is
+
+2
+00:00:05.721 --> 00:00:08.469
+making telephones for a whole country.
+
+3
+00:00:08.809 --> 00:00:11.165
+Every part is supposed to be identical.
+
+4
+00:00:11.505 --> 00:00:12.620
+No two of them are.
+
+5
+00:00:18.720 --> 00:00:21.137
+A part that is a hair too wide will not fit.
+
+6
+00:00:21.477 --> 00:00:24.803
+So inspectors check the finished pieces, and throw the bad
+
+7
+00:00:24.803 --> 00:00:25.376
+ones away.
+
+8
+00:00:25.716 --> 00:00:29.054
+By then, the mistake has already been made, and paid for.
+
+9
+00:00:29.954 --> 00:00:31.772
+The harder question comes earlier.
+
+10
+00:00:32.112 --> 00:00:34.132
+One part comes out slightly large.
+
+11
+00:00:34.472 --> 00:00:36.032
+Is something wrong with the machine?
+
+12
+00:00:36.372 --> 00:00:39.639
+Or is this only the small wobble that every machine has?
+
+13
+00:00:40.539 --> 00:00:41.712
+Look at two machines.
+
+14
+00:00:42.052 --> 00:00:45.254
+Both make parts that are fifty millimetres wide on average.
+
+15
+00:00:45.594 --> 00:00:47.045
+The averages are the same.
+
+16
+00:00:47.385 --> 00:00:48.555
+The machines are not.
+
+17
+00:00:48.895 --> 00:00:50.350
+The first one stays close.
+
+18
+00:00:50.690 --> 00:00:52.007
+The second one wanders.
+
+19
+00:00:52.907 --> 00:00:54.502
+We need a number for that spread.
+
+20
+00:00:54.842 --> 00:00:56.030
+Take five parts.
+
+21
+00:00:56.370 --> 00:00:57.583
+Their mean is fifty.
+
+22
+00:00:57.923 --> 00:01:00.221
+Measure how far each one is from the mean.
+
+23
+00:01:00.561 --> 00:01:01.473
+Minus two.
+
+24
+00:01:01.813 --> 00:01:02.717
+Minus one.
+
+25
+00:01:03.057 --> 00:01:03.707
+Zero.
+
+26
+00:01:04.047 --> 00:01:04.572
+One.
+
+27
+00:01:04.912 --> 00:01:05.475
+Two.
+
+28
+00:01:06.075 --> 00:01:07.912
+Add those up, and you get nothing.
+
+29
+00:01:08.252 --> 00:01:10.128
+The minuses cancel the pluses.
+
+30
+00:01:10.468 --> 00:01:12.207
+So square each distance first.
+
+31
+00:01:12.547 --> 00:01:14.319
+Four, one, zero, one, four.
+
+32
+00:01:14.659 --> 00:01:17.485
+Now they all count, and the big misses count most.
+
+33
+00:01:18.085 --> 00:01:20.539
+Average the squares, and you have the variance.
+
+34
+00:01:20.879 --> 00:01:21.442
+Two.
+
+35
+00:01:21.782 --> 00:01:25.193
+But it is in square millimetres, and nobody thinks in those.
+
+36
+00:01:25.533 --> 00:01:28.458
+So take the square root, and come back to millimetres.
+
+37
+00:01:28.798 --> 00:01:29.872
+One point four.
+
+38
+00:01:30.212 --> 00:01:31.973
+That is the standard deviation.
+
+39
+00:01:32.313 --> 00:01:34.297
+The usual distance from the average.
+
+40
+00:01:35.197 --> 00:01:37.620
+Even great scientists live with this wobble.
+
+41
+00:01:37.960 --> 00:01:42.082
+In 1879, Albert Michelson measured the speed of light one
+
+42
+00:01:42.082 --> 00:01:43.095
+hundred times.
+
+43
+00:01:43.435 --> 00:01:45.092
+Same instrument, same light.
+
+44
+00:01:45.432 --> 00:01:47.026
+The answers would not agree.
+
+45
+00:01:47.726 --> 00:01:51.447
+The standard deviation is seventy-nine kilometres per second.
+
+46
+00:01:51.787 --> 00:01:55.054
+Sixty-seven of his hundred results fall within one of those
+
+47
+00:01:55.054 --> 00:01:56.162
+steps from the mean.
+
+48
+00:01:56.502 --> 00:01:58.214
+Ninety-seven fall within two.
+
+49
+00:01:58.554 --> 00:02:00.038
+All hundred, within three.
+
+50
+00:02:00.938 --> 00:02:04.373
+Back at the factory, a young physicist named Walter Shewhart
+
+51
+00:02:04.373 --> 00:02:05.689
+saw what this could do.
+
+52
+00:02:06.029 --> 00:02:10.010
+On the 16th of May 1924, he sent his boss a memo.
+
+53
+00:02:10.350 --> 00:02:11.682
+It was one page long.
+
+54
+00:02:12.022 --> 00:02:14.169
+About a third of it was a simple chart.
+
+55
+00:02:15.069 --> 00:02:16.240
+The idea is this.
+
+56
+00:02:16.580 --> 00:02:19.463
+First learn how much the process normally varies.
+
+57
+00:02:19.803 --> 00:02:23.153
+Draw a line at the mean, and two limits, three standard
+
+58
+00:02:23.153 --> 00:02:24.798
+deviations above and below.
+
+59
+00:02:25.138 --> 00:02:26.856
+Then plot each new measurement.
+
+60
+00:02:27.196 --> 00:02:29.746
+Inside the limits, it is ordinary wobble.
+
+61
+00:02:30.086 --> 00:02:31.364
+Leave the machine alone.
+
+62
+00:02:31.704 --> 00:02:34.052
+Outside, something has probably changed.
+
+63
+00:02:34.392 --> 00:02:35.250
+Go and look.
+
+64
+00:02:36.250 --> 00:02:38.813
+That one page changed how factories work.
+
+65
+00:02:39.153 --> 00:02:41.082
+And the idea fits far beyond them.
+
+66
+00:02:41.422 --> 00:02:43.166
+A bus that is six minutes late.
+
+67
+00:02:43.506 --> 00:02:45.104
+A shop with a quiet Tuesday.
+
+68
+00:02:45.444 --> 00:02:47.404
+A river a little higher than last year.
+
+69
+00:02:47.744 --> 00:02:50.838
+Before you explain it, ask how much it normally moves.
+
+70
+00:02:51.738 --> 00:02:53.165
+The average tells you where.
+
+71
+00:02:53.505 --> 00:02:56.527
+The standard deviation tells you how far to trust it.

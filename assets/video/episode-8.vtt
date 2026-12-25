@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:04.038
+London, the summer of 1944.
+
+2
+00:00:04.378 --> 00:00:07.786
+Day and night, flying bombs come in over the coast and fall on
+
+3
+00:00:07.786 --> 00:00:08.281
+the city.
+
+4
+00:00:08.621 --> 00:00:10.208
+Thousands of people are killed.
+
+5
+00:00:10.548 --> 00:00:12.831
+Nobody knows where the next one will land.
+
+6
+00:00:19.031 --> 00:00:21.843
+People study the map, and they think they see something.
+
+7
+00:00:22.183 --> 00:00:24.258
+Some neighbourhoods are hit again and again.
+
+8
+00:00:24.598 --> 00:00:25.908
+Others are never touched.
+
+9
+00:00:26.248 --> 00:00:28.095
+Surely the bombs come in clusters.
+
+10
+00:00:28.435 --> 00:00:29.973
+Surely somebody is aiming.
+
+11
+00:00:30.873 --> 00:00:34.268
+After the war, an actuary named Clarke decided to check.
+
+12
+00:00:34.608 --> 00:00:40.599
+He took 144 square kilometres of south London, and cut the map
+
+13
+00:00:40.599 --> 00:00:42.822
+into 576 equal squares.
+
+14
+00:00:43.162 --> 00:00:44.190
+Then he counted.
+
+15
+00:00:44.530 --> 00:00:46.760
+537 bombs.
+
+16
+00:00:47.659 --> 00:00:50.165
+Then he asked the best question in statistics.
+
+17
+00:00:50.505 --> 00:00:52.454
+Suppose there is no pattern at all.
+
+18
+00:00:52.794 --> 00:00:55.933
+Suppose every bomb falls anywhere, by pure chance.
+
+19
+00:00:56.273 --> 00:00:57.567
+What would the map look like?
+
+20
+00:00:58.467 --> 00:01:00.069
+Pick one square, and watch it.
+
+21
+00:01:00.409 --> 00:01:02.488
+Each bomb either hits it, or misses.
+
+22
+00:01:02.828 --> 00:01:06.434
+The chance of a hit is one in 576.
+
+23
+00:01:06.774 --> 00:01:09.412
+And there are 537 tries.
+
+24
+00:01:09.752 --> 00:01:12.584
+Counting hits in a fixed number of tries has a name.
+
+25
+00:01:12.924 --> 00:01:13.806
+The binomial.
+
+26
+00:01:14.706 --> 00:01:18.101
+When the tries are many, and the chance is tiny, something
+
+27
+00:01:18.101 --> 00:01:18.979
+lovely happens.
+
+28
+00:01:19.319 --> 00:01:20.964
+You can forget both numbers.
+
+29
+00:01:21.304 --> 00:01:22.835
+Only the average matters.
+
+30
+00:01:23.176 --> 00:01:27.939
+537 bombs, over 576 squares.
+
+31
+00:01:28.279 --> 00:01:30.220
+A little less than one bomb per square.
+
+32
+00:01:30.560 --> 00:01:32.716
+That shortcut is the Poisson.
+
+33
+00:01:33.616 --> 00:01:35.230
+Now the formula can speak.
+
+34
+00:01:35.570 --> 00:01:39.905
+By chance alone, about 227 squares should have no hits.
+
+35
+00:01:40.245 --> 00:01:42.649
+Clarke counted 229.
+
+36
+00:01:42.988 --> 00:01:43.759
+One hit.
+
+37
+00:01:44.099 --> 00:01:45.990
+It expects 211.
+
+38
+00:01:46.330 --> 00:01:48.088
+He found 211.
+
+39
+00:01:48.428 --> 00:01:49.200
+Two hits.
+
+40
+00:01:49.540 --> 00:01:51.591
+Ninety-nine, against ninety-three.
+
+41
+00:01:51.931 --> 00:01:52.787
+Three hits.
+
+42
+00:01:53.127 --> 00:01:55.054
+Thirty-one, against thirty-five.
+
+43
+00:01:56.254 --> 00:01:57.678
+Almost a perfect match.
+
+44
+00:01:58.018 --> 00:02:01.422
+Within that part of London, nobody was aiming at one street
+
+45
+00:02:01.422 --> 00:02:02.575
+and sparing another.
+
+46
+00:02:02.915 --> 00:02:04.187
+The clusters were real.
+
+47
+00:02:04.527 --> 00:02:05.650
+The aim was not.
+
+48
+00:02:06.650 --> 00:02:08.001
+This is what fools us.
+
+49
+00:02:08.341 --> 00:02:09.758
+Look at these two pictures.
+
+50
+00:02:10.098 --> 00:02:11.479
+One of them is random.
+
+51
+00:02:11.819 --> 00:02:15.024
+Most people choose the left one, because it looks so even.
+
+52
+00:02:15.364 --> 00:02:18.633
+But even is what happens when somebody arranges things.
+
+53
+00:02:18.973 --> 00:02:20.423
+Real chance is lumpy.
+
+54
+00:02:20.763 --> 00:02:22.811
+It leaves gaps, and it makes crowds.
+
+55
+00:02:23.711 --> 00:02:25.602
+Watch the first rain on a pavement.
+
+56
+00:02:25.942 --> 00:02:27.716
+Some stones get three drops.
+
+57
+00:02:28.056 --> 00:02:29.120
+Some stay dry.
+
+58
+00:02:29.460 --> 00:02:30.855
+No cloud was choosing.
+
+59
+00:02:31.855 --> 00:02:33.056
+One honest warning.
+
+60
+00:02:33.396 --> 00:02:37.510
+In 2019, two researchers studied a wider area of London, and
+
+61
+00:02:37.510 --> 00:02:40.185
+there the bombs were not spread evenly.
+
+62
+00:02:40.525 --> 00:02:43.635
+Some parts of the city really were hit harder than others.
+
+63
+00:02:43.975 --> 00:02:46.328
+Clarke's answer was right for Clarke's map.
+
+64
+00:02:46.668 --> 00:02:49.851
+Change the area you study, and you may change the answer.
+
+65
+00:02:50.751 --> 00:02:53.895
+Poisson is everywhere that rare things are counted.
+
+66
+00:02:54.235 --> 00:02:56.543
+Calls to an emergency line in an hour.
+
+67
+00:02:56.883 --> 00:02:58.326
+Goals in a football match.
+
+68
+00:02:58.666 --> 00:03:00.332
+Typing mistakes on a page.
+
+69
+00:03:01.232 --> 00:03:02.990
+So when you see a cluster, ask.
+
+70
+00:03:03.330 --> 00:03:05.023
+What would pure chance look like here?
+
+71
+00:03:05.363 --> 00:03:07.211
+And is what I see really more than that?
+
+72
+00:03:08.111 --> 00:03:09.952
+Our eyes are made to find patterns.
+
+73
+00:03:10.292 --> 00:03:12.751
+Counting is how we find out which ones are there.

@@ -53,8 +53,8 @@ $$(".judge").forEach(j=>j.addEventListener("click",e=>{const b=e.target.closest(
 const Q=$(".quiz");if(Q){const F=$$("fieldset",Q),btn=$("#quizbtn"),res=$("#quizres");
  btn.onclick=()=>{let s=0,miss=0;F.forEach(f=>{const c=$("input:checked",f);if(!c)miss++;});if(miss){res.textContent=miss===1?"One question still needs an answer.":miss+" questions still need an answer.";const f=F.find(x=>!$("input:checked",x));$("input",f).focus();return;}
   F.forEach(f=>{const a=f.dataset.a;$$("label",f).forEach(l=>{const i=$("input",l);l.classList.remove("right","wrong");if(i.value===a)l.classList.add("right");else if(i.checked)l.classList.add("wrong");});const ok=$("input:checked",f).value===a;if(ok)s++;const w=$(".why",f);w.hidden=false;w.innerHTML=(ok?'<span class="ok">Correct.</span> ':'<span class="no">Not quite.</span> ')+f.dataset.why;});
-  res.textContent=`You got ${s} of ${F.length}. `+(s===F.length?"You are ready for Episode 2.":s>=6?"Strong. Read the ones you missed.":"Good start. Try the football samples again, then retry.");btn.textContent="Check again";document.dispatchEvent(new Event("quizdone"));};
+  res.textContent=`You got ${s} of ${F.length}. `+(s===F.length?"You are ready for the next episode.":s>=F.length-2?"Strong. Read the ones you missed.":"Good start. Go back to the part you can play with, then retry.");btn.textContent="Check again";document.dispatchEvent(new Event("quizdone"));};
  $("#quizreset").onclick=()=>{F.forEach(f=>{$$("input",f).forEach(i=>i.checked=false);$$("label",f).forEach(l=>l.classList.remove("right","wrong"));$(".why",f).hidden=true;});res.textContent="";btn.textContent="Check my answers";};}
-const own=$(".own");if(own){try{own.value=localStorage.getItem("sycs:own1")||"";}catch(e){}own.oninput=()=>{try{localStorage.setItem("sycs:own1",own.value);}catch(e){}};}
+const LN=($("[data-lesson]")||{dataset:{lesson:1}}).dataset.lesson,own=$(".own");if(own){try{own.value=localStorage.getItem("sycs:own"+LN)||"";}catch(e){}own.oninput=()=>{try{localStorage.setItem("sycs:own"+LN,own.value);}catch(e){}};}
 pot();tiny();study();
 })();

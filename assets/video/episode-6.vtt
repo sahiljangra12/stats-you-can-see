@@ -1,0 +1,265 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.100
+May, 1968.
+
+2
+00:00:03.440 --> 00:00:07.390
+An American submarine, the Scorpion, is on her way home across
+
+3
+00:00:07.390 --> 00:00:08.218
+the Atlantic.
+
+4
+00:00:08.558 --> 00:00:09.717
+She never arrives.
+
+5
+00:00:10.057 --> 00:00:11.964
+There are ninety-nine men on board.
+
+6
+00:00:18.464 --> 00:00:21.968
+The navy has to search the floor of an ocean, about three
+
+7
+00:00:21.968 --> 00:00:22.952
+kilometres down.
+
+8
+00:00:23.292 --> 00:00:25.520
+Nobody can say exactly where she sank.
+
+9
+00:00:25.860 --> 00:00:27.347
+And nobody can say why.
+
+10
+00:00:28.247 --> 00:00:31.916
+The navy's scientist, John Craven, does something unusual.
+
+11
+00:00:32.256 --> 00:00:33.890
+He does not pick the best theory.
+
+12
+00:00:34.230 --> 00:00:36.125
+His team writes down nine of them.
+
+13
+00:00:36.465 --> 00:00:38.426
+Nine stories of what might have happened.
+
+14
+00:00:38.767 --> 00:00:41.422
+And experts judge how believable each one is.
+
+15
+00:00:42.322 --> 00:00:45.006
+Each story puts the submarine in a different place.
+
+16
+00:00:45.346 --> 00:00:47.889
+Lay them on top of each other, and you get a map.
+
+17
+00:00:48.229 --> 00:00:49.776
+It does not show where she is.
+
+18
+00:00:50.116 --> 00:00:52.530
+It shows how likely she is to be in each square.
+
+19
+00:00:53.330 --> 00:00:54.906
+Now search the brightest square.
+
+20
+00:00:55.246 --> 00:00:57.650
+The ship passes over it, and finds nothing.
+
+21
+00:00:57.990 --> 00:01:00.154
+Most of us would call that a failure.
+
+22
+00:01:00.494 --> 00:01:01.382
+It is not.
+
+23
+00:01:01.722 --> 00:01:03.993
+Finding nothing is also evidence.
+
+24
+00:01:04.893 --> 00:01:05.757
+Here is why.
+
+25
+00:01:06.097 --> 00:01:08.521
+Imagine one hundred searches like this one.
+
+26
+00:01:08.861 --> 00:01:11.907
+In fifty of them, the submarine really is in the square.
+
+27
+00:01:12.247 --> 00:01:14.420
+In the other fifty, it is somewhere else.
+
+28
+00:01:14.760 --> 00:01:16.830
+The search is good, but not perfect.
+
+29
+00:01:17.170 --> 00:01:20.533
+If the submarine is there, it is found eight times out of ten.
+
+30
+00:01:20.873 --> 00:01:22.957
+So of those fifty, forty are found.
+
+31
+00:01:23.557 --> 00:01:25.474
+But this time, nothing was found.
+
+32
+00:01:25.814 --> 00:01:27.254
+So cross out those forty.
+
+33
+00:01:27.594 --> 00:01:29.111
+Sixty cases are left.
+
+34
+00:01:29.451 --> 00:01:32.772
+And in only ten of them is the submarine still in the square.
+
+35
+00:01:33.112 --> 00:01:34.278
+Ten out of sixty.
+
+36
+00:01:34.618 --> 00:01:35.597
+One in six.
+
+37
+00:01:35.937 --> 00:01:38.485
+Before the search, we believed fifty percent.
+
+38
+00:01:38.825 --> 00:01:40.364
+Now we believe seventeen.
+
+39
+00:01:41.264 --> 00:01:42.523
+This is Bayes' theorem.
+
+40
+00:01:42.863 --> 00:01:44.529
+Take what you believed before.
+
+41
+00:01:44.869 --> 00:01:48.561
+Multiply by how well that belief explains what you just saw.
+
+42
+00:01:48.901 --> 00:01:51.551
+Then divide by everything that could have produced it.
+
+43
+00:01:54.951 --> 00:01:58.176
+Every empty search dims one square, and brightens all the
+
+44
+00:01:58.176 --> 00:01:59.081
+others a little.
+
+45
+00:01:59.421 --> 00:02:00.874
+The map is never finished.
+
+46
+00:02:01.214 --> 00:02:02.574
+It just gets less wrong.
+
+47
+00:02:03.574 --> 00:02:07.754
+On the 28th of October, the search ship Mizar photographed the
+
+48
+00:02:07.754 --> 00:02:10.991
+wreck, about 400 miles south-west of the Azores.
+
+49
+00:02:11.331 --> 00:02:15.272
+When the team compared, the Scorpion lay within 260 yards of
+
+50
+00:02:15.272 --> 00:02:18.161
+the square their map had ranked the highest.
+
+51
+00:02:19.161 --> 00:02:20.805
+The mathematics could find her.
+
+52
+00:02:21.145 --> 00:02:23.005
+It could not say why she was lost.
+
+53
+00:02:23.345 --> 00:02:24.589
+That is still not known.
+
+54
+00:02:25.889 --> 00:02:28.467
+You use the same rule more often than you think.
+
+55
+00:02:28.807 --> 00:02:30.939
+A spam filter reads one more word.
+
+56
+00:02:31.279 --> 00:02:33.403
+A doctor gets one more test result.
+
+57
+00:02:33.743 --> 00:02:36.085
+A rescue team crosses off one more valley.
+
+58
+00:02:36.425 --> 00:02:37.378
+Belief first.
+
+59
+00:02:37.718 --> 00:02:38.673
+Then evidence.
+
+60
+00:02:39.013 --> 00:02:40.320
+Then a better belief.
+
+61
+00:02:41.220 --> 00:02:44.073
+So when something new arrives, ask three questions.
+
+62
+00:02:44.413 --> 00:02:45.844
+What did I believe before?
+
+63
+00:02:46.184 --> 00:02:48.093
+How likely is this, if I am right?
+
+64
+00:02:48.433 --> 00:02:50.401
+And how likely is it, if I am wrong?
+
+65
+00:02:51.301 --> 00:02:53.505
+Changing your mind is not weakness.
+
+66
+00:02:53.845 --> 00:02:56.136
+Done like this, it is how you find things.

@@ -1,0 +1,19 @@
+place,result,era,matches
+at home,draw,1960 to 1999,3373
+at home,draw,before 1960,749
+at home,draw,since 2000,4271
+at home,first team lost,1960 to 1999,3575
+at home,first team lost,before 1960,1311
+at home,first team lost,since 2000,4863
+at home,first team won,1960 to 1999,7139
+at home,first team won,before 1960,2137
+at home,first team won,since 2000,9430
+neutral ground,draw,1960 to 1999,1104
+neutral ground,draw,before 1960,96
+neutral ground,draw,since 2000,1767
+neutral ground,first team lost,1960 to 1999,1560
+neutral ground,first team lost,before 1960,267
+neutral ground,first team lost,since 2000,2606
+neutral ground,first team won,1960 to 1999,2300
+neutral ground,first team won,before 1960,433
+neutral ground,first team won,since 2000,3112

@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:05.603
+On the frozen edge of Antarctica, at Halley Bay, a small
+
+2
+00:00:05.603 --> 00:00:10.034
+British team has been measuring the ozone overhead since 1957.
+
+3
+00:00:10.374 --> 00:00:11.727
+Season after season.
+
+4
+00:00:12.067 --> 00:00:13.659
+It is quiet, patient work.
+
+5
+00:00:19.759 --> 00:00:23.330
+Ozone is the thin layer of gas that shields life from the
+
+6
+00:00:23.330 --> 00:00:24.457
+harshest sunlight.
+
+7
+00:00:24.797 --> 00:00:28.492
+And in the early 1980s, every October, the numbers above
+
+8
+00:00:28.492 --> 00:00:29.877
+Halley begin to fall.
+
+9
+00:00:30.217 --> 00:00:33.805
+In May 1985, three of the scientists publish it.
+
+10
+00:00:34.145 --> 00:00:36.722
+The ozone over Antarctica is collapsing.
+
+11
+00:00:37.622 --> 00:00:41.238
+But a NASA satellite had been flying over that same sky for
+
+12
+00:00:41.238 --> 00:00:41.605
+years.
+
+13
+00:00:41.945 --> 00:00:43.699
+Why had it not raised the alarm?
+
+14
+00:00:44.039 --> 00:00:47.193
+You may have heard that a computer deleted the strange values.
+
+15
+00:00:47.533 --> 00:00:48.967
+The true story is better.
+
+16
+00:00:49.867 --> 00:00:54.193
+The software was told to flag any reading below 180 units.
+
+17
+00:00:54.533 --> 00:00:55.637
+A sensible rule.
+
+18
+00:00:55.977 --> 00:01:00.266
+Before 1983, nobody had ever recorded one below two hundred.
+
+19
+00:01:00.606 --> 00:01:02.820
+The flagged values were not thrown away.
+
+20
+00:01:03.160 --> 00:01:04.716
+They were marked as suspicious.
+
+21
+00:01:05.516 --> 00:01:08.209
+NASA's scientists saw the marks, and they worried.
+
+22
+00:01:08.549 --> 00:01:11.805
+But the figures from a ground station at the South Pole said
+
+23
+00:01:11.805 --> 00:01:12.564
+three hundred.
+
+24
+00:01:12.904 --> 00:01:13.959
+Perfectly normal.
+
+25
+00:01:14.299 --> 00:01:16.987
+So which one was wrong, the satellite or the ground?
+
+26
+00:01:17.327 --> 00:01:18.494
+They began to check.
+
+27
+00:01:18.834 --> 00:01:21.523
+The South Pole figures turned out to be the mistake.
+
+28
+00:01:22.523 --> 00:01:26.037
+A value that sits far away from the rest is called an outlier.
+
+29
+00:01:26.377 --> 00:01:27.570
+It can be a mistake.
+
+30
+00:01:27.910 --> 00:01:29.807
+It can be something rare, but real.
+
+31
+00:01:30.147 --> 00:01:33.144
+Or it can be the first sign that the world has changed.
+
+32
+00:01:34.044 --> 00:01:35.531
+Try it on real data.
+
+33
+00:01:35.871 --> 00:01:40.432
+218 countries and territories, and the carbon dioxide each
+
+34
+00:01:40.432 --> 00:01:42.005
+produces per person.
+
+35
+00:01:42.345 --> 00:01:44.261
+Most sit on the left, close together.
+
+36
+00:01:44.601 --> 00:01:46.643
+A few stretch far away to the right.
+
+37
+00:01:46.983 --> 00:01:48.442
+That long tail has a name.
+
+38
+00:01:48.782 --> 00:01:49.974
+The data is skewed.
+
+39
+00:01:50.574 --> 00:01:53.013
+The tail drags the mean to four point six.
+
+40
+00:01:53.353 --> 00:01:55.347
+The median stays at three point two.
+
+41
+00:01:55.687 --> 00:01:58.808
+When the mean and the median disagree like this, look for a
+
+42
+00:01:58.808 --> 00:01:59.073
+tail.
+
+43
+00:01:59.673 --> 00:02:02.143
+There is a common rule for spotting outliers.
+
+44
+00:02:02.483 --> 00:02:05.845
+Take the middle half of the data, and measure how wide it is.
+
+45
+00:02:06.185 --> 00:02:08.629
+Go one and a half of those widths past its edge.
+
+46
+00:02:08.969 --> 00:02:10.466
+Anything beyond is flagged.
+
+47
+00:02:10.806 --> 00:02:14.327
+Here, that is thirteen countries, from Canada up to Qatar.
+
+48
+00:02:15.227 --> 00:02:17.245
+But notice what the rule does not say.
+
+49
+00:02:17.585 --> 00:02:19.687
+It does not say these values are wrong.
+
+50
+00:02:20.027 --> 00:02:21.842
+Qatar is not a typing error.
+
+51
+00:02:22.182 --> 00:02:24.307
+A flag is an invitation to look.
+
+52
+00:02:24.647 --> 00:02:26.371
+It is not permission to delete.
+
+53
+00:02:27.371 --> 00:02:30.775
+Because the strange numbers were taken seriously, the world
+
+54
+00:02:30.775 --> 00:02:31.121
+acted.
+
+55
+00:02:31.461 --> 00:02:35.767
+In 1987, countries signed the Montreal Protocol, and began to
+
+56
+00:02:35.767 --> 00:02:38.662
+phase out the chemicals doing the damage.
+
+57
+00:02:39.002 --> 00:02:40.941
+The hole still opens every spring.
+
+58
+00:02:41.281 --> 00:02:44.039
+But for decades now, it has stopped getting deeper.
+
+59
+00:02:44.939 --> 00:02:47.972
+So before you delete a strange number, ask three things.
+
+60
+00:02:48.312 --> 00:02:49.401
+Could it be a mistake?
+
+61
+00:02:49.741 --> 00:02:50.679
+Could it be real?
+
+62
+00:02:51.019 --> 00:02:52.996
+And what would I believe, if I kept it?
+
+63
+00:02:53.896 --> 00:02:56.771
+Sometimes the number that looks wrong is the discovery.

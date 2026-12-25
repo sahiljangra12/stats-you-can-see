@@ -1,0 +1,277 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:05.470
+In the 1840s, a Belgian astronomer named Adolphe Quetelet
+
+2
+00:00:05.470 --> 00:00:07.168
+found a strange treasure.
+
+3
+00:00:07.508 --> 00:00:10.899
+Somebody had measured the chests of thousands of Scottish
+
+4
+00:00:10.899 --> 00:00:13.695
+soldiers, probably just to make their uniforms.
+
+5
+00:00:19.795 --> 00:00:22.645
+5,738 men.
+
+6
+00:00:22.985 --> 00:00:25.404
+For each chest size, in inches, a count.
+
+7
+00:00:25.744 --> 00:00:27.599
+Three men at thirty-three inches.
+
+8
+00:00:27.939 --> 00:00:29.438
+Over a thousand at forty.
+
+9
+00:00:29.778 --> 00:00:31.596
+One single man at forty-eight.
+
+10
+00:00:32.496 --> 00:00:34.345
+Column by column, he drew it.
+
+11
+00:00:34.685 --> 00:00:35.719
+Few small men.
+
+12
+00:00:36.059 --> 00:00:37.578
+Few very large ones.
+
+13
+00:00:37.918 --> 00:00:39.603
+Most of them close to the middle.
+
+14
+00:00:39.943 --> 00:00:41.479
+And then he recognised it.
+
+15
+00:00:42.079 --> 00:00:44.793
+As an astronomer, he had seen this curve before.
+
+16
+00:00:45.133 --> 00:00:48.594
+It was the shape made by errors, when many people measure the
+
+17
+00:00:48.594 --> 00:00:49.162
+same star.
+
+18
+00:00:49.502 --> 00:00:51.388
+Now here it was in human bodies.
+
+19
+00:00:51.728 --> 00:00:53.141
+The normal distribution.
+
+20
+00:00:54.041 --> 00:00:55.407
+Why does it keep appearing?
+
+21
+00:00:55.747 --> 00:00:58.485
+Because a chest is not decided by one thing.
+
+22
+00:00:58.825 --> 00:01:01.751
+It is your parents, your food, your childhood, your work.
+
+23
+00:01:02.091 --> 00:01:04.010
+Many small pushes, up and down.
+
+24
+00:01:04.350 --> 00:01:06.480
+Most of the time they nearly cancel.
+
+25
+00:01:06.820 --> 00:01:09.109
+Only rarely do they all push the same way.
+
+26
+00:01:10.009 --> 00:01:13.244
+The beauty of this shape is that two numbers describe all of
+
+27
+00:01:13.244 --> 00:01:13.406
+it.
+
+28
+00:01:13.746 --> 00:01:15.527
+The mean says where the centre is.
+
+29
+00:01:15.867 --> 00:01:17.604
+Thirty-nine point eight inches.
+
+30
+00:01:17.944 --> 00:01:20.576
+The standard deviation says how wide it is.
+
+31
+00:01:20.916 --> 00:01:22.349
+Two point zero five.
+
+32
+00:01:23.249 --> 00:01:24.594
+Then a rule appears.
+
+33
+00:01:24.934 --> 00:01:28.538
+About sixty-eight percent of a normal shape lies within one
+
+34
+00:01:28.538 --> 00:01:30.432
+standard deviation of the mean.
+
+35
+00:01:30.772 --> 00:01:32.825
+About ninety-five percent within two.
+
+36
+00:01:33.165 --> 00:01:34.736
+Almost all of it, within three.
+
+37
+00:01:35.076 --> 00:01:36.481
+Now check the soldiers.
+
+38
+00:01:36.821 --> 00:01:38.134
+Sixty-seven percent.
+
+39
+00:01:38.474 --> 00:01:39.748
+Ninety-five percent.
+
+40
+00:01:40.088 --> 00:01:41.513
+Ninety-nine and a half.
+
+41
+00:01:42.513 --> 00:01:45.676
+This gives us a ruler for how unusual something is.
+
+42
+00:01:46.016 --> 00:01:48.712
+Take a man with a chest of forty-four inches.
+
+43
+00:01:49.052 --> 00:01:51.348
+He is four point two inches above the mean.
+
+44
+00:01:51.688 --> 00:01:53.650
+Divide by the standard deviation.
+
+45
+00:01:53.990 --> 00:01:55.272
+He is two steps out.
+
+46
+00:01:55.612 --> 00:01:56.872
+That is his z-score.
+
+47
+00:01:57.212 --> 00:02:00.063
+Only about three men in a hundred were that large.
+
+48
+00:02:00.963 --> 00:02:04.447
+And with z-scores, you can compare things that have nothing in
+
+49
+00:02:04.447 --> 00:02:04.841
+common.
+
+50
+00:02:05.181 --> 00:02:08.818
+Which is more unusual, a chest of forty-four inches, or
+
+51
+00:02:08.818 --> 00:02:12.851
+eighty-two marks in an exam where the mean is seventy and the
+
+52
+00:02:12.851 --> 00:02:14.703
+standard deviation is eight?
+
+53
+00:02:15.043 --> 00:02:16.633
+The chest is two steps out.
+
+54
+00:02:16.973 --> 00:02:18.668
+The exam is one and a half.
+
+55
+00:02:19.008 --> 00:02:20.013
+The chest wins.
+
+56
+00:02:20.913 --> 00:02:21.838
+But be careful.
+
+57
+00:02:22.178 --> 00:02:23.699
+Not everything is normal.
+
+58
+00:02:24.039 --> 00:02:25.088
+Income is not.
+
+59
+00:02:25.428 --> 00:02:26.861
+City sizes are not.
+
+60
+00:02:27.201 --> 00:02:29.521
+One rich man can be a thousand steps out.
+
+61
+00:02:29.861 --> 00:02:32.164
+Before you use this ruler, look at the shape.
+
+62
+00:02:33.064 --> 00:02:34.345
+So ask three things.
+
+63
+00:02:34.685 --> 00:02:35.880
+What shape is this?
+
+64
+00:02:36.220 --> 00:02:37.336
+Where is the centre?
+
+65
+00:02:37.676 --> 00:02:40.651
+And how many steps away is the thing I am looking at?
+
+66
+00:02:41.551 --> 00:02:44.650
+No soldier in that list knew he was part of a curve.
+
+67
+00:02:44.990 --> 00:02:47.279
+That is the quiet power of counting people.
+
+68
+00:02:47.619 --> 00:02:48.808
+Each one is different.
+
+69
+00:02:49.148 --> 00:02:50.589
+Together, they have a shape.

@@ -1,145 +1,169 @@
 WEBVTT
 
 1
-00:00:01.600 --> 00:00:05.432
-Wherever you are in the world, your day already runs on statistics.
+00:00:01.600 --> 00:00:05.056
+A roulette wheel lands on black, twenty-six times in a row.
 
 2
-00:00:06.082 --> 00:00:08.557
-Your phone says: sixty percent chance of
+00:00:05.756 --> 00:00:08.564
+A submarine disappears, somewhere in an ocean.
 
 3
-00:00:08.557 --> 00:00:10.660
-rain. So, do you take an umbrella?
+00:00:09.264 --> 00:00:12.920
+Over Antarctica, the most important numbers in the world look
 
 4
-00:00:11.410 --> 00:00:14.825
-The map says: twenty-four minutes. How could it possibly know?
+00:00:12.920 --> 00:00:13.819
+like a mistake.
 
 5
-00:00:15.575 --> 00:00:19.403
-One restaurant has five stars, from four people. Another has
+00:00:14.619 --> 00:00:15.761
+Three true stories.
 
 6
-00:00:19.403 --> 00:00:22.720
-four point six, from two thousand. Where do you eat?
+00:00:16.101 --> 00:00:18.398
+And one way of thinking that solved them all.
 
 7
-00:00:23.620 --> 00:00:27.523
-And tonight, a match goes to penalties. Does it help to shoot first?
+00:00:24.798 --> 00:00:26.527
+Statistics has a bad name.
 
 8
-00:00:28.373 --> 00:00:30.447
-You never called it statistics. But you
+00:00:26.867 --> 00:00:29.171
+People remember formulas, and exams.
 
 9
-00:00:30.447 --> 00:00:32.309
-have been doing it your whole life.
+00:00:29.511 --> 00:00:32.737
+But it began with people who had a real problem, and only a
 
 10
-00:00:36.909 --> 00:00:38.922
-Most of us met this subject as a
+00:00:32.737 --> 00:00:34.815
+small piece of the truth to work with.
 
 11
-00:00:38.922 --> 00:00:42.191
-page of formulas. This series begins somewhere else.
+00:00:35.715 --> 00:00:36.783
+That is all it is.
 
 12
-00:00:42.191 --> 00:00:44.707
-With a question you actually care about.
+00:00:37.123 --> 00:00:40.461
+The craft of using what you can see, to learn about what you
 
 13
-00:00:45.457 --> 00:00:48.967
-First, the question. Then the idea, moving, so you can see
+00:00:40.461 --> 00:00:40.851
+cannot.
 
 14
-00:00:48.967 --> 00:00:52.538
-it. And only then the formula, when it already makes sense.
+00:00:41.951 --> 00:00:45.480
+Today, a machine can answer almost any question in seconds.
 
 15
-00:00:53.438 --> 00:00:56.875
-And then we do something most lessons skip. We give you the data.
+00:00:45.820 --> 00:00:47.071
+So why learn this now?
 
 16
-00:00:57.625 --> 00:01:01.886
-Take football. More than fifty thousand international matches. Three
+00:00:47.411 --> 00:00:48.991
+Because of how the machine learned.
 
 17
-00:01:01.886 --> 00:01:05.771
-hundred and thirty-seven teams. Every score, ready to explore.
+00:00:49.331 --> 00:00:52.467
+It studied an enormous sample of what people have written.
 
 18
-00:01:06.570 --> 00:01:09.211
-Count the goals in each match, and a shape
+00:00:52.807 --> 00:00:55.720
+And it returns the answer that seems most likely.
 
 19
-00:01:09.211 --> 00:01:12.353
-appears. Two goals is the most common result. That
+00:00:56.620 --> 00:00:59.741
+It will not always tell you who was missing from that sample.
 
 20
-00:01:12.353 --> 00:01:14.868
-shape has a name. Soon, you will be able
+00:01:00.081 --> 00:01:01.910
+Or whether the pattern is only luck.
 
 21
-00:01:14.868 --> 00:01:17.319
-to test how well it fits your own team.
+00:01:02.250 --> 00:01:04.001
+Or that you asked the wrong question.
 
 22
-00:01:18.169 --> 00:01:21.935
-And those penalties? Teams that shot first won fifty-three
+00:01:04.901 --> 00:01:06.410
+Answers have become cheap.
 
 23
-00:01:21.935 --> 00:01:24.598
-percent of the time. A real advantage? Or
+00:01:06.750 --> 00:01:08.179
+Good questions have not.
 
 24
-00:01:24.598 --> 00:01:27.065
-just luck? You will learn how to tell.
+00:01:08.519 --> 00:01:10.092
+That is what you will learn here.
 
 25
-00:01:27.965 --> 00:01:31.126
-Move a number. Break something. Watch what changes.
+00:01:11.192 --> 00:01:13.998
+There are twenty-nine episodes, in seven parts.
 
 26
-00:01:31.126 --> 00:01:33.295
-That is how an idea stays with you.
+00:01:14.338 --> 00:01:16.198
+We begin with a simple average.
 
 27
-00:01:34.145 --> 00:01:37.205
-And yes, AI can answer almost anything now. But it
+00:01:16.538 --> 00:01:20.816
+We end inside a neural network, the kind of machine that runs
 
 28
-00:01:37.205 --> 00:01:39.347
-is still up to you to ask the right
+00:01:20.816 --> 00:01:21.448
+modern AI
 
 29
-00:01:39.347 --> 00:01:42.223
-question, and to know when the answer is wrong.
+00:01:21.787 --> 00:01:23.964
+And every step builds on the one before.
 
 30
-00:01:43.123 --> 00:01:46.047
-So we start from zero. What is data? What
+00:01:24.964 --> 00:01:27.975
+Every episode starts with a true story, like these.
 
 31
-00:01:46.047 --> 00:01:51.182
-is an average? Then chance. Samples. Testing. Relationships. Prediction.
+00:01:28.315 --> 00:01:29.992
+Then you go to the lesson page.
 
 32
-00:01:51.182 --> 00:01:54.962
-Twenty-nine episodes, all the way to neural networks.
+00:01:30.332 --> 00:01:32.889
+You play with the idea until you can see it.
 
 33
-00:01:55.862 --> 00:01:59.124
-No background needed. If you are curious, you are ready.
+00:01:33.229 --> 00:01:35.999
+You build the formula, one small step at a time.
 
 34
-00:01:59.924 --> 00:02:02.773
-From Mumbai to Mexico City, from Lagos to
+00:01:36.699 --> 00:01:38.722
+You learn how to question a dataset.
 
 35
-00:02:02.773 --> 00:02:06.107
-Tokyo, anyone can learn to ask better questions.
+00:01:39.062 --> 00:01:43.070
+And then you answer it yourself, with real data, in Python, in
 
 36
-00:02:07.007 --> 00:02:09.432
-This is Stats You Can See. Let's begin.
+00:01:43.070 --> 00:01:44.039
+R, or in Excel.
+
+37
+00:01:44.379 --> 00:01:45.256
+It is free.
+
+38
+00:01:45.596 --> 00:01:46.927
+And it starts from zero.
+
+39
+00:01:47.927 --> 00:01:49.951
+You do not have to be good at mathematics.
+
+40
+00:01:50.291 --> 00:01:51.858
+You only have to be curious.
+
+41
+00:01:52.198 --> 00:01:57.036
+We begin in 1936, with two million answers, and one very wrong
+
+42
+00:01:57.036 --> 00:01:57.582
+result.
