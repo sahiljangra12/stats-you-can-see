@@ -1,0 +1,293 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.574
+London, 1797.
+
+2
+00:00:03.914 --> 00:00:06.739
+In a closed room hang two great balls of lead.
+
+3
+00:00:07.079 --> 00:00:08.420
+Nobody is inside.
+
+4
+00:00:08.760 --> 00:00:11.965
+The man running the experiment is standing outside the wall,
+
+5
+00:00:11.965 --> 00:00:13.460
+looking through a telescope.
+
+6
+00:00:19.660 --> 00:00:21.952
+Henry Cavendish was careful to a fault.
+
+7
+00:00:22.292 --> 00:00:25.671
+Even the warmth of a body could stir the air, and spoil the
+
+8
+00:00:25.671 --> 00:00:26.072
+result.
+
+9
+00:00:26.412 --> 00:00:29.912
+So he closed the room, and read the instrument from outside,
+
+10
+00:00:29.912 --> 00:00:30.670
+by lamplight.
+
+11
+00:00:31.670 --> 00:00:33.280
+He was after a single number.
+
+12
+00:00:33.620 --> 00:00:34.943
+How dense is the Earth?
+
+13
+00:00:35.283 --> 00:00:38.377
+How many times heavier is it than the same amount of water?
+
+14
+00:00:38.717 --> 00:00:40.501
+Nobody could dig down and look.
+
+15
+00:00:41.401 --> 00:00:45.081
+The two great balls pull on two small ones, by gravity alone.
+
+16
+00:00:45.421 --> 00:00:46.987
+The pull is almost nothing.
+
+17
+00:00:47.327 --> 00:00:49.660
+The arm swings by only a few millimetres.
+
+18
+00:00:50.000 --> 00:00:53.265
+But from that tiny movement, he could work out the density of
+
+19
+00:00:53.265 --> 00:00:54.175
+the whole planet.
+
+20
+00:00:55.175 --> 00:00:57.084
+He measured it 29 times.
+
+21
+00:00:57.424 --> 00:00:59.277
+And he got a spread of different answers.
+
+22
+00:00:59.617 --> 00:01:00.880
+4.88.
+
+23
+00:01:01.220 --> 00:01:02.577
+5.85.
+
+24
+00:01:02.917 --> 00:01:04.265
+So which one is the Earth?
+
+25
+00:01:05.265 --> 00:01:06.614
+Probably none of them.
+
+26
+00:01:06.954 --> 00:01:09.693
+Every measurement is the truth, plus a little noise.
+
+27
+00:01:10.033 --> 00:01:11.351
+So he took the average.
+
+28
+00:01:11.691 --> 00:01:15.108
+The noise, pulling both ways, mostly cancels itself.
+
+29
+00:01:15.448 --> 00:01:16.828
+5.45.
+
+30
+00:01:17.728 --> 00:01:20.741
+Now the question that separates a guess from a measurement.
+
+31
+00:01:21.081 --> 00:01:22.799
+How wrong could that average be?
+
+32
+00:01:23.139 --> 00:01:24.117
+Look at the spread.
+
+33
+00:01:24.457 --> 00:01:26.904
+A typical reading sits 0.22 away.
+
+34
+00:01:27.244 --> 00:01:29.756
+But an average is steadier than any one reading.
+
+35
+00:01:30.096 --> 00:01:32.304
+Divide by the square root of 29.
+
+36
+00:01:32.644 --> 00:01:33.782
+0.04.
+
+37
+00:01:34.122 --> 00:01:35.481
+That is the standard error.
+
+38
+00:01:36.481 --> 00:01:39.302
+Take about two of those steps down, and two of them up.
+
+39
+00:01:39.642 --> 00:01:42.771
+From 5.36, to 5.53.
+
+40
+00:01:43.111 --> 00:01:46.621
+That range is called a 95 percent confidence interval.
+
+41
+00:01:47.621 --> 00:01:49.127
+And the answer we use today?
+
+42
+00:01:49.467 --> 00:01:50.807
+5.51.
+
+43
+00:01:51.147 --> 00:01:52.655
+It is inside his range.
+
+44
+00:01:52.995 --> 00:01:55.490
+He did it with lead, and wire, and patience.
+
+45
+00:01:56.690 --> 00:01:59.120
+But be careful with that 95 percent.
+
+46
+00:01:59.460 --> 00:02:01.811
+It is not a promise about this one range.
+
+47
+00:02:02.151 --> 00:02:03.946
+It is a promise about the method.
+
+48
+00:02:04.286 --> 00:02:08.177
+Imagine a hundred Cavendishes, all measuring the same Earth,
+
+49
+00:02:08.177 --> 00:02:09.928
+each drawing his own range.
+
+50
+00:02:10.268 --> 00:02:12.790
+About ninety-five of them will catch the truth.
+
+51
+00:02:13.130 --> 00:02:14.517
+About five will miss it.
+
+52
+00:02:14.857 --> 00:02:16.758
+And nothing will tell them that they missed.
+
+53
+00:02:17.858 --> 00:02:19.200
+Want a narrower range?
+
+54
+00:02:19.540 --> 00:02:20.924
+It costs more than you think.
+
+55
+00:02:21.264 --> 00:02:24.673
+To make it half as wide, you need four times the measurements.
+
+56
+00:02:25.013 --> 00:02:26.085
+Not 29.
+
+57
+00:02:26.425 --> 00:02:27.900
+116.
+
+58
+00:02:28.800 --> 00:02:30.852
+There is a human note in this story too.
+
+59
+00:02:31.192 --> 00:02:34.479
+The average that Cavendish printed was 5.48.
+
+60
+00:02:34.819 --> 00:02:36.989
+He had made a small slip in his arithmetic.
+
+61
+00:02:37.329 --> 00:02:41.360
+It was found in 1821, after his death, by somebody who took
+
+62
+00:02:41.360 --> 00:02:43.478
+the trouble to add it up again.
+
+63
+00:02:44.478 --> 00:02:45.474
+And one warning.
+
+64
+00:02:45.814 --> 00:02:47.770
+An interval only covers luck.
+
+65
+00:02:48.110 --> 00:02:51.348
+If the instrument itself is wrong, every reading shifts
+
+66
+00:02:51.348 --> 00:02:54.821
+together, and you get a beautifully narrow range around the
+
+67
+00:02:54.821 --> 00:02:55.586
+wrong answer.
+
+68
+00:02:56.486 --> 00:02:59.317
+So whenever somebody hands you a single number, ask.
+
+69
+00:02:59.657 --> 00:03:01.016
+Plus or minus what?
+
+70
+00:03:01.356 --> 00:03:02.647
+From how many measurements?
+
+71
+00:03:02.987 --> 00:03:04.989
+And what could have shifted all of them together?
+
+72
+00:03:05.889 --> 00:03:07.642
+A number on its own is a claim.
+
+73
+00:03:07.982 --> 00:03:10.173
+A number with its range is a measurement.

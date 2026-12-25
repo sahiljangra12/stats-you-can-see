@@ -1,0 +1,313 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.924
+Dublin, at the turn of the twentieth century.
+
+2
+00:00:04.264 --> 00:00:07.423
+One of the great breweries of the world is hiring young
+
+3
+00:00:07.423 --> 00:00:08.055
+scientists.
+
+4
+00:00:08.395 --> 00:00:11.348
+It wants to know, exactly, what makes a good beer.
+
+5
+00:00:17.548 --> 00:00:19.431
+One of them was William Gosset.
+
+6
+00:00:19.771 --> 00:00:20.928
+He was twenty-three.
+
+7
+00:00:21.268 --> 00:00:22.709
+His problem was barley.
+
+8
+00:00:23.049 --> 00:00:24.230
+Which seed is better?
+
+9
+00:00:24.570 --> 00:00:25.405
+Which field?
+
+10
+00:00:25.745 --> 00:00:28.216
+Every experiment took a whole growing season.
+
+11
+00:00:28.556 --> 00:00:30.616
+So he never had thousands of results.
+
+12
+00:00:30.956 --> 00:00:32.360
+Sometimes, he had four.
+
+13
+00:00:33.360 --> 00:00:36.488
+The statistics of the day were made for large samples.
+
+14
+00:00:36.828 --> 00:00:40.214
+To say how sure you are, you need to know how much the results
+
+15
+00:00:40.214 --> 00:00:40.597
+spread.
+
+16
+00:00:40.937 --> 00:00:43.673
+With hundreds of results, you can measure that spread.
+
+17
+00:00:44.013 --> 00:00:45.978
+With four, you are guessing at that too.
+
+18
+00:00:46.878 --> 00:00:47.945
+Here is the trouble.
+
+19
+00:00:48.285 --> 00:00:51.316
+Take four values from a world whose true spread is one.
+
+20
+00:00:51.656 --> 00:00:52.759
+Measure their spread.
+
+21
+00:00:53.099 --> 00:00:53.931
+Do it again.
+
+22
+00:00:54.271 --> 00:00:55.014
+And again.
+
+23
+00:00:55.354 --> 00:00:58.883
+Most of the time, a small sample looks tidier than the truth.
+
+24
+00:00:59.223 --> 00:01:01.027
+It makes you feel surer than you should.
+
+25
+00:01:02.027 --> 00:01:04.007
+So Gosset did something wonderful.
+
+26
+00:01:04.347 --> 00:01:07.880
+He took the measurements of 3,000 prisoners, and wrote each
+
+27
+00:01:07.880 --> 00:01:09.258
+one on a piece of card.
+
+28
+00:01:09.598 --> 00:01:10.615
+He shuffled them.
+
+29
+00:01:10.955 --> 00:01:13.067
+And he dealt them out in groups of four.
+
+30
+00:01:13.407 --> 00:01:16.570
+750 tiny samples, by hand.
+
+31
+00:01:17.570 --> 00:01:20.140
+For every little sample, he asked the same thing.
+
+32
+00:01:20.480 --> 00:01:23.807
+How far is its average from the truth, counted in its own
+
+33
+00:01:23.807 --> 00:01:24.741
+standard errors?
+
+34
+00:01:25.081 --> 00:01:26.364
+Then he drew the picture.
+
+35
+00:01:26.704 --> 00:01:28.255
+And it was not the famous bell.
+
+36
+00:01:28.595 --> 00:01:31.000
+It was lower in the middle, with fatter tails.
+
+37
+00:01:31.340 --> 00:01:33.590
+Small samples surprise you more often.
+
+38
+00:01:34.590 --> 00:01:36.448
+This is the t distribution.
+
+39
+00:01:36.788 --> 00:01:39.180
+And it changes with the size of the sample.
+
+40
+00:01:39.520 --> 00:01:40.587
+With four results.
+
+41
+00:01:40.927 --> 00:01:41.677
+With ten.
+
+42
+00:01:42.017 --> 00:01:44.303
+With thirty, it has almost become the bell.
+
+43
+00:01:44.643 --> 00:01:47.149
+That is where the famous rule of thirty comes from.
+
+44
+00:01:48.149 --> 00:01:49.148
+Why should you care?
+
+45
+00:01:49.488 --> 00:01:51.568
+Because of what it does to your confidence.
+
+46
+00:01:51.908 --> 00:01:55.749
+For a 95 percent range, the bell tells you to take about two
+
+47
+00:01:55.749 --> 00:01:57.413
+standard errors each side.
+
+48
+00:01:57.753 --> 00:02:00.674
+With four results, the honest number is more than three.
+
+49
+00:02:01.674 --> 00:02:02.881
+So is thirty enough?
+
+50
+00:02:03.221 --> 00:02:05.037
+Thirty is a habit, not a law.
+
+51
+00:02:05.377 --> 00:02:07.808
+If your data are fairly even, ten may do.
+
+52
+00:02:08.148 --> 00:02:11.785
+If they are wildly lopsided, a hundred can still fool you.
+
+53
+00:02:12.125 --> 00:02:14.187
+Look at the shape before you count the number.
+
+54
+00:02:15.187 --> 00:02:17.248
+Here is an example from his own paper.
+
+55
+00:02:17.588 --> 00:02:19.857
+Ten patients tried two sleeping drugs.
+
+56
+00:02:20.197 --> 00:02:23.458
+For each, take the extra hours of sleep on the second one.
+
+57
+00:02:23.798 --> 00:02:26.284
+On average, 1.58 hours.
+
+58
+00:02:26.624 --> 00:02:28.697
+The standard error is 0.39.
+
+59
+00:02:29.037 --> 00:02:29.742
+Divide.
+
+60
+00:02:30.082 --> 00:02:31.211
+A little over four.
+
+61
+00:02:31.551 --> 00:02:34.635
+To call it more than luck, he needed 2.26.
+
+62
+00:02:35.635 --> 00:02:37.151
+There was one last problem.
+
+63
+00:02:37.491 --> 00:02:40.595
+The brewery did not let its people publish under their own
+
+64
+00:02:40.595 --> 00:02:40.916
+names.
+
+65
+00:02:41.256 --> 00:02:45.209
+So in 1908, when the paper came out, it was signed with a
+
+66
+00:02:45.209 --> 00:02:46.041
+single word.
+
+67
+00:02:46.381 --> 00:02:47.136
+Student.
+
+68
+00:02:48.336 --> 00:02:52.091
+Today, Student's t is used in medicine, in farming, in
+
+69
+00:02:52.091 --> 00:02:55.428
+psychology, in almost every laboratory there is.
+
+70
+00:02:55.768 --> 00:02:59.323
+All because a brewer refused to pretend that four was four
+
+71
+00:02:59.323 --> 00:02:59.813
+hundred.
+
+72
+00:03:00.713 --> 00:03:03.234
+So when a study is small, do not throw it away.
+
+73
+00:03:03.574 --> 00:03:04.149
+Ask.
+
+74
+00:03:04.489 --> 00:03:05.857
+How many results are there?
+
+75
+00:03:06.197 --> 00:03:07.515
+What shape do they have?
+
+76
+00:03:07.855 --> 00:03:10.635
+And was the range widened to be honest about it?
+
+77
+00:03:11.535 --> 00:03:12.934
+Big samples forgive you.
+
+78
+00:03:13.274 --> 00:03:15.306
+Small samples ask you to be honest.

@@ -4,8 +4,8 @@ import pandas as pd
 import tracks as T
 from episode1 import EP1
 from lesson import lesson
-import lessons_a,lessons_b
-LESSONS=lessons_a.L+lessons_b.L; LAST=max(l["n"] for l in LESSONS); WORDS={9:"nine",8:"eight",7:"seven"}
+import lessons_a,lessons_b,lessons_c,lessons_d
+LESSONS=lessons_a.L+lessons_b.L+lessons_c.L+lessons_d.L; LAST=max(l["n"] for l in LESSONS); WORDS={17:"17",9:"nine",8:"eight",7:"seven"}
 R=pathlib.Path(__file__).resolve().parent.parent; esc=lambda s:html.escape(s,quote=True)
 def page(path,title,desc,body,cur="",scripts=(),head="",cls=""):
     up="../"*path.count("/"); nav=[("index.html#episodes","Episodes","ep"),("learn/python/index.html","Python","py"),("learn/r/index.html","R","r"),("learn/excel/index.html","Excel","xl"),("data/index.html","Data","data")]
@@ -88,7 +88,34 @@ def data_page():
     ('Football goals', 'episode-8/football_goals.csv', 'counts', 'Episode 8, research', 'Counted from the football file in this table', 'https://github.com/martj42/international_results', 'CC0'),
     ('Student heights', 'episode-9/heights.csv', '1,050 rows', 'Episode 9, Python', 'Irizarry and Gill, dslabs', 'https://vincentarelbundock.github.io/Rdatasets/doc/dslabs/heights.html', 'Artistic 2.0'),
     ('Births, 2014', 'episode-9/births.csv', '1,000 rows', 'Episode 9, R', 'US birth records, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/births14.html', 'GPL-3'),
-    ('Scottish soldiers', 'episode-9/soldiers.csv', '16 rows', 'Episode 9, film and Excel', 'A. Quetelet, 1846', 'https://en.wikipedia.org/wiki/Adolphe_Quetelet', 'published counts')]
+    ('Scottish soldiers', 'episode-9/soldiers.csv', '16 rows', 'Episode 9, film and Excel', 'A. Quetelet, 1846', 'https://en.wikipedia.org/wiki/Adolphe_Quetelet', 'published counts'),
+    ('Bird strikes', 'episode-10/bird_strikes.csv', '9,531 rows', 'Episode 10, Python', 'US Federal Aviation Administration, 1990–1997, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/birds.html', 'GPL-3'),
+    ('School survey', 'episode-10/school_survey.csv', '13,583 rows', 'Episode 10, R', 'CDC Youth Risk Behavior Surveillance System, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/yrbss.html', 'GPL-3'),
+    ('Decimals of pi', 'episode-10/pi_digits.csv', '200 rows', 'Episode 10, Excel', 'Calculated for this lesson', 'https://en.wikipedia.org/wiki/Pi', 'free to use'),
+    ('Goals in order of date', 'episode-10/goals_in_order.csv', '50,093 rows', 'Episode 10, research', 'Counted from the football file in this table', 'https://github.com/martj42/international_results', 'CC0'),
+    ('Loans', 'episode-11/loans.csv', '10,000 rows', 'Episode 11, Python; Episode 13, research', 'Lending Club, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/loans_full_schema.html', 'GPL-3'),
+    ('House prices, Ames', 'episode-11/houses.csv', '2,930 rows', 'Episode 11, R', 'Ames Assessor’s Office, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/ames.html', 'GPL-3'),
+    ('Rain in 70 cities', 'episode-11/rain.csv', '70 rows', 'Episode 11, Excel', 'Statistical Abstract of the United States 1975, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/precip.html', 'GPL'),
+    ('Ten-mile race', 'episode-12/race.csv', '8,636 rows', 'Episode 12, play and Python', 'Cherry Blossom Race 2005, from mosaicData', 'https://vincentarelbundock.github.io/Rdatasets/doc/mosaicData/TenMileRace.html', 'GPL'),
+    ('Credit cards', 'episode-12/credit.csv', '400 rows', 'Episode 12, R', 'A simulated teaching dataset from the R package ISLR', 'https://vincentarelbundock.github.io/Rdatasets/doc/ISLR/Credit.html', 'GPL'),
+    ('Density of the Earth', 'episode-12/earth.csv', '29 rows', 'Episode 12, film and Excel', 'H. Cavendish, 1798, from HistData', 'https://vincentarelbundock.github.io/Rdatasets/doc/HistData/Cavendish.html', 'GPL'),
+    ('Extra sleep', 'episode-13/sleep.csv', '10 rows', 'Episode 13, film and Python', 'Cushny and Peebles, 1905; Student, 1908, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/sleep.html', 'GPL'),
+    ('Darwin’s corn', 'episode-13/corn.csv', '15 rows', 'Episode 13, R', 'C. Darwin, 1876, from HistData', 'https://vincentarelbundock.github.io/Rdatasets/doc/HistData/ZeaMays.html', 'GPL'),
+    ('Shoe soles', 'episode-13/shoes.csv', '10 rows', 'Episode 13, Excel', 'Box, Hunter and Hunter, 1978, from MASS', 'https://vincentarelbundock.github.io/Rdatasets/doc/MASS/shoes.html', 'GPL'),
+    ('Law schools', 'episode-14/law_schools.csv', '15 rows', 'Episode 14, film and Python', 'B. Efron, Annals of Statistics, 1979', 'https://doi.org/10.1214/aos/1176344552', 'published values'),
+    ('Gifted children', 'episode-14/gifted.csv', '36 rows', 'Episode 14, R', 'Graybill and Iyer, 1994, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/gifted.html', 'GPL-3'),
+    ('Ten cities', 'episode-14/cities.csv', '10 rows', 'Episode 14, Excel', 'W. G. Cochran, 1977, from the R package boot', 'https://vincentarelbundock.github.io/Rdatasets/doc/boot/bigcity.html', 'free to use'),
+    ('Promotion files', 'episode-15/promotion.csv', '48 rows', 'Episode 15, Python', 'Rosen and Jerdee, 1974, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/gender_discrimination.html', 'GPL-3'),
+    ('Yawning', 'episode-15/yawn.csv', '50 rows', 'Episode 15, R', 'MythBusters, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/yawn.html', 'GPL-3'),
+    ('Cups of tea', 'episode-15/tea.csv', '5 rows', 'Episode 15, Excel', 'Counted for this lesson', 'https://en.wikipedia.org/wiki/Lady_tasting_tea', 'free to use'),
+    ('Streptomycin trial, 1948', 'episode-15/tuberculosis.csv', '107 rows', 'Episode 15, research', 'Medical Research Council, from medicaldata', 'https://vincentarelbundock.github.io/Rdatasets/doc/medicaldata/strep_tb.html', 'MIT'),
+    ('A film on offer', 'episode-16/dvd.csv', '150 rows', 'Episode 16, Python', 'Frederick and others, 2009, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/opportunity_cost.html', 'GPL-3'),
+    ('Vitamin C and teeth', 'episode-16/teeth.csv', '60 rows', 'Episode 16, film and R', 'E. W. Crampton, 1947, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/ToothGrowth.html', 'GPL'),
+    ('Plant growth', 'episode-16/plants.csv', '30 plants', 'Episode 16, Excel', 'A. J. Dobson, 1983, from R', 'https://vincentarelbundock.github.io/Rdatasets/doc/datasets/PlantGrowth.html', 'GPL'),
+    ('Class size, Tennessee', 'episode-16/classes.csv', '5,748 rows', 'Episode 16, research', 'Project STAR, from Ecdat', 'https://vincentarelbundock.github.io/Rdatasets/doc/Ecdat/Star.html', 'GPL'),
+    ('Polio vaccine trial, 1954', 'episode-17/polio.csv', '8 rows', 'Episode 17, film and Python', 'T. Francis Jr., 1955, from HistData', 'https://vincentarelbundock.github.io/Rdatasets/doc/HistData/PolioTrials.html', 'GPL'),
+    ('Malaria vaccine', 'episode-17/malaria.csv', '20 rows', 'Episode 17, R', 'Lyke and others, 2017, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/malaria.html', 'GPL-3'),
+    ('Diabetes medicines', 'episode-17/heart.csv', '2 rows', 'Episode 17, Excel', 'Graham and others, 2010, OpenIntro', 'https://vincentarelbundock.github.io/Rdatasets/doc/openintro/avandia.html', 'GPL-3')]
     rows="".join(f'<tr><td><b>{n}</b><br>{k}</td><td>{u}</td><td><a href="{l}">{s}</a><br>{c}</td><td><a class="btn small ghost" href="{f}" download>Download</a></td></tr>' for n,f,k,u,s,l,c in S)
     body=f'''<div class="wrap"><header class="lhead"><h1>Data and credits</h1><p class="lead">Every number in the lessons comes from these open files. Download them and check our work.</p></header><div class="table" tabindex="0"><table><thead><tr><th>Dataset</th><th>Used in</th><th>Source and licence</th><th></th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2>What we changed</h2><p>We removed rows with no result, kept the columns we need, gave them plain names, and joined tables by country code. The global temperature file stops at 2025, the last complete year. The S&amp;P 500 is a trademark of S&amp;P Dow Jones Indices, which has no link with this site.</p>

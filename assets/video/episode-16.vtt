@@ -1,0 +1,313 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.327
+May, 1747.
+
+2
+00:00:03.667 --> 00:00:06.222
+A British warship, the Salisbury, is at sea.
+
+3
+00:00:06.562 --> 00:00:10.021
+Of about 350 men on board, eighty are sick.
+
+4
+00:00:10.361 --> 00:00:11.710
+And it is not the enemy.
+
+5
+00:00:17.910 --> 00:00:18.839
+It is scurvy.
+
+6
+00:00:19.179 --> 00:00:20.152
+The gums rot.
+
+7
+00:00:20.492 --> 00:00:21.987
+Old wounds open again.
+
+8
+00:00:22.327 --> 00:00:23.816
+Strong men cannot stand.
+
+9
+00:00:24.156 --> 00:00:27.972
+On long voyages it kills on a terrible scale, and everybody
+
+10
+00:00:27.972 --> 00:00:28.683
+has a cure.
+
+11
+00:00:29.023 --> 00:00:30.349
+Nobody has a test.
+
+12
+00:00:31.349 --> 00:00:33.353
+The ship's surgeon is James Lind.
+
+13
+00:00:33.693 --> 00:00:37.525
+He picks twelve patients, with cases as alike as he can find.
+
+14
+00:00:37.865 --> 00:00:38.894
+Same quarters.
+
+15
+00:00:39.234 --> 00:00:40.109
+Same food.
+
+16
+00:00:40.449 --> 00:00:42.398
+Then he splits them into six pairs.
+
+17
+00:00:42.738 --> 00:00:43.903
+Two were given cider.
+
+18
+00:00:44.243 --> 00:00:45.547
+Two, a weak acid.
+
+19
+00:00:45.887 --> 00:00:46.720
+Two, vinegar.
+
+20
+00:00:47.060 --> 00:00:48.105
+Two, sea water.
+
+21
+00:00:48.445 --> 00:00:50.130
+Two, oranges and lemons.
+
+22
+00:00:50.470 --> 00:00:53.627
+And two, a paste of garlic, mustard and other things.
+
+23
+00:00:54.827 --> 00:00:58.504
+Six days later, one of the two men on fruit was fit for duty.
+
+24
+00:00:58.844 --> 00:01:02.101
+The other had recovered best of all the rest, and was put to
+
+25
+00:01:02.101 --> 00:01:03.078
+work nursing them.
+
+26
+00:01:03.418 --> 00:01:05.377
+Nobody else recovered so quickly.
+
+27
+00:01:06.377 --> 00:01:07.651
+Look at what he did there.
+
+28
+00:01:07.991 --> 00:01:09.944
+He did not just try a cure and wait.
+
+29
+00:01:10.284 --> 00:01:11.154
+He compared.
+
+30
+00:01:11.494 --> 00:01:13.466
+Same ship, same week, same food.
+
+31
+00:01:13.806 --> 00:01:15.357
+Only one thing was different.
+
+32
+00:01:15.697 --> 00:01:18.756
+So when one pair did better, there was only one thing to
+
+33
+00:01:18.756 --> 00:01:19.084
+thank.
+
+34
+00:01:19.424 --> 00:01:20.144
+Or luck.
+
+35
+00:01:21.144 --> 00:01:24.392
+Today this happens millions of times a day, and you are part
+
+36
+00:01:24.392 --> 00:01:24.716
+of it.
+
+37
+00:01:25.056 --> 00:01:27.612
+Half of the visitors to a website see one button.
+
+38
+00:01:27.952 --> 00:01:28.929
+Half see another.
+
+39
+00:01:29.269 --> 00:01:30.549
+Which half buys more?
+
+40
+00:01:30.889 --> 00:01:33.454
+It has a modern name, the A/B test.
+
+41
+00:01:33.794 --> 00:01:35.842
+It is Lind's idea, without the ship.
+
+42
+00:01:36.842 --> 00:01:38.050
+But here is the catch.
+
+43
+00:01:38.390 --> 00:01:41.660
+Any two groups will differ a little, even if you treat them
+
+44
+00:01:41.660 --> 00:01:42.603
+exactly the same.
+
+45
+00:01:42.943 --> 00:01:46.015
+So how big must a difference be, before you believe it?
+
+46
+00:01:46.355 --> 00:01:48.111
+Compare the signal with the noise.
+
+47
+00:01:48.451 --> 00:01:51.769
+Take the difference, and divide it by its own standard error.
+
+48
+00:01:52.109 --> 00:01:52.968
+That is t.
+
+49
+00:01:53.968 --> 00:01:57.553
+Two centuries after Lind, a laboratory gave vitamin C to
+
+50
+00:01:57.553 --> 00:02:01.138
+guinea pigs, who need it just as we do, and measured the
+
+51
+00:02:01.138 --> 00:02:02.547
+growth of their teeth.
+
+52
+00:02:02.887 --> 00:02:04.548
+Ten had it as orange juice.
+
+53
+00:02:04.888 --> 00:02:07.324
+Ten had the same dose as a pure powder.
+
+54
+00:02:07.664 --> 00:02:10.010
+The juice group averaged 13.2.
+
+55
+00:02:10.350 --> 00:02:12.344
+The powder group, 8.0.
+
+56
+00:02:13.444 --> 00:02:15.363
+The difference is five and a quarter.
+
+57
+00:02:15.703 --> 00:02:18.155
+Its standard error is 1.66.
+
+58
+00:02:18.495 --> 00:02:20.662
+Divide, and t is a little over three.
+
+59
+00:02:21.002 --> 00:02:24.624
+If the two were really equal, luck would open a gap that wide
+
+60
+00:02:24.624 --> 00:02:26.405
+about six times in a thousand.
+
+61
+00:02:27.405 --> 00:02:28.640
+Lind had no t.
+
+62
+00:02:28.980 --> 00:02:32.387
+He had two men in each group, and two men can recover by
+
+63
+00:02:32.387 --> 00:02:32.813
+chance.
+
+64
+00:02:33.153 --> 00:02:34.349
+The result was right.
+
+65
+00:02:34.689 --> 00:02:35.797
+The proof was thin.
+
+66
+00:02:36.137 --> 00:02:38.748
+His book was printed in 1753.
+
+67
+00:02:39.088 --> 00:02:43.209
+The navy made citrus a regular issue in 1795.
+
+68
+00:02:44.209 --> 00:02:45.998
+A fair test needs three things.
+
+69
+00:02:46.338 --> 00:02:49.498
+Split the groups at random, so that nobody can choose.
+
+70
+00:02:49.838 --> 00:02:52.260
+Decide how many you need, before you start.
+
+71
+00:02:52.600 --> 00:02:56.076
+And do not stop on the first good day, because the first good
+
+72
+00:02:56.076 --> 00:02:57.102
+day is often luck.
+
+73
+00:02:58.102 --> 00:03:01.098
+So when somebody says that one thing beats another, ask.
+
+74
+00:03:01.438 --> 00:03:02.487
+Compared with what?
+
+75
+00:03:02.827 --> 00:03:04.281
+Were they alike at the start?
+
+76
+00:03:04.621 --> 00:03:06.857
+And how big is the gap, next to the noise?
+
+77
+00:03:07.757 --> 00:03:09.308
+A story says that it worked.
+
+78
+00:03:09.648 --> 00:03:12.092
+A comparison says what would have happened anyway.

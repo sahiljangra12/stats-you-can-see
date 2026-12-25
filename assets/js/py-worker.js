@@ -27,6 +27,7 @@ function tidy(e){const L=String(e.message||e).trim().split("\n");const k=L.findI
 onmessage=async m=>{const d=m.data;try{await (ready??=boot());}catch(e){ready=null;return say("done",{id:d.id,err:"Python could not start. Check your internet connection and try again."});}
  if(d.t==="boot")return;buf=[];
  try{for(const f of d.files||[]){if(have.has(f.name))continue;say("status",{msg:"Opening "+f.name+"…"});const r=await fetch(f.url);if(!r.ok)throw new Error("Could not open "+f.name);py.FS.writeFile(f.name,new Uint8Array(await r.arrayBuffer()));have.add(f.name);}
+  if(/\bscipy\b/.test(d.code)){say("status",{msg:"Loading the statistics library…"});await py.loadPackage("scipy",{messageCallback:()=>{}});buf=[];}
   say("status",{msg:"Running…"});const ns=py.globals.get("dict")();ns.set("__name__","__main__");let err=null,html=null,text=null;
   try{const r=await py.runPythonAsync(d.code,{globals:ns,filename:"<exec>"});const f=py.globals.get("_show");const s=f(r);if(s){const a=s.toJs();a[0]==="html"?html=a[1]:text=a[1];s.destroy();}if(r&&r.destroy)r.destroy();}catch(e){err=tidy(e);}
   const fg=py.globals.get("_figs")(),figs=fg.toJs();fg.destroy();let pass=null;

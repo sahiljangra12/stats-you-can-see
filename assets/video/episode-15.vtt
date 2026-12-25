@@ -1,0 +1,289 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.456
+England, in the 1920s.
+
+2
+00:00:03.796 --> 00:00:07.248
+At an agricultural research station, it is time for tea.
+
+3
+00:00:07.588 --> 00:00:10.714
+A scientist named Muriel Bristol is offered a cup.
+
+4
+00:00:11.054 --> 00:00:12.150
+She turns it down.
+
+5
+00:00:12.490 --> 00:00:14.686
+The milk, she says, should have gone in first.
+
+6
+00:00:20.886 --> 00:00:23.238
+The man holding the cup is Ronald Fisher.
+
+7
+00:00:23.578 --> 00:00:25.874
+Surely, he says, it makes no difference.
+
+8
+00:00:26.214 --> 00:00:27.920
+She insists that she can taste it.
+
+9
+00:00:28.260 --> 00:00:31.717
+Then a colleague, William Roach, says the four words that
+
+10
+00:00:31.717 --> 00:00:33.416
+start modern statistics off.
+
+11
+00:00:33.756 --> 00:00:34.742
+Let us test her.
+
+12
+00:00:35.742 --> 00:00:37.217
+So they prepared eight cups.
+
+13
+00:00:37.557 --> 00:00:39.400
+In four, the milk went in first.
+
+14
+00:00:39.740 --> 00:00:41.178
+In the other four, the tea.
+
+15
+00:00:41.518 --> 00:00:43.508
+The cups were put in a random order.
+
+16
+00:00:43.848 --> 00:00:45.199
+She knew there were four of each.
+
+17
+00:00:45.539 --> 00:00:48.587
+Her task was to pick out the four with the milk in first.
+
+18
+00:00:49.587 --> 00:00:51.168
+And here is the clever part.
+
+19
+00:00:51.508 --> 00:00:54.993
+Before she tasted anything, Fisher asked a question about the
+
+20
+00:00:54.993 --> 00:00:55.507
+opposite.
+
+21
+00:00:55.847 --> 00:00:57.396
+Suppose that she cannot tell.
+
+22
+00:00:57.736 --> 00:00:59.562
+Suppose that she is only guessing.
+
+23
+00:00:59.902 --> 00:01:01.361
+What could luck do on its own?
+
+24
+00:01:02.361 --> 00:01:05.377
+There are seventy different ways to choose four cups out of
+
+25
+00:01:05.377 --> 00:01:05.684
+eight.
+
+26
+00:01:06.024 --> 00:01:08.127
+Only one of them is completely right.
+
+27
+00:01:08.467 --> 00:01:12.191
+So a pure guesser gets a perfect score one time in seventy.
+
+28
+00:01:12.531 --> 00:01:14.167
+About 1.4 percent.
+
+29
+00:01:15.167 --> 00:01:16.595
+Now count the near misses.
+
+30
+00:01:16.935 --> 00:01:18.039
+Three right cups.
+
+31
+00:01:18.379 --> 00:01:20.108
+There are sixteen ways to do that.
+
+32
+00:01:20.448 --> 00:01:21.201
+Two right.
+
+33
+00:01:21.541 --> 00:01:22.644
+Thirty-six ways.
+
+34
+00:01:22.984 --> 00:01:26.053
+So getting three out of four would not impress anybody.
+
+35
+00:01:26.393 --> 00:01:29.316
+A guesser does at least that well about one time in four.
+
+36
+00:01:30.316 --> 00:01:31.633
+That number has a name.
+
+37
+00:01:31.973 --> 00:01:32.885
+The p-value.
+
+38
+00:01:33.225 --> 00:01:36.802
+If nothing is going on, how often would luck give a result at
+
+39
+00:01:36.802 --> 00:01:38.561
+least as striking as this one?
+
+40
+00:01:38.901 --> 00:01:41.505
+When the answer is hardly ever, you have a choice.
+
+41
+00:01:41.845 --> 00:01:45.015
+Either something rare has just happened, or she can taste the
+
+42
+00:01:45.015 --> 00:01:45.587
+difference.
+
+43
+00:01:46.687 --> 00:01:47.520
+And the lady?
+
+44
+00:01:47.860 --> 00:01:50.886
+By the accounts that survive, she got every cup right.
+
+45
+00:01:52.486 --> 00:01:56.386
+Now be careful, because the p-value is the most misread number
+
+46
+00:01:56.386 --> 00:01:57.078
+in science.
+
+47
+00:01:57.418 --> 00:01:59.464
+It is not the chance that she was guessing.
+
+48
+00:01:59.804 --> 00:02:02.021
+It does not tell you how big an effect is.
+
+49
+00:02:02.361 --> 00:02:05.646
+And there is no magic line at five percent, where a thing
+
+50
+00:02:05.646 --> 00:02:06.914
+suddenly becomes true.
+
+51
+00:02:07.914 --> 00:02:09.447
+Here is how it fools people.
+
+52
+00:02:09.787 --> 00:02:12.955
+Take twenty people who cannot taste a thing, and test them
+
+53
+00:02:12.955 --> 00:02:13.173
+all.
+
+54
+00:02:13.513 --> 00:02:17.294
+On average, one of the twenty will get a result with a p-value
+
+55
+00:02:17.294 --> 00:02:18.452
+under five percent.
+
+56
+00:02:18.792 --> 00:02:19.528
+By luck.
+
+57
+00:02:19.868 --> 00:02:23.078
+If I show you only that person, I have not lied about the
+
+58
+00:02:23.078 --> 00:02:23.472
+number.
+
+59
+00:02:23.812 --> 00:02:24.884
+But I have fooled you.
+
+60
+00:02:25.884 --> 00:02:28.772
+What made the tea test good was not the arithmetic.
+
+61
+00:02:29.112 --> 00:02:30.206
+It was the design.
+
+62
+00:02:30.546 --> 00:02:32.533
+The rule was fixed before the first sip.
+
+63
+00:02:32.874 --> 00:02:34.093
+The order was random.
+
+64
+00:02:34.433 --> 00:02:36.045
+She could not see which was which.
+
+65
+00:02:36.385 --> 00:02:39.748
+A p-value is only as honest as the test behind it.
+
+66
+00:02:40.748 --> 00:02:42.685
+So when you meet a p-value, ask.
+
+67
+00:02:43.025 --> 00:02:44.346
+What would luck look like here?
+
+68
+00:02:44.686 --> 00:02:46.055
+How many things were tried?
+
+69
+00:02:46.395 --> 00:02:48.276
+And how big is the effect itself?
+
+70
+00:02:49.176 --> 00:02:50.825
+She was not asked to be believed.
+
+71
+00:02:51.165 --> 00:02:52.586
+She was asked to be tested.
+
+72
+00:02:52.926 --> 00:02:54.258
+That is the whole idea.

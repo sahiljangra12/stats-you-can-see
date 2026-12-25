@@ -1,0 +1,285 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:03.963
+London, February 1874.
+
+2
+00:00:04.303 --> 00:00:07.998
+At the Royal Institution, an audience is looking at a strange
+
+3
+00:00:07.998 --> 00:00:08.785
+wooden board.
+
+4
+00:00:09.125 --> 00:00:10.269
+It is full of pins.
+
+5
+00:00:16.469 --> 00:00:18.275
+It belongs to Francis Galton.
+
+6
+00:00:18.615 --> 00:00:20.922
+Small lead shot is poured in at the top.
+
+7
+00:00:21.262 --> 00:00:23.754
+Below it are rows and rows of brass pins.
+
+8
+00:00:24.094 --> 00:00:27.041
+At every pin, a ball goes left, or it goes right.
+
+9
+00:00:27.381 --> 00:00:29.582
+At the bottom, it drops into a slot.
+
+10
+00:00:30.582 --> 00:00:31.681
+Follow one ball.
+
+11
+00:00:32.021 --> 00:00:32.626
+Left.
+
+12
+00:00:32.966 --> 00:00:33.572
+Right.
+
+13
+00:00:33.912 --> 00:00:34.518
+Right.
+
+14
+00:00:34.858 --> 00:00:35.463
+Left.
+
+15
+00:00:35.803 --> 00:00:37.423
+You cannot say where it will end.
+
+16
+00:00:37.763 --> 00:00:39.087
+Now pour in hundreds.
+
+17
+00:00:39.427 --> 00:00:40.796
+Nobody arranges them.
+
+18
+00:00:41.136 --> 00:00:44.249
+And yet, every single time, they build the same shape.
+
+19
+00:00:44.589 --> 00:00:45.526
+High in the middle.
+
+20
+00:00:45.866 --> 00:00:46.975
+Low at the edges.
+
+21
+00:00:47.315 --> 00:00:47.938
+A bell.
+
+22
+00:00:49.138 --> 00:00:49.687
+Why?
+
+23
+00:00:50.027 --> 00:00:53.601
+On a board with nineteen rows, there is exactly one way to
+
+24
+00:00:53.601 --> 00:00:55.080
+reach the far left slot.
+
+25
+00:00:55.420 --> 00:00:57.904
+The ball must go left, every single time.
+
+26
+00:00:58.244 --> 00:01:01.902
+But there are more than 92,000 ways to reach a slot in the
+
+27
+00:01:01.902 --> 00:01:02.343
+middle.
+
+28
+00:01:02.683 --> 00:01:05.058
+The middle does not win because it is special.
+
+29
+00:01:05.398 --> 00:01:07.646
+It wins because more roads lead there.
+
+30
+00:01:08.646 --> 00:01:10.635
+Now look at what each ball really is.
+
+31
+00:01:10.975 --> 00:01:11.891
+It is a sum.
+
+32
+00:01:12.231 --> 00:01:14.631
+Nineteen small pushes, added together.
+
+33
+00:01:14.971 --> 00:01:16.297
+And that is the secret.
+
+34
+00:01:16.637 --> 00:01:20.083
+Whenever many small, independent pushes add up, the total
+
+35
+00:01:20.083 --> 00:01:21.352
+leans towards a bell.
+
+36
+00:01:22.252 --> 00:01:25.161
+It even works when you start with something that looks nothing
+
+37
+00:01:25.161 --> 00:01:25.724
+like a bell.
+
+38
+00:01:26.064 --> 00:01:30.272
+Here is the income per person in 142 countries.
+
+39
+00:01:30.612 --> 00:01:32.254
+Most are bunched at the low end.
+
+40
+00:01:32.594 --> 00:01:34.636
+A few stretch far away to the right.
+
+41
+00:01:35.636 --> 00:01:38.956
+Now pick five countries at random, and take their average.
+
+42
+00:01:39.296 --> 00:01:40.197
+Write it down.
+
+43
+00:01:40.537 --> 00:01:42.586
+Do it again, ten thousand times.
+
+44
+00:01:42.926 --> 00:01:44.751
+The long tail is already shrinking.
+
+45
+00:01:45.091 --> 00:01:46.716
+Pick thirty at a time instead.
+
+46
+00:01:47.056 --> 00:01:48.000
+And there it is.
+
+47
+00:01:49.200 --> 00:01:51.177
+That is the central limit theorem.
+
+48
+00:01:51.517 --> 00:01:53.455
+The data do not have to look normal.
+
+49
+00:01:53.795 --> 00:01:55.932
+The averages become normal anyway.
+
+50
+00:01:56.932 --> 00:01:58.168
+Notice something else.
+
+51
+00:01:58.508 --> 00:02:01.405
+The averages are packed much closer together than the
+
+52
+00:02:01.405 --> 00:02:02.225
+countries were.
+
+53
+00:02:02.565 --> 00:02:03.643
+How much closer?
+
+54
+00:02:03.983 --> 00:02:07.220
+Divide the spread by the square root of how many you average.
+
+55
+00:02:07.560 --> 00:02:10.704
+Take four times as many, and the spread is cut in half.
+
+56
+00:02:11.704 --> 00:02:14.946
+This one fact is why so much of science is possible.
+
+57
+00:02:15.286 --> 00:02:17.072
+A poll can speak for a country.
+
+58
+00:02:17.412 --> 00:02:20.459
+A factory can check fifty bottles, and trust the batch.
+
+59
+00:02:20.799 --> 00:02:23.109
+We do not need to know the shape of the world.
+
+60
+00:02:23.449 --> 00:02:25.807
+We only need to know how averages behave.
+
+61
+00:02:26.707 --> 00:02:27.907
+One honest warning.
+
+62
+00:02:28.247 --> 00:02:30.362
+No single value may rule the rest.
+
+63
+00:02:30.702 --> 00:02:34.265
+In earthquakes, or in great fortunes, one giant can outweigh
+
+64
+00:02:34.265 --> 00:02:35.988
+everything else you measured.
+
+65
+00:02:36.328 --> 00:02:39.484
+There, averages can stay wild for a very long time.
+
+66
+00:02:40.384 --> 00:02:42.493
+So before you trust an average, ask.
+
+67
+00:02:42.833 --> 00:02:44.037
+What am I averaging?
+
+68
+00:02:44.377 --> 00:02:45.800
+How many values are in it?
+
+69
+00:02:46.140 --> 00:02:48.142
+And does any single one rule the rest?
+
+70
+00:02:49.042 --> 00:02:50.336
+One ball is chaos.
+
+71
+00:02:50.676 --> 00:02:52.282
+A thousand balls are a curve.

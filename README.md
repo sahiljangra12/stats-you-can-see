@@ -14,8 +14,10 @@ Plain HTML, CSS and JavaScript, with no server. Python runs through [Pyodide](ht
 |---|---|
 | `tools/tracks.py` | the Python, R and Excel lessons, and the list of episodes |
 | `tools/episode1.py` | the text of Episode 1 |
+| `tools/lessons_a.py` to `lessons_d.py` | Episodes 2 to 17 |
+| `tools/lesson.py` | turns a lesson into its seven-step page |
 | `tools/build.py` | builds every page |
-| `tools/workbooks.py` | builds the Excel workbooks |
+| `tools/workbooks.py` | builds the Excel workbooks (with `lesson_books.py`) |
 | `assets/` | styles, scripts, fonts, pictures and films |
 | `data/` | the datasets |
 

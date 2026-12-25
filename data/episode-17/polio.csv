@@ -1,0 +1,9 @@
+experiment,group,children,paralytic
+RandomizedControl,Vaccinated,200745,33
+RandomizedControl,Placebo,201229,115
+RandomizedControl,NotInoculated,338778,121
+RandomizedControl,IncompleteVaccinations,8484,1
+ObservedControl,Vaccinated,221998,38
+ObservedControl,Controls,725173,330
+ObservedControl,Grade2NotInoculated,123605,43
+ObservedControl,IncompleteVaccinations,9904,4
