@@ -188,18 +188,18 @@ carbon = pd.read_csv(&quot;countries_2022.csv&quot;)[[&quot;country&quot;, &quot
 life[&quot;country&quot;] = life[&quot;country&quot;].replace({&quot;Swaziland&quot;: &quot;&quot;})
 both = life.merge(carbon, on=&quot;country&quot;, how=&quot;left&quot;, indicator=True)
 left = (both[&quot;_merge&quot;] == &quot;left_only&quot;).sum()
-print(left)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. Write it once and use it many times. This one takes a spoon: a random sample from any table.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
+print(left)</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. Write it once and use it many times. This one takes a random sample from any table.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="python code">
 import pandas as pd
 world = pd.read_csv(&quot;gapminder.csv&quot;)
 latest = world[world[&quot;year&quot;] == 2007]
 
-def spoon(table, column, n):
+def draw(table, column, n):
     picked = table.sample(n)
     return picked[column].mean()
 
 print(&quot;Truth:&quot;, round(latest[&quot;life_expectancy&quot;].mean(), 1))
 for i in range(5):
-    print(&quot;Spoon:&quot;, round(spoon(latest, &quot;life_expectancy&quot;, 30), 1))</textarea></div><h3>Your turn</h3><p class="task">Write a function <code>gap(numbers)</code> that returns the biggest value minus the smallest.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="gap([4,9,2]) == 7 and gap([10,-5]) == 15" data-solution="def gap(numbers):
+    print(&quot;Sample:&quot;, round(draw(latest, &quot;life_expectancy&quot;, 30), 1))</textarea></div><h3>Your turn</h3><p class="task">Write a function <code>gap(numbers)</code> that returns the biggest value minus the smallest.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="gap([4,9,2]) == 7 and gap([10,-5]) == 15" data-solution="def gap(numbers):
     return max(numbers) - min(numbers)
 
 print(gap([4, 9, 2]))"><textarea spellcheck="false" aria-label="python code">

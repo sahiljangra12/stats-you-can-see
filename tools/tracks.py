@@ -91,18 +91,18 @@ both = life.merge(carbon, on="country", how="left", indicator=True)
 print(both["_merge"].value_counts())
 both[both["_merge"] == "left_only"][["country"]]""","python/gapminder.csv,python/countries_2022.csv","Some names do not match, such as <code>Swaziland</code> and <code>Eswatini</code>. Rename it in <code>life</code>, join again, and store the number of countries still without a partner in <code>left</code>.",
 "import pandas as pd\nlife = pd.read_csv(\"gapminder.csv\")\nlife = life[life[\"year\"] == 2007][[\"country\", \"life_expectancy\"]]\ncarbon = pd.read_csv(\"countries_2022.csv\")[[\"country\", \"co2_per_person\"]]\n\nlife[\"country\"] = life[\"country\"].replace({\"Swaziland\": \"\"})\nboth = life.merge(carbon, on=\"country\", how=\"left\", indicator=True)\nleft = (both[\"_merge\"] == \"left_only\").sum()\nprint(left)","'Eswatini' in set(life['country']) and left == (both['_merge']=='left_only').sum()","import pandas as pd\nlife = pd.read_csv(\"gapminder.csv\")\nlife = life[life[\"year\"] == 2007][[\"country\", \"life_expectancy\"]]\ncarbon = pd.read_csv(\"countries_2022.csv\")[[\"country\", \"co2_per_person\"]]\n\nlife[\"country\"] = life[\"country\"].replace({\"Swaziland\": \"Eswatini\"})\nboth = life.merge(carbon, on=\"country\", how=\"left\", indicator=True)\nleft = (both[\"_merge\"] == \"left_only\").sum()\nprint(left)"),
-("Write your own tool","""<p>A <b>function</b> is a recipe with a name. Write it once and use it many times. This one takes a spoon: a random sample from any table.</p>""",
+("Write your own tool","""<p>A <b>function</b> is a recipe with a name. Write it once and use it many times. This one takes a random sample from any table.</p>""",
 """import pandas as pd
 world = pd.read_csv("gapminder.csv")
 latest = world[world["year"] == 2007]
 
-def spoon(table, column, n):
+def draw(table, column, n):
     picked = table.sample(n)
     return picked[column].mean()
 
 print("Truth:", round(latest["life_expectancy"].mean(), 1))
 for i in range(5):
-    print("Spoon:", round(spoon(latest, "life_expectancy", 30), 1))""","python/gapminder.csv","Write a function <code>gap(numbers)</code> that returns the biggest value minus the smallest.",
+    print("Sample:", round(draw(latest, "life_expectancy", 30), 1))""","python/gapminder.csv","Write a function <code>gap(numbers)</code> that returns the biggest value minus the smallest.",
 "def gap(numbers):\n    return \n\nprint(gap([4, 9, 2]))","gap([4,9,2]) == 7 and gap([10,-5]) == 15","def gap(numbers):\n    return max(numbers) - min(numbers)\n\nprint(gap([4, 9, 2]))"),
 ("Mini project: did lives get longer?","""<p>Now a whole question, from start to finish: <b>Between 1952 and 2007, where did life expectancy rise the most?</b></p><p>One row will be one country. Notice what we do at the end: we look for the exceptions.</p>""",
 """import pandas as pd
@@ -197,15 +197,15 @@ abline(h = 0, lty = 2, col = "grey50")
 
 tail(temp, 3)""","r/global_temperature.csv","Which year was the warmest? Store it in <code>warmest</code>. (<code>which.max()</code> gives the position of the biggest value.)",
 "temp <- read.csv(\"global_temperature.csv\")\n\nwarmest <- \nwarmest","warmest == 2024","temp <- read.csv(\"global_temperature.csv\")\n\nwarmest <- temp$year[which.max(temp$warming_c)]\nwarmest"),
-("Write your own tool","""<p>A <b>function</b> is a recipe with a name. This one takes a random spoon of penguins and returns the average mass. <code>replicate</code> repeats it 1,000 times.</p>""",
+("Write your own tool","""<p>A <b>function</b> is a recipe with a name. This one takes a random sample of penguins and returns the average mass. <code>replicate</code> repeats it 1,000 times.</p>""",
 """penguins <- read.csv("penguins.csv")
 mass <- na.omit(penguins$body_mass_g)
 
-spoon <- function(n) mean(sample(mass, n))
+draw <- function(n) mean(sample(mass, n))
 
-many <- replicate(1000, spoon(30))
+many <- replicate(1000, draw(30))
 hist(many, breaks = 25, col = "#c8d9ff", border = "white",
-     main = "1,000 spoons of 30 penguins", xlab = "Average mass (grams)")
+     main = "1,000 samples of 30 penguins", xlab = "Average mass (grams)")
 abline(v = mean(mass), lwd = 3, col = "#0b7d58")""","r/penguins.csv","Write a function <code>gap(x)</code> that returns the biggest value minus the smallest.",
 "gap <- function(x) \n\ngap(c(4, 9, 2))","gap(c(4,9,2)) == 7 && gap(c(10,-5)) == 15","gap <- function(x) max(x) - min(x)\n\ngap(c(4, 9, 2))"),
 ("Mini project: a trap in the data","""<p>A whole question: <b>Do penguins with longer bills have shallower bills?</b></p><p>Look at all penguins together. The line goes <b>down</b>. Then look inside each species.</p>""",
@@ -245,9 +245,9 @@ def excel(rows):
     ("Look something up","""<p><code>XLOOKUP(what, where to look, what to return)</code> finds a row and brings back a value. In older Excel, <code>INDEX</code> with <code>MATCH</code> does the same.</p>""","G2: the CO₂ per person of the country named in F2. G3: the same for F3, using INDEX and MATCH if you like.",L({"F2":"Japan","F3":"Kenya"},[a("G2","=XLOOKUP(F2,A2:A13,E2:E13)","Look for F2 in column A, return column E."),a("G3","=INDEX(E2:E13,MATCH(F3,A2:A13,0))","MATCH finds the position; INDEX fetches the value.")])),
     ("Mean or median?","""<p>One extreme value pulls the mean. The <code>MEDIAN</code>, the middle value, hardly moves.</p>""","G2: the mean of column C. G3: the median. See how far apart they are. India and China do that.",L({"F2":"Mean people","F3":"Median people"},[a("G2","=AVERAGE(C2:C13)","AVERAGE is Excel's name for the mean."),a("G3","=MEDIAN(C2:C13)","MEDIAN works like AVERAGE.")])),
     ("How spread out?","""<p><code>STDEV.S</code> measures the usual distance from the mean. A large number means the values differ a lot. You will meet it properly in Episode 3.</p>""","G2: the standard deviation of CO₂ per person. G3: divide it by the average, to see the spread compared with the mean.",L({"F2":"Spread","F3":"Spread ÷ mean"},[a("G2","=STDEV.S(E2:E13)","Give STDEV.S the range in column E."),a("G3","=G2/AVERAGE(E2:E13)","Use your answer in G2.")])),
-    ("Mini project: a random spoon","""<p><code>RANDBETWEEN(1,12)</code> picks a random position, and <code>INDEX</code> fetches the country there. That is random sampling in a spreadsheet.</p><p>Every time you press Enter, the sheet draws again.</p>""","G2: pick a random country. G3: pick a random CO₂ value.",L({"F2":"Random country","F3":"Random CO₂"},[a("G2","=INDEX(A2:A13,RANDBETWEEN(1,12))","Put RANDBETWEEN inside INDEX.",random=True,must="RANDBETWEEN"),a("G3","=INDEX(E2:E13,RANDBETWEEN(1,12))","The same idea, on column E.",random=True,must="RANDBETWEEN")])),
+    ("Mini project: a random sample","""<p><code>RANDBETWEEN(1,12)</code> picks a random position, and <code>INDEX</code> fetches the country there. That is random sampling in a spreadsheet.</p><p>Every time you press Enter, the sheet draws again.</p>""","G2: pick a random country. G3: pick a random CO₂ value.",L({"F2":"Random country","F3":"Random CO₂"},[a("G2","=INDEX(A2:A13,RANDBETWEEN(1,12))","Put RANDBETWEEN inside INDEX.",random=True,must="RANDBETWEEN"),a("G3","=INDEX(E2:E13,RANDBETWEEN(1,12))","The same idea, on column E.",random=True,must="RANDBETWEEN")])),
     ]
-EPISODES=[("Describing data",[("Population and sample","One spoon of soup can speak for the whole pot"),("Mean and median","Two honest averages that disagree"),("Variance and standard deviation","How spread out is normal?"),("Skew and outliers","When one value pulls everything")]),
+EPISODES=[("Describing data",[("Population and sample","How 2.4 million answers can be wrong"),("Mean and median","Two honest averages that disagree"),("Variance and standard deviation","How spread out is normal?"),("Skew and outliers","When one value pulls everything")]),
 ("Chance",[("Probability","Why shared birthdays are so common"),("Bayes’ rule","What a positive test really means"),("Expected value","Is the bet worth it?"),("Binomial and Poisson","Counting successes and surprises"),("Normal distribution and z-scores","The bell curve and your place in it")]),
 ("From sample to truth",[("Law of large numbers","Why luck fades"),("Central limit theorem","The bell curve hiding in averages"),("Standard error and confidence intervals","Saying how sure you are"),("Is 30 really enough?","The most repeated rule, tested"),("Bootstrap","Pulling yourself up with your own data")]),
 ("Testing claims",[("p-values","How surprising is this, if nothing is going on?"),("t-tests and A/B tests","Did the change really work?"),("Errors and power","The two ways to be wrong")]),

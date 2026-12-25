@@ -129,15 +129,15 @@ warmest"><textarea spellcheck="false" aria-label="r code">
 temp &lt;- read.csv(&quot;global_temperature.csv&quot;)
 
 warmest &lt;- 
-warmest</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. This one takes a random spoon of penguins and returns the average mass. <code>replicate</code> repeats it 1,000 times.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
+warmest</textarea></div><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 12</p><h2>Write your own tool</h2><p>A <b>function</b> is a recipe with a name. This one takes a random sample of penguins and returns the average mass. <code>replicate</code> repeats it 1,000 times.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="r code">
 penguins &lt;- read.csv(&quot;penguins.csv&quot;)
 mass &lt;- na.omit(penguins$body_mass_g)
 
-spoon &lt;- function(n) mean(sample(mass, n))
+draw &lt;- function(n) mean(sample(mass, n))
 
-many &lt;- replicate(1000, spoon(30))
+many &lt;- replicate(1000, draw(30))
 hist(many, breaks = 25, col = &quot;#c8d9ff&quot;, border = &quot;white&quot;,
-     main = &quot;1,000 spoons of 30 penguins&quot;, xlab = &quot;Average mass (grams)&quot;)
+     main = &quot;1,000 samples of 30 penguins&quot;, xlab = &quot;Average mass (grams)&quot;)
 abline(v = mean(mass), lwd = 3, col = &quot;#0b7d58&quot;)</textarea></div><h3>Your turn</h3><p class="task">Write a function <code>gap(x)</code> that returns the biggest value minus the smallest.</p><div class="lab" data-lang="r" data-files="r/penguins.csv" data-check="gap(c(4,9,2)) == 7 &amp;&amp; gap(c(10,-5)) == 15" data-solution="gap &lt;- function(x) max(x) - min(x)
 
 gap(c(4, 9, 2))"><textarea spellcheck="false" aria-label="r code">
