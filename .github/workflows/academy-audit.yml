@@ -1,0 +1,51 @@
+# Sundays: every outside address, every registered paper and book. First of the month: the whole browser test as well.
+name: Academy audit
+on:
+  schedule:
+    - cron: "23 3 * * 0"
+      timezone: "America/New_York"
+    - cron: "41 3 1 * *"
+      timezone: "America/New_York"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: academy-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          path: stats-you-can-see
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r academy-src/requirements.txt
+        working-directory: stats-you-can-see
+      - name: Addresses, papers, coverage
+        working-directory: stats-you-can-see
+        run: |
+          python academy-src/automation/daily.py --links || echo "FAILED=1" >> "$GITHUB_ENV"
+          cat academy-src/reports/latest.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Known weak points in the Python packages used for building
+        working-directory: stats-you-can-see
+        run: |
+          pip install pip-audit==2.9.0
+          pip-audit -r academy-src/requirements.txt || echo "FAILED=1" >> "$GITHUB_ENV"
+      - name: Monthly, the whole site in a browser
+        if: github.event.schedule == '41 3 1 * *' || github.event_name == 'workflow_dispatch'
+        working-directory: stats-you-can-see
+        run: |
+          playwright install --with-deps chromium
+          npm install --silent --prefix /tmp/axe axe-core@4.10.3
+          (cd .. && python -m http.server 8123 >/dev/null 2>&1 &)
+          sleep 2
+          AXE=/tmp/axe/node_modules/axe-core/axe.min.js python academy-src/tests/site.py || echo "FAILED=1" >> "$GITHUB_ENV"
+      - if: env.FAILED == '1'
+        run: exit 1
