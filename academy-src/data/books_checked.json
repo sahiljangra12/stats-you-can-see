@@ -1,0 +1,475 @@
+{
+ "1": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL34718935M",
+  "year": 2020,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781108679930"
+  ],
+  "date": "2026-12-26"
+ },
+ "2": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL46576100M",
+  "year": 2023,
+  "publisher": "Wellesley-Cambridge Press",
+  "isbn": [
+   "9781733146678"
+  ],
+  "date": "2026-12-26"
+ },
+ "3": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28724624M",
+  "year": 2019,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781108424189"
+  ],
+  "date": "2026-12-26"
+ },
+ "4": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL51664066M",
+  "year": 2004,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9780511804441"
+  ],
+  "date": "2026-12-26"
+ },
+ "5": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL21061417M",
+  "year": 1957,
+  "publisher": "Princeton University Press",
+  "isbn": [],
+  "date": "2026-12-26"
+ },
+ "6": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL33719714M",
+  "year": 2019,
+  "publisher": "Taylor & Francis Group",
+  "isbn": [
+   "9780429766725"
+  ],
+  "date": "2026-12-26"
+ },
+ "7": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL7445802M",
+  "year": 2004,
+  "publisher": "Springer",
+  "isbn": [
+   "9780387402727"
+  ],
+  "date": "2026-12-26"
+ },
+ "8": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL3943908M",
+  "year": 2002,
+  "publisher": "Thomson Learning",
+  "isbn": [],
+  "date": "2026-12-26"
+ },
+ "9": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28073825M",
+  "year": 2020,
+  "publisher": "Taylor & Francis Group",
+  "isbn": [
+   "9780429642319"
+  ],
+  "date": "2026-12-26"
+ },
+ "10": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL33550447M",
+  "year": 2013,
+  "publisher": "Taylor & Francis Group",
+  "isbn": [
+   "9781439898222"
+  ],
+  "date": "2026-12-26"
+ },
+ "11": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL40448184M",
+  "year": 2016,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781108110686"
+  ],
+  "date": "2026-12-26"
+ },
+ "12": {
+  "status": "title and author found, edition not"
+ },
+ "13": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28745193M",
+  "year": 2019,
+  "publisher": "Taylor & Francis Group",
+  "isbn": [
+   "9781420076165"
+  ],
+  "date": "2026-12-26"
+ },
+ "14": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL36335066M",
+  "year": 2018,
+  "publisher": "Basic Books",
+  "isbn": [
+   "9780465097616"
+  ],
+  "date": "2026-12-26"
+ },
+ "15": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL29507154M",
+  "year": 2021,
+  "publisher": "Yale University Press",
+  "isbn": [
+   "9780300251685"
+  ],
+  "date": "2026-12-26"
+ },
+ "16": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL26497283M",
+  "year": 2009,
+  "publisher": "Princeton University Press",
+  "isbn": [
+   "9780691120355"
+  ],
+  "date": "2026-12-26"
+ },
+ "17": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL40093139M",
+  "year": 2019,
+  "publisher": "Wiley & Sons, Incorporated, John",
+  "isbn": [
+   "9781119658382"
+  ],
+  "date": "2026-12-26"
+ },
+ "18": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL40403192M",
+  "year": 2012,
+  "publisher": "Oxford University Press",
+  "isbn": [
+   "9781283427876"
+  ],
+  "date": "2026-12-26"
+ },
+ "19": {
+  "status": "title and author found, edition not"
+ },
+ "20": {
+  "status": "title and author found, edition not"
+ },
+ "21": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL25536157M",
+  "year": 2009,
+  "publisher": "Springer-Verlag New York",
+  "isbn": [
+   "9780387848570",
+   "9780387848587"
+  ],
+  "date": "2026-12-26"
+ },
+ "22": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL34192800M",
+  "year": 2022,
+  "publisher": "MIT Press",
+  "isbn": [
+   "9780262046824"
+  ],
+  "date": "2026-12-26"
+ },
+ "23": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL46115492M",
+  "year": 2023,
+  "publisher": "MIT Press",
+  "isbn": [
+   "9780262048439"
+  ],
+  "date": "2026-12-26"
+ },
+ "24": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL40413682M",
+  "year": 2014,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781139950619"
+  ],
+  "date": "2026-12-26"
+ },
+ "25": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL34758278M",
+  "year": 2020,
+  "publisher": "Pearson Education, Limited",
+  "isbn": [
+   "9780134671932"
+  ],
+  "date": "2026-12-26"
+ },
+ "26": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL29753345M",
+  "year": 2016,
+  "publisher": "MIT Press",
+  "isbn": [
+   "9780262337373"
+  ],
+  "date": "2026-12-26"
+ },
+ "27": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL49270226M",
+  "year": 2023,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781009389426"
+  ],
+  "date": "2026-12-26"
+ },
+ "28": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL52234223M",
+  "year": 2024,
+  "publisher": "Manning Publications Co. LLC",
+  "isbn": [
+   "9781633437166"
+  ],
+  "date": "2026-12-26"
+ },
+ "29": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL29802756M",
+  "year": 2018,
+  "publisher": "MIT Press",
+  "isbn": [
+   "9780262352703"
+  ],
+  "date": "2026-12-26"
+ },
+ "30": {
+  "status": "title and author found, edition not"
+ },
+ "31": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL34192801M",
+  "year": 2022,
+  "publisher": "MIT Press",
+  "isbn": [
+   "9780262046305"
+  ],
+  "date": "2026-12-26"
+ },
+ "32": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28341899M",
+  "year": 2021,
+  "publisher": "O’Reilly Media",
+  "isbn": [
+   "9781492056355"
+  ],
+  "date": "2026-12-26"
+ },
+ "33": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL26780701M",
+  "year": 2017,
+  "publisher": "O'Reilly Media",
+  "isbn": [
+   "9781449373320"
+  ],
+  "date": "2026-12-26"
+ },
+ "34": {
+  "status": "title and author found, edition not"
+ },
+ "35": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL36277220M",
+  "year": 2022,
+  "publisher": "O'Reilly Media, Incorporated",
+  "isbn": [
+   "9781098107963"
+  ],
+  "date": "2026-12-26"
+ },
+ "36": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL37924259M",
+  "year": 2022,
+  "publisher": "O'Reilly Media",
+  "isbn": [
+   "9781098104030"
+  ],
+  "date": "2026-12-26"
+ },
+ "37": {
+  "status": "title and author found, edition not"
+ },
+ "38": {
+  "status": "title and author found, edition not"
+ },
+ "39": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL36384702M",
+  "year": 2021,
+  "publisher": "OTexts",
+  "isbn": [
+   "9780987507136"
+  ],
+  "date": "2026-12-26"
+ },
+ "40": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL25275809M",
+  "year": 2012,
+  "publisher": "Springer",
+  "isbn": [
+   "9781441966452"
+  ],
+  "date": "2026-12-26"
+ },
+ "41": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL57571345M",
+  "year": 2023,
+  "publisher": "Cambridge University Press",
+  "isbn": [
+   "9781107588493"
+  ],
+  "date": "2026-12-26"
+ },
+ "42": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL33645013M",
+  "year": 2018,
+  "publisher": "Wiley & Sons, Incorporated, John",
+  "isbn": [
+   "9781119482109"
+  ],
+  "date": "2026-12-26"
+ },
+ "43": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL38237053M",
+  "year": 2001,
+  "publisher": "Graphics Press",
+  "isbn": [
+   "9781930824133"
+  ],
+  "date": "2026-12-26"
+ },
+ "44": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28156535M",
+  "year": 2020,
+  "publisher": "Stripe Press",
+  "isbn": [
+   "9781732265172"
+  ],
+  "date": "2026-12-26"
+ },
+ "45": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL25067548M",
+  "year": 2012,
+  "publisher": "The University of Chicago Press",
+  "isbn": [
+   "9780226458113",
+   "9780226458120"
+  ],
+  "date": "2026-12-26"
+ },
+ "46": {
+  "status": "not found"
+ },
+ "47": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL24822868M",
+  "year": 2011,
+  "publisher": "Viking Adult",
+  "isbn": [
+   "9780670022755"
+  ],
+  "date": "2026-12-26"
+ },
+ "48": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL28565176M",
+  "year": 2020,
+  "publisher": "Random House",
+  "isbn": [
+   "9780525509189"
+  ],
+  "date": "2026-12-26"
+ },
+ "49": {
+  "status": "confirmed",
+  "source": "Open Library",
+  "record": "https://openlibrary.org/books/OL2852326M",
+  "year": 1985,
+  "publisher": "W.W. Norton",
+  "isbn": [
+   "9780393019216"
+  ],
+  "date": "2026-12-26"
+ }
+}
