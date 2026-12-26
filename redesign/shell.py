@@ -11,7 +11,7 @@ def ver():
     global VER; h=hashlib.md5()
     for f in sorted([*R.glob("sl/js/*.js"),*R.glob("sl/css/*.css"),*R.glob("sl/json/*.json")]): h.update(f.read_bytes())
     VER=h.hexdigest()[:8]
-def page(path,title,desc,body,nav="",js=(),head="",noindex=False,find=None):
+def page(path,title,desc,body,nav="",js=(),head="",noindex=False,find=None,cls=""):
     up="../"*path.count("/"); full=title if "Stats You Can See" in title else f"{title} | Stats You Can See"; u=URL+path.replace("index.html","")
     a="".join(f'<a href="{up}{h or "index.html"}"{" aria-current=page" if k==nav else ""}>{n}</a>' for h,n,k in NAV)
     tb="".join(f'<a href="{up}{h or "index.html"}"{" aria-current=page" if nav in ks else ""}>{ic(i)}<span>{n}</span></a>' for h,n,i,ks in (("","Home","home",("home",)),("curriculum/","Learn","learn",("learn",)),("playground/","Explore","play",("play","research","code")),("my-learning/","My Learning","me",("me",))))
@@ -21,7 +21,7 @@ def page(path,title,desc,body,nav="",js=(),head="",noindex=False,find=None):
 <script>(function(d){{var t="system";try{{t=JSON.parse(localStorage.getItem("sl:theme"))||t}}catch(e){{}}if(t==="system")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";d.dataset.theme=t}})(document.documentElement)</script>
 <meta name="theme-color" content="#f7f8fa" id="tc"><link rel="icon" href="{up}sl/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{up}sl/icon-180.png"><link rel="manifest" href="{up}manifest.webmanifest">
 <link rel="preload" href="{up}sl/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="{up}sl/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}sl/css/sl.css?v={VER}">{head.replace("{up}",up)}</head><body class="sl" data-nav="{nav}">{SPR}<a class="skip" href="#main">Skip to content</a>
+<link rel="stylesheet" href="{up}sl/css/sl.css?v={VER}">{head.replace("{up}",up)}</head><body class="sl{" "+cls if cls else ""}" data-nav="{nav}">{SPR}<a class="skip" href="#main">Skip to content</a>
 <header class="top noprint"><div class="wide in"><a class="brand" href="{up}index.html">{MARK}<span>Stats You Can See</span><small>Sahil Lab</small></a><nav class="nav" aria-label="Main">{a}</nav><button class="icb" id="b-find" aria-label="Search, shortcut slash">{ic("search")}</button><button class="icb" id="b-theme" aria-label="Change colour theme">{ic("theme")}</button><a class="btn pri sm cont" id="b-cont" href="{up}episodes/1/index.html">Start learning</a><div style="position:relative"><button class="icb" id="b-me" aria-label="Your profile and settings" aria-expanded="false" aria-controls="m-me">{ic("me")}</button><div class="menu" id="m-me" hidden></div></div></div></header>
 <main id="main" tabindex="-1" style="outline:none">{b}</main>
 <footer class="foot noprint"><div class="wrap"><div class="g"><div><img src="{up}assets/img/sahil-lab.png" alt="Sahil Lab" width="150" height="36" loading="lazy" style="height:auto"><p style="margin-top:18px;max-width:34ch">See it. Question it. Experiment with it. Understand it.</p></div>

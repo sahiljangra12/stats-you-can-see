@@ -1,25 +1,28 @@
 # Stats You Can See: the new platform around the 29 episodes
 
-Work in progress for review on branch `redesign`. The live site (branch `main`) is unchanged until it is merged.
+Live since 25 December 2026. The design before it is commit `0760586`.
 
 ## What is where
 
 | Path | What it is |
 |---|---|
-| `index.html`, `curriculum/`, `playground/`, `research/`, `coding/`, `resources/`, `my-learning/`, `about/`, `data-ai-studio/`, `404.html` | 102 new pages. **Generated, do not edit by hand.** |
+| `index.html`, `curriculum/`, `playground/`, `research/`, `coding/`, `resources/`, `my-learning/`, `about/`, `data-ai-studio/`, `404.html` | 103 pages around the course. **Generated, do not edit by hand.** |
 | `sl/` | Everything the new pages load: `css/sl.css`, `js/`, `json/`, `fonts/`, `downloads/`, icons |
 | `redesign/build.py`, `shell.py`, `illus.py`, `tex.mjs`, `content/` | The generator and all texts |
-| `redesign/protect.py`, `protected.json` | Checksums of the 375 protected files |
+| `redesign/lessons.py` | Gives the 29 episodes, 3 courses and the data page the same frame and look. Their content is copied letter by letter from commit `0760586` |
+| `redesign/content/words.py` | 135 words and 76 signs, with the rules that find them in the lessons |
+| `redesign/protect.py`, `protected.json` | Proof that films, data and lesson content did not change |
 | `redesign/tests/` | Automatic tests |
-| `episodes/`, `learn/`, `data/`, `assets/` | **Protected. Not touched.** |
+| `episodes/`, `learn/`, `data/index.html` | Generated frame, unchanged content |
+| `assets/`, data files | **Protected.** Only four lines of `assets/js/site.js` changed (menu, scrolling, step labels) |
 
 ## Architecture
 
 - Static files on GitHub Pages under `/stats-you-can-see/`. No server, account, key, tracker or paid service.
-- All links are relative (only `404.html` uses full paths). All new CSS is inside `body.sl {}`, and all new files live in `sl/`, so nothing can reach an episode.
+- All links are relative (only `404.html` uses full paths). All CSS is inside `body.sl {}`: `sl.css` for everything, `lesson.css` for lessons, `ide.css` for code. `words.js` explains words in the lessons, `ide.js` dresses their code boxes and sheets.
 - JavaScript modules: `app.js` (theme, search, shortcuts, profile), `store.js` (saving), `stats.js` (calculations), `viz.js` (drawing), then one file for each area.
 - Saving: `localStorage` under `sl:*`. Episode progress (`sycs:*`) is only read. Two actions of the learner write or delete it: restoring a backup and deleting everything.
-- The coding playground uses the existing Python worker unchanged (Pyodide) and webR from r-wasm.org.
+- The coding playground has its own Python session (`sl/js/py.js`, Pyodide) and webR from r-wasm.org. Both remember their variables between console lines. The lessons use the older worker unchanged.
 - `sw.js` keeps opened new pages for offline use. It ignores episodes, courses, data and `assets/`.
 - Formulas are turned into HTML when the pages are built. Worked examples in the reference library are recalculated by code at every build, which stops if a number is wrong.
 
@@ -27,11 +30,12 @@ Work in progress for review on branch `redesign`. The live site (branch `main`) 
 
 ```
 python3 redesign/build.py                  # needs numpy, scipy, pandas, node
-python3 redesign/protect.py check          # 375 protected files unchanged?
+python3 redesign/protect.py                # content of the lessons unchanged?
 node redesign/tests/stats.test.mjs         # calculations against SciPy, statsmodels, scikit-learn
 # serve the parent folder on port 8123 first, then (Playwright and Chrome):
 python3 redesign/tests/tools.py            # all 19 tools
 python3 redesign/tests/research.py         # all 10 datasets
+python3 redesign/tests/lessons.py          # all episodes and courses: steps, words, sheets, quizzes, widths
 python3 redesign/tests/coding.py           # all exercises with real Python and R
 python3 redesign/tests/site.py             # links, saving, widths, accessibility
 python3 redesign/tests/browsers.py webkit  # and: firefox
@@ -42,12 +46,15 @@ python3 redesign/preview.py /some/folder   # private preview copy
 
 | Check | Result |
 |---|---|
-| Protected files unchanged (29 episode pages included) | 375 of 375 |
+| Films, pictures, data and lesson scripts unchanged | 341 of 341 |
+| Text inside the 33 lesson, course and data pages identical | 33 of 33 |
+| Lessons: every step, about 970 word cards, 254 signs, all practice sheets and quizzes, saved progress | 1,029 of 1,029 |
+| Lessons at ten widths, 320 to 2560 px | 2,070 of 2,070 |
 | Calculations against SciPy, statsmodels and scikit-learn | 87 of 87 |
 | Playground: controls at their limits, reset, export, challenge can be solved, known numbers | 349 of 349 |
 | Research: every pair of variables against SciPy and statsmodels, and a full study for each dataset | 192 of 192 |
-| Coding: 8 exercises in every mode with real Python and R, solutions, errors, stop button | 41 of 41 |
-| Links and files (7,000 checks), saving, search, filters, backup, every path of the test chooser, accessibility rules in light and dark | 8,272 of 8,272 |
+| Coding: 8 exercises in every mode with real Python and R, solutions, errors, console, variables, tables, stop button | 56 of 56 |
+| Links and files, saving, search, filters, backup, every path of the test chooser, accessibility rules in light and dark | 9,557 of 9,557 |
 | Layout at 12 widths from 320 to 2560 px, 60 pages each | 720 of 720 |
 | WebKitGTK 2.52 and Firefox 162: 105 pages, all tools, saving | no failure |
 | Lighthouse 7 page types, phone and computer, on a local server | 100 in performance, accessibility, best practices, SEO |
@@ -59,11 +66,6 @@ python3 redesign/preview.py /some/folder   # private preview copy
 - The accessibility check is automatic. Nobody has tested with a screen reader yet.
 - Stata was not available, so the do-files are untested. The page says so. The SPSS files ran in GNU PSPP.
 - Everything is saved in one browser only. A backup file moves it to another device.
-- The episodes keep their old look and menu, because they may not be changed. Their links to the old front page lead to the right place.
 - Data AI Studio opens in its own tab. Data is not handed over automatically.
 
-## Files changed
-
-Changed: `index.html`, `404.html`. New: everything else named above, `sitemap.xml`, `manifest.webmanifest`, `sw.js`. Deleted: nothing.
-
-Going live: merge `redesign` into `main`. Going back: revert that merge.
+Going back to the old design: `git checkout 0760586 -- .` and commit.

@@ -13,13 +13,13 @@ else:
 print(NAME,d.capabilities.get("browserVersion"))
 from selenium.webdriver.common.by import By
 d.set_window_size(1280,900); 
-SK=("episodes/","learn/","assets/","data/","redesign/","videos/")
+SK=("assets/","data/","redesign/","videos/")
 P=sorted(p for p in glob.glob("**/*.html",recursive=True) if not p.startswith(SK)); bad=0
 def J(s,*a): return d.execute_script(s,*a)
 def ok(w,c,i=""):
     global bad
     if not c: bad+=1; print("FAIL",w,str(i)[:300],flush=True)
-for p in P+["episodes/1/index.html","episodes/21/index.html","learn/python/index.html"]:
+for p in P:
     d.get(U+p); time.sleep(.35); r=J("const m=document.querySelector('main')||document.body;return [m.innerText.length,document.documentElement.scrollWidth-document.documentElement.clientWidth,/NaN|undefined/.test(m.innerText)]"); ok(p,r[0]>90 and r[1]<=0 and not r[2],r)
 def until(s,t=15):
     for _ in range(t*10):
@@ -40,4 +40,7 @@ d.get(U+"my-learning/challenge/"); until("!!document.querySelector('[data-j]')")
 d.get(U+"research/schools/"); until("!!document.querySelector('#panel h2')"); J("document.querySelectorAll('[data-step]')[8].click()"); ok("study","slope" in J("return document.querySelector('#panel').innerText"))
 d.get(U+"my-learning/"); until("!!document.querySelector('.ring')"); J("document.querySelector('#ob').click()"); ok("dialog",J("return document.querySelector('dialog').open")); 
 for n,p in(("home",""),("tool","playground/central-limit/")): d.get(U+p); time.sleep(1.5); d.save_screenshot(f"/tmp/{NAME}_{n}.png")
-print("pages",len(P)+3,"tools",len(playground.TOOLS),"failures",bad); d.quit()
+d.get(U+"episodes/12/index.html#understand"); ok("lesson words",until("document.querySelectorAll('.w').length>3")); J("document.querySelector('.step:not(.off) .w').click()"); ok("word card",J("const c=document.querySelector('.wcard');return !!c&&c.getBoundingClientRect().left>=0&&c.innerText.length>30")); d.save_screenshot(f"/tmp/{NAME}_lesson.png")
+J("location.hash='#code'"); ok("editor look",until("!!document.querySelector('.lab-sb')")); ok("steps",J("return document.querySelectorAll('.step:not(.off)').length")==1); time.sleep(.5); J("document.querySelector('.lab').scrollIntoView()"); time.sleep(.5); d.save_screenshot(f"/tmp/{NAME}_code.png")
+d.get(U+"learn/excel/index.html"); ok("sheet look",until("!!document.querySelector('.xl-t')")); d.get(U+"coding/playground/"); ok("editor",until("document.querySelectorAll('#elist li').length==5")); d.save_screenshot(f"/tmp/{NAME}_ide.png")
+print("pages",len(P),"tools",len(playground.TOOLS),"failures",bad); d.quit()
