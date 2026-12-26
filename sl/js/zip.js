@@ -1,0 +1,6 @@
+/* A small zip file made in the browser, without compression. files: {name: text or Uint8Array} */
+const TB=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})(),crc=b=>{let c=~0;for(const x of b)c=TB[(c^x)&255]^(c>>>8);return ~c>>>0;};
+export function zip(files){const e=new TextEncoder(),P=[],C=[];let at=0;const h=(n,f)=>{const b=new Uint8Array(n),v=new DataView(b.buffer);f(v);return b;},dt=0x5D9A;
+ for(const [k,x] of Object.entries(files)){const n=e.encode(k),d=typeof x==="string"?e.encode(x):x,c=crc(d),m=(v,o)=>{v.setUint16(o,20,true);v.setUint16(o+2,2048,true);v.setUint16(o+4,0,true);v.setUint16(o+8,dt,true);v.setUint32(o+10,c,true);v.setUint32(o+14,d.length,true);v.setUint32(o+18,d.length,true);v.setUint16(o+22,n.length,true);};
+  P.push(h(30,v=>{v.setUint32(0,0x04034b50,true);m(v,4);}),n,d);C.push(h(46,v=>{v.setUint32(0,0x02014b50,true);v.setUint16(4,20,true);m(v,6);v.setUint32(42,at,true);}),n);at+=30+n.length+d.length;}
+ const s=C.reduce((a,b)=>a+b.length,0);return new Blob([...P,...C,h(22,v=>{v.setUint32(0,0x06054b50,true);const k=Object.keys(files).length;v.setUint16(8,k,true);v.setUint16(10,k,true);v.setUint32(12,s,true);v.setUint32(16,at,true);})],{type:"application/zip"});}

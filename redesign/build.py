@@ -10,6 +10,8 @@ js("course",dict(chapters=CH,eps=EP)); js("questions",questions.Q)
 for m in (playground,research,resources): m.data(CTX,js)
 words.data(js)
 H.ver()
+sys.path.append(str(R/"plus-src")); import mistakes as MI,re as _re
+ND=len(set(_re.findall(r'href="((?:episode-\d+|python|r)/[^"]+\.csv)"',(R/"data/index.html").read_text())))
 # ---------------- home
 STORY=[23,26,5,6,16,8,15]
 def home():
@@ -20,7 +22,7 @@ def home():
     chap="".join(f'<a class="k{c["n"]}" href="curriculum/#part-{c["n"]}"><div class="il0">{I.episode([1,6,11,15,19,21,29][c["n"]-1])}</div><h3>{c["name"]}</h3><p>Episodes {c["eps"][0]} to {c["eps"][-1]}</p></a>' for c in CH)
     sys.path.append(str(R/"academy-src/content")); import svg as AS; amap=AS.atlas("")
     body=f'''<section class="uni" data-theme="dark" data-universe="home"><canvas role="img" aria-label="Thousands of points that form the seven chapters of statistics, one after the other."></canvas>
-<div class="wrap ut"><p class="eyebrow" id="hello" hidden></p><h1>Statistics finally makes <i>sense.</i></h1><p class="lead">See it. Move it. Prove it. 29 films, live experiments, real research and code.</p><div class="row"><a class="sx on" id="go" href="episodes/1/index.html">Start learning</a><a class="sx" href="curriculum/">See all lessons</a></div></div>
+<div class="wrap ut"><p class="eyebrow" id="hello" hidden></p><h1>Statistics finally makes <i>sense.</i></h1><p class="lead">Understand statistics through real stories, interactive experiments, mathematics, code and research.</p><div class="row"><a class="sx on" id="go" href="episodes/1/index.html">Start learning</a><a class="sx" id="go2" href="mistakes/">Try an experiment</a><a class="sx" id="go3" href="curriculum/">Explore the curriculum</a></div><ul class="fx-n" aria-label="What is here"><li><b>{len(EP)}</b> episodes</li><li><b>{len(playground.TOOLS)+len(MI.M)}</b> experiments</li><li><b>{ND}</b> open datasets</li><li><b>3</b> tools that run here: Python, R, spreadsheet</li><li><b>{len(list(R.glob("academy/episodes/*/index.html")))}</b> Academy lessons</li></ul></div>
 <div class="ub"><div class="wrap"><div class="ur" aria-live="off"></div><div class="us" role="group" aria-label="Chapters in the picture"></div></div></div></section>
 <section class="hs"><div class="wrap hh"><h2>Every idea begins with a true story</h2><p class="lead">A planet found in leftover errors. Eight cups of tea. A launch on a cold morning.</p><p style="margin-top:8px"><button class="btn" id="intro">Watch the introduction</button></p></div><div class="shelf" data-shelf><div class="reel" tabindex="0" role="region" aria-label="Films">{reel}</div></div></section>
 <section class="hs"><div class="wrap"><div class="big dk" data-theme="dark"><h2>Reshape the crowd. The averages stay calm.</h2><p class="lead" style="margin-top:12px">Drag the upper curve into any shape you like. The averages of random samples still pile up into a bell.</p><div class="herov k1"><canvas id="hero" role="img" aria-label="Interactive picture. The upper curve is a population whose shape you can change. Random samples are drawn from it, and their averages pile up below into a bell shape. Select the picture, press the bracket keys to choose a dot and the arrow keys to move it."></canvas>
@@ -56,7 +58,7 @@ def curriculum():
     for e in EP: H.FIND.append(dict(t=f'{e["n"]}. {e["t"]}',d=e["d"]+" Film: "+e["film"],u=f'episodes/{e["n"]}/index.html',k="Episode",w=e["key"]))
 home(); curriculum()
 for m in (playground,research,coding,resources,learning,words,lessons,advanced): m.pages(CTX)
-sys.path.insert(0,str(R/"notes-src")); import web; web.pages(js)
+sys.path.insert(0,str(R/"notes-src")); import web; sys.path.insert(0,str(R/"plus-src")); import importlib.util as iu; _s=iu.spec_from_file_location("plus",R/"plus-src/web.py"); plus=iu.module_from_spec(_s); _s.loader.exec_module(plus); web.pages(js,plus); plus.pages(CTX,{int(l["id"]):l["slug"] for l in web.lessons() if l["id"].isdigit()})
 page("404.html","Page not found","This page does not exist.",'<div class="wrap" style="padding-block:14vh"><h1>This page is not here</h1><p class="lead" style="margin:18px 0 26px">It may have moved. Search for it, or start again from the front page.</p><div class="row"><a class="btn pri" href="{up}index.html">Front page</a><button class="btn" data-find>Search</button></div></div>',noindex=True)
 p=R/"404.html"; s=p.read_text(); import re; s=re.sub(r'(href|src)="(?!http|#|data:)([^"]*)"',lambda m:f'{m[1]}="/stats-you-can-see/{m[2]}"',s).replace('data-root=""','data-root="/stats-you-can-see/"'); p.write_text(s)
 js("find",H.FIND)
