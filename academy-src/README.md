@@ -16,7 +16,7 @@ The Academy lives in `academy/`. It is added to the original Datawise and change
 ```
 pip install -r academy-src/requirements.txt
 python3 redesign/build.py && git checkout learn/excel     # only after a change to the shared frame
-python3 academy-src/build.py
+python3 academy-src/build.py     # after a change to the shared frame run it twice: the first run changes the search index, and with it the version number
 python3 academy-src/preserve.py && python3 academy-src/validate.py && python3 academy-src/tests/maths.py
 # serve the parent folder on port 8123, then
 AXE=path/to/axe.min.js python3 academy-src/tests/site.py
