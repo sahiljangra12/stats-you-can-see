@@ -16,7 +16,7 @@ export const ask=(q,yes)=>new Promise(r=>{const d=dialog(`<div class="dl stack">
 const AV=[["#14b8a6","M6 26Q13 25 17 14T28 26"],["#8b5cf6","M7 25L27 9"],["#6366f1","M8 25V18M14 25V12M20 25V8M26 25V15"],["#f97360","M7 20C12 4 15 30 20 15S26 12 28 9"],["#f59e0b","M7 25C16 25 16 9 27 9"],["#10b981","M8 12H26M8 17H20M8 22H23"],["#ec4899","M8 24L14 14 19 19 27 8"],["#151719","M17 8A9 9 0 1 1 16.900 8M17 17L23 11"]];
 export const avatar=i=>{const [c,p]=AV[i]||AV[0];return `<svg class="ava" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="17" fill="${c}"/><path d="${p}" fill="none" stroke="${c==="#f59e0b"||c==="#14b8a6"||c==="#10b981"?"#0d0f12":"#fff"}" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg>`;};export const avatars=AV.length;
 /* theme */
-const TH=["system","light","dark"],theme=()=>S.get("theme","system"),paint=()=>{let t=theme();if(t==="system")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";D.documentElement.dataset.theme=t;$("#tc").content=t==="dark"?"#0d0f12":"#f7f8fa";dispatchEvent(new Event("sl:theme"));};
+const TH=["system","light","dark"],theme=()=>S.get("theme","system"),paint=()=>{let t=theme();if(t==="system")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";D.documentElement.dataset.theme=t;dispatchEvent(new Event("sl:theme"));};
 export const setTheme=t=>{S.set("theme",t);paint();toast({system:"Theme follows your device",light:"Light theme",dark:"Dark theme"}[t]);};const flip=()=>setTheme(TH[(TH.indexOf(theme())+1)%3]);
 matchMedia("(prefers-color-scheme:dark)").addEventListener("change",paint);paint();
 /* episode links leave a trace, so "recently visited" is true */
