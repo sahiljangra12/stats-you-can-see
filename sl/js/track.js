@@ -1,0 +1,8 @@
+/* The Python, R and Excel courses: shows the two levels with real progress, and the logo of the tool on the first level. The lessons themselves are not touched. */
+import {$,$$,root,el} from "./app.js";
+import * as S from "./store.js";
+const T=$("[data-track]"),id=T.dataset.track,k=id.replace("-2",""),N={python:["Python",22],r:["R",21],excel:["Excel",18]}[k];
+if(!$(".lv")){const L=(n,u,t,m,tr)=>`<a href="${root}learn/${k}/${u}index.html"${n===1?' aria-current="page"':""}><small>Level ${n}</small><b>${t}</b><span>${m} lessons</span><i class="bar"><i data-bar="${tr}" data-of="${m}" style="width:0"></i></i></a>`,h=$(".stage h1"),b=el('<div class="hl"></div>');h.before(b);b.append(el(k==="excel"?'<span class="lg lg-excel big"><svg viewBox="0 0 20 20" aria-hidden="true" class="ic"><path d="M3 4h14v12H3zM3 8h14M3 12h14M8 4v12"/></svg></span>':`<span class="lg big"><img src="${root}sl/logo/${k}.svg" alt="" width="32" height="32"></span>`),h);
+ $(".stage .wrap").append(el(`<nav class="lv" aria-label="Levels of the ${N[0]} course">${L(1,"","Foundations",12,k)}${L(2,"advanced/","Advanced",N[1],k+"-2")}</nav>`));
+ const last=$$(".tl").at(-1).querySelector(".nextprev");last.after(el(`<a class="up2" href="${root}learn/${k}/advanced/index.html"><small>Level 2</small><b>Go deeper: Advanced ${N[0]}</b><span>Tests, multiple regression and multivariate analysis, step by step.</span></a>`));}
+const draw=()=>$$("[data-bar]").forEach(b=>{const n=S.track(b.dataset.bar),m=+b.dataset.of;b.style.width=Math.min(100,n/m*100)+"%";if(n)b.closest("a").querySelector("span").textContent=`${n} of ${m} done`;});draw();T.addEventListener("solved",()=>setTimeout(draw,50));

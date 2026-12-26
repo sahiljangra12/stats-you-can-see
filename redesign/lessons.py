@@ -16,5 +16,5 @@ def pages(C):
         m,t,d,js,kx=parts(old(p)); hd=CSS%(H.VER,H.VER)+('<link rel="stylesheet" href="{up}assets/vendor/katex/katex.min.css">' if kx else "")
         page(p,t.replace(": Stats You Can See",""),d,m,nav,tuple("/"+j for j in js)+("words.js","ide.js")+tuple(js_extra),head=hd,cls=f"les k{k}")
     for e in C["EP"]: one(f'episodes/{e["n"]}/index.html',"learn",e["ch"])
-    for k,c in (("python",6),("r",2),("excel",5)): one(f"learn/{k}/index.html","code",c)
+    for k,c in (("python",6),("r",2),("excel",5)): one(f"learn/{k}/index.html","code",c,("track.js",))
     one("data/index.html","",1)

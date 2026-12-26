@@ -1,0 +1,779 @@
+<!doctype html><html lang="en" data-root="../../../" data-v="147eedd1"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Advanced Python: multiple and multivariate analysis | Datawise</title><meta name="description" content="From a messy table to multiple regression, logistic models, principal components, clusters and forests. 22 lessons on real data. Everything runs in your browser."><link rel="canonical" href="https://sahiljangra12.github.io/stats-you-can-see/learn/python/advanced/">
+<meta property="og:title" content="Advanced Python: multiple and multivariate analysis | Datawise"><meta property="og:description" content="From a messy table to multiple regression, logistic models, principal components, clusters and forests. 22 lessons on real data. Everything runs in your browser."><meta property="og:type" content="website"><meta property="og:url" content="https://sahiljangra12.github.io/stats-you-can-see/learn/python/advanced/"><meta property="og:image" content="https://sahiljangra12.github.io/stats-you-can-see/sl/share.png"><meta name="twitter:card" content="summary_large_image">
+<script>(function(d){var t="system";try{t=JSON.parse(localStorage.getItem("sl:theme"))||t}catch(e){}if(t==="system")t=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";d.dataset.theme=t})(document.documentElement)</script>
+<meta name="theme-color" content="#0b0b0b" id="tc"><link rel="icon" href="../../../sl/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../../sl/icon-180.png"><link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="preload" href="../../../sl/fonts/newsreader-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../../sl/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../sl/css/sl.css?v=147eedd1"><link rel="stylesheet" href="../../../assets/vendor/codemirror/codemirror.css"><link rel="stylesheet" href="../../../sl/css/ide.css?v=147eedd1"><link rel="stylesheet" href="../../../sl/css/lesson.css?v=147eedd1"><link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css"></head><body class="sl les k6" data-nav="code"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-search" viewBox="0 0 20 20"><circle cx="9" cy="9" r="6"/><path d="M13.5 13.5L18 18"/></symbol><symbol id="i-theme" viewBox="0 0 20 20"><circle cx="10" cy="10" r="7.5"/><path d="M10 2.5v15a7.5 7.5 0 0 0 0-15z" fill="currentColor"/></symbol><symbol id="i-home" viewBox="0 0 20 20"><path d="M3 9l7-6 7 6v8h-5v-5H8v5H3z"/></symbol><symbol id="i-learn" viewBox="0 0 20 20"><path d="M3 4.5c3-1 5-.6 7 1 2-1.600 4-2 7-1v11c-3-1-5-.6-7 1-2-1.600-4-2-7-1zM10 5.500v11"/></symbol><symbol id="i-play" viewBox="0 0 20 20"><path d="M2.500 15c4 0 4-10 7.500-10s3.500 10 7.500 10"/><circle cx="10" cy="5" r="1.600" fill="currentColor"/></symbol><symbol id="i-research" viewBox="0 0 20 20"><path d="M8 2.500h4M9 2.500v5L4 16a1.200 1.200 0 0 0 1 1.700h10a1.200 1.200 0 0 0 1-1.700l-5-8.500v-5M6.500 12.500h7"/></symbol><symbol id="i-code" viewBox="0 0 20 20"><path d="M7 6L3 10l4 4M13 6l4 4-4 4"/></symbol><symbol id="i-res" viewBox="0 0 20 20"><path d="M4 3h9l3 3v11H4zM7 8h6M7 11h6M7 14h4"/></symbol><symbol id="i-me" viewBox="0 0 20 20"><circle cx="10" cy="7" r="3.500"/><path d="M3.500 17c1-3.500 3.500-5 6.500-5s5.500 1.500 6.500 5"/></symbol><symbol id="i-more" viewBox="0 0 20 20"><path d="M4 6h12M4 10h12M4 14h12"/></symbol><symbol id="i-mark" viewBox="0 0 20 20"><path d="M5.500 3h9v14L10 13.500 5.500 17z"/></symbol><symbol id="i-close" viewBox="0 0 20 20"><path d="M5 5l10 10M15 5L5 15"/></symbol><symbol id="i-next" viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></symbol><symbol id="i-down" viewBox="0 0 20 20"><path d="M10 3v10M6 9.500l4 4 4-4M4 17h12"/></symbol><symbol id="i-copy" viewBox="0 0 20 20"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M4 13V5a2 2 0 0 1 2-2h7"/></symbol><symbol id="i-reset" viewBox="0 0 20 20"><path d="M4 10a6 6 0 1 0 2-4.500M4 3v3.500h3.500"/></symbol><symbol id="i-full" viewBox="0 0 20 20"><path d="M3 7V3h4M13 3h4v4M17 13v4h-4M7 17H3v-4"/></symbol><symbol id="i-print" viewBox="0 0 20 20"><path d="M6 7V3h8v4M6 14H3V7h14v7h-3M6 11h8v6H6z"/></symbol><symbol id="i-save" viewBox="0 0 20 20"><path d="M10 4v12M4 10h12"/></symbol><symbol id="i-bin" viewBox="0 0 20 20"><path d="M4 6h12M8 6V4h4v2M6 6l1 11h6l1-11"/></symbol><symbol id="i-edit" viewBox="0 0 20 20"><path d="M4 16l1-4 8-8 3 3-8 8z"/></symbol><symbol id="i-up" viewBox="0 0 20 20"><path d="M10 13V3M6 6.500L10 3l4 3.500M4 17h12"/></symbol><symbol id="i-star" viewBox="0 0 20 20"><path d="M10 2.500l2.300 4.800 5.200.700-3.800 3.600.9 5.200L10 14.300l-4.600 2.500.9-5.200L2.500 8l5.200-.700z"/></symbol><symbol id="i-kb" viewBox="0 0 20 20"><rect x="2" y="5" width="16" height="10" rx="2"/><path d="M5 8h.1M8 8h.1M11 8h.1M14 8h.1M6 12h8"/></symbol></svg><a class="skip" href="#main">Skip to content</a>
+<header class="top noprint" data-theme="dark"><div class="wide in"><a class="brand" href="../../../index.html" aria-label="Datawise, by Sahil Lab. Home"><span class="bn"><img src="../../../sl/datawise.svg" alt="" width="1054" height="313"></span><img src="../../../sl/sahil-lab.webp" alt="" width="880" height="212"></a><nav class="nav" aria-label="Main"><a href="../../../index.html">Home</a><a href="../../../curriculum/">Learn</a><a href="../../../playground/">Playground</a><a href="../../../research/">Research</a><a href="../../../coding/" aria-current=page>Coding</a><a href="../../../resources/">Resources</a><a href="../../../my-learning/">My Learning</a></nav><button class="icb" id="b-find" aria-label="Search, shortcut slash"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg></button><button class="icb" id="b-theme" aria-label="Change colour theme"><svg class="ic" aria-hidden="true"><use href="#i-theme"/></svg></button><a class="btn pri sm cont" id="b-cont" href="../../../episodes/1/index.html">Start learning</a><div style="position:relative"><button class="icb" id="b-me" aria-label="Your profile and settings" aria-expanded="false" aria-controls="m-me"><svg class="ic" aria-hidden="true"><use href="#i-me"/></svg></button><div class="menu" id="m-me" hidden></div></div></div></header>
+<main id="main" tabindex="-1" style="outline:none"><header class="stage slim"><div class="wrap"><div class="st-t"><div class="hl"><span class="lg lg-python big"><img src="../../../sl/logo/python.svg" alt="" width="32" height="32"></span><h1>Advanced Python</h1></div><p class="lead">From a messy table to multiple regression, logistic models, principal components, clusters and forests. 22 lessons on real data. Everything runs in your browser.</p><ul class="libs"><li><img src="../../../sl/logo/python.svg" alt="" width="20" height="20">Python</li><li><img src="../../../sl/logo/pandas.svg" alt="" width="20" height="20">pandas</li><li><img src="../../../sl/logo/numpy.svg" alt="" width="20" height="20">NumPy</li><li><img src="../../../sl/logo/matplotlib.svg" alt="" width="20" height="20">Matplotlib</li><li><img src="../../../sl/logo/scikitlearn.svg" alt="" width="20" height="20">scikit-learn</li><li>SciPy</li><li>statsmodels</li></ul></div><nav class="lv" aria-label="Levels of the Python course"><a href="../../../learn/python/index.html"><small>Level 1</small><b>Foundations</b><span>12 lessons</span><i class="bar"><i data-bar="python" data-of="12" style="width:0"></i></i></a><a href="../../../learn/python/advanced/index.html" aria-current=page><small>Level 2</small><b>Advanced</b><span>22 lessons</span><i class="bar"><i data-bar="python-2" data-of="22" style="width:0"></i></i></a></nav></div></header><div class="lesson" data-track="python-2"><nav class="side" aria-label="Lessons"><ol><li class="gh">Prepare and compare</li><li><a href="#lesson-1" data-name="Clean a messy table"><i>1</i><span>Clean a messy table</span></a></li><li><a href="#lesson-2" data-name="Turn a table around"><i>2</i><span>Turn a table around</span></a></li><li><a href="#lesson-3" data-name="Several summaries in one table"><i>3</i><span>Several summaries in one table</span></a></li><li><a href="#lesson-4" data-name="Compare whole distributions"><i>4</i><span>Compare whole distributions</span></a></li><li><a href="#lesson-5" data-name="Compare two groups properly"><i>5</i><span>Compare two groups properly</span></a></li><li><a href="#lesson-6" data-name="Compare many groups: ANOVA"><i>6</i><span>Compare many groups: ANOVA</span></a></li><li><a href="#lesson-7" data-name="Two categories: a link or luck?"><i>7</i><span>Two categories: a link or luck?</span></a></li><li class="gh">Multiple analysis</li><li><a href="#lesson-8" data-name="Every pair at once: a correlation matrix"><i>8</i><span>Every pair at once: a correlation matrix</span></a></li><li><a href="#lesson-9" data-name="A regression you can read"><i>9</i><span>A regression you can read</span></a></li><li><a href="#lesson-10" data-name="Multiple regression"><i>10</i><span>Multiple regression</span></a></li><li><a href="#lesson-11" data-name="Which column matters most?"><i>11</i><span>Which column matters most?</span></a></li><li><a href="#lesson-12" data-name="Categories inside a model"><i>12</i><span>Categories inside a model</span></a></li><li><a href="#lesson-13" data-name="When the effect depends: interactions"><i>13</i><span>When the effect depends: interactions</span></a></li><li><a href="#lesson-14" data-name="Can you trust the model?"><i>14</i><span>Can you trust the model?</span></a></li><li><a href="#lesson-15" data-name="Yes or no, with several causes"><i>15</i><span>Yes or no, with several causes</span></a></li><li><a href="#lesson-16" data-name="Choose a model without fooling yourself"><i>16</i><span>Choose a model without fooling yourself</span></a></li><li class="gh">Many variables at once</li><li><a href="#lesson-17" data-name="Fewer dimensions: principal components"><i>17</i><span>Fewer dimensions: principal components</span></a></li><li><a href="#lesson-18" data-name="Find groups: clusters"><i>18</i><span>Find groups: clusters</span></a></li><li><a href="#lesson-19" data-name="Several outcomes: MANOVA and LDA"><i>19</i><span>Several outcomes: MANOVA and LDA</span></a></li><li><a href="#lesson-20" data-name="Trees and forests"><i>20</i><span>Trees and forests</span></a></li><li><a href="#lesson-21" data-name="Data in time: trend, season, forecast"><i>21</i><span>Data in time: trend, season, forecast</span></a></li><li><a href="#lesson-22" data-name="Capstone: a complete analysis"><i>22</i><span>Capstone: a complete analysis</span></a></li></ol></nav><div><section class="tl step" id="lesson-1"><p class="eyebrow">Lesson 1 of 22 <span>Prepare and compare</span></p><h2>Clean a messy table</h2><p>Real tables arrive dirty: extra spaces, three spellings of one city, numbers stored as text, the same person twice. Clean in small steps and print the table after each one, so you see what every line did. This little survey is invented, so that it can hold every problem at once.</p><div class="lab" data-lang="python" data-files="" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+
+raw = pd.DataFrame({
+    &quot;id&quot;:   [1, 2, 2, 3, 4, 5],
+    &quot;city&quot;: [&quot; Delhi&quot;, &quot;delhi&quot;, &quot;delhi&quot;, &quot;Cairo &quot;, &quot;CAIRO&quot;, &quot;Lima&quot;],
+    &quot;income&quot;: [&quot;1,200&quot;, &quot;950&quot;, &quot;950&quot;, &quot;n/a&quot;, &quot;2,100&quot;, &quot;88000&quot;]})
+
+clean = raw.drop_duplicates(subset=&quot;id&quot;).copy()
+clean[&quot;city&quot;] = clean[&quot;city&quot;].str.strip().str.title()
+clean[&quot;income&quot;] = pd.to_numeric(clean[&quot;income&quot;].str.replace(&quot;,&quot;, &quot;&quot;), errors=&quot;coerce&quot;)
+
+print(clean.dtypes)
+clean</textarea></div><p class="says"><b>What it shows.</b> Six rows became five, three spellings of two cities became clean names, and “n/a” became an honest empty value (<code>NaN</code>). The income of 88,000 is still there. It may be a typing error or a rich person. Code cannot decide that. Go back to the source.</p><h3>Your turn</h3><p class="task">The same steps for phone numbers of visits: remove the spaces around <code>shop</code>, make the names start with a capital letter, turn <code>visits</code> into numbers. Then count how many shops have a number in <code>visits</code> and store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="" data-check="answer == 3 and list(t[&quot;shop&quot;]) == [&quot;North&quot;,&quot;South&quot;,&quot;East&quot;,&quot;West&quot;]" data-solution="import pandas as pd
+t = pd.DataFrame({&quot;shop&quot;: [&quot;north &quot;, &quot;SOUTH&quot;, &quot; east&quot;, &quot;west&quot;],
+                  &quot;visits&quot;: [&quot;1,020&quot;, &quot;?&quot;, &quot;310&quot;, &quot;95&quot;]})
+
+t[&quot;shop&quot;] = t[&quot;shop&quot;].str.strip().str.title()
+t[&quot;visits&quot;] = pd.to_numeric(t[&quot;visits&quot;].str.replace(&quot;,&quot;, &quot;&quot;), errors=&quot;coerce&quot;)
+
+answer = t[&quot;visits&quot;].notna().sum()
+print(t)
+print(answer)"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+t = pd.DataFrame({&quot;shop&quot;: [&quot;north &quot;, &quot;SOUTH&quot;, &quot; east&quot;, &quot;west&quot;],
+                  &quot;visits&quot;: [&quot;1,020&quot;, &quot;?&quot;, &quot;310&quot;, &quot;95&quot;]})
+
+t[&quot;shop&quot;] = t[&quot;shop&quot;].str.____.str.____
+t[&quot;visits&quot;] = pd.to_numeric(t[&quot;visits&quot;].str.replace(&quot;,&quot;, &quot;&quot;), errors=____)
+
+answer = t[&quot;visits&quot;].notna().sum()
+print(t)
+print(answer)</textarea></div><p class="care"><b>Take care.</b> Do not change the raw file itself. Keep it, clean a copy, and save the script. Then anyone can repeat your steps.</p><div class="nextprev"><a class="btn ghost" href="../../../learn/python/index.html">Level 1</a><a class="btn" href="#lesson-2">Next lesson</a></div></section><section class="tl step" id="lesson-2"><p class="eyebrow">Lesson 2 of 22 <span>Prepare and compare</span></p><h2>Turn a table around</h2><p>The same data can be <b>long</b> (one row for each country and year) or <b>wide</b> (one column for each year). Models and charts usually want long, people like to read wide. <code>pivot_table</code> makes a table wide and <code>melt</code> makes it long again.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+wide = world.pivot_table(index=&quot;continent&quot;, columns=&quot;year&quot;,
+                         values=&quot;life_expectancy&quot;, aggfunc=&quot;median&quot;)
+print(wide.round(1).iloc[:, [0, 4, 8, 11]])
+
+long = wide.reset_index().melt(id_vars=&quot;continent&quot;, value_name=&quot;median_life&quot;)
+print(long.shape)
+long.head()</textarea></div><p class="says"><b>What it shows.</b> The wide table has 5 continents and 12 years. The long one holds the same 60 numbers, one in each row.</p><h3>Your turn</h3><p class="task">Make a wide table of the <b>total population</b>: one row for each continent, one column for each year. Then store the population of Africa in 2007 in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="python/gapminder.csv" data-check="abs(answer - __import__(&quot;pandas&quot;).read_csv(&quot;gapminder.csv&quot;).query(&quot;continent==&#x27;Africa&#x27; and year==2007&quot;)[&quot;population&quot;].sum()) &lt; 1" data-solution="import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+people = world.pivot_table(index=&quot;continent&quot;, columns=&quot;year&quot;,
+                           values=&quot;population&quot;, aggfunc=&quot;sum&quot;)
+answer = people.loc[&quot;Africa&quot;, 2007]
+print(answer)"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+world = pd.read_csv(&quot;gapminder.csv&quot;)
+
+people = world.pivot_table(index=____, columns=____,
+                           values=&quot;population&quot;, aggfunc=____)
+answer = people.loc[&quot;Africa&quot;, 2007]
+print(answer)</textarea></div><p class="care"><b>Take care.</b> <code>pivot_table</code> uses the mean when you do not name an <code>aggfunc</code>. For people, money and sales you usually want the sum.</p><div class="nextprev"><a class="btn ghost" href="#lesson-1">Previous</a><a class="btn" href="#lesson-3">Next lesson</a></div></section><section class="tl step" id="lesson-3"><p class="eyebrow">Lesson 3 of 22 <span>Prepare and compare</span></p><h2>Several summaries in one table</h2><p><code>groupby</code> can take two columns, and <code>agg</code> can calculate several things at once. Give every result a name, so the table explains itself. The data: 3,000 men in the United States, wages in thousand dollars a year.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+order = [&quot;&lt; HS Grad&quot;, &quot;HS Grad&quot;, &quot;Some College&quot;, &quot;College Grad&quot;, &quot;Advanced Degree&quot;]
+w[&quot;education&quot;] = pd.Categorical(w[&quot;education&quot;], order, ordered=True)
+
+table = w.groupby([&quot;education&quot;, &quot;job&quot;], observed=True).agg(
+    people=(&quot;wage&quot;, &quot;size&quot;),
+    median=(&quot;wage&quot;, &quot;median&quot;),
+    low=(&quot;wage&quot;, lambda x: x.quantile(.25)),
+    high=(&quot;wage&quot;, lambda x: x.quantile(.75)))
+table.round(1)</textarea></div><p class="says"><b>What it shows.</b> Look at <code>people</code> first. A median from few people moves a lot. Then compare <code>low</code> to <code>high</code>: the middle half of one group overlaps with the middle half of the next.</p><h3>Your turn</h3><p class="task">For each <code>job</code>, calculate the number of people and the <b>mean</b> age. Store the table in <code>jobs</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="abs(jobs[&quot;mean_age&quot;].sum() - __import__(&quot;pandas&quot;).read_csv(&quot;wages.csv&quot;).groupby(&quot;job&quot;)[&quot;age&quot;].mean().sum()) &lt; 1e-6" data-solution="import pandas as pd
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+jobs = w.groupby(&quot;job&quot;).agg(
+    people=(&quot;wage&quot;, &quot;size&quot;),
+    mean_age=(&quot;age&quot;, &quot;mean&quot;))
+jobs.round(1)"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+jobs = w.groupby(____).agg(
+    people=(&quot;wage&quot;, &quot;size&quot;),
+    mean_age=(____, ____))
+jobs.round(1)</textarea></div><p class="care"><b>Take care.</b> Without the ordered categories, Python sorts by the alphabet, and “Advanced Degree” lands between the wrong neighbours.</p><div class="nextprev"><a class="btn ghost" href="#lesson-2">Previous</a><a class="btn" href="#lesson-4">Next lesson</a></div></section><section class="tl step" id="lesson-4"><p class="eyebrow">Lesson 4 of 22 <span>Prepare and compare</span></p><h2>Compare whole distributions</h2><p>An average hides the shape. Before you compare groups, draw all of them on the same scale. Wages have a long tail to the right, so a logarithm often shows more: equal steps then mean equal <b>percentages</b>.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+fig, (a, b) = plt.subplots(1, 2, figsize=(9, 3.8))
+for name in [&quot;HS Grad&quot;, &quot;Advanced Degree&quot;]:
+    x = w.loc[w[&quot;education&quot;] == name, &quot;wage&quot;]
+    a.hist(x, bins=30, density=True, alpha=.55, label=name)
+    b.hist(np.log(x), bins=30, density=True, alpha=.55, label=name)
+a.set_xlabel(&quot;Wage (thousand $)&quot;)
+b.set_xlabel(&quot;log of the wage&quot;)
+a.legend()
+plt.tight_layout()
+plt.show()
+
+print(&quot;skewness of wage:    &quot;, round(w[&quot;wage&quot;].skew(), 2))
+print(&quot;skewness of log wage:&quot;, round(np.log(w[&quot;wage&quot;]).skew(), 2))</textarea></div><p class="says"><b>What it shows.</b> Skewness near 0 means symmetric. The logarithm takes away nearly all of the skew. The two groups differ in place and also in spread: the wages of highly educated men vary more.</p><h3>Your turn</h3><p class="task">How many times the median wage of “HS Grad” is the median wage of “Advanced Degree”? Store the ratio in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="abs(answer - (lambda m: m[&quot;Advanced Degree&quot;]/m[&quot;HS Grad&quot;])(__import__(&quot;pandas&quot;).read_csv(&quot;wages.csv&quot;).groupby(&quot;education&quot;)[&quot;wage&quot;].median())) &lt; 1e-9" data-solution="import pandas as pd
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+m = w.groupby(&quot;education&quot;)[&quot;wage&quot;].median()
+answer = m[&quot;Advanced Degree&quot;] / m[&quot;HS Grad&quot;]
+print(round(answer, 2))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+m = w.groupby(&quot;education&quot;)[&quot;wage&quot;].____
+answer = m[____] / m[____]
+print(round(answer, 2))</textarea></div><p class="care"><b>Take care.</b> Use <code>density=True</code> when the groups have different sizes. Otherwise the bigger group simply looks taller.</p><div class="nextprev"><a class="btn ghost" href="#lesson-3">Previous</a><a class="btn" href="#lesson-5">Next lesson</a></div></section><section class="tl step" id="lesson-5"><p class="eyebrow">Lesson 5 of 22 <span>Prepare and compare</span></p><h2>Compare two groups properly</h2><p>A complete comparison has four parts: the size of the difference, how sure we are, how big it is against the normal spread, and a test. The data: 1,000 births in the United States, with the birth weight and whether the mother smoked.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mrow><msub><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mn>1</mn></msub><mo>−</mo><msub><mover accent="true"><mi>x</mi><mo>ˉ</mo></mover><mn>2</mn></msub></mrow><msub><mi>s</mi><mtext>pooled</mtext></msub></mfrac></mrow><annotation encoding="application/x-tex">d=\frac{\bar{x}_1-\bar{x}_2}{s_{\text{pooled}}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal">d</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.2324em;vertical-align:-0.9721em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.2603em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord mathnormal">s</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight"><span class="mord text mtight"><span class="mord mtight">pooled</span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord"><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord katex-accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.5678em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">x</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˉ</span></span></span></span></span></span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9721em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> Cohen’s d: the difference between the two averages, counted in normal spreads.</p><div class="lab" data-lang="python" data-files="episode-9/births.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from scipy import stats
+b = pd.read_csv(&quot;births.csv&quot;).dropna()
+
+no  = b.loc[b[&quot;smoker&quot;] == &quot;nonsmoker&quot;, &quot;weight_kg&quot;]
+yes = b.loc[b[&quot;smoker&quot;] == &quot;smoker&quot;, &quot;weight_kg&quot;]
+
+t = stats.ttest_ind(no, yes, equal_var=False)       # Welch
+ci = t.confidence_interval()
+pooled = np.sqrt(((len(no)-1)*no.var() + (len(yes)-1)*yes.var()) / (len(no)+len(yes)-2))
+
+print(f&quot;difference {no.mean() - yes.mean():.3f} kg&quot;)
+print(f&quot;95% interval {ci.low:.3f} to {ci.high:.3f}&quot;)
+print(f&quot;Cohen&#x27;s d {(no.mean() - yes.mean()) / pooled:.2f}&quot;)
+print(f&quot;p-value {t.pvalue:.5f}&quot;)</textarea></div><p class="says"><b>What it shows.</b> Babies of smokers were lighter by about 270 grams, and the interval excludes zero. A d near 0.5 is called a medium effect. Nobody was told by lot to smoke, so this is a link, not yet proof of a cause.</p><h3>Your turn</h3><p class="task">Do the same for the length of pregnancy: store the difference in mean <code>weeks</code>, nonsmokers minus smokers, in <code>answer</code> and the Welch p-value in <code>p</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-9/births.csv" data-check="(lambda b: abs(answer-(b[b.smoker==&quot;nonsmoker&quot;].weeks.mean()-b[b.smoker==&quot;smoker&quot;].weeks.mean()))&lt;1e-9 and abs(p-__import__(&quot;scipy.stats&quot;).stats.ttest_ind(b[b.smoker==&quot;nonsmoker&quot;].weeks,b[b.smoker==&quot;smoker&quot;].weeks,equal_var=False).pvalue)&lt;1e-9)(__import__(&quot;pandas&quot;).read_csv(&quot;births.csv&quot;).dropna())" data-solution="import pandas as pd
+from scipy import stats
+b = pd.read_csv(&quot;births.csv&quot;).dropna()
+no  = b.loc[b[&quot;smoker&quot;] == &quot;nonsmoker&quot;, &quot;weeks&quot;]
+yes = b.loc[b[&quot;smoker&quot;] == &quot;smoker&quot;, &quot;weeks&quot;]
+
+answer = no.mean() - yes.mean()
+p = stats.ttest_ind(no, yes, equal_var=False).pvalue
+print(round(answer, 2), round(p, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from scipy import stats
+b = pd.read_csv(&quot;births.csv&quot;).dropna()
+no  = b.loc[b[&quot;smoker&quot;] == &quot;nonsmoker&quot;, ____]
+yes = b.loc[b[&quot;smoker&quot;] == &quot;smoker&quot;, ____]
+
+answer = ____
+p = stats.ttest_ind(no, yes, equal_var=____).pvalue
+print(round(answer, 2), round(p, 3))</textarea></div><p class="care"><b>Take care.</b> Never report the p-value alone. “p &lt; 0.05” says nothing about grams.</p><div class="nextprev"><a class="btn ghost" href="#lesson-4">Previous</a><a class="btn" href="#lesson-6">Next lesson</a></div></section><section class="tl step" id="lesson-6"><p class="eyebrow">Lesson 6 of 22 <span>Prepare and compare</span></p><h2>Compare many groups: ANOVA</h2><p>With five groups there are ten pairs. Ten separate tests would raise false alarms. <b>ANOVA</b> first asks one question: are all the means equal? <b>Tukey’s</b> test then compares every pair and keeps the total error at 5%.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>F</mi><mo>=</mo><mfrac><mtext>spread between the groups</mtext><mtext>spread inside the groups</mtext></mfrac></mrow><annotation encoding="application/x-tex">F=\frac{\text{spread between the groups}}{\text{spread inside the groups}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.2519em;vertical-align:-0.8804em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3714em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">spread inside the groups</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">spread between the groups</span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> F compares the differences between group averages with the ordinary differences inside the groups. Near 1 means nothing special.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from scipy import stats
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+names = [&quot;&lt; HS Grad&quot;, &quot;HS Grad&quot;, &quot;Some College&quot;, &quot;College Grad&quot;, &quot;Advanced Degree&quot;]
+groups = [np.log(w.loc[w[&quot;education&quot;] == n, &quot;wage&quot;]) for n in names]
+
+F, p = stats.f_oneway(*groups)
+print(f&quot;F = {F:.1f}, p = {p:.1e}\n&quot;)
+
+T = stats.tukey_hsd(*groups)
+for i in range(4):
+    print(f&quot;{names[i+1]:16s} against {names[i]:13s} &quot;
+          f&quot;{(np.exp(T.statistic[i+1, i]) - 1) * 100:5.1f}% more, p = {T.pvalue[i+1, i]:.4f}&quot;)</textarea></div><p class="says"><b>What it shows.</b> Because we used logarithms, a difference turns into a percentage. Every step up in education comes with a clearly higher typical wage.</p><h3>Your turn</h3><p class="task">Use the same test on the <b>age</b> of the five education groups. Store the F-value in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="abs(answer - __import__(&quot;scipy.stats&quot;).stats.f_oneway(*[g[&quot;age&quot;] for _,g in __import__(&quot;pandas&quot;).read_csv(&quot;wages.csv&quot;).groupby(&quot;education&quot;)]).statistic) &lt; 1e-8" data-solution="import pandas as pd
+from scipy import stats
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+groups = [g[&quot;age&quot;] for name, g in w.groupby(&quot;education&quot;)]
+answer, p = stats.f_oneway(*groups)
+print(round(answer, 2), p)"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from scipy import stats
+w = pd.read_csv(&quot;wages.csv&quot;)
+
+groups = [g[____] for name, g in w.groupby(____)]
+answer, p = stats.____(*groups)
+print(round(answer, 2), p)</textarea></div><p class="care"><b>Take care.</b> A significant F tells you that some group differs. It does not tell you which one. That is the job of the second step.</p><div class="nextprev"><a class="btn ghost" href="#lesson-5">Previous</a><a class="btn" href="#lesson-7">Next lesson</a></div></section><section class="tl step" id="lesson-7"><p class="eyebrow">Lesson 7 of 22 <span>Prepare and compare</span></p><h2>Two categories: a link or luck?</h2><p>For two columns of categories, count every combination and ask what the counts would be <b>without any link</b>. Chi-square adds up the misses. Cramér’s V turns the result into a strength from 0 to 1. The data: 592 students, hair and eye colour.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>χ</mi><mn>2</mn></msup><mo>=</mo><mo>∑</mo><mfrac><mrow><mo stretchy="false">(</mo><mtext>seen</mtext><mo>−</mo><mtext>expected</mtext><msup><mo stretchy="false">)</mo><mn>2</mn></msup></mrow><mtext>expected</mtext></mfrac></mrow><annotation encoding="application/x-tex">\chi^2=\sum\frac{(\text{seen}-\text{expected})^2}{\text{expected}}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.0585em;vertical-align:-0.1944em;"></span><span class="mord"><span class="mord mathnormal">χ</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8641em;"><span style="top:-3.113em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.3715em;vertical-align:-0.8804em;"></span><span class="mop op-symbol large-op" style="position:relative;top:0em;">∑</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.4911em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord text"><span class="mord">expected</span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mopen">(</span><span class="mord text"><span class="mord">seen</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord text"><span class="mord">expected</span></span><span class="mclose"><span class="mclose">)</span><span class="msupsub"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.8141em;"><span style="top:-3.063em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span></span></span></span></span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> For every cell: seen minus expected, squared, divided by expected. Then add all cells.</p><div class="lab" data-lang="python" data-files="episode-6/hair_eyes.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from scipy import stats
+h = pd.read_csv(&quot;hair_eyes.csv&quot;)
+
+table = h.pivot_table(index=&quot;Hair&quot;, columns=&quot;Eye&quot;, values=&quot;People&quot;, aggfunc=&quot;sum&quot;)
+chi2, p, df, expected = stats.chi2_contingency(table)
+V = np.sqrt(chi2 / (table.values.sum() * (min(table.shape) - 1)))
+
+print(f&quot;chi-square {chi2:.1f}, df {df}, p {p:.1e}, Cramér&#x27;s V {V:.2f}\n&quot;)
+
+# which cells make the difference? above 2 or below -2 is unusual
+((table - expected) / np.sqrt(expected)).round(1)</textarea></div><p class="says"><b>What it shows.</b> The table at the end is the interesting part. Blond hair with blue eyes: far more people than luck would give. Blond with brown eyes: far fewer.</p><h3>Your turn</h3><p class="task">How many blond people with blue eyes would we <b>expect</b> if there were no link? Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-6/hair_eyes.csv" data-check="abs(answer - 127*215/592) &lt; 1e-6" data-solution="import pandas as pd
+from scipy import stats
+h = pd.read_csv(&quot;hair_eyes.csv&quot;)
+table = h.pivot_table(index=&quot;Hair&quot;, columns=&quot;Eye&quot;, values=&quot;People&quot;, aggfunc=&quot;sum&quot;)
+
+expected = stats.chi2_contingency(table)[3]
+expected = pd.DataFrame(expected, index=table.index, columns=table.columns)
+answer = expected.loc[&quot;Blond&quot;, &quot;Blue&quot;]
+print(round(answer, 1))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from scipy import stats
+h = pd.read_csv(&quot;hair_eyes.csv&quot;)
+table = h.pivot_table(index=&quot;Hair&quot;, columns=&quot;Eye&quot;, values=&quot;People&quot;, aggfunc=&quot;sum&quot;)
+
+expected = stats.chi2_contingency(table)[____]
+expected = pd.DataFrame(expected, index=table.index, columns=table.columns)
+answer = expected.loc[____, ____]
+print(round(answer, 1))</textarea></div><p class="care"><b>Take care.</b> The test needs the counts, never percentages. As a rule of thumb, the expected counts should be at least 5.</p><div class="nextprev"><a class="btn ghost" href="#lesson-6">Previous</a><a class="btn" href="#lesson-8">Next lesson</a></div></section><section class="tl step" id="lesson-8"><p class="eyebrow">Lesson 8 of 22 <span>Multiple analysis</span></p><h2>Every pair at once: a correlation matrix</h2><p>Now we begin to look at many columns together. The data: 420 school districts in California. <code>score</code> is the average test score, <code>class_size</code> pupils for each teacher, <code>learning_english</code> and <code>free_lunch</code> are percentages of pupils, <code>income</code> is in thousand dollars.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import matplotlib.pyplot as plt
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+r = schools.corr()
+plt.figure(figsize=(6, 4.6))
+plt.imshow(r, cmap=&quot;RdBu&quot;, vmin=-1, vmax=1)
+plt.xticks(range(5), r.columns, rotation=30, ha=&quot;right&quot;)
+plt.yticks(range(5), r.columns)
+for i in range(5):
+    for j in range(5):
+        v = r.iloc[i, j]
+        plt.text(j, i, f&quot;{v:.2f}&quot;, ha=&quot;center&quot;, va=&quot;center&quot;, color=&quot;white&quot; if abs(v) &gt; .6 else &quot;black&quot;)
+plt.colorbar(label=&quot;correlation&quot;)
+plt.show()</textarea></div><p class="says"><b>What it shows.</b> Read the first row. Poverty (<code>free_lunch</code>) has by far the strongest link with the score, at −0.87. Class size is weak, at −0.23. But look at the other rows too: the explaining columns are linked <b>with each other</b>. That is why we need multiple regression.</p><h3>Your turn</h3><p class="task">Which column has the strongest link with <code>income</code>, without income itself? Store its name in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="answer == &quot;score&quot; and abs(r[&quot;score&quot;]-0.7124) &lt; .001" data-solution="import pandas as pd
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+r = schools.corr()[&quot;income&quot;].drop(&quot;income&quot;)
+answer = r.abs().idxmax()
+print(r.round(2))
+print(answer)"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+r = schools.corr()[____].drop(&quot;income&quot;)
+answer = r.____.idxmax()
+print(r.round(2))
+print(answer)</textarea></div><p class="care"><b>Take care.</b> A correlation sees only straight lines. Draw the scatter plots too, for example with <code>pd.plotting.scatter_matrix(schools)</code>.</p><div class="nextprev"><a class="btn ghost" href="#lesson-7">Previous</a><a class="btn" href="#lesson-9">Next lesson</a></div></section><section class="tl step" id="lesson-9"><p class="eyebrow">Lesson 9 of 22 <span>Multiple analysis</span></p><h2>A regression you can read</h2><p><b>statsmodels</b> writes a model as a sentence: <code>score ~ class_size</code> means “explain score by class size”. We begin with one explaining column, to learn how to read the result.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mtext>score</mtext><mo>=</mo><msub><mi>b</mi><mn>0</mn></msub><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><mo>⋅</mo><mtext>class size</mtext><mo>+</mo><mtext>miss</mtext></mrow><annotation encoding="application/x-tex">\text{score}=b_0+b_1\cdot\text{class size}+\text{miss}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord text"><span class="mord">score</span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7778em;vertical-align:-0.0833em;"></span><span class="mord text"><span class="mord">class size</span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6679em;"></span><span class="mord text"><span class="mord">miss</span></span></span></span></span></span></div><p class="plain"><b>In words.</b> The score is a start value, plus a slope times the class size, plus what the line gets wrong.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+m = smf.ols(&quot;score ~ class_size&quot;, data=schools).fit()
+
+print(m.summary().tables[1])
+print(&quot;R-squared:&quot;, round(m.rsquared, 3))</textarea></div><p class="says"><b>What it shows.</b> Read the row <code>class_size</code> from left to right. <b>coef</b>: one more pupil for each teacher goes with 2.28 points less. <b>std err</b>: how much that number would wobble. <b>[0.025 0.975]</b>: the 95% interval. R-squared 0.051: class size alone explains 5% of the differences between districts.</p><h3>Your turn</h3><p class="task">Fit a model that explains <code>score</code> by <code>income</code>. Store its slope in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="abs(answer - __import__(&quot;numpy&quot;).polyfit(schools[&quot;income&quot;],schools[&quot;score&quot;],1)[0]) &lt; 1e-6" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+m = smf.ols(&quot;score ~ income&quot;, data=schools).fit()
+answer = m.params[&quot;income&quot;]
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+m = smf.ols(____, data=schools).fit()
+answer = m.params[____]
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> “Goes with” is the careful wording. We have not shown that smaller classes <b>cause</b> better scores.</p><div class="nextprev"><a class="btn ghost" href="#lesson-8">Previous</a><a class="btn" href="#lesson-10">Next lesson</a></div></section><section class="tl step" id="lesson-10"><p class="eyebrow">Lesson 10 of 22 <span>Multiple analysis</span></p><h2>Multiple regression</h2><p>Do small classes help, or do rich districts simply have small classes <b>and</b> good scores? Multiple regression compares districts that are alike in the other columns. You add columns with a plus sign.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>y</mi><mo>^</mo></mover><mo>=</mo><msub><mi>b</mi><mn>0</mn></msub><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>+</mo><mo>⋯</mo><mo>+</mo><msub><mi>b</mi><mi>k</mi></msub><msub><mi>x</mi><mi>k</mi></msub></mrow><annotation encoding="application/x-tex">\hat{y}=b_0+b_1x_1+b_2x_2+\dots+b_kx_k</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord katex-accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="minner">⋯</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3361em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0315em;">k</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> The prediction is a start value plus one slope for each column. Every slope means: if this column rises by one and all the others stay the same.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+models = [&quot;score ~ class_size&quot;,
+          &quot;score ~ class_size + learning_english&quot;,
+          &quot;score ~ class_size + learning_english + free_lunch&quot;,
+          &quot;score ~ class_size + learning_english + free_lunch + income&quot;]
+
+for f in models:
+    m = smf.ols(f, data=schools).fit()
+    lo, hi = m.conf_int().loc[&quot;class_size&quot;]
+    print(f&quot;{m.params[&#x27;class_size&#x27;]:6.2f}  ({lo:5.2f} to {hi:5.2f})   adj. R² {m.rsquared_adj:.2f}   {f[21:] or &#x27;(alone)&#x27;}&quot;)</textarea></div><p class="says"><b>What it shows.</b> The slope of class size shrinks from −2.28 to −0.56 when we compare like with like. Three quarters of the simple link belonged to other things. A small link remains, and its interval still excludes zero.</p><h3>Your turn</h3><p class="task">Fit the model with all four explaining columns. Store the slope of <code>free_lunch</code> in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="abs(answer + 0.3964) &lt; 0.001 and len(m.params) == 5" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=schools).fit()
+answer = m.params[&quot;free_lunch&quot;]
+print(m.params.round(3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+m = smf.ols(&quot;score ~ ____&quot;, data=schools).fit()
+answer = m.params[____]
+print(m.params.round(3))</textarea></div><p class="care"><b>Take care.</b> Do not add a column that is a <b>result</b> of what you study. Whoever studies the effect of a drug on a heart attack must not “control for” the blood pressure that the drug changed.</p><div class="nextprev"><a class="btn ghost" href="#lesson-9">Previous</a><a class="btn" href="#lesson-11">Next lesson</a></div></section><section class="tl step" id="lesson-11"><p class="eyebrow">Lesson 11 of 22 <span>Multiple analysis</span></p><h2>Which column matters most?</h2><p>You cannot compare slopes with different units: one pupil, one percent, one thousand dollars. Two fair ways: turn every column into <b>z-scores</b> first, or see how much R² falls when you take a column out.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+import matplotlib.pyplot as plt
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+z = (schools - schools.mean()) / schools.std()
+f = &quot;score ~ class_size + learning_english + free_lunch + income&quot;
+m = smf.ols(f, data=z).fit()
+
+b, ci = m.params.drop(&quot;Intercept&quot;), m.conf_int().drop(&quot;Intercept&quot;)
+plt.errorbar(b, b.index, xerr=[b - ci[0], ci[1] - b], fmt=&quot;o&quot;, capsize=5, lw=2)
+plt.axvline(0, color=&quot;grey&quot;, lw=1)
+plt.xlabel(&quot;Change of score in standard deviations, for one standard deviation more&quot;)
+plt.show()
+
+for c in b.index:
+    less = smf.ols(&quot;score ~ &quot; + &quot; + &quot;.join(b.index.drop(c)), data=z).fit()
+    print(f&quot;without {c:17s} R² falls by {m.rsquared - less.rsquared:.3f}&quot;)</textarea></div><p class="says"><b>What it shows.</b> This picture is called a coefficient plot. A dot whose line does not touch zero is clearly different from zero. Poverty matters most in both ways of looking.</p><h3>Your turn</h3><p class="task">Calculate the standardised slope of <code>income</code> in the model with all four columns. Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="abs(answer - 0.2559) &lt; 0.002" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+z = (schools - schools.mean()) / schools.std()
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=z).fit()
+answer = m.params[&quot;income&quot;]
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+schools = pd.read_csv(&quot;schools.csv&quot;)
+
+z = (schools - ____) / ____
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=z).fit()
+answer = m.params[&quot;income&quot;]
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> “Matters most” here means in these districts. In a place where everybody has the same income, income explains nothing.</p><div class="nextprev"><a class="btn ghost" href="#lesson-10">Previous</a><a class="btn" href="#lesson-12">Next lesson</a></div></section><section class="tl step" id="lesson-12"><p class="eyebrow">Lesson 12 of 22 <span>Multiple analysis</span></p><h2>Categories inside a model</h2><p>A model can use words too. <code>C(education)</code> makes one yes-or-no column for each group, except the first. That first group is the <b>reference</b>: all the others are compared with it.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+w = pd.read_csv(&quot;wages.csv&quot;)
+w[&quot;log_wage&quot;] = np.log(w[&quot;wage&quot;])
+
+m = smf.ols(&quot;log_wage ~ age + C(job) + C(education, Treatment(&#x27;HS Grad&#x27;))&quot;, data=w).fit()
+
+out = pd.DataFrame({&quot;percent&quot;: (np.exp(m.params) - 1) * 100, &quot;p&quot;: m.pvalues}).drop(&quot;Intercept&quot;)
+out.index = [i.split(&quot;[T.&quot;)[-1].rstrip(&quot;]&quot;) for i in out.index]
+print(&quot;R²:&quot;, round(m.rsquared, 3))
+out.round(3)</textarea></div><p class="says"><b>What it shows.</b> The outcome is a logarithm, so <code>exp(slope) − 1</code> is a percentage. Compared with a high-school graduate of the same age and the same kind of job, an advanced degree goes with a wage about 50% higher.</p><h3>Your turn</h3><p class="task">Change the reference group to <code>College Grad</code>. By how many percent does the wage of “Advanced Degree” differ from it? Store the percentage in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-2/wages.csv" data-check="&quot;College Grad&quot; in m.model.formula and abs(answer - (__import__(&quot;numpy&quot;).exp(b)-1)*100) &lt; 1e-6 and 5 &lt; answer &lt; 30" data-solution="import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+w = pd.read_csv(&quot;wages.csv&quot;)
+w[&quot;log_wage&quot;] = np.log(w[&quot;wage&quot;])
+
+m = smf.ols(&quot;log_wage ~ age + C(job) + C(education, Treatment(&#x27;College Grad&#x27;))&quot;, data=w).fit()
+b = m.params[[i for i in m.params.index if &quot;Advanced&quot; in i][0]]
+answer = (np.exp(b) - 1) * 100
+print(round(answer, 1))"><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+w = pd.read_csv(&quot;wages.csv&quot;)
+w[&quot;log_wage&quot;] = np.log(w[&quot;wage&quot;])
+
+m = smf.ols(&quot;log_wage ~ age + C(job) + C(education, Treatment(____))&quot;, data=w).fit()
+b = m.params[[i for i in m.params.index if &quot;Advanced&quot; in i][0]]
+answer = ____
+print(round(answer, 1))</textarea></div><p class="care"><b>Take care.</b> Never code groups as 1, 2, 3 and use them as a number. The model would believe that group 3 is three times group 1.</p><div class="nextprev"><a class="btn ghost" href="#lesson-11">Previous</a><a class="btn" href="#lesson-13">Next lesson</a></div></section><section class="tl step" id="lesson-13"><p class="eyebrow">Lesson 13 of 22 <span>Multiple analysis</span></p><h2>When the effect depends: interactions</h2><p>So far every slope was the same for everybody. An <b>interaction</b> lets one slope depend on another column. <code>a * b</code> means a, b and their product. The data: 442 patients with diabetes, and how far the illness had progressed a year later.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mover accent="true"><mi>y</mi><mo>^</mo></mover><mo>=</mo><msub><mi>b</mi><mn>0</mn></msub><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><msub><mi>x</mi><mn>2</mn></msub><mo>+</mo><msub><mi>b</mi><mn>3</mn></msub><mtext> </mtext><mo stretchy="false">(</mo><msub><mi>x</mi><mn>1</mn></msub><mo>⋅</mo><msub><mi>x</mi><mn>2</mn></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\hat{y}=b_0+b_1x_1+b_2x_2+b_3\,(x_1\cdot x_2)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord katex-accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.1944em;"><span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mopen">(</span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">⋅</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mclose">)</span></span></span></span></span></div><p class="plain"><b>In words.</b> The last part is the product of the two columns. If b₃ is not zero, the slope of x₁ changes with x₂.</p><div class="lab" data-lang="python" data-files="episode-25/diabetes.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+import matplotlib.pyplot as plt
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+d[&quot;bmi_c&quot;] = d[&quot;bmi&quot;] - d[&quot;bmi&quot;].mean()                    # centre both, so that
+d[&quot;bp_c&quot;] = d[&quot;blood_pressure&quot;] - d[&quot;blood_pressure&quot;].mean()   # 0 means average
+
+m = smf.ols(&quot;progress ~ bmi_c * bp_c&quot;, data=d).fit()
+print(m.summary().tables[1])
+
+x = pd.Series([-8, 14])
+for bp in (-14, 0, 14):
+    y = m.predict(pd.DataFrame({&quot;bmi_c&quot;: x, &quot;bp_c&quot;: bp}))
+    plt.plot(x + d[&quot;bmi&quot;].mean(), y, lw=3, label=f&quot;blood pressure {d[&#x27;blood_pressure&#x27;].mean() + bp:.0f}&quot;)
+plt.xlabel(&quot;Body mass index&quot;)
+plt.ylabel(&quot;Predicted progress of the illness&quot;)
+plt.legend()
+plt.show()</textarea></div><p class="says"><b>What it shows.</b> The lines are not parallel. For patients with high blood pressure, a higher body mass index goes with a steeper rise. Always draw an interaction. The number alone is hard to understand.</p><h3>Your turn</h3><p class="task">With the same model, calculate the slope of <code>bmi_c</code> for a patient whose blood pressure is <b>14 above</b> the average. Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-25/diabetes.csv" data-check="abs(answer - (m.params[&quot;bmi_c&quot;] + 14*m.params[&quot;bmi_c:bp_c&quot;])) &lt; 1e-9" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+d[&quot;bmi_c&quot;] = d[&quot;bmi&quot;] - d[&quot;bmi&quot;].mean()
+d[&quot;bp_c&quot;] = d[&quot;blood_pressure&quot;] - d[&quot;blood_pressure&quot;].mean()
+m = smf.ols(&quot;progress ~ bmi_c * bp_c&quot;, data=d).fit()
+
+answer = m.params[&quot;bmi_c&quot;] + 14 * m.params[&quot;bmi_c:bp_c&quot;]
+print(round(answer, 2))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+d[&quot;bmi_c&quot;] = d[&quot;bmi&quot;] - d[&quot;bmi&quot;].mean()
+d[&quot;bp_c&quot;] = d[&quot;blood_pressure&quot;] - d[&quot;blood_pressure&quot;].mean()
+m = smf.ols(&quot;progress ~ bmi_c * bp_c&quot;, data=d).fit()
+
+answer = m.params[&quot;bmi_c&quot;] + ____
+print(round(answer, 2))</textarea></div><p class="care"><b>Take care.</b> With an interaction in the model, the slope of <code>bmi_c</code> alone holds only where <code>bp_c</code> is 0. That is why we centred the columns.</p><div class="nextprev"><a class="btn ghost" href="#lesson-12">Previous</a><a class="btn" href="#lesson-14">Next lesson</a></div></section><section class="tl step" id="lesson-14"><p class="eyebrow">Lesson 14 of 22 <span>Multiple analysis</span></p><h2>Can you trust the model?</h2><p>Four checks before you believe a regression. Is there a <b>curve</b> left in the misses? Is their <b>spread</b> even? Do the explaining columns say the same thing twice (<b>VIF</b>)? Does a <b>single row</b> pull the line?</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mtext>VIF</mtext><mi>j</mi></msub><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>−</mo><msubsup><mi>R</mi><mi>j</mi><mn>2</mn></msubsup></mrow></mfrac></mrow><annotation encoding="application/x-tex">\text{VIF}_j=\frac{1}{1-R_j^2}</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.9694em;vertical-align:-0.2861em;"></span><span class="mord"><span class="mord text"><span class="mord">VIF</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3117em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.2861em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:2.4204em;vertical-align:-1.099em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.3214em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.7959em;"><span style="top:-2.4231em;margin-left:-0.0077em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight" style="margin-right:0.0572em;">j</span></span></span><span style="top:-3.0448em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.413em;"><span></span></span></span></span></span></span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:1.099em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> Predict column j from the other columns. The better that works, the larger the VIF. Above 5 or 10, the slopes become shaky.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+from statsmodels.stats.outliers_influence import variance_inflation_factor as vif
+import matplotlib.pyplot as plt
+
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=schools).fit()
+
+fig, (a, b) = plt.subplots(1, 2, figsize=(9, 3.8))
+a.scatter(m.fittedvalues, m.resid, s=10)
+a.axhline(0, color=&quot;black&quot;, lw=1)
+a.set(xlabel=&quot;Prediction&quot;, ylabel=&quot;Miss&quot;)
+cook = m.get_influence().cooks_distance[0]
+b.stem(cook, markerfmt=&quot; &quot;)
+b.set(xlabel=&quot;Row&quot;, ylabel=&quot;Influence (Cook&#x27;s distance)&quot;)
+plt.tight_layout()
+plt.show()
+
+X = m.model.exog
+for i, name in enumerate(m.model.exog_names[1:], 1):
+    print(f&quot;VIF {name:17s}{vif(X, i):5.2f}&quot;)
+robust = m.get_robustcov_results(&quot;HC3&quot;)
+print(&quot;class_size: usual p&quot;, round(m.pvalues[&quot;class_size&quot;], 4), &quot; robust p&quot;, round(robust.pvalues[1], 4))</textarea></div><p class="says"><b>What it shows.</b> Left: a cloud without a shape is good news. Right: a few districts have more influence than the others, but all values are far below 1. The VIFs are small. The robust standard errors, which allow uneven spread, lead to the same conclusion.</p><h3>Your turn</h3><p class="task">Which row has the largest Cook’s distance? Store its row number in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-22/schools.csv" data-check="answer == int(m.get_influence().cooks_distance[0].argmax())" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=schools).fit()
+
+cook = m.get_influence().cooks_distance[0]
+answer = int(cook.argmax())
+print(answer)
+print(schools.iloc[answer])"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+
+schools = pd.read_csv(&quot;schools.csv&quot;)
+m = smf.ols(&quot;score ~ class_size + learning_english + free_lunch + income&quot;, data=schools).fit()
+
+cook = m.get_influence().____[0]
+answer = int(cook.____)
+print(answer)
+print(schools.iloc[answer])</textarea></div><p class="care"><b>Take care.</b> Do not delete a point because it disturbs the model. Look at it. Fit the model with it and without it, and report both.</p><div class="nextprev"><a class="btn ghost" href="#lesson-13">Previous</a><a class="btn" href="#lesson-15">Next lesson</a></div></section><section class="tl step" id="lesson-15"><p class="eyebrow">Lesson 15 of 22 <span>Multiple analysis</span></p><h2>Yes or no, with several causes</h2><p>When the outcome is yes or no, use <b>logistic regression</b>. The data are simulated: 10,000 credit card customers, and whether they failed to pay (<code>default</code>). Watch what happens to the students.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>ln</mi><mo>⁡</mo><mfrac><mi>p</mi><mrow><mn>1</mn><mo>−</mo><mi>p</mi></mrow></mfrac><mo>=</mo><msub><mi>b</mi><mn>0</mn></msub><mo>+</mo><msub><mi>b</mi><mn>1</mn></msub><msub><mi>x</mi><mn>1</mn></msub><mo>+</mo><msub><mi>b</mi><mn>2</mn></msub><msub><mi>x</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">\ln\frac{p}{1-p}=b_0+b_1x_1+b_2x_2</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:1.988em;vertical-align:-0.8804em;"></span><span class="mop">ln</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord"><span class="mopen nulldelimiter"></span><span class="mfrac"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.1076em;"><span style="top:-2.314em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord">1</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mord mathnormal">p</span></span></span><span style="top:-3.23em;"><span class="pstrut" style="height:3em;"></span><span class="frac-line" style="border-bottom-width:0.04em;"></span></span><span style="top:-3.677em;"><span class="pstrut" style="height:3em;"></span><span class="mord"><span class="mord mathnormal">p</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.8804em;"><span></span></span></span></span></span><span class="mclose nulldelimiter"></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">0</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.8444em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal">b</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal">x</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:0em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> The logarithm of the odds is a straight line. The exponential of a slope is an odds ratio.</p><div class="lab" data-lang="python" data-files="episode-26/cards.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+cards = pd.read_csv(&quot;cards.csv&quot;)
+cards[&quot;debt100&quot;] = cards[&quot;balance&quot;] / 100          # one step = 100 dollars
+
+one = smf.logit(&quot;default ~ student&quot;, data=cards).fit(disp=0)
+two = smf.logit(&quot;default ~ student + debt100&quot;, data=cards).fit(disp=0)
+
+print(&quot;students, alone:              odds ratio&quot;, round(np.exp(one.params[&quot;student&quot;]), 2))
+print(&quot;students, with the same debt: odds ratio&quot;, round(np.exp(two.params[&quot;student&quot;]), 2))
+print()
+print(cards.groupby(&quot;student&quot;)[&quot;balance&quot;].mean().round(0))
+print()
+print(np.exp(two.conf_int()).round(2).drop(&quot;Intercept&quot;))</textarea></div><p class="says"><b>What it shows.</b> Alone, students fail <b>more</b> often (1.50). With the same debt, they fail <b>less</b> often (about 0.49). Both are true. Students carry more debt, and debt is what drives failure. The simple comparison mixed the two.</p><h3>Your turn</h3><p class="task">Use the second model. What is the chance of failure for a <b>student</b> with a debt of 2,000 dollars? Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-26/cards.csv" data-check="abs(answer - float(two.predict(__import__(&quot;pandas&quot;).DataFrame({&quot;student&quot;:[1],&quot;debt100&quot;:[20]}))[0])) &lt; 1e-9" data-solution="import pandas as pd
+import statsmodels.formula.api as smf
+cards = pd.read_csv(&quot;cards.csv&quot;)
+cards[&quot;debt100&quot;] = cards[&quot;balance&quot;] / 100
+two = smf.logit(&quot;default ~ student + debt100&quot;, data=cards).fit(disp=0)
+
+person = pd.DataFrame({&quot;student&quot;: [1], &quot;debt100&quot;: [20]})
+answer = two.predict(person)[0]
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import statsmodels.formula.api as smf
+cards = pd.read_csv(&quot;cards.csv&quot;)
+cards[&quot;debt100&quot;] = cards[&quot;balance&quot;] / 100
+two = smf.logit(&quot;default ~ student + debt100&quot;, data=cards).fit(disp=0)
+
+person = pd.DataFrame({&quot;student&quot;: [____], &quot;debt100&quot;: [____]})
+answer = two.predict(person)[0]
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> An odds ratio of 2 does not mean “twice as likely”. For rare events the two are close. For common events they are not.</p><div class="nextprev"><a class="btn ghost" href="#lesson-14">Previous</a><a class="btn" href="#lesson-16">Next lesson</a></div></section><section class="tl step" id="lesson-16"><p class="eyebrow">Lesson 16 of 22 <span>Multiple analysis</span></p><h2>Choose a model without fooling yourself</h2><p>R² always rises when you add a column, even a useless one. The honest question is: how well does the model predict people it has <b>not seen</b>? Cross-validation hides one tenth of the rows, learns from the rest, and repeats that ten times.</p><div class="lab" data-lang="python" data-files="episode-25/diabetes.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LinearRegression, LassoCV
+from sklearn.model_selection import cross_val_score, KFold
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler, PolynomialFeatures
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+X, y = d.drop(columns=&quot;progress&quot;), d[&quot;progress&quot;]
+
+models = {
+  &quot;only bmi&quot;: (LinearRegression(), X[[&quot;bmi&quot;]]),
+  &quot;all 10 columns&quot;: (LinearRegression(), X),
+  &quot;10 + squares + products&quot;: (make_pipeline(StandardScaler(), PolynomialFeatures(2), LinearRegression()), X),
+  &quot;lasso, 10 columns&quot;: (make_pipeline(StandardScaler(), LassoCV(cv=5)), X)}
+folds = KFold(10, shuffle=True, random_state=1)
+
+print(f&quot;{&#x27;&#x27;:25s}same people   new people&quot;)
+for name, (model, data) in models.items():
+    seen = model.fit(data, y).score(data, y)
+    new = cross_val_score(model, data, y, cv=folds).mean()
+    print(f&quot;{name:25s}{seen:8.2f}{new:13.2f}&quot;)</textarea></div><p class="says"><b>What it shows.</b> Both columns show R². The big model with 65 terms looks best on the people it learned from. On new people it falls back the most. That is <b>overfitting</b>. The plain model with 10 columns does as well as anything here.</p><h3>Your turn</h3><p class="task">Calculate the cross-validated R² of a model with only <code>bmi</code> and <code>blood_pressure</code>, with the same folds. Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-25/diabetes.csv" data-check="len(scores) == 10 and X.shape[1] == 2 and abs(answer - scores.mean()) &lt; 1e-12 and .3 &lt; answer &lt; .45" data-solution="import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import cross_val_score, KFold
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+folds = KFold(10, shuffle=True, random_state=1)
+
+X = d[[&quot;bmi&quot;, &quot;blood_pressure&quot;]]
+scores = cross_val_score(LinearRegression(), X, d[&quot;progress&quot;], cv=folds)
+answer = scores.mean()
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import cross_val_score, KFold
+d = pd.read_csv(&quot;diabetes.csv&quot;)
+folds = KFold(10, shuffle=True, random_state=1)
+
+X = d[____]
+scores = ____(LinearRegression(), X, d[&quot;progress&quot;], cv=folds)
+answer = scores.mean()
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> Every choice you make with the data belongs inside the folds: the scaling, the choice of columns, the filling of gaps. Otherwise the test has already seen the answers.</p><div class="nextprev"><a class="btn ghost" href="#lesson-15">Previous</a><a class="btn" href="#lesson-17">Next lesson</a></div></section><section class="tl step" id="lesson-17"><p class="eyebrow">Lesson 17 of 22 <span>Many variables at once</span></p><h2>Fewer dimensions: principal components</h2><p>Four columns describe each country: income, energy, CO₂ and renewable electricity. They overlap. <b>PCA</b> finds new axes: the first shows as much of the differences as one line can, the second as much as possible of the rest.</p><div class="eq" tabindex="0"><span class="katex-display"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mtext>PC</mtext><mn>1</mn></msub><mo>=</mo><msub><mi>w</mi><mn>1</mn></msub><msub><mi>z</mi><mn>1</mn></msub><mo>+</mo><msub><mi>w</mi><mn>2</mn></msub><msub><mi>z</mi><mn>2</mn></msub><mo>+</mo><msub><mi>w</mi><mn>3</mn></msub><msub><mi>z</mi><mn>3</mn></msub><mo>+</mo><msub><mi>w</mi><mn>4</mn></msub><msub><mi>z</mi><mn>4</mn></msub></mrow><annotation encoding="application/x-tex">\text{PC}_1=w_1z_1+w_2z_2+w_3z_3+w_4z_4</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="katex-base"><span class="katex-strut" style="height:0.8333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord text"><span class="mord">PC</span></span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">1</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">2</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.7333em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">3</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="katex-base"><span class="katex-strut" style="height:0.5806em;vertical-align:-0.15em;"></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.0269em;">w</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.0269em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span><span class="mord"><span class="mord mathnormal" style="margin-right:0.044em;">z</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.3011em;"><span style="top:-2.55em;margin-left:-0.044em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mtight">4</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.15em;"><span></span></span></span></span></span></span></span></span></span></span></div><p class="plain"><b>In words.</b> A component is a weighted sum of the columns, after each has been turned into z-scores. PCA finds the weights.</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.decomposition import PCA
+import matplotlib.pyplot as plt
+
+pca = PCA().fit(Z)
+P = pca.transform(Z)
+print(&quot;share of the differences:&quot;, pca.explained_variance_ratio_.round(2))
+print(pd.DataFrame(pca.components_[:2].T, index=cols, columns=[&quot;PC1&quot;, &quot;PC2&quot;]).round(2))
+
+plt.figure(figsize=(7.5, 5))
+colors = [&quot;#c9580a&quot;, &quot;#c2255c&quot;, &quot;#1257d6&quot;, &quot;#0b7d58&quot;, &quot;#8a8f98&quot;, &quot;#8a3ffc&quot;]
+for (c, g), color in zip(d.reset_index(drop=True).groupby(&quot;continent&quot;), colors):
+    plt.scatter(P[g.index, 0], P[g.index, 1], s=22, label=c, color=color)
+for name in [&quot;India&quot;, &quot;Norway&quot;, &quot;Qatar&quot;, &quot;Kenya&quot;, &quot;United States&quot;]:
+    i = list(d[&quot;country&quot;]).index(name)
+    plt.annotate(name, P[i, :2], fontsize=9)
+plt.xlabel(&quot;PC1&quot;)
+plt.ylabel(&quot;PC2&quot;)
+plt.legend(fontsize=8, ncols=6, loc=&quot;lower center&quot;, bbox_to_anchor=(.5, 1), frameon=False, columnspacing=1)
+plt.show()</textarea></div><p class="says"><b>What it shows.</b> The first component gives income, energy and CO₂ nearly the same weight. We may call it “size of consumption”. The second is mostly renewable electricity. Two numbers now tell almost the whole story of four.</p><h3>Your turn</h3><p class="task">How much of the differences do the first <b>two</b> components show together? Store the share (between 0 and 1) in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="abs(answer - __import__(&quot;sklearn.decomposition&quot;).decomposition.PCA().fit(Z).explained_variance_ratio_[:2].sum()) &lt; 1e-9" data-solution="import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.decomposition import PCA
+
+pca = PCA().fit(Z)
+answer = pca.explained_variance_ratio_[:2].sum()
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.decomposition import PCA
+
+pca = PCA().fit(____)
+answer = pca.explained_variance_ratio_[____].sum()
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> Without z-scores, the column with the biggest numbers wins. A name such as “size of consumption” is your interpretation. PCA only gives weights.</p><div class="nextprev"><a class="btn ghost" href="#lesson-16">Previous</a><a class="btn" href="#lesson-18">Next lesson</a></div></section><section class="tl step" id="lesson-18"><p class="eyebrow">Lesson 18 of 22 <span>Many variables at once</span></p><h2>Find groups: clusters</h2><p>Cluster analysis looks for groups that nobody has named yet. <b>K-means</b> puts k centres into the data and gives each country to the nearest one. You choose k. The <b>silhouette</b> helps: near 1 means clear groups, near 0 means that they touch.</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.cluster import KMeans
+from sklearn.metrics import silhouette_score
+
+for k in range(2, 7):
+    km = KMeans(k, n_init=20, random_state=1).fit(Z)
+    print(k, &quot;groups, silhouette&quot;, round(silhouette_score(Z, km.labels_), 2))
+
+d[&quot;group&quot;] = KMeans(3, n_init=20, random_state=1).fit_predict(Z)
+show = d.groupby(&quot;group&quot;)[cols].median().round(1)
+show[&quot;countries&quot;] = d.groupby(&quot;group&quot;).size()
+show[&quot;for example&quot;] = d.sort_values(&quot;population&quot;).groupby(&quot;group&quot;)[&quot;country&quot;].apply(lambda s: &quot;, &quot;.join(s.tail(3)))
+show</textarea></div><p class="says"><b>What it shows.</b> The silhouettes are only middling. So the world has no sharp borders here, and the groups are a useful simplification, not a discovery. Describe each group with the medians of the original columns.</p><h3>Your turn</h3><p class="task">Make <b>4</b> groups with the same settings. How many countries are in the largest group? Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="python/countries_2022.csv" data-check="len(set(labels)) == 4 and answer == max(list(labels).count(i) for i in range(4))" data-solution="import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.cluster import KMeans
+
+labels = KMeans(4, n_init=20, random_state=1).fit_predict(Z)
+answer = pd.Series(labels).value_counts().max()
+print(answer)"><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+from sklearn.preprocessing import StandardScaler
+
+d = pd.read_csv(&quot;countries_2022.csv&quot;).dropna()
+cols = [&quot;gdp_per_person&quot;, &quot;energy_per_person_kwh&quot;, &quot;co2_per_person&quot;, &quot;renewable_electricity_pct&quot;]
+X = d[cols].copy()
+X[cols[:3]] = np.log10(X[cols[:3]])     # money, energy and CO₂ are very uneven
+Z = StandardScaler().fit_transform(X)   # mean 0, spread 1
+from sklearn.cluster import KMeans
+
+labels = KMeans(____, n_init=20, random_state=1).____(Z)
+answer = pd.Series(labels).value_counts().max()
+print(answer)</textarea></div><p class="care"><b>Take care.</b> K-means always finds k groups, even in pure noise. Ask whether the groups come back with other settings or with half of the data.</p><div class="nextprev"><a class="btn ghost" href="#lesson-17">Previous</a><a class="btn" href="#lesson-19">Next lesson</a></div></section><section class="tl step" id="lesson-19"><p class="eyebrow">Lesson 19 of 22 <span>Many variables at once</span></p><h2>Several outcomes: MANOVA and LDA</h2><p>Four measurements for each flower, three species. Four separate ANOVAs would ignore that the measurements belong together. <b>MANOVA</b> tests all four at once. <b>Linear discriminant analysis</b> then finds the mix that separates the groups best.</p><div class="lab" data-lang="python" data-files="episode-29/iris.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+import matplotlib.pyplot as plt
+from statsmodels.multivariate.manova import MANOVA
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis as LDA
+from sklearn.model_selection import cross_val_predict
+iris = pd.read_csv(&quot;iris.csv&quot;)
+cols = [&quot;petal_length&quot;, &quot;petal_width&quot;, &quot;sepal_length&quot;, &quot;sepal_width&quot;]
+
+test = MANOVA.from_formula(&quot; + &quot;.join(cols) + &quot; ~ species&quot;, data=iris).mv_test()
+print(test.results[&quot;species&quot;][&quot;stat&quot;].iloc[:2].astype(float).round(4))
+
+P = LDA().fit(iris[cols], iris[&quot;species&quot;]).transform(iris[cols])
+for s in iris[&quot;species&quot;].unique():
+    k = iris[&quot;species&quot;] == s
+    plt.scatter(P[k, 0], P[k, 1], s=22, label=s)
+plt.xlabel(&quot;First discriminant&quot;)
+plt.ylabel(&quot;Second discriminant&quot;)
+plt.legend()
+plt.show()
+
+guess = cross_val_predict(LDA(), iris[cols], iris[&quot;species&quot;], cv=10)
+pd.crosstab(iris[&quot;species&quot;], guess)</textarea></div><p class="says"><b>What it shows.</b> Wilks’ lambda is the share of the spread that the species do <b>not</b> explain. Here it is about 2%. In the picture, one direction already separates the species. The table shows the cross-validated guesses: only a handful of the 150 flowers land in the wrong place.</p><h3>Your turn</h3><p class="task">Repeat the cross-validated guess with only the two <b>sepal</b> columns. Store the share of correct guesses in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-29/iris.csv" data-check="set(cols) == {&quot;sepal_length&quot;,&quot;sepal_width&quot;} and abs(answer - (guess == iris[&quot;species&quot;]).mean()) &lt; 1e-12" data-solution="import pandas as pd
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis as LDA
+from sklearn.model_selection import cross_val_predict
+iris = pd.read_csv(&quot;iris.csv&quot;)
+
+cols = [&quot;sepal_length&quot;, &quot;sepal_width&quot;]
+guess = cross_val_predict(LDA(), iris[cols], iris[&quot;species&quot;], cv=10)
+answer = (guess == iris[&quot;species&quot;]).mean()
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from sklearn.discriminant_analysis import LinearDiscriminantAnalysis as LDA
+from sklearn.model_selection import cross_val_predict
+iris = pd.read_csv(&quot;iris.csv&quot;)
+
+cols = ____
+guess = cross_val_predict(LDA(), iris[cols], iris[&quot;species&quot;], cv=____)
+answer = (guess == iris[&quot;species&quot;]).mean()
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> PCA does not know the groups and looks for spread. LDA knows them and looks for separation. Do not mix them up.</p><div class="nextprev"><a class="btn ghost" href="#lesson-18">Previous</a><a class="btn" href="#lesson-20">Next lesson</a></div></section><section class="tl step" id="lesson-20"><p class="eyebrow">Lesson 20 of 22 <span>Many variables at once</span></p><h2>Trees and forests</h2><p>A decision tree asks simple questions one after the other. A <b>random forest</b> lets hundreds of trees vote, each grown on a random part of the data. It finds curves and interactions on its own. The data: 4,601 emails, and whether they were spam.</p><div class="lab" data-lang="python" data-files="episode-27/spam.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.linear_model import LogisticRegression
+from sklearn.pipeline import make_pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import confusion_matrix
+from sklearn.inspection import permutation_importance
+mail = pd.read_csv(&quot;spam.csv&quot;)
+X, y = mail.drop(columns=&quot;spam&quot;), mail[&quot;spam&quot;]
+A, B, a, b = train_test_split(X, y, test_size=.3, random_state=1, stratify=y)
+
+line = make_pipeline(StandardScaler(), LogisticRegression()).fit(A, a)
+forest = RandomForestClassifier(150, min_samples_leaf=3, random_state=1).fit(A, a)
+
+print(&quot;always say no spam:&quot;, round(1 - b.mean(), 3))
+print(&quot;logistic regression:&quot;, round(line.score(B, b), 3))
+print(&quot;random forest:      &quot;, round(forest.score(B, b), 3))
+print(confusion_matrix(b, forest.predict(B)))
+
+imp = permutation_importance(forest, B, b, n_repeats=5, random_state=1)
+pd.Series(imp.importances_mean, index=X.columns, name=&quot;accuracy lost without it&quot;).sort_values(ascending=False).round(3)</textarea></div><p class="says"><b>What it shows.</b> All numbers come from the 30% of emails that the models never saw. The forest beats the straight-line model. In the small table, the rows are the truth and the columns the guess. Top right are good emails that would vanish into the spam folder: usually the worse mistake.</p><h3>Your turn</h3><p class="task">Of the emails that the forest calls spam, what share really is spam? That is the <b>precision</b>. Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-27/spam.csv" data-check="abs(answer - b[forest.predict(B) == 1].mean()) &lt; 1e-12" data-solution="import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+mail = pd.read_csv(&quot;spam.csv&quot;)
+X, y = mail.drop(columns=&quot;spam&quot;), mail[&quot;spam&quot;]
+A, B, a, b = train_test_split(X, y, test_size=.3, random_state=1, stratify=y)
+forest = RandomForestClassifier(150, min_samples_leaf=3, random_state=1).fit(A, a)
+
+guess = forest.predict(B)
+answer = b[guess == 1].mean()
+print(round(answer, 3))"><textarea spellcheck="false" aria-label="Python code">
+import pandas as pd
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+mail = pd.read_csv(&quot;spam.csv&quot;)
+X, y = mail.drop(columns=&quot;spam&quot;), mail[&quot;spam&quot;]
+A, B, a, b = train_test_split(X, y, test_size=.3, random_state=1, stratify=y)
+forest = RandomForestClassifier(150, min_samples_leaf=3, random_state=1).fit(A, a)
+
+guess = forest.predict(____)
+answer = b[____].mean()
+print(round(answer, 3))</textarea></div><p class="care"><b>Take care.</b> A forest predicts well but explains little. If your question is “how much does x change y”, a regression is the better tool.</p><div class="nextprev"><a class="btn ghost" href="#lesson-19">Previous</a><a class="btn" href="#lesson-21">Next lesson</a></div></section><section class="tl step" id="lesson-21"><p class="eyebrow">Lesson 21 of 22 <span>Many variables at once</span></p><h2>Data in time: trend, season, forecast</h2><p>Rows in time are not independent: this January resembles last January. First split the series into trend, season and rest. Then test a forecast on years that you <b>hide</b>. The data: 20 years of monthly temperature in Nottingham, England.</p><div class="lab" data-lang="python" data-files="episode-3/nottingham.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from statsmodels.tsa.seasonal import seasonal_decompose
+from statsmodels.tsa.holtwinters import ExponentialSmoothing
+n = pd.read_csv(&quot;nottingham.csv&quot;)
+t = pd.Series(n[&quot;temp_c&quot;].values, index=pd.date_range(&quot;1920-01-01&quot;, periods=len(n), freq=&quot;MS&quot;))
+
+seasonal_decompose(t, model=&quot;additive&quot;).plot()
+plt.show()
+
+train, test = t[:&quot;1937&quot;], t[&quot;1938&quot;:]
+same = np.array(list(train[-12:]) * 2)                 # simply repeat the last year
+hw = ExponentialSmoothing(train, seasonal=&quot;add&quot;, seasonal_periods=12).fit().forecast(24)
+
+print(&quot;mean miss, repeat last year:&quot;, round(np.abs(test.values - same).mean(), 2), &quot;°C&quot;)
+print(&quot;mean miss, Holt-Winters:    &quot;, round(np.abs(test.values - hw.values).mean(), 2), &quot;°C&quot;)</textarea></div><p class="says"><b>What it shows.</b> The season is a clean wave of about 13 °C from winter to summer. The trend moves by a fraction of that. Holt-Winters uses all the years, not only the last one, and misses by less than a simple copy.</p><h3>Your turn</h3><p class="task">A second simple forecast: for each month, the <b>average of all training years</b>. Calculate its mean miss in the two hidden years. Store it in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-3/nottingham.csv" data-check="abs(answer - (test[&quot;temp_c&quot;] - test[&quot;month&quot;].map(train.groupby(&quot;month&quot;)[&quot;temp_c&quot;].mean())).abs().mean()) &lt; 1e-9" data-solution="import numpy as np
+import pandas as pd
+n = pd.read_csv(&quot;nottingham.csv&quot;)
+train, test = n[n[&quot;year&quot;] &lt; 1938], n[n[&quot;year&quot;] &gt;= 1938]
+
+by_month = train.groupby(&quot;month&quot;)[&quot;temp_c&quot;].mean()
+forecast = test[&quot;month&quot;].map(by_month)
+answer = (test[&quot;temp_c&quot;] - forecast).abs().mean()
+print(round(answer, 2))"><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+n = pd.read_csv(&quot;nottingham.csv&quot;)
+train, test = n[n[&quot;year&quot;] &lt; 1938], n[n[&quot;year&quot;] &gt;= 1938]
+
+by_month = train.groupby(____)[&quot;temp_c&quot;].____
+forecast = test[&quot;month&quot;].map(by_month)
+answer = (test[&quot;temp_c&quot;] - forecast).____.mean()
+print(round(answer, 2))</textarea></div><p class="care"><b>Take care.</b> Never shuffle a time series for the test. A model that has seen March may not be tested on February.</p><div class="nextprev"><a class="btn ghost" href="#lesson-20">Previous</a><a class="btn" href="#lesson-22">Next lesson</a></div></section><section class="tl step" id="lesson-22"><p class="eyebrow">Lesson 22 of 22 <span>Many variables at once</span></p><h2>Capstone: a complete analysis</h2><p>Everything in one script. The question: <b>what goes with the salary of a baseball player?</b> The data: 263 players of the 1986 season, salary in thousand dollars. The order is always the same: look, choose, fit, check, test on new rows, write.</p><div class="lab" data-lang="python" data-files="episode-25/baseball.csv" data-check="" data-solution=""><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+import matplotlib.pyplot as plt
+from statsmodels.stats.outliers_influence import variance_inflation_factor as vif
+d = pd.read_csv(&quot;baseball.csv&quot;)
+
+# 1. look
+d[&quot;log_salary&quot;] = np.log(d[&quot;Salary&quot;])
+print(&quot;rows&quot;, len(d), &quot; gaps&quot;, d.isna().sum().sum(), &quot; skew&quot;, round(d[&quot;Salary&quot;].skew(), 1), &quot;-&gt;&quot;, round(d[&quot;log_salary&quot;].skew(), 1))
+
+# 2. choose by thinking: what he did this year, and his experience, which may bend
+f = &quot;log_salary ~ Hits + Walks + Years + I(Years**2)&quot;
+m = smf.ols(f, data=d).fit()
+print(m.summary().tables[1])
+
+# 3. check
+print(&quot;VIF of Hits and Walks:&quot;, [float(round(vif(m.model.exog, i), 1)) for i in (1, 2)])
+
+# 4. new players: ten folds
+fold = np.random.default_rng(1).permutation(len(d)) % 10
+guess = pd.concat([smf.ols(f, d[fold != k]).fit().predict(d[fold == k]) for k in range(10)]).sort_index()
+print(&quot;R² seen&quot;, round(m.rsquared, 2), &quot; R² new&quot;, round(1 - ((d[&quot;log_salary&quot;] - guess)**2).sum() / ((d[&quot;log_salary&quot;] - d[&quot;log_salary&quot;].mean())**2).sum(), 2))
+
+# 5. show
+years = pd.DataFrame({&quot;Years&quot;: range(1, 21), &quot;Hits&quot;: d[&quot;Hits&quot;].mean(), &quot;Walks&quot;: d[&quot;Walks&quot;].mean()})
+plt.scatter(d[&quot;Years&quot;], d[&quot;Salary&quot;], s=14, alpha=.5)
+plt.plot(years[&quot;Years&quot;], np.exp(m.predict(years)), lw=3, color=&quot;#c9580a&quot;)
+plt.xlabel(&quot;Years in the league&quot;)
+plt.ylabel(&quot;Salary (thousand $)&quot;)
+plt.show()</textarea></div><p class="says"><b>What it shows.</b> Three sentences for the report. Pay rises steeply in the first years, is highest after about 13, then falls. Among players with the same experience, ten more hits go with 5 to 6% more salary. The model explains more than half of the differences in log salary, also for players it had not seen.</p><h3>Your turn</h3><p class="task">Finish the report yourself: by how many percent does the salary rise with <b>ten more walks</b>, when hits and years stay the same? Store the percentage in <code>answer</code>. Replace each <code>____</code>.</p><div class="lab" data-lang="python" data-files="episode-25/baseball.csv" data-check="abs(answer - (__import__(&quot;numpy&quot;).exp(10*m.params[&quot;Walks&quot;])-1)*100) &lt; 1e-9" data-solution="import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+d = pd.read_csv(&quot;baseball.csv&quot;)
+d[&quot;log_salary&quot;] = np.log(d[&quot;Salary&quot;])
+m = smf.ols(&quot;log_salary ~ Hits + Walks + Years + I(Years**2)&quot;, data=d).fit()
+
+answer = (np.exp(10 * m.params[&quot;Walks&quot;]) - 1) * 100
+print(round(answer, 1), &quot;% more&quot;)
+# My sentence for the report:"><textarea spellcheck="false" aria-label="Python code">
+import numpy as np
+import pandas as pd
+import statsmodels.formula.api as smf
+d = pd.read_csv(&quot;baseball.csv&quot;)
+d[&quot;log_salary&quot;] = np.log(d[&quot;Salary&quot;])
+m = smf.ols(&quot;log_salary ~ Hits + Walks + Years + I(Years**2)&quot;, data=d).fit()
+
+answer = (np.exp(____) - 1) * 100
+print(round(answer, 1), &quot;% more&quot;)
+# My sentence for the report:</textarea></div><p class="care"><b>Take care.</b> Write down what you tried, not only what worked. The reader should know how many models you looked at.</p><div class="nextprev"><a class="btn ghost" href="#lesson-21">Previous</a><a class="btn" href="../../../research/">Start a study</a></div></section></div></div></main>
+<footer class="foot noprint"><div class="wrap"><div class="g"><div><img src="../../../sl/sahil-lab.webp" alt="Sahil Lab" width="190" height="46" loading="lazy" style="height:auto"><p style="margin-top:18px;max-width:34ch">See it. Question it. Experiment with it. Understand it.</p></div>
+<div><h2>Learn</h2><ul><li><a href="../../../curriculum/">29 episodes</a></li><li><a href="../../../playground/">Statistics Playground</a></li><li><a href="../../../research/">Think Like a Researcher</a></li><li><a href="../../../coding/">Learn the Tools</a></li></ul></div>
+<div><h2>Use</h2><ul><li><a href="../../../resources/">Reference library</a></li><li><a href="../../../resources/which-test/">Which test should I use?</a></li><li><a href="../../../my-learning/challenge/">Daily challenge</a></li><li><a href="../../../my-learning/notebook/">Notebook</a></li><li><a href="../../../data-ai-studio/">Data AI Studio</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="../../../about/">About and method</a></li><li><a href="../../../data/index.html">Data sources</a></li><li><a href="../../../about/#privacy">Privacy</a></li><li><a href="https://github.com/sahiljangra12/stats-you-can-see/issues/new">Give feedback</a></li><li><a href="https://www.instagram.com/research.sahil/">Instagram</a></li><li><a href="https://github.com/sahiljangra12/stats-you-can-see">Source code</a></li></ul></div></div>
+<div class="end">Datawise is a free project of Sahil Lab. The films and lessons are the series Stats You Can See. No account, no tracking. Your progress stays in this browser.</div></div></footer>
+<nav class="tabbar noprint" aria-label="Main, small screens"><a href="../../../index.html"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a><a href="../../../curriculum/"><svg class="ic" aria-hidden="true"><use href="#i-learn"/></svg><span>Learn</span></a><a href="../../../playground/" aria-current=page><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg><span>Explore</span></a><a href="../../../my-learning/"><svg class="ic" aria-hidden="true"><use href="#i-me"/></svg><span>My Learning</span></a><button id="b-more" type="button"><svg class="ic" aria-hidden="true"><use href="#i-more"/></svg><span>More</span></button></nav>
+<div class="toast" role="status" aria-live="polite"></div><script type="module" src="../../../sl/js/app.js"></script><script defer src="../../../assets/vendor/codemirror/codemirror.min.js"></script><script defer src="../../../assets/js/runner.js"></script><script defer src="../../../assets/js/site.js"></script><script type="module" src="../../../sl/js/words.js"></script><script type="module" src="../../../sl/js/ide.js"></script><script type="module" src="../../../sl/js/track.js"></script></body></html>

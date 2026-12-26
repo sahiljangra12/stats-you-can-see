@@ -5,7 +5,7 @@ import shell as H, illus as I, course
 from shell import R,page,ph,ic,esc
 CH,EP=course.build(); BY={e["n"]:e for e in EP}; CTX=dict(CH=CH,EP=EP,BY=BY)
 def js(n,o): (R/f"sl/json/{n}.json").write_text(json.dumps(o,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
-import playground,research,coding,resources,learning,questions,words,lessons
+import playground,research,coding,resources,learning,questions,words,lessons,advanced
 js("course",dict(chapters=CH,eps=EP)); js("questions",questions.Q)
 for m in (playground,research,resources): m.data(CTX,js)
 words.data(js)
@@ -49,7 +49,7 @@ def curriculum():
     page("curriculum/index.html","Curriculum: 29 episodes","All 29 episodes of Stats You Can See as a journey, as cards or as a list, with search, filters and your own progress.",body,"learn",("curriculum.js",),find=("Curriculum","All 29 episodes, with filters and progress","Page","learn course lessons"))
     for e in EP: H.FIND.append(dict(t=f'{e["n"]}. {e["t"]}',d=e["d"]+" Film: "+e["film"],u=f'episodes/{e["n"]}/index.html',k="Episode",w=e["key"]))
 home(); curriculum()
-for m in (playground,research,coding,resources,learning,words,lessons): m.pages(CTX)
+for m in (playground,research,coding,resources,learning,words,lessons,advanced): m.pages(CTX)
 page("404.html","Page not found","This page does not exist.",'<div class="wrap" style="padding-block:14vh"><h1>This page is not here</h1><p class="lead" style="margin:18px 0 26px">It may have moved. Search for it, or start again from the front page.</p><div class="row"><a class="btn pri" href="{up}index.html">Front page</a><button class="btn" data-find>Search</button></div></div>',noindex=True)
 p=R/"404.html"; s=p.read_text(); import re; s=re.sub(r'(href|src)="(?!http|#|data:)([^"]*)"',lambda m:f'{m[1]}="/stats-you-can-see/{m[2]}"',s).replace('data-root=""','data-root="/stats-you-can-see/"'); p.write_text(s)
 js("find",H.FIND)

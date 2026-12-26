@@ -69,3 +69,10 @@ python3 redesign/preview.py /some/folder   # private preview copy
 - Data AI Studio opens in its own tab. Data is not handed over automatically.
 
 Going back to the old design: `git checkout 0760586 -- .` and commit.
+
+## Advanced courses (26 Dec 2026)
+- `learn/python/advanced/` (22 lessons), `learn/r/advanced/` (21), `learn/excel/advanced/` (18 and a workbook). Content in `content/adv_python.py`, `adv_r.py`, `adv_excel.py`; pages in `content/advanced.py`; workbook in `workbook.py`. Level 1 (the first 12 lessons) is unchanged.
+- `sl/js/formula-plus.js` adds LINEST, T.TEST, CHISQ.TEST, F.DIST.RT and text functions to the practice sheet. All 278 formula cells were compared with LibreOffice: no difference.
+- `sl/js/track.js` shows the two levels and the progress. `sl/logo/`: official logos from Devicon. Excel, SPSS and Stata have our own signs, because their logos may not be used freely.
+- SPSS: `sl/downloads/multiple-analysis.sps` was run in GNU PSPP and agrees with Python. The Stata file was not run in Stata.
+- Test: `python3 redesign/tests/advanced.py [python|r|excel|look]`.
