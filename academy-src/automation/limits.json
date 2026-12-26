@@ -1,6 +1,6 @@
 {
  "note": "Only the owner changes this file. No job writes to it.",
- "paused": true,
+ "paused": false,
  "budget_usd": 0,
  "network": {"requests": 140, "seconds": 900},
  "discovery": {"topics_a_day": 3, "papers_a_day": 10, "list_length": 300}
