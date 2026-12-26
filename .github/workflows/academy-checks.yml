@@ -50,3 +50,10 @@ jobs:
           (cd .. && python -m http.server 8123 >/dev/null 2>&1 &)
           sleep 2
           AXE=/tmp/axe/node_modules/axe-core/axe.min.js python academy-src/tests/site.py
+      - name: Clarifications, mistakes laboratory, paths, register, reproduction, lesson tools
+        working-directory: stats-you-can-see
+        run: |
+          python plus-src/tests/check_numbers.py
+          (python plus-src/tests/serve.py 8130 .. >/dev/null 2>&1 &)
+          sleep 2
+          BASE=http://localhost:8130/stats-you-can-see/ AXE=/tmp/axe/node_modules/axe-core/axe.min.js python plus-src/tests/site.py
