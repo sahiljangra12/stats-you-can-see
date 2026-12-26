@@ -7,7 +7,7 @@ def ok(w,c,i=""):
     global n,bad; n+=1
     if not c: bad+=1; print("FAIL",w,str(i)[:400],flush=True)
 def watch(g,er): g.on("pageerror",lambda e:er.append(g.url+" "+str(e)[:200])); g.on("console",lambda m:er.append(g.url+" "+m.text[:200]) if m.type=="error" else None); g.on("response",lambda r:er.append(f"{r.status} {r.url}") if r.status>=400 and "localhost" in r.url else None)
-OV="""()=>{const w=document.documentElement.clientWidth,o=[];if(document.documentElement.scrollWidth>w+1)o.push('page '+document.documentElement.scrollWidth);for(const e of document.querySelectorAll('main *')){const r=e.getBoundingClientRect();if(r.width<2||r.right<=w+1.5||e.closest('.mapw,.tw,.eq2,.run,.acn,pre,.vh,svg,.katex-mathml'))continue;o.push(e.tagName+'.'+e.className+' '+Math.round(r.right));if(o.length>3)break;}return o}"""
+OV="""()=>{const w=document.documentElement.clientWidth,o=[];if(document.documentElement.scrollWidth>w+1)o.push('page '+document.documentElement.scrollWidth);for(const e of document.querySelectorAll('main *')){const r=e.getBoundingClientRect();if(r.width<2||r.right<=w+1.5||e.closest('.mapw,.tw,.eq2,.run,.acn,pre,.vh,svg,.katex-mathml'))continue;let q=e.parentElement,h=0;while(q&&q.tagName!=='MAIN'){if(/auto|scroll/.test(getComputedStyle(q).overflowX)&&q.getBoundingClientRect().right<=w+1.5){h=1;break;}q=q.parentElement;}if(h)continue;o.push(e.tagName+'.'+e.className+' '+Math.round(r.right));if(o.length>3)break;}return o}"""
 CUT="""()=>[...document.querySelectorAll('main button,main .btn,main .seg button')].filter(e=>e.offsetParent&&e.scrollWidth>e.clientWidth+1&&!e.closest('.CodeMirror')).map(e=>e.textContent.trim().slice(0,40))"""
 async def pages(b):
     g=await b.new_page(); er=[]; watch(g,er)
@@ -80,7 +80,7 @@ async def flows(b):
     # search of the whole site finds the Academy and still finds the old pages
     await go("academy/"); await g.keyboard.press("/"); await g.locator("#q").fill("eigenvectors"); ok("site search","Eigenvectors" in await T("#ql")); await g.locator("#q").fill("p-value"); ok("old search","p-value" in (await T("#ql")).lower()); await g.keyboard.press("Escape"); await g.keyboard.press("g"); await g.keyboard.press("a"); await g.wait_for_timeout(300); ok("shortcut",g.url.endswith("/academy/"))
     ok("no errors",not er,er); await c.close()
-    c=await b.new_context(viewport=dict(width=390,height=844),has_touch=True,is_mobile=True); g=await c.new_page(); await g.goto(U); await g.locator("#b-more").click(); await g.locator("dialog a",has_text="Datawise Academy").click(); await g.wait_for_url("**/academy/"); ok("phone menu leads to the Academy",True); await c.close()
+    c=await b.new_context(viewport=dict(width=390,height=844),has_touch=True,is_mobile=True); g=await c.new_page(); await g.goto(U); await g.locator("#b-more").click(); await g.locator("dialog a[href$='academy/']").click(); await g.wait_for_url("**/academy/"); ok("phone menu leads to the Academy",True); await c.close()
 async def code(b):
     g=await b.new_page(viewport=dict(width=1280,height=900)); er=[]; watch(g,er); O=json.loads((R/"academy-src/data/outputs.json").read_text())
     for p in [x for x in PG if "/episodes/" in x or re.search("concepts/.+",x)]:

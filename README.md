@@ -12,6 +12,10 @@ Each lesson has seven steps: watch, understand, build the formula, ask a good qu
 
 Nine schools go on where the 29 films end. The pages are in `academy/`, the sources, tests and the nightly job in [`academy-src/`](academy-src/README.md). Nothing in the original course was changed for it, and a test proves that.
 
+## Notes and practice sheets
+
+Every lesson has two pages of notes (formulas, a calculated figure, a worked example) and a practice sheet with 12 mixed questions and answers, on screen and as PDF. Pages and PDF files are in `notes/`, sources in [`notes-src/`](notes-src/README.md).
+
 ## How it is built
 
 Plain HTML, CSS and JavaScript, with no server. Python runs through [Pyodide](https://pyodide.org) and R through [webR](https://docs.r-wasm.org/webr/latest/), inside the reader's browser.

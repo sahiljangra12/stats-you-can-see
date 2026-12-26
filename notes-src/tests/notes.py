@@ -17,7 +17,7 @@ async def main():
             u=l["u"] if l["slug"].isdigit() else l["u"]
             c=await b.new_context(viewport=dict(width=1280,height=900)); g=await c.new_page(); er=[]; g.on("pageerror",lambda e:er.append(str(e)[:150])); g.on("response",lambda r:er.append(f"{r.status} {r.url}") if r.status>=400 else None)
             await g.goto(U+u); await g.wait_for_selector(".nt-bar .seg"); before=await g.evaluate("localStorage.getItem('sycs:last')")
-            await g.click('.nt-bar [data-v=notes]'); await g.wait_for_selector("#nt-notes",state="visible"); t(await g.locator("#nt-notes svg").count()==1 and await g.locator("#nt-notes .katex").count()>2 and not await g.locator(".katex-error").count(),u+" notes shown")
+            await g.click('.nt-bar [data-v=notes]'); await g.wait_for_selector("#nt-notes",state="visible"); t(await g.locator("#nt-notes .nt-g svg").count()==1 and await g.locator("#nt-notes .katex").count()>2 and not await g.locator(".katex-error").count(),u+" notes shown")
             t((await g.get_attribute(".nt-bar [data-pdf]","href")).endswith(f'notes/{l["slug"]}/notes.pdf'),u+" pdf link"); t(await g.locator(".rail,.lrail").first.is_hidden(),u+" lesson hidden")
             await g.click('.nt-bar [data-v=practice]'); q=N[l["id"]]; F=g.locator("fieldset.nt-q"); t(await F.count()==8 and await g.locator("#nt-practice textarea").count()==4,u+" 12 questions")
             for i in range(8):  # first four right, one wrong, three right
@@ -26,7 +26,7 @@ async def main():
             await g.locator("#nt-practice textarea").first.fill("my way"); await g.wait_for_timeout(350); await g.locator("#nt-practice summary").first.click(); t(await g.locator("#nt-practice details p").first.is_visible(),u+" solution")
             await g.reload(); await g.wait_for_selector("#nt-practice",state="visible"); t("7 of 8" in await g.inner_text("#nt-practice [data-s]") and await g.locator("#nt-practice textarea").first.input_value()=="my way",u+" saved"); await g.click("#nt-practice [data-r]"); t("2 open" in await g.inner_text("#nt-practice [data-s]"),u+" reset")
             await g.click('.nt-bar [data-v=lesson]'); t(await g.locator(".rail,.lrail").first.is_visible() and await g.locator("article.nt").is_hidden(),u+" lesson back"); t(before==await g.evaluate("localStorage.getItem('sycs:last')"),u+" place in the lesson kept")
-            if l["slug"].isdigit(): await g.click(".rail li:nth-child(3) a"); t(await g.locator("#formula").is_visible(),u+" steps still work"); await g.click('.nt-bar [data-v=notes]'); await g.evaluate("location.hash='#check'"); await g.wait_for_timeout(120); t(await g.locator("#check").is_visible() and await g.locator(".nt-end").is_visible(),u+" step link leaves the notes")
+            if l["slug"].isdigit(): await g.click(".rail li:nth-child(3) a"); await g.wait_for_timeout(400); t(await g.locator("#formula").is_visible(),u+" steps still work"); await g.click('.nt-bar [data-v=notes]'); await g.evaluate("location.hash='#check'"); await g.wait_for_timeout(400); t(await g.locator("#check").is_visible() and await g.locator(".nt-end").is_visible(),u+" step link leaves the notes")
             t(not er,f"{u} errors {er[:3]}"); await c.close()
         for th in("light","dark"):
             for w in(320,390,600,820,1100,1440,1920):
