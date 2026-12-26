@@ -1,4 +1,6 @@
-# Stats You Can See
+# Datawise
+
+Home of the film series **Stats You Can See**, by Sahil Lab.
 
 Learn statistics from zero, with films, real data, and code that runs in your browser.
 

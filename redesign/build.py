@@ -37,7 +37,7 @@ Asia        70.7
 Europe      77.6
 Oceania     80.7</span></pre><h2 style="margin-top:34px">Do it in code</h2><p class="lead" style="margin:14px 0 22px">Python and R run inside your browser. Excel works in a practice sheet. SPSS and Stata have guides with files to download.</p><a class="btn" href="coding/">Learn the tools</a></div></div></section>
 <section class="sec"><div class="wrap pn" style="padding:clamp(24px,5vw,60px)"><p class="eyebrow">Question of the day</p><div id="today" style="min-height:120px"><h3>A new question every day, with an explanation.</h3><p style="margin-top:22px"><a class="btn pri" href="my-learning/challenge/">Answer it</a></p></div></div></section>'''
-    page("index.html","Stats You Can See | Sahil Lab","Discover statistics through 29 films, interactive experiments, real research and hands-on Python, R and Excel. Free, no account.",body,"home",("home.js",),find=("Home","Front page","Page"))
+    page("index.html","Datawise | Statistics you can see, by Sahil Lab","Discover statistics through 29 films, interactive experiments, real research and hands-on Python, R and Excel. Free, no account.",body,"home",("home.js",),find=("Home","Front page","Page"))
 def curriculum():
     sy='<svg width="0" height="0" style="position:absolute" aria-hidden="true">'+"".join(f'<symbol id="ep-{e["n"]}" viewBox="0 0 320 180">{I.episode(e["n"]).split(">",1)[1][:-6]}</symbol>' for e in EP)+"</svg>"
     sel=lambda i,n,l,o:f'<label class="fld"><span>{l}</span><select id="{i}" name="{n}">{"".join(f"<option value={v!r}>{t}</option>" for v,t in o)}</select></label>'

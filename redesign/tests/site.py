@@ -107,7 +107,7 @@ async def flows(b):
     for f in("/tmp/bad.json","/tmp/bad2.json"): await g.locator("#imf").set_input_files(f); 
     await g.wait_for_timeout(200)
     if await g.locator("dialog [data-y]").count(): await g.locator("dialog [data-y]").first.click()
-    ok("bad backup refused","not a backup" in await toast(),await toast()); await g.locator("#imf").set_input_files("/tmp/bk.json"); await g.locator("dialog [data-y]").click(); await g.wait_for_timeout(1500); await g.wait_for_selector(".ring"); ok("restore","Ana <i>" in await T("#hi"))
+    ok("bad backup refused","not a Datawise backup" in await toast(),await toast()); await g.locator("#imf").set_input_files("/tmp/bk.json"); await g.locator("dialog [data-y]").click(); await g.wait_for_timeout(1500); await g.wait_for_selector(".ring"); ok("restore","Ana <i>" in await T("#hi"))
     # storage switched off: page works and says so
     c2=await b.new_context(viewport=dict(width=1280,height=900)); await c2.add_init_script("Storage.prototype.setItem=function(){throw new DOMException('full','QuotaExceededError')}"); h=await c2.new_page(); e2=[]; h.on("pageerror",lambda e:e2.append(str(e))); await h.goto(U+"my-learning/notebook/"); await h.locator("#nf [name=text]").fill("x"); await h.locator("#nsv").click(); await h.wait_for_timeout(100); ok("full storage is said","not saved" in await h.locator(".toast").inner_text(),await h.locator(".toast").inner_text()); ok("no crash",not e2,e2)
     # no script
@@ -120,7 +120,7 @@ async def width(b):
     P=[p for p in PAGES if not p.startswith("resources/")]+["resources/index.html","resources/which-test/index.html"]+[p for p in PAGES if p.startswith("resources/")][2:60:4]
     for w in(320,360,375,390,430,768,900,1024,1100,1280,1440,1920,2560):
         c=await b.new_context(viewport=dict(width=w,height=800),is_mobile=w<800,has_touch=w<1100); g=await c.new_page()
-        for p in P: await g.goto(U+p); await g.wait_for_timeout(120); r=await g.evaluate(J)+await g.evaluate("[...document.querySelectorAll('.nav,.tabbar')].filter(e=>e.offsetParent||e.getClientRects().length).length===1?[]:['MENU missing or doubled']")+await g.evaluate("(()=>{const h=document.querySelector('.top'),k=[...h.querySelectorAll('.brand,.nav,.in>button,.cont,#b-me')].map(e=>e.getBoundingClientRect()).filter(r=>r.width);return h.querySelector('.in').offsetHeight>78||k.some((r,i)=>i&&r.left<k[i-1].right)||k.at(-1).right>innerWidth||!h.querySelector('.brand img').naturalWidth})()?['HEADER wraps']:[]"); ok(f"width {w} {p}",not r,r)
+        for p in P: await g.goto(U+p); await g.wait_for_timeout(120); r=await g.evaluate(J)+await g.evaluate("[...document.querySelectorAll('.nav,.tabbar')].filter(e=>e.offsetParent||e.getClientRects().length).length===1?[]:['MENU missing or doubled']")+await g.evaluate("(()=>{const h=document.querySelector('.top'),k=[...h.querySelectorAll('.brand,.nav,.in>button,.cont,#b-me')].map(e=>e.getBoundingClientRect()).filter(r=>r.width);return h.querySelector('.in').offsetHeight>78||k.some((r,i)=>i&&r.left<k[i-1].right)||k.at(-1).right>innerWidth||!h.querySelector('.brand>img').naturalWidth||!h.querySelector('.bn img').naturalWidth})()?['HEADER wraps']:[]"); ok(f"width {w} {p}",not r,r)
         await c.close(); print("width",w,"pages",len(P),flush=True)
 async def axe(b):
     src=open(AXE).read(); S={}

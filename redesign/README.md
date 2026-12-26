@@ -1,4 +1,4 @@
-# Stats You Can See: the new platform around the 29 episodes
+# Datawise: the platform around the 29 episodes
 
 Live since 25 December 2026. The design before it is commit `0760586`.
 
