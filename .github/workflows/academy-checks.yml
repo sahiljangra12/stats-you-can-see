@@ -1,0 +1,52 @@
+# Runs for every proposed change. A red result means: do not merge.
+name: Academy checks
+on:
+  pull_request:
+  push:
+    branches: [academy, academy-auto]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          path: stats-you-can-see
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r academy-src/requirements.txt
+        working-directory: stats-you-can-see
+      - name: The original Datawise is untouched
+        working-directory: stats-you-can-see
+        run: |
+          python academy-src/preserve.py
+          python redesign/protect.py
+      - name: Content, numbers, links, security of the automation
+        working-directory: stats-you-can-see
+        run: python academy-src/validate.py
+      - name: The pages belong to their sources
+        working-directory: stats-you-can-see
+        run: |
+          python academy-src/build.py
+          git diff --exit-code --stat -- academy sl sitemap.xml
+      - name: Calculations of the experiments
+        working-directory: stats-you-can-see
+        run: python academy-src/tests/maths.py
+      - name: Browser
+        working-directory: stats-you-can-see
+        run: |
+          playwright install --with-deps chromium
+          npm install --silent --prefix /tmp/axe axe-core@4.10.3
+          (cd .. && python -m http.server 8123 >/dev/null 2>&1 &)
+          sleep 2
+          AXE=/tmp/axe/node_modules/axe-core/axe.min.js python academy-src/tests/site.py

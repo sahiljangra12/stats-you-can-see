@@ -1,0 +1,38 @@
+{
+ "m6_1": {
+  "sha": "b8de7f255ea8c5ddbdcd5157f53ee22e0a26a5b6335c9f0bab16766d86e9f1ef",
+  "out": "eigenvalue by hand      1.0\nshare of bikes          [0.3333 0.6667]\neigenvalues by library  [1.  0.7]\nshare by library        [0.3333 0.6667]\n"
+ },
+ "m6_2": {
+  "sha": "b8de7f255ea8c5ddbdcd5157f53ee22e0a26a5b6335c9f0bab16766d86e9f1ef",
+  "out": "164 of 218 countries have all three numbers\nshare of variance: [0.963 0.031 0.006]\n                        PC1   PC2   PC3\ngdp_per_person         0.57  0.80  0.20\nenergy_per_person_kwh  0.58 -0.22 -0.78\nco2_per_person         0.58 -0.56  0.59\nlowest:  Burundi, Democratic Republic of Congo, Central African Republic\nhighest: Bahrain, United Arab Emirates, Qatar\n"
+ },
+ "m6_3": {
+  "sha": "b8de7f255ea8c5ddbdcd5157f53ee22e0a26a5b6335c9f0bab16766d86e9f1ef",
+  "out": "the direction turns by up to 1.6 degrees in 95% of the draws\nshare of variance, 95% interval: [0.95  0.972]\nraw units: PC1 explains 0.937 and is made of {'gdp_per_person': 0.474, 'energy_per_person_kwh': 0.881, 'co2_per_person': 0.0}\n"
+ },
+ "r7_1": {
+  "sha": "74b0ea8b225ee25cefec407cf6ab66c7628e8f129ca6f6d3586a4dfa01c79026",
+  "out": "fork      alone 1.00   holding Z constant 0.50\npipe      alone 1.49   holding Z constant 0.49\ncollider  alone 0.50   holding Z constant -0.25\n"
+ },
+ "r7_2": {
+  "sha": "74b0ea8b225ee25cefec407cf6ab66c7628e8f129ca6f6d3586a4dfa01c79026",
+  "out": "981 births, 114 to mothers who smoke\nweight on smoking             -269 g   95% interval  -406 to  -131\n… holding weeks constant      -175 g   95% interval  -282 to   -68\nweeks on smoking             -0.76 weeks, interval -1.42 to -0.10\n"
+ },
+ "r7_3": {
+  "sha": "74b0ea8b225ee25cefec407cf6ab66c7628e8f129ca6f6d3586a4dfa01c79026",
+  "out": "difference to explain: 269 g\ngrams U must take away, for each gap in how common it is:\n  10% more common among smokers:   2688 g\n  20% more common among smokers:   1344 g\n  30% more common among smokers:    896 g\n  50% more common among smokers:    538 g\n"
+ },
+ "a5_1": {
+  "sha": "4bec7b1dd115cc719b8546a9fceb93c19cf66371ed2912d10444bc92e447fcb0",
+  "out": "[[1.   0.   0.   0.   0.  ]\n [0.88 0.12 0.   0.   0.  ]\n [0.42 0.29 0.29 0.   0.  ]\n [0.28 0.24 0.29 0.19 0.  ]\n [0.34 0.06 0.24 0.11 0.26]]\nevery row sums to 1:    True\nnothing from the future: True\nshape in, shape out:    (5, 8) (5, 8)\n"
+ },
+ "a5_2": {
+  "sha": "4bec7b1dd115cc719b8546a9fceb93c19cf66371ed2912d10444bc92e447fcb0",
+  "out": "same results, only shuffled: True\n"
+ },
+ "a5_3": {
+  "sha": "4bec7b1dd115cc719b8546a9fceb93c19cf66371ed2912d10444bc92e447fcb0",
+  "out": "    d   spread of q·k   words used, raw   words used, scaled   learning signal, raw\n    4          2.0             4.72                7.29               0.0642\n   16          4.0             2.35                7.06               0.0379\n   64          8.0             1.55                7.03               0.0199\n  256         16.0             1.24                7.00               0.0099\n 1024         32.1             1.12                6.97               0.0053\n"
+ }
+}

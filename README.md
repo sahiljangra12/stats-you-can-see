@@ -8,6 +8,10 @@ Learn statistics from zero, with films, real data, and code that runs in your br
 
 Each lesson has seven steps: watch, understand, build the formula, ask a good question, do real research, do it in code (Python, R or Excel), and check yourself. There are also three short courses: Python, R and Excel for data science.
 
+## Datawise Academy
+
+Nine schools go on where the 29 films end. The pages are in `academy/`, the sources, tests and the nightly job in [`academy-src/`](academy-src/README.md). Nothing in the original course was changed for it, and a test proves that.
+
 ## How it is built
 
 Plain HTML, CSS and JavaScript, with no server. Python runs through [Pyodide](https://pyodide.org) and R through [webR](https://docs.r-wasm.org/webr/latest/), inside the reader's browser.

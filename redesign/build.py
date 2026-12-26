@@ -36,6 +36,7 @@ Americas    73.6
 Asia        70.7
 Europe      77.6
 Oceania     80.7</span></pre><h2 style="margin-top:34px">Do it in code</h2><p class="lead" style="margin:14px 0 22px">Python and R run inside your browser. Excel works in a practice sheet. SPSS and Stata have guides with files to download.</p><a class="btn" href="coding/">Learn the tools</a></div></div></section>
+<!--academy--><section class="sec"><div class="wrap duo" style="align-items:end"><div><h2>Ready for more? The Academy</h2><p class="lead" style="margin-top:14px">Nine schools go on where the films end: mathematics, causal research, machine learning and AI. The first three lessons are open, each from the idea to your own investigation.</p></div><div class="row"><a class="btn" href="academy/">Enter the Academy</a></div></div></section><!--/academy-->
 <section class="sec"><div class="wrap pn" style="padding:clamp(24px,5vw,60px)"><p class="eyebrow">Question of the day</p><div id="today" style="min-height:120px"><h3>A new question every day, with an explanation.</h3><p style="margin-top:22px"><a class="btn pri" href="my-learning/challenge/">Answer it</a></p></div></div></section>'''
     page("index.html","Datawise | Statistics you can see, by Sahil Lab","Discover statistics through 29 films, interactive experiments, real research and hands-on Python, R and Excel. Free, no account.",body,"home",("home.js",),find=("Home","Front page","Page"))
 def curriculum():
