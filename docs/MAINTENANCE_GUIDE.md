@@ -3,7 +3,8 @@
 ## Build
 
 ```
-python3 redesign/build.py && git checkout -q learn/excel
+python3 redesign/build.py
+git checkout -q -- "learn/excel/*.xlsx"   # the workbook gets a new date inside, its content is the same
 python3 academy-src/build.py
 python3 academy-src/build.py     # twice: the version number depends on the search list
 ```
