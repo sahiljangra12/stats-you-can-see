@@ -43,7 +43,7 @@ async def flows(b):
     await g.locator("#ob").click(); await g.locator("dialog [name=name]").fill("Ana <i>"); await g.locator("dialog [name=goal][value=academic]").check(); await g.locator("dialog [name=level][value='1']").check(); await g.locator("dialog [name=interests]").first.check(); await g.locator("dialog .pri").click(); await g.wait_for_timeout(200)
     ok("profile used","Ana <i>" in await T("#hi") and "academic research" in await T("#sub")); await g.reload(); await g.wait_for_selector(".ring"); ok("profile kept","Ana <i>" in await T("#hi"))
     # home
-    await go(""); await g.wait_for_timeout(500); ok("greeting","Ana" in await T("#hello")); a=await T("#h-n"); await g.wait_for_timeout(700); ok("hero samples live",a!=await T("#h-n")); await g.locator("#h-run").click(); a=await T("#h-n"); await g.wait_for_timeout(500); ok("hero pause",a==await T("#h-n"))
+    await go(""); await g.wait_for_timeout(500); ok("greeting","Ana" in await T("#hello")); await g.locator("#hero").scroll_into_view_if_needed(); await g.wait_for_timeout(400); a=await T("#h-n"); await g.wait_for_timeout(700); ok("hero samples live",a!=await T("#h-n")); await g.locator("#h-run").click(); a=await T("#h-n"); await g.wait_for_timeout(500); ok("hero pause",a==await T("#h-n"))
     for i in range(await g.locator("#h-shape button").count()): await g.locator("#h-shape button").nth(i).click(); ok(f"hero shape {i}",re.match(r"^[\d.]+$",await T("#h-mu")) and abs(float(await T("#h-se"))/float(await T("#h-th"))-1)<.2,(await T("#h-se"),await T("#h-th")))
     m0=await T("#h-mu"); await g.locator("#hero").focus(); await g.keyboard.press("ArrowUp"); await g.keyboard.press("ArrowRight"); ok("hero keyboard",await T("#h-mu") is not None)
     for i in range(6):

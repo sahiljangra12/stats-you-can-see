@@ -76,3 +76,8 @@ Going back to the old design: `git checkout 0760586 -- .` and commit.
 - `sl/js/track.js` shows the two levels and the progress. `sl/logo/`: official logos from Devicon. Excel, SPSS and Stata have our own signs, because their logos may not be used freely.
 - SPSS: `sl/downloads/multiple-analysis.sps` was run in GNU PSPP and agrees with Python. The Stata file was not run in Stata.
 - Test: `python3 redesign/tests/advanced.py [python|r|excel|look]`.
+
+## New look (26 Dec 2026)
+- One typeface, Inter (`sl/fonts/inter-latin-opsz-normal.woff2`, SIL Open Font License), true black in the dark look, glass bars, floating bar on phones, capsule bar on tablets, sheets that can be pulled down. The styles are the last blocks of `sl/css/sl.css`.
+- `sl/js/universe.js` draws the first screen of the front page and of the Academy with WebGL. The numbers beside each shape are counted from the points or calculated. Without WebGL a flat drawing appears, with reduced motion nothing moves, and a button stops the show.
+- Lessons, films, data, addresses and saved progress did not change: `python3 redesign/protect.py` and `python3 academy-src/preserve.py`.

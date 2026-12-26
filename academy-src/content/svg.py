@@ -37,3 +37,19 @@ def atlas(up,cls=""):
     for i,k in enumerate("msrcdaept"): o.append(f'<text class="rw" x="0" y="{34+i*74-22}">{SHORT[k]}</text>')
     for e in EPISODES: x,y=P[e["id"]]; o.append(f'<circle{f' id="{e["id"]}"' if cls=="live" else ""} class="ep0{" on" if e["status"]=="lesson" else ""}" data-id="{e["id"]}" cx="{x:.0f}" cy="{y:.0f}" r="{7 if e["status"]=="lesson" else 4.6}"><title>{e["t"]}</title></circle>')
     return f'<svg class="amap {cls}" viewBox="0 -4 {W} {Hh+4}" role="img" aria-label="Map of the 90 episodes. Each row is a school. Further right means that more preparation is needed. Lines join an episode to what it builds on.">{"".join(o)}</svg>'
+
+def cover(i):
+    """Small pictures for the lesson cards. Drawn from the real calculation of the lesson."""
+    import math,random; r=random.Random(4); o=[]; X=lambda x:200+x*74; Y=lambda y:125-y*74
+    if i=="m6":
+        for k in range(48):
+            t=k/48*2*math.pi; x,y=math.cos(t),math.sin(t); a,b=(2*x+y)*.5,(x+2*y)*.5; q=abs(x+y)>1.4 or abs(x-y)>1.4; o.append(f'<path d="M{X(x*.42):.1f} {Y(y*.42):.1f}L{X(a):.1f} {Y(b):.1f}" stroke="{"#ffb84a" if q else "#5aa2ff"}" stroke-opacity="{1 if q else .45}" stroke-width="{2.6 if q else 1.2}"/>')
+    elif i=="r7":
+        for _ in range(420):
+            x,y=r.gauss(0,1),r.gauss(0,1); s=x+y>1; o.append(f'<circle cx="{200+x*58:.1f}" cy="{125-y*40:.1f}" r="{2.6 if s else 1.9}" fill="{"#ff7a66" if s else "#6d6e78"}"/>')
+    else:
+        w="Maya bathed the dog because it was muddy".split(); P=[(.7,1.7),(-.9,.9),(-1.2,-.5),(1.9,.15),(-1.4,.2),(.35,-.3),(-.8,-1.1),(.8,-1.5)]; e=[math.exp((1.6*a-.3*b)*.55) for a,b in P]; T=sum(e); x=lambda j:34+j*47.5
+        for j,v in enumerate(e):
+            if j!=5: o.append(f'<path d="M{x(5):.1f} 176Q{(x(5)+x(j))/2:.1f} {176-abs(j-5)*52:.1f} {x(j):.1f} 176" fill="none" stroke="#5aa2ff" stroke-width="{1+v/T*16:.1f}" stroke-opacity="{.3+v/T:.2f}"/>')
+        for j,t in enumerate(w): o.append(f'<circle cx="{x(j):.1f}" cy="180" r="5" fill="{"#ffb84a" if j==5 else "#f2f2f5"}"/><text x="{x(j):.1f}" y="206" text-anchor="middle" font-size="12.5" fill="#c9c9cf" font-family="Datawise,sans-serif">{t}</text>')
+    return f'<svg viewBox="0 0 400 250" aria-hidden="true">{"".join(o)}</svg>'

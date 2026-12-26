@@ -1,8 +1,8 @@
 /* The lessons, courses and data page in the new look. Loaded after sl.css. Text and exercises come unchanged from the original pages. */
 html:has(body.les){scroll-behavior:auto}
 /* the charts ask for these two font names; they now get the fonts of the new design */
-@font-face{font-family:"Inter Tight";src:url(../fonts/funnel-sans-latin-wght-normal.woff2) format("woff2");font-weight:300 800;font-display:swap}
-@font-face{font-family:"Instrument Serif";src:url(../fonts/funnel-display-latin-wght-normal.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url(../fonts/inter-latin-opsz-normal.woff2) format("woff2");font-weight:300 800;font-display:swap}
+@font-face{font-family:"Instrument Serif";src:url(../fonts/inter-latin-opsz-normal.woff2) format("woff2");font-weight:300 800;font-display:swap}
 body.sl.les{--soft:var(--t2);--line:var(--ln);--sample:var(--amber-t);--truth:var(--ok);--dk:#14171c;
 h1{text-wrap:balance}.top .cont{display:none}main p{margin:0 0 1em}main p:last-child{margin-bottom:0}main li+li{margin-top:.5em}main ol,main ul{padding-left:1.35em;margin:0 0 1.2em}main a:not(.btn){text-decoration-color:color-mix(in srgb,var(--ct) 60%,transparent)}
 main .btn:not(.ghost,.w){color:var(--on);border-color:var(--ink);background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 84%,#8a8f98),var(--ink) 62%);box-shadow:0 10px 22px -12px color-mix(in srgb,var(--ink) 70%,transparent),inset 0 1px 0 rgba(255,255,255,.2)}[data-theme=dark] & main .btn:not(.ghost){background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 90%,#fff),var(--ink) 60%)}main .btn.small{min-height:44px;padding:0 18px;font-size:.95rem}

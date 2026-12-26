@@ -46,7 +46,7 @@ def pages(C):
     def card(n,u,k,l,d,c):
         t=n.lower(); two=t in("python","r","excel"); of={"python":34,"r":33,"excel":30}.get(t,0)
         go=f'<div class="go2"><a class="btn pri sm" href="{{up}}{u}">Start</a><a class="btn sm" href="{{up}}learn/{t}/advanced/index.html">Advanced</a></div>' if two else f'<div class="go2"><a class="btn sm" href="{{up}}{u}">Open the guide</a></div>'
-        return f'<article class="tool {k}"><header>{logo(t)}<h2>{n}</h2></header><pre>{esc(c)}</pre><p>{d}</p><p class="tag"><i></i><span>{l}'+(f'<span data-tp="{t}" data-of="{of}"></span>' if two else "")+f'</span></p>{go}</article>'
+        return f'<article class="tool {k}"><header>{logo(t)}<h2>{n}</h2></header><pre tabindex="0">{esc(c)}</pre><p>{d}</p><p class="tag"><i></i><span>{l}'+(f'<span data-tp="{t}" data-of="{of}"></span>' if two else "")+f'</span></p>{go}</article>'
     cards="".join(card(*x) for x in CD)
     body=ph("Learn the Tools","The same questions in five programs, from the first line to multiple and multivariate analysis. Start with one. The ideas carry over to the others.")+f'''<div class="wrap" style="padding-bottom:90px"><div class="tools">{cards}<article class="tool k1"><header>{logo("playground")}<h2>Coding playground</h2></header><pre>Follow along
 Complete the code

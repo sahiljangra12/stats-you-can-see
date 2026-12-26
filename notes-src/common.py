@@ -1,0 +1,25 @@
+"""Content of the notes and practice sheets, in one list. Used by make.py (figures, PDF, checks) and web.py (pages)."""
+import sys,pathlib,hashlib,random
+R=pathlib.Path(__file__).resolve().parents[1]; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
+import part1,part2,part3
+N={**part1.N,**part2.N,**part3.N}
+ACADEMY=dict(eigen=("eigenvectors","Eigenvalues and eigenvectors"),causal=("causal-graphs","Causal graphs"),attention=("attention","Attention"))
+KIND=(("mcq","Choose one"),("tf","True or false"),("calc","Calculate"),("open","Explain in your own words"))
+def lessons():
+    sys.path.insert(0,str(R/"redesign/content")); import course; CH,EP=course.build(); ch={c["n"]:c["name"] for c in CH}; L=[]
+    for e in EP: L.append(dict(id=str(e["n"]),slug=str(e["n"]),t=e["t"],k=e["ch"],ch=ch[e["ch"]],no=f'Lesson {e["n"]}',u=f'episodes/{e["n"]}/'))
+    for i,(s,t) in ACADEMY.items(): L.append(dict(id=i,slug=s,t=t,k=8,ch="Datawise Academy",no="Academy",u=f"academy/episodes/{s}/"))
+    return L
+def mix(i,j,opts,a):
+    """The options in a fixed but mixed order, so that the right answer has no favourite place."""
+    o=list(range(len(opts))); random.Random(hashlib.md5(f"{i}/{j}/dw".encode()).hexdigest()).shuffle(o)
+    return [opts[x] for x in o],o.index(a)
+def check():
+    import itertools as it,numpy as np,scipy.stats as st; bad=[]
+    for l in lessons():
+        i,n=l["id"],N[l["id"]]
+        if not eval(n["chk"],dict(np=np,st=st,it=it)): bad.append(i+": a number is wrong")
+        if [len(n[k]) for k,_ in KIND]!=[4,4,2,2]: bad.append(i+": number of questions")
+        if not all(0<=q[2]<len(q[1]) and len(set(q[1]))==len(q[1])==4 for q in n["mcq"]): bad.append(i+": options")
+    if len(N)!=32: bad.append("not 32 lessons")
+    return bad

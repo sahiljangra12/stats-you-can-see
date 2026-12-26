@@ -1,0 +1,180 @@
+"""One calculated figure for each lesson. Drawn once for the PDF (Latin Modern) and once for the page, where the colours follow the light or dark look."""
+import io,re,itertools as it,pathlib,numpy as np,scipy.stats as st,matplotlib as mpl
+mpl.use("Agg"); import matplotlib.pyplot as plt; from matplotlib import font_manager as fm
+for f in ("lmsans10-regular","lmsans10-bold"):
+    p=pathlib.Path(f"/usr/share/texmf/fonts/opentype/public/lm/{f}.otf"); p.exists() and fm.fontManager.addfont(p)
+INK,MUT,GRID,B,C,G,Y="#1b1b1f","#6b6b73","#d9d9de","#0a62d0","#d2452d","#14804a","#a86a00"
+VAR={INK:"--nk",MUT:"--nm",GRID:"--nl",B:"--nb",C:"--nc",G:"--ng",Y:"--ny"}
+F={}; fig=lambda k,w=6.3,h=2.7,n=1,**a:(lambda f:F.__setitem__(k,(f,w,h,n,a)) or f)
+def bare(a,x=None,y=None,yt=False):
+    a.spines[["top","right"]].set_visible(False); a.spines[["left","bottom"]].set_color(MUT); a.tick_params(colors=MUT,length=3)
+    if not yt: a.spines["left"].set_visible(False); a.set_yticks([])
+    if x: a.set_xlabel(x,color=INK)
+    if y: a.set_ylabel(y,color=INK)
+R=lambda s:np.random.default_rng(s)
+@fig("1")
+def _(a):
+    r=R(3); pop=r.gamma(4,2.5,100000); big=pop[r.random(100000)<np.clip(pop/22,0,1)]; mu=pop.mean()
+    x=[r.choice(big,2000).mean() for _ in range(200)]; y=[r.choice(pop,50).mean() for _ in range(200)]
+    for v,h,c,t in((x,1,C,"2,000 whoever was easy to reach"),(y,0,B,"50 chosen at random")): a.scatter(v,h+r.uniform(-.16,.16,200),s=9,c=c,alpha=.55,lw=0); a.text(min(v) if h==0 else max(v),h+.3,t,color=c,ha="left" if h==0 else "right",weight="bold")
+    a.axvline(mu,color=INK,lw=1.4); a.text(mu-.12,1.42,"truth",ha="right",color=INK); a.set_ylim(-.4,1.65); bare(a,"mean of the sample")
+@fig("2")
+def _(a):
+    x=np.linspace(.01,160,600); d=st.lognorm(.65,scale=35); a.fill_between(x,d.pdf(x),color=B,alpha=.16,lw=0); a.plot(x,d.pdf(x),color=B,lw=2); m,q=d.mean(),d.median(); t=d.pdf(x).max()
+    a.vlines(q,0,t*1.02,color=G,lw=2); a.vlines(m,0,t*.86,color=C,lw=2); a.text(q-2,t*1.05,f"median {q:.0f}",color=G,ha="center",weight="bold"); a.text(m+2,t*.82,f"mean {m:.0f}",color=C,weight="bold"); a.set_ylim(0,t*1.17); bare(a,"household income, thousand a year")
+@fig("3")
+def _(a):
+    x=np.linspace(12,48,500)
+    for s,c,l,y in((2,B,"line A, SD 2 minutes",.17),(6,C,"line B, SD 6 minutes",.05)): d=st.norm(30,s); a.plot(x,d.pdf(x),color=c,lw=2); k=abs(x-30)<=s; a.fill_between(x[k],d.pdf(x[k]),color=c,alpha=.18,lw=0); a.text(30+s*1.25,y,l,color=c,weight="bold")
+    a.set_ylim(0); bare(a,"minutes of the journey")
+@fig("4",h=2.0)
+def _(a):
+    x=[4,6,7,9,10,12,13,15,48]; a.add_patch(plt.Rectangle((6.5,-.3),7.5,.6,fc=B,alpha=.2,lw=0)); a.add_patch(plt.Rectangle((6.5,-.3),7.5,.6,fill=False,ec=B,lw=1.8)); a.plot([10,10],[-.3,.3],color=B,lw=3); a.plot([4,6.5],[0,0],color=B,lw=1.8); a.plot([14,15],[0,0],color=B,lw=1.8)
+    a.scatter(x[:-1],[-.62]*8,s=16,c=MUT,lw=0); a.scatter([48],[0],s=48,c=C,lw=0); a.axvline(25.25,color=C,ls=(0,(4,3)),lw=1.3); a.text(25.9,.52,"fence 25.25",color=C); a.text(47,.3,"48: ask what happened",color=C,ha="right",weight="bold"); a.text(10,.42,"median 10",color=B,ha="center",weight="bold"); a.set_ylim(-.9,.8); a.set_xlim(0,51); bare(a,"minutes of waiting")
+@fig("5")
+def _(a):
+    n=np.arange(1,61); p=1-np.cumprod((365-n+1)/365); a.plot(n,p,color=B,lw=2.2); a.plot([23,23,0],[0,p[22],p[22]],color=C,lw=1.2,ls=(0,(4,3))); a.scatter([23],[p[22]],s=36,c=C,zorder=5); a.text(24.5,p[22]-.06,f"23 people: {p[22]:.3f}",color=C,weight="bold"); a.set_xlim(0,60); a.set_ylim(0,1.02); bare(a,"people in the room","chance of a shared birthday",True)
+@fig("6")
+def _(a):
+    x=np.logspace(-3,-.3,300); f=lambda b:.9*b/(.9*b+.05*(1-b)); a.plot(x*100,f(x)*100,color=B,lw=2.2)
+    for b,o in((.001,(1.25,3)),(.01,(1.2,-3)),(.1,(1.15,-7)),(.2,(1.12,-9))): a.scatter([b*100],[f(b)*100],s=34,c=C,zorder=5); a.text(b*100*o[0],f(b)*100+o[1],f"{f(b)*100:.0f}%",color=C,weight="bold")
+    a.set_xscale("log"); a.set_xticks([.1,1,10,50],["0.1%","1%","10%","50%"]); a.minorticks_off(); a.set_ylim(0,104); bare(a,"how common the condition is (recall 90%, false alarms 5%)","positives that are real, %",True)
+@fig("7")
+def _(a):
+    r=R(11); u=r.random(20000); g=np.where(u<.01,100,np.where(u<.06,5,0))-2; n=np.arange(1,20001); a.axhline(0,color=GRID,lw=1); a.plot(n,np.cumsum(g)/n,color=B,lw=1.5); a.axhline(-.75,color=C,lw=1.4,ls=(0,(4,3))); a.text(1.2,-.62,"expected: -0.75",color=C,weight="bold"); a.set_xscale("log"); a.set_xlim(1,20000); a.set_ylim(-2.2,1.6); a.set_xticks([1,10,100,1000,10000],["1","10","100","1,000","10,000"]); a.minorticks_off(); bare(a,"tickets bought","mean gain per ticket",True)
+@fig("8")
+def _(a):
+    k=np.arange(0,11); a.bar(k,st.poisson.pmf(k,3),color=B,width=.72,alpha=.35,label="Poisson, rate 3"); a.scatter(k,st.binom.pmf(k,100,.03),color=C,s=26,zorder=4,label="binomial, 100 tries, p = 0.03",lw=0); a.set_xticks(k); a.legend(frameon=False,labelcolor=INK); bare(a,"calls in one hour","probability",True)
+@fig("9")
+def _(a):
+    x=np.linspace(-3.9,3.9,500); d=st.norm.pdf(x)
+    for z,o in((3,.14),(2,.2),(1,.3)): k=abs(x)<=z; a.fill_between(x[k],d[k],color=B,alpha=o,lw=0)
+    a.plot(x,d,color=B,lw=2)
+    for z,t,y in((1,"68%",.2),(2,"95%",.045),(3,"99.7%",.006)): a.annotate("",(z,y),(-z,y),arrowprops=dict(arrowstyle="<->",color=INK,lw=1)); a.text(0,y+.012,t,ha="center",color=INK,weight="bold")
+    a.set_ylim(0,.42); a.set_xticks(range(-3,4)); bare(a,"z, in standard deviations from the mean")
+@fig("10")
+def _(a):
+    n=np.arange(1,5001); r=R(5)
+    for i in range(5): a.plot(n,np.cumsum(r.random(5000)<.5)/n,lw=1.2,color=B,alpha=.45+.1*i)
+    for s in(1,-1): a.plot(n,.5+s/np.sqrt(n),color=C,lw=1.3,ls=(0,(4,3)))
+    a.set_xscale("log"); a.set_xlim(1,5000); a.set_ylim(0,1); a.set_xticks([1,10,100,1000],["1","10","100","1,000"]); a.minorticks_off(); bare(a,"tosses","share of heads",True)
+@fig("11",n=4,h=2.1)
+def _(A):
+    r=R(2)
+    for a,k,t in zip(A,(1,2,10,50),("single values","means of 2","means of 10","means of 50")): v=r.exponential(1,(40000,k)).mean(1); a.hist(v,bins=np.linspace(0,4,56),color=C if k==1 else B,alpha=.65,density=True); a.set_title(t,color=INK,fontsize=9.5); bare(a); a.set_xticks([0,1,2,3,4])
+@fig("12",h=3)
+def _(a):
+    r=R(7); t=st.t.ppf(.975,24); m=0
+    for i in range(50): x=r.normal(50,10,25); s=x.std(ddof=1)/5*t; o=abs(x.mean()-50)>s; m+=o; a.plot([i,i],[x.mean()-s,x.mean()+s],color=C if o else B,lw=2.2 if o else 1.3,alpha=1 if o else .7); a.scatter([i],[x.mean()],s=9,c=C if o else B,zorder=4,lw=0)
+    a.axhline(50,color=INK,lw=1); a.set_title(f"{m} of 50 miss the truth",color=C,fontsize=10,loc="right"); a.set_xticks([]); bare(a,"fifty samples of 25","interval for the mean",True)
+@fig("13")
+def _(a):
+    x=np.linspace(-6,6,600); a.plot(x,st.norm.pdf(x),color=B,lw=2,label="normal"); a.plot(x,st.t.pdf(x,3),color=C,lw=2,label="t with 3 degrees of freedom")
+    for s in(1,-1): k=s*x>3; a.fill_between(x[k],st.t.pdf(x[k],3),color=C,alpha=.3,lw=0)
+    a.legend(frameon=False,labelcolor=INK,loc="upper left"); a.text(3.1,.06,f"beyond ±3:\nt {200*st.t.sf(3,3):.1f}%, normal {200*st.norm.sf(3):.1f}%",color=INK); a.set_ylim(0); a.set_xlim(-6,6); bare(a,"standardised distance from the mean")
+@fig("14")
+def _(a):
+    r=R(4); d=np.round(r.lognormal(2.3,.7,40),1); m=np.median(r.choice(d,(10000,40)),axis=1); lo,hi=np.percentile(m,[2.5,97.5]); a.hist(m,bins=45,color=B,alpha=.55)
+    for v in(lo,hi): a.axvline(v,color=C,lw=1.5,ls=(0,(4,3)))
+    a.axvline(np.median(d),color=INK,lw=1.5); a.set_title(f"median {np.median(d):.1f}, interval {lo:.1f} to {hi:.1f} minutes",color=INK,fontsize=10,loc="left"); bare(a,"median of the resample, minutes")
+@fig("15")
+def _(a):
+    k=np.arange(11); p=st.binom.pmf(k,10,.5); a.bar(k,p,color=[C if i>=9 else B for i in k],width=.78,alpha=.75); a.text(9.5,.03,"9 or 10 hits\np = 0.011",color=C,ha="center",weight="bold"); a.set_xticks(k); bare(a,"hits in 10 guesses","probability",True)
+@fig("16",h=2.2)
+def _(a):
+    r=R(8); t=st.t.ppf(.975,39)
+    for y,m,c,n in((1,24,B,"new soil"),(0,20,C,"old soil")):
+        x=r.normal(0,1,40); x=m+6*(x-x.mean())/x.std(ddof=1); a.scatter(x,y+r.uniform(-.13,.13,40),s=13,c=c,alpha=.4,lw=0); s=6/40**.5*t; a.plot([m-s,m+s],[y+.27]*2,color=c,lw=3.5); a.scatter([m],[y+.27],s=44,c=c,zorder=5,lw=0); a.text(m+s+.6,y+.21,f"{n}, mean {m} cm",color=c,weight="bold")
+    a.set_ylim(-.35,1.6); bare(a,"height of the plant, cm")
+@fig("17")
+def _(a):
+    x=np.linspace(-3.6,6.6,600); d=2.8; a.plot(x,st.norm.pdf(x),color=MUT,lw=1.8); a.plot(x,st.norm.pdf(x,d),color=B,lw=2); k=x>=1.96; a.fill_between(x[k],st.norm.pdf(x[k],d),color=B,alpha=.25,lw=0); a.fill_between(x[k],st.norm.pdf(x[k]),color=C,alpha=.75,lw=0); a.axvline(1.96,color=INK,lw=1.2,ls=(0,(4,3)))
+    a.text(-1.5,.33,"no effect",color=MUT,ha="right",weight="bold"); a.text(4.2,.33,"real effect",color=B,weight="bold"); a.text(3.1,.13,f"power {st.norm.sf(1.96-d):.0%}",color=INK,ha="center",weight="bold"); a.set_ylim(0,.43); bare(a,"difference divided by its standard error")
+@fig("18")
+def _(a):
+    p=np.linspace(.02,.98,500); f=lambda k,n:k*np.log(p/.7)+(n-k)*np.log((1-p)/.3); a.plot(p,f(7,10),color=B,lw=2,label="7 of 10"); a.plot(p,f(70,100),color=C,lw=2,label="70 of 100"); a.axvline(.7,color=INK,lw=1,ls=(0,(4,3))); a.set_ylim(-8,.6); a.legend(frameon=False,labelcolor=INK,loc="upper left"); bare(a,"possible value of p","log-likelihood below the top",True)
+@fig("19")
+def _(a):
+    p=np.linspace(0,1,500)
+    for (u,v),c,t,x,y in(((2,2),MUT,"before",.12,1.75),((10,4),B,"after 8 of 10",.43,3.1),((82,22),C,"after 80 of 100",.52,8.2)): a.plot(p,st.beta.pdf(p,u,v),color=c,lw=2); a.fill_between(p,st.beta.pdf(p,u,v),color=c,alpha=.1,lw=0); a.text(x,y,t,color=c,weight="bold")
+    a.set_ylim(0); a.set_xlim(0,1); bare(a,"share of people for whom it works")
+@fig("20",n=4,h=1.95)
+def _(A):
+    r=R(12)
+    for a,q in zip(A,(.95,.5,-.8,None)):
+        x=r.normal(size=150)
+        if q is None: x=r.uniform(-2,2,150); y=x**2+r.normal(0,.3,150)
+        else: y=q*x+(1-q*q)**.5*r.normal(size=150)
+        a.scatter(x,y,s=8,c=C if q is None else B,alpha=.6,lw=0); a.set_title(f"r = {np.corrcoef(x,y)[0,1]:.2f}".replace("-","−"),color=INK,fontsize=10); bare(a); a.set_xticks([])
+@fig("21")
+def _(a):
+    x=np.arange(1,6); y=np.array([3,5,6,8,8]); f=2.1+1.3*x; a.plot([.6,5.4],[2.1+1.3*.6,2.1+1.3*5.4],color=B,lw=2); a.vlines(x,np.minimum(y,f),np.maximum(y,f),color=C,lw=2); a.scatter(x,y,s=42,c=INK,zorder=5,lw=0); a.text(3.88,7.75,"residual 0.7",color=C,ha="right",weight="bold"); a.text(1.25,2.9,"y = 2.1 + 1.3 x",color=B,weight="bold"); a.set_xticks(x); a.set_ylim(1.5,9.6); bare(a,"days of rain","umbrellas sold",True)
+@fig("22")
+def _(a):
+    r=R(9); X=[];Y=[]
+    for g,c,m,l in((0,B,2.5,"group 1"),(1,C,6,"group 2")): x=r.normal(m,.9,60); y=2+5*g*1.0-.7*(x-m)+r.normal(0,.5,60)+0; a.scatter(x,y,s=13,c=c,alpha=.55,lw=0); b,k=np.polyfit(x,y,1); u=np.array([x.min(),x.max()]); a.plot(u,k+b*u,color=c,lw=2); a.text(x.max()+.1,k+b*x.max(),l,color=c,weight="bold",va="center"); X+=[*x];Y+=[*y]
+    b,k=np.polyfit(X,Y,1); u=np.array([.5,8]); a.plot(u,k+b*u,color=INK,lw=1.6,ls=(0,(5,3))); a.text(8,k+b*8+.35,"all points together",color=INK,ha="right"); bare(a,"x","y",True)
+@fig("23",n=3,h=2.1)
+def _(A):
+    r=R(6); x=np.sort(r.uniform(0,10,110)); e=r.normal(size=110)
+    for a,y,t,c in zip(A,(e,.16*(x-5)**2-1.3+.5*e,e*(.15+.22*x)),("good: only noise","a curve was missed","the scatter grows"),(G,C,C)): a.axhline(0,color=INK,lw=1); a.scatter(x,y,s=10,c=c,alpha=.65,lw=0); a.set_title(t,color=c,fontsize=10,weight="bold"); a.set_ylim(-5.4,5.4); bare(a,"predicted value")
+@fig("24")
+def _(a):
+    r=R(21); f=lambda x:np.sin(2.2*x)+.4*x; D=range(1,13); tr=[]; te=[]; X=np.linspace(-1.9,1.9,300)
+    for _ in range(300):
+        x=np.sort(r.uniform(-2,2,25)); y=f(x)+r.normal(0,.35,25); P=[np.polynomial.Polynomial.fit(x,y,d,domain=[-2,2]) for d in D]; tr.append([np.mean((p(x)-y)**2) for p in P]); te.append([np.mean((p(X)-f(X))**2)+.1225 for p in P])
+    tr,te=np.median(tr,0),np.median(te,0); b=int(np.argmin(te)); a.plot(D,tr,color=B,lw=2,marker="o",ms=4); a.plot(D,te,color=C,lw=2,marker="o",ms=4); a.set_ylim(0,1.25); a.axvline(b+1,color=INK,lw=1,ls=(0,(4,3))); a.text(b+1.15,1.12,f"best on new data: degree {b+1}",color=INK); a.text(12.15,tr[-1],"training",color=B,weight="bold",va="center"); a.text(10.8,te[10]+.04,"new data",color=C,weight="bold",ha="right"); a.set_xticks(list(D)); a.set_xlim(.7,13.4); bare(a,"degree of the curve","mean squared error",True)
+@fig("25",n=2,h=2.4)
+def _(A):
+    S=np.array([4,-3,2,1.2,-.8,.4]); L=np.linspace(0,9,300); cs=[B,C,G,Y,MUT,INK]
+    for a,t,g in((A[0],"ridge",lambda s:s/(1+L)),(A[1],"lasso",lambda s:np.sign(s)*np.maximum(abs(s)-L/2,0))): [a.plot(L,g(s),color=c,lw=1.9) for s,c in zip(S,cs)]; a.axhline(0,color=GRID,lw=1,zorder=0); a.set_title(t,color=INK,weight="bold",fontsize=10); bare(a,"penalty λ","coefficient" if t=="ridge" else None,True)
+@fig("26")
+def _(a):
+    f=lambda x:1/(1+np.exp(3-.2*x)); x=np.linspace(0,36,300); a.plot(x,f(x),color=B,lw=2.2)
+    for u,v in((10,15),(25,30)): a.plot([u,v,v],[f(u),f(u),f(v)],color=C,lw=1.5); a.text(v+.5,(f(u)+f(v))/2-.03,f"+{100*(f(v)-f(u)):.0f} points",color=C,weight="bold"); a.scatter([u,v],[f(u),f(v)],s=26,c=C,zorder=5,lw=0)
+    a.set_ylim(0,1.03); a.set_xlim(0,36); bare(a,"hours of practice","probability of passing",True)
+@fig("27",n=2,h=2.5)
+def _(A):
+    x=np.linspace(-3.5,5.5,500); a,b=A; t=1.2; a.fill_between(x,st.norm.pdf(x),color=MUT,alpha=.3,lw=0); a.fill_between(x,st.norm.pdf(x,2),color=B,alpha=.35,lw=0); a.axvline(t,color=C,lw=2); a.text(t+.1,.43,"threshold",color=C,weight="bold"); a.text(-1.3,.34,"others",color=MUT,ha="right",weight="bold"); a.text(3.2,.3,"real cases",color=B,weight="bold"); a.set_ylim(0,.48); bare(a,"score")
+    f,r=st.norm.sf(x),st.norm.sf(x,2); b.plot(f,r,color=B,lw=2.2); b.plot([0,1],[0,1],color=GRID,lw=1.2); b.scatter([st.norm.sf(t)],[st.norm.sf(t,2)],s=46,c=C,zorder=5,lw=0); b.text(.17,.7,f"recall {st.norm.sf(t,2):.0%}, false alarms {st.norm.sf(t):.0%}",color=C,fontsize=9); b.text(.52,.2,f"AUC {st.norm.cdf(2/2**.5):.2f}",color=B,weight="bold"); b.set_xlim(-.02,1); b.set_ylim(0,1.03); bare(b,"false alarm rate","recall",True)
+@fig("28")
+def _(a):
+    x=np.linspace(0,6,200); l=np.exp(.5+.3*x); k=np.arange(0,7); m=np.exp(.5+.3*k); a.plot(x,l,color=B,lw=2.2); a.vlines(k,st.poisson.ppf(.025,m),st.poisson.ppf(.975,m),color=B,lw=7,alpha=.22); a.scatter(k,m,s=30,c=B,zorder=4,lw=0); r=R(1); [a.scatter(i+r.uniform(-.13,.13,7),r.poisson(v,7),s=11,c=C,alpha=.7,lw=0,zorder=3) for i,v in zip(k,m)]; a.set_ylim(-.4); bare(a,"lanes","accidents per year",True)
+@fig("29")
+def _(a):
+    for e,c,t in((.01,MUT,"0.01: too small"),(.1,B,"0.1: good"),(.27,C,"0.27: too large")):
+        w=.5;L=[]
+        for _ in range(13): L.append((2*w-3)**2); w-=e*2*(2*w-3)*2
+        a.plot(range(13),L,color=c,lw=2,marker="o",ms=3.5,label=t)
+    a.set_ylim(-.3,16); a.legend(frameon=False,labelcolor=INK,title="learning rate",loc="center right"); a.set_xticks(range(0,13,2)); bare(a,"step","loss",True)
+@fig("eigen",w=6.3,h=3.3)
+def _(a):
+    M=np.array([[4,1],[2,3]])/5
+    for t in np.arange(0,2*np.pi,np.pi/12): v=np.array([np.cos(t),np.sin(t)]); w=M@v; a.plot([0,v[0]],[0,v[1]],color=GRID,lw=1.4); a.annotate("",w,(0,0),arrowprops=dict(arrowstyle="-|>",color=B,lw=1,alpha=.55,shrinkA=0,shrinkB=0,mutation_scale=8))
+    for d,c,l,p in(((1,1),C,"λ = 5",(1.02,.98)),((1,-2),G,"λ = 2",(.62,-1.12))): u=np.array(d)/np.hypot(*d)*1.42; a.plot([-u[0],u[0]],[-u[1],u[1]],color=c,lw=2.4); a.text(*p,l,color=c,weight="bold",ha="left",va="center" if c==G else "top")
+    a.set_aspect("equal"); a.set_xlim(-2.6,2.6); a.set_ylim(-1.35,1.35); a.axis("off")
+@fig("causal",n=3,h=1.9)
+def _(A):
+    P=dict(X=(.12,.2),Y=(.88,.2),Z=(.5,.82))
+    for a,t,z,E,c,n in zip(A,("common cause","step on the way","common effect"),"CMK",(("ZX","ZY"),("XZ","ZY"),("XZ","YZ")),(B,B,C),("adjust: path closes","adjust: path closes","adjust: path opens")):
+        for u,v in E: p,q=np.array(P[u]),np.array(P[v]); d=(q-p)/np.hypot(*(q-p)); a.annotate("",q-d*.12,p+d*.12,arrowprops=dict(arrowstyle="-|>",color=INK,lw=1.6,mutation_scale=13,shrinkA=0,shrinkB=0))
+        for k,(x,y) in P.items(): a.scatter([x],[y],s=430,color=c if k=="Z" else MUT,alpha=.22,lw=0); a.text(x,y-.005,z if k=="Z" else k,ha="center",va="center",weight="bold",color=c if k=="Z" else INK,fontsize=11)
+        a.set_title(t,color=INK,fontsize=10,weight="bold"); a.text(.5,-.1,n,ha="center",color=c,fontsize=9.5); a.set_xlim(-.05,1.05); a.set_ylim(-.18,1.02); a.axis("off")
+@fig("attention")
+def _(a):
+    s=np.array([2,0,2.]); f=lambda z:np.exp(z)/np.exp(z).sum()
+    for i,(z,c,t) in enumerate(((s,MUT,"not scaled"),(s/2**.5,B,"divided by √2"),(10*s,C,"ten times as large"))):
+        v=f(z); x=np.arange(3)+(i-1)*.27; a.bar(x,v,.25,color=c,alpha=.75,label=t); [a.text(p,q+.012,f"{q:.2f}",ha="center",color=c,fontsize=9) for p,q in zip(x,v)]
+    a.set_xticks(range(3),["word 1","word 2","word 3"]); a.set_ylim(0,.68); a.legend(frameon=False,labelcolor=INK,ncol=3,loc="upper center"); bare(a,None,"share of attention",True)
+def draw(k,web):
+    f,w,h,n,_=F[k]
+    if web and n<3 and k!="eigen": w,h=5.1,h*1.06
+    mpl.rcParams.update({"font.family":["Inter"] if web else ["Latin Modern Sans","DejaVu Sans"],"font.size":10+web,"axes.labelsize":10+web,"xtick.labelsize":9+web,"ytick.labelsize":9+web,"legend.fontsize":9.5+web,"svg.fonttype":"none","svg.hashsalt":k,"axes.unicode_minus":True,"figure.facecolor":"none","axes.facecolor":"none","savefig.facecolor":"none","pdf.fonttype":3})
+    g,a=plt.subplots(1,n,figsize=(w,h),layout="constrained"); f(a); return g
+def pdf(k,p): g=draw(k,0); g.savefig(p,metadata=dict(CreationDate=None,Creator=None,Producer=None)); plt.close(g)
+def svg(k,alt=""):
+    g=draw(k,1); b=io.StringIO(); g.savefig(b,format="svg",metadata=dict(Date=None,Creator=None)); plt.close(g); s=b.getvalue(); s=s[s.index("<svg"):]
+    s=re.sub(r"<metadata>.*?</metadata>|<style.*?</style>|<!--.*?-->|<\?xml.*?\?>","",s,flags=re.S)
+    for c,v in VAR.items(): s=s.replace(c,f"var({v})")
+    s=re.sub(r'\bid="([^"]+)"',lambda m:f'id="n{k}-{m[1]}"',s); s=re.sub(r'(xlink:href="#|url\(#)',lambda m:m[1]+f"n{k}-",s); s=re.sub(r"'Inter'[^;\"]*","var(--fnt,inherit)",s)
+    s=re.sub(r'(\d+\.\d\d)\d+',r'\1',s); s=re.sub(r"\n\s*"," ",s); s=re.sub(r'<svg[^>]*viewBox="([^"]+)"[^>]*>',lambda m:f'<svg viewBox="{m[1]}" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="{alt}">',s,count=1); return s.strip()
