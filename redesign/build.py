@@ -20,7 +20,7 @@ def home():
     tl="".join(f'<li class="k{t["k"]}"><a href="playground/{t["s"]}/"><i></i>{esc(t["t"])}</a></li>' for t in playground.TOOLS)
     tl="".join(f'<a class="tc k{t["k"]}" href="playground/{t["s"]}/"><div class="il">{I.draw(t["il"])}</div><div><h3>{esc(t["t"])}</h3><p>{esc(t["d"])}</p></div></a>' for t in playground.TOOLS)
     chap="".join(f'<a class="k{c["n"]}" href="curriculum/#part-{c["n"]}"><div class="il0">{I.episode([1,6,11,15,19,21,29][c["n"]-1])}</div><h3>{c["name"]}</h3><p>Episodes {c["eps"][0]} to {c["eps"][-1]}</p></a>' for c in CH)
-    sys.path.append(str(R/"academy-src/content")); import svg as AS; amap=AS.atlas("")
+    sys.path.append(str(R/"academy-src/content")); import svg as AS; amap=AS.atlas(""); import curriculum as ACU; ACL=ACU.WRITTEN
     body=f'''<section class="uni" data-theme="dark" data-universe="home"><canvas role="img" aria-label="Thousands of points that form the seven chapters of statistics, one after the other."></canvas>
 <div class="wrap ut"><p class="eyebrow" id="hello" hidden></p><h1>Statistics finally makes <i>sense.</i></h1><p class="lead">Understand statistics through real stories, interactive experiments, mathematics, code and research.</p><div class="row"><a class="sx on" id="go" href="episodes/1/index.html">Start learning</a><a class="sx" id="go2" href="mistakes/">Try an experiment</a><a class="sx" id="go3" href="curriculum/">Explore the curriculum</a></div><ul class="fx-n" aria-label="What is here"><li><b>{len(EP)}</b> episodes</li><li><b>{len(playground.TOOLS)+len(MI.M)}</b> experiments</li><li><b>{ND}</b> open datasets</li><li><b>3</b> tools that run here: Python, R, spreadsheet</li><li><b>{len(list(R.glob("academy/episodes/*/index.html")))}</b> Academy lessons</li></ul></div>
 <div class="ub"><div class="wrap"><div class="ur" aria-live="off"></div><div class="us" role="group" aria-label="Chapters in the picture"></div></div></div></section>
@@ -43,7 +43,7 @@ Americas    73.6
 Asia        70.7
 Europe      77.6
 Oceania     80.7</span></pre></div>
-<!--academy--><div class="all ac0" data-theme="dark">{amap}<h2>Ready for more? The Academy</h2><p class="t2" style="max-width:52ch">Nine schools go on where the films end: mathematics, causal research, machine learning and AI. The first three lessons are open.</p><a class="btn pri" href="academy/">Enter the Academy</a></div><!--/academy-->
+<!--academy--><div class="all ac0" data-theme="dark">{amap}<h2>Ready for more? The Academy</h2><p class="t2" style="max-width:52ch">Nine schools go on where the films end: mathematics, causal research, machine learning, databases and AI. {len(ACL)} lessons are open, at least one in each school.</p><a class="btn pri" href="academy/">Enter the Academy</a></div><!--/academy-->
 <div class="all"><p class="eyebrow" style="margin:0">Question of the day</p><div id="today" style="min-height:120px"><h3>A new question every day, with an explanation.</h3><p style="margin-top:22px"><a class="btn pri" href="my-learning/challenge/">Answer it</a></p></div></div></div></section>'''
     page("index.html","Datawise | Statistics you can see, by Sahil Lab","Discover statistics through 29 films, interactive experiments, real research and hands-on Python, R and Excel. Free, no account.",body,"home",("home.js","universe.js"),find=("Home","Front page","Page"))
 def curriculum():

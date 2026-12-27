@@ -4,32 +4,37 @@
 
 | Test | Result |
 |---|---|
-| Protection of the original | 554 identical, 25 on purpose, 0 problems |
+| Protection of the original | 549 identical, 30 on purpose, 0 problems |
 | Films, data, lesson texts | 341 of 341, 33 of 33 |
-| Content, links, automation | 6235 of 6235 |
+| Content, links, automation | 8490 of 8490 |
 | Statistics engine against SciPy | 87 of 87 calculations correct |
-| Calculations of the Academy | 1088 of 1088 calculations correct |
+| Calculations of the Academy | 1440 of 1440 calculations correct |
 | Numbers in clarifications, mistakes, reproduction | 54 checked, 0 wrong |
 | 36 DOIs at Crossref | title and year agree |
+| 20 DOIs of the six new Academy lessons at Crossref | title and year agree |
 | 29 analyses in Python, R, SQL, spreadsheet | 0 differences |
 | New pages and lesson tools in the browser | 400 of 400 |
-| Notes and practice | 1755 of 1755 |
+| Notes and practice | 2015 of 2015 |
+| Offline lessons, swiping, comparing experiments | 84 of 84. The connection was really cut |
+| Main ways through the site in the engine of Firefox | 406 of 406, on GitHub |
+| The same in WebKit, the engine of Safari | 406 of 406, on GitHub |
+| SPSS syntax in PSPP 2.0.0 | 16 of 29 files run without an error and show expected numbers. 13 use commands that PSPP does not have |
 | Playground, 23 tools | 435 of 435 |
-| Academy in the browser | 1531 of 1531 browser checks passed |
-| Old pages, links, widths, axe | 24593 of 24593 checks passed |
+| Academy in the browser | 2217 of 2217 browser checks passed |
+| Old pages, links, widths, axe | 27757 of 27757 checks passed |
 | Research Lab | 192 of 192 checks passed on 10 datasets |
 | Coding | 56 of 56 checks passed |
 | Advanced lessons | 1746 of 1746 checks passed |
 | All lessons, widths and axe | 3402 of 3402 checks passed |
-| Checks on GitHub, pull request 5 | passed |
+| Checks on GitHub, pull requests 5 and 6 | passed |
 
 ## Data AI Studio
 
 | Test | Result |
 |---|---|
 | Datawise Lab against Python | 950 of 950 |
-| Datawise Lab in the browser, all 29 lessons from link to result and back | 94 of 94 |
-| Existing suite on GitHub | every check that passed on `main` passes. The run is still red, for the same reason as on `main` since 24 December: the package scikit-learn is not installed there |
+| Datawise Lab in the browser, all 29 lessons from link to result and back | 80 of 80 against the files, and all 29 on the two public sites |
+| Existing suite on GitHub | green since pull request 6 there. It had been red since 24 December, because the package scikit-learn was not installed |
 | The checks that need it, run here | 63 of 63 and 78 of 78 |
 
 ## Faults that the tests found and that were repaired
@@ -41,7 +46,11 @@
 5. Wide formulas on phones could not be reached with the keyboard.
 6. A long button stuck out on phones in the Studio.
 7. Focus mode could end by itself in some browsers.
+8. SPSS syntax of episodes 12 and 27 and Stata syntax of episode 27 could not have worked.
+9. Learners who came from a lesson to the Studio for the first time met a question for their name in front of the lesson.
+10. A very early press on "Save note" reloaded the page instead of saving.
+11. A worked example was cut off on the smallest phones.
 
 ## Not tested
 
-Safari, Firefox, real phones and tablets, screen readers, slow networks, SPSS, Stata, Microsoft Excel itself. The two public sites together: this is possible only after both are merged. The connection was tested with both sites on one computer.
+Safari itself, real phones and tablets, screen readers, slow networks, SPSS itself, Stata, Microsoft Excel itself. No outside expert has reviewed the texts.

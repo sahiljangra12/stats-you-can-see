@@ -47,6 +47,36 @@ def cover(i):
     elif i=="r7":
         for _ in range(420):
             x,y=r.gauss(0,1),r.gauss(0,1); s=x+y>1; o.append(f'<circle cx="{200+x*58:.1f}" cy="{125-y*40:.1f}" r="{2.6 if s else 1.9}" fill="{"#ff7a66" if s else "#6d6e78"}"/>')
+    elif i=="s11":
+        T=[(1,1),(2,1),(3,1),(4,0),(5,1),(6,1),(6.6,0),(7.5,1),(9,0),(10,0),(10,0),(10,0)]
+        for k,(t,d) in enumerate(T): y=26+k*17.5; o.append(f'<path d="M34 {y}H{34+t*33:.0f}" stroke="{"#6d6e78" if d else "#5aa2ff"}" stroke-width="5" stroke-linecap="round"/>'+(f'<circle cx="{34+t*33:.0f}" cy="{y}" r="5.5" fill="#ff7a66"/>' if d else f'<path d="M{29+t*33:.0f} {y-6}l7 6l-7 6" fill="none" stroke="#5aa2ff" stroke-width="2.6"/>'))
+    elif i=="c3":
+        A=[0,1,1,2]; B=[0,0,0,1,2]; K=["#5aa2ff","#ff7a66","#ffb84a"]
+        for p,c in enumerate(A):
+            for q,d in enumerate(B):
+                if c==d: o.append(f'<path d="M112 {52+p*48}C200 {52+p*48} 200 {38+q*43} 288 {38+q*43}" fill="none" stroke="{K[c]}" stroke-width="3"/>')
+        for p,c in enumerate(A): o.append(f'<rect x="34" y="{37+p*48}" width="78" height="30" rx="8" fill="{K[c]}"/>')
+        for q,d in enumerate(B): o.append(f'<rect x="288" y="{23+q*43}" width="78" height="30" rx="8" fill="{K[d]}"/>')
+    elif i=="d7":
+        M=[(110,165),(285,170),(205,68)]; K=["#5aa2ff","#ff7a66","#ffb84a"]
+        for k in range(210): a,b=M[k%3]; x,y=r.gauss(a,31),r.gauss(b,23); j=min(range(3),key=lambda q:(x-M[q][0])**2+(y-M[q][1])**2); o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{K[j]}" fill-opacity=".8"/>')
+        for a,b in M: o.append(f'<circle cx="{a}" cy="{b}" r="12" fill="#101114" stroke="#f2f2f5" stroke-width="2.5"/><path d="M{a-6} {b}h12M{a} {b-6}v12" stroke="#f2f2f5" stroke-width="2.5"/>')
+    elif i=="e2":
+        L=[(1,0),(7,4),(19,12),(43,28)]; P=[]
+        for l,(n,h) in enumerate(L):
+            W=[34,120,220,340][l]; u=W/n; x0=200-W/2; y=30+l*58
+            for k in range(n): o.append(f'<rect x="{x0+k*u+.8:.1f}" y="{y}" width="{max(2.5,u-1.6):.1f}" height="22" rx="3" fill="{"#ffb84a" if k==h else "#4a4b55"}"/>')
+            P.append((x0+h*u+u/2,y))
+        for (a,b),(c,d) in zip(P,P[1:]): o.append(f'<path d="M{a:.1f} {b+23}L{c:.1f} {d-1}" stroke="#ffb84a" stroke-width="2.6"/>')
+    elif i=="p2":
+        for k,(v,c) in enumerate(((16.4,"#5aa2ff"),(57.1,"#ff7a66"),(35.7,"#6d6e78"))): h=v*2.9; o.append(f'<rect x="{66+k*98}" y="{212-h:.1f}" width="72" height="{h:.1f}" rx="8" fill="{c}"/><text x="{102+k*98}" y="{204-h:.1f}" text-anchor="middle" font-size="15" font-weight="600" fill="#f2f2f5" font-family="Datawise,sans-serif">{v}</text>')
+        o.append('<path d="M44 212H356" stroke="#6d6e78" stroke-width="1.5"/>'+"".join(f'<text x="{102+k*98}" y="233" text-anchor="middle" font-size="13.5" fill="#c9c9cf" font-family="Datawise,sans-serif">{t}</text>' for k,t in enumerate(("vaccine","salt water","refused"))))
+    elif i=="t3":
+        def go(x,y,l,d,on):
+            if l==5: o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{6 if on else 2.6}" fill="{"#ff7a66" if on else "#6d6e78"}"/>'); return
+            for q in (-1,1):
+                s2=on and q==(1,-1,-1,1,-1)[l]; X2,Y2=x+66,y+q*d; o.append(f'<path d="M{x:.1f} {y:.1f}C{x+33:.1f} {y:.1f} {x+33:.1f} {Y2:.1f} {X2:.1f} {Y2:.1f}" fill="none" stroke="{"#ff7a66" if s2 else "#4a4b55"}" stroke-width="{3.6 if s2 else 1.4}"/>'); go(X2,Y2,l+1,d/2,s2)
+        go(30,125,0,54,True)
     else:
         w="Maya bathed the dog because it was muddy".split(); P=[(.7,1.7),(-.9,.9),(-1.2,-.5),(1.9,.15),(-1.4,.2),(.35,-.3),(-.8,-1.1),(.8,-1.5)]; e=[math.exp((1.6*a-.3*b)*.55) for a,b in P]; T=sum(e); x=lambda j:34+j*47.5
         for j,v in enumerate(e):

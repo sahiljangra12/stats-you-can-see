@@ -27,7 +27,7 @@ async def axe(b):
 async def flows(b):
     c=await b.new_context(viewport=dict(width=1280,height=900),accept_downloads=True); g=await c.new_page(); er=[]; watch(g,er); go=lambda p:g.goto(U+p); T=lambda s:g.locator(s).first.inner_text()
     # experiments: every control at both ends, every shape and tick, reset, goals, link, keyboard, drag
-    for k in ("eigen","dag","attention"):
+    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths"):
         await go(f"academy/lab/{k}/"); await g.wait_for_selector(".srd b"); first=await T(".srd"); segs=await g.locator(".sim .seg button").count(); rng=g.locator(".sim input[type=range]"); cks=g.locator(".sim input[type=checkbox]")
         for s in range(max(1,segs)):
             if segs: await g.locator(".sim .seg button").nth(s).click()
@@ -38,13 +38,15 @@ async def flows(b):
                         await rng.nth(i).evaluate("(e,a)=>{e.value=e[a];e.dispatchEvent(new Event('input'))}",a); t=await T(".srd"); ok(f"{k} shape {s} ticks {q} control {i} {a}",not re.search("NaN|undefined|Infinity|–",t) and len(await T(".swhy"))>30,t)
         await g.locator("[data-reset]").click(); ok(k+" reset",await T(".srd")==first,(first,await T(".srd")))
         await rng.first.focus(); await g.keyboard.press("ArrowRight"); ok(k+" keyboard",await T(".srd")!=first); await g.locator("[data-reset]").click()
-        bx=await g.locator(".sim canvas").bounding_box(); await g.locator(".sim [data-b]").first.click(); ok(k+" button",await T(".srd")!=first)
+        
+        if k=="btree": await g.locator("[data-c=q]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
+        await g.locator(".sim [data-b]").first.click(); ok(k+" button",await T(".srd")!=first)
     await go("academy/lab/eigen/?sim=eigen&a=2&b=0&c=0&d=0.5&t=0&m="); await g.wait_for_selector(".srd b"); ok("settings from a link","2.00, 0.50" in await T(".srd"),await T(".srd"))
     await go("academy/lab/eigen/?sim=eigen&a=99&t=abc"); await g.wait_for_selector(".srd b"); ok("nonsense in a link is ignored","NaN" not in await T(".srd"))
     await go("academy/lab/eigen/"); await g.wait_for_selector(".srd b"); await g.locator("[data-c=t]").evaluate("e=>{e.value=63;e.dispatchEvent(new Event('input'))}"); ok("goal is noticed",await g.locator(".goals li.ok").count()==1)
     await g.locator("canvas").scroll_into_view_if_needed(); a=await g.evaluate("(()=>{const c=document.querySelector('.sim canvas'),r=c.getBoundingClientRect();return [r.x,r.y,r.width,r.height]})()"); s=min(a[2],a[3])/2/1.35*.94; import math; x=a[0]+a[2]/2+s*math.cos(math.radians(63)); y=a[1]+a[3]/2-s*math.sin(math.radians(63)); await g.mouse.move(x,y); await g.mouse.down(); await g.mouse.move(a[0]+a[2]/2-s,a[1]+a[3]/2,steps=6); await g.mouse.up(); ok("drag the arrow",abs(int(await g.locator("[data-c=t]").input_value())-180)<=2,await g.locator("[data-c=t]").input_value())
     # lesson: levels, questions, storyboard
-    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5")):
+    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3")):
         await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4)
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
@@ -53,9 +55,9 @@ async def flows(b):
         await g.locator(".lrail a[href='#discover']").click(); await g.wait_for_timeout(1800); y=await g.evaluate("document.querySelector('#discover').getBoundingClientRect().top"); ok(s+" jump",60<y<220,y)
     # pathway and journey
     await go("academy/pathways/#phd"); ok("link opens a pathway",await g.locator("#phd[open]").count()==1); await g.locator("#phd [data-path]").click(); ok("pathway chosen","This is your" in await T("#phd [data-path]"))
-    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 9 goals",t),t[:600]); ok("one mistake per lesson is due","3 questions are due" in t,t[:700])
+    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 27 goals",t),t[:600]); ok("one mistake per lesson is due","9 questions are due" in t,t[:700])
     await g.locator("#rv").click(); 
-    for i in range(3): await g.locator("#rb .q0").nth(i).locator("button").first.click()
+    for i in range(await g.locator("#rb .q0").count()): await g.locator("#rb .q0").nth(i).locator("button").first.click()
     ok("review ends","Review finished" in await T("#rb")); await g.locator("#wf [name=t]").fill("<b>Test</b> & more"); await g.locator("#wf [name=u]").fill("https://example.org/a"); await g.locator("#wf [name=d]").fill("Line 1\nLine 2"); await g.locator("#wf button").click(); ok("portfolio entry is text, not code","<b>Test</b> & more" in await T("#jr") and await g.locator("#jr h3 b").count()==0)
     async with g.expect_download() as d: await g.locator("#md").click()
     ok("portfolio export","## <b>Test</b> & more" in open(await (await d.value).path()).read())

@@ -2,7 +2,7 @@
 
 Public page: `research/datasets/`. File for programs: `integration/datasets-v1.json`. Both are built by `plus-src/web.py` from the CSV files and from `data/index.html`, so rows, types, gaps, repeated rows and checksums are counted, not typed.
 
-98 files, 2 of them simulated for teaching and marked as such. No dataset was added on 26 December 2026. The licences are the ones named by the sources. Where a source only names the licence of an R package, that is what the register says.
+99 files, 2 of them simulated for teaching and marked as such. One was added on 26 December 2026, for the Academy lesson on survival: `data/academy/remission.csv`, made from `MASS/gehan.csv` of Rdatasets. Columns were renamed (time to weeks, cens to ended, treat to treatment, control to placebo); no value was changed. The licences are the ones named by the sources. Where a source only names the licence of an R package, that is what the register says.
 
 Missing: the day on which each file was first downloaded was not recorded in earlier versions. The register gives the day of the last check (2026-12-26) and the SHA-256 instead of inventing a date.
 
@@ -106,3 +106,4 @@ Missing: the day on which each file was first downloaded was not recorded in ear
 | data/episode-29/digits.csv | 1797 | 65 | 0 | 0 | observed | CC BY 4.0 | [Alpaydin and Kaynak, 1998, UCI, from scikit-learn](https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits) |
 | data/episode-29/iris.csv | 150 | 5 | 0 | 1 | observed | GPL | [E. Anderson, 1935, from R](https://vincentarelbundock.github.io/Rdatasets/doc/datasets/iris.html) |
 | data/episode-29/leaves.csv | 61 | 3 | 0 | 0 | observed | GPL | [King and Maindonald, 1999, from DAAG](https://vincentarelbundock.github.io/Rdatasets/doc/DAAG/leafshape17.html) |
+| data/academy/remission.csv | 42 | 4 | 0 | 0 | observed | GPL-2 or GPL-3 | [Freireich et al., 1963, and Gehan, 1965, from MASS](https://vincentarelbundock.github.io/Rdatasets/doc/MASS/gehan.html) |

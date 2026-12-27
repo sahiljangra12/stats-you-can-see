@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 3 of 90 lessons are finished, 87 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 9 of 90 lessons are finished, at least one in each school. 81 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -22,7 +22,7 @@ The nine schools, their names and their order were kept. The plan is public on t
 2. Master: definitions, derivation, worked example, code with real output, exercises.
 3. Investigate: open data, limits, own study, further reading.
 
-A lesson is only marked as ready when it has all three parts, its numbers are recalculated by `academy-src/tests/maths.py`, its sources are confirmed and the owner has approved it. The daily job may prepare drafts. It cannot publish.
+A lesson is only marked as ready when it has all three parts, its numbers are recalculated by `academy-src/tests/maths.py`, its sources are confirmed and the owner has asked for it to be published. The daily job may prepare drafts. It cannot publish.
 
 ## Order of work
 
@@ -59,7 +59,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s8 | Regression, one family | 3 | s6, m5 | planned |
 | s9 | Bias, variance and regularization | 3 | s8, m11 | planned |
 | s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | planned |
-| s11 | Missing data and survival | 4 | s8 | planned |
+| s11 | Missing data and survival | 4 | s8 | ready |
 | s12 | Data in time and space | 4 | s8 | planned |
 
 ### Scientific Research and Causal Inference
@@ -85,7 +85,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | c1 | Thinking in steps, with Python | 1 |  | planned |
 | c2 | One analysis, six tools | 2 | c1, s1 | planned |
-| c3 | SQL and reshaping data | 1 | c1 | planned |
+| c3 | SQL and reshaping data | 1 | c1 | ready |
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | planned |
 | c5 | Building with objects and functions | 3 | c4 | planned |
 | c6 | Numbers inside a machine | 3 | c4, m5 | planned |
@@ -104,7 +104,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d4 | Learning from examples | 3 | d3, s9 | planned |
 | d5 | Trees, forests and boosting | 3 | d4 | planned |
 | d6 | Support vector machines | 4 | d4, m11 | planned |
-| d7 | Finding groups and strangers | 3 | d2, m5 | planned |
+| d7 | Finding groups and strangers | 3 | d2, m5 | ready |
 | d8 | Fewer dimensions | 3 | m6, s9 | planned |
 | d9 | Choosing a model honestly | 3 | d4 | planned |
 | d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | planned |
@@ -131,7 +131,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | e1 | Tables that do not contradict themselves | 2 | c3 | planned |
-| e2 | Inside a database | 3 | e1, c4 | planned |
+| e2 | Inside a database | 3 | e1, c4 | ready |
 | e3 | Warehouses, lakes and lakehouses | 3 | e1 | planned |
 | e4 | Pipelines | 3 | e3, c9 | planned |
 | e5 | One job, a thousand machines | 4 | e2 | planned |
@@ -146,7 +146,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | p1 | Climate, environment and energy | 3 | s12, r7 | planned |
-| p2 | Health and disease | 3 | r7, s11 | planned |
+| p2 | Health and disease | 3 | r7, s11 | ready |
 | p3 | Bioinformatics | 4 | d8, s7 | planned |
 | p4 | Economics, policy, finance and business | 3 | r10 | planned |
 | p5 | Maps, land and food | 3 | s12 | planned |
@@ -158,7 +158,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | t1 | Starting from the ground | 1 |  | planned |
 | t2 | Doubt as a tool | 1 |  | planned |
-| t3 | How we fool ourselves | 1 | t2 | planned |
+| t3 | How we fool ourselves | 1 | t2 | ready |
 | t4 | How knowledge changes | 2 | t2 | planned |
 | t5 | Having ideas worth testing | 2 | t1 | planned |
 | t6 | Explaining, leading, answering for it | 2 | t4 | planned |

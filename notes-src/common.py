@@ -1,9 +1,9 @@
 """Content of the notes and practice sheets, in one list. Used by make.py (figures, PDF, checks) and web.py (pages)."""
 import sys,pathlib,hashlib,random
 R=pathlib.Path(__file__).resolve().parents[1]; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent))
-import part1,part2,part3
-N={**part1.N,**part2.N,**part3.N}
-ACADEMY=dict(eigen=("eigenvectors","Eigenvalues and eigenvectors"),causal=("causal-graphs","Causal graphs"),attention=("attention","Attention"))
+import part1,part2,part3,part4
+N={**part1.N,**part2.N,**part3.N,**part4.N}
+ACADEMY=dict(eigen=("eigenvectors","Eigenvalues and eigenvectors"),causal=("causal-graphs","Causal graphs"),attention=("attention","Attention"),survival=("survival","Missing data and survival"),sql=("sql","SQL and reshaping data"),clustering=("clustering","Finding groups and strangers"),database=("database","Inside a database"),health=("health","Health and disease"),fool=("fool-ourselves","How we fool ourselves"))
 KIND=(("mcq","Choose one"),("tf","True or false"),("calc","Calculate"),("open","Explain in your own words"))
 def lessons():
     sys.path.insert(0,str(R/"redesign/content")); import course; CH,EP=course.build(); ch={c["n"]:c["name"] for c in CH}; L=[]
@@ -21,5 +21,5 @@ def check():
         if not eval(n["chk"],dict(np=np,st=st,it=it)): bad.append(i+": a number is wrong")
         if [len(n[k]) for k,_ in KIND]!=[4,4,2,2]: bad.append(i+": number of questions")
         if not all(0<=q[2]<len(q[1]) and len(set(q[1]))==len(q[1])==4 for q in n["mcq"]): bad.append(i+": options")
-    if len(N)!=32: bad.append("not 32 lessons")
+    if len(N)!=len(lessons()): bad.append("notes and lessons do not match")
     return bad

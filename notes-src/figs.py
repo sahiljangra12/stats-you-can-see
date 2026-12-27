@@ -166,6 +166,41 @@ def _(a):
     for i,(z,c,t) in enumerate(((s,MUT,"not scaled"),(s/2**.5,B,"divided by √2"),(10*s,C,"ten times as large"))):
         v=f(z); x=np.arange(3)+(i-1)*.27; a.bar(x,v,.25,color=c,alpha=.75,label=t); [a.text(p,q+.012,f"{q:.2f}",ha="center",color=c,fontsize=9) for p,q in zip(x,v)]
     a.set_xticks(range(3),["word 1","word 2","word 3"]); a.set_ylim(0,.68); a.legend(frameon=False,labelcolor=INK,ncol=3,loc="upper center"); bare(a,None,"share of attention",True)
+@fig("survival")
+def _(a):
+    t=[0,2,2,4,4,7,7,10.6]; s=[1,1,.875,.875,.5833,.5833,.4375,.4375]; a.plot(t,s,color=B,lw=2.4); a.plot([3],[.875],marker="|",ms=13,mew=2,color=C); a.plot([10],[.4375],marker="|",ms=13,mew=2,color=C); a.axhline(.5,color=GRID,lw=1,ls="--"); a.plot([7],[.5],"o",color=C,ms=6)
+    for x,y,q in((2.15,.94,"0.875"),(4.15,.73,"0.583"),(8,.38,"0.438")): a.text(x,y,q,color=INK,va="center")
+    a.text(7.15,.55,"median: 7",color=C,weight="bold",va="center"); a.set_ylim(0,1.05); a.set_xlim(0,10.8); bare(a,"months","still running",True)
+@fig("sql")
+def _(a):
+    K=dict(A=B,B=C); Lf=[("A","€50"),("A","€30"),("B","€20")]; Rt=["A","B","B"]; ly=[2.5,1.5,.5]
+    for i,(k,m) in enumerate(Lf):
+        for j,q in enumerate(Rt):
+            if k==q: x=np.linspace(0,1,40); e=x*x*(3-2*x); a.plot(1.25+x*2.5,ly[i]+(ly[j]-ly[i])*e,color=K[k],lw=2.2)
+    for i,(k,m) in enumerate(Lf): a.text(.62,ly[i],f"{k}, {m}",ha="center",va="center",color=INK,weight="bold",bbox=dict(boxstyle="round,pad=.45",fc="none",ec=K[k],lw=1.6))
+    for j,q in enumerate(Rt): a.text(4.3,ly[j],q,ha="center",va="center",color=INK,weight="bold",bbox=dict(boxstyle="round,pad=.45",fc="none",ec=K[q],lw=1.6))
+    a.text(.62,3.15,"orders",ha="center",color=MUT); a.text(4.3,3.15,"payments",ha="center",color=MUT); a.text(6.9,3.15,"result: 4 lines",ha="center",color=MUT)
+    for y,(k,m) in zip((2.6,1.9,1.2,.5),(("A","€50"),("A","€30"),("B","€20"),("B","€20"))): a.text(6.9,y,f"{k}, {m}",ha="center",va="center",color=K[k],weight="bold")
+    a.set_xlim(0,8); a.set_ylim(0,3.4); a.axis("off")
+@fig("clustering",h=1.8)
+def _(a):
+    a.axhline(0,color=GRID,lw=1.4)
+    X=[2,4,10,12,14]; S=[.8,.75]; g=lambda x:[2,4] if x<7 else [10,12,14]
+    for x in X:
+        o=[v for v in g(x) if v!=x]; n=[v for v in X if v not in g(x)]; p=np.mean([abs(v-x) for v in o]); q=np.mean([abs(v-x) for v in n]); a.scatter([x],[0],s=90,color=B if x<7 else C,zorder=3,lw=0); a.text(x,-.5,f"{(q-p)/max(p,q):.2f}",ha="center",va="center",color=MUT); a.text(x,.42,str(x),ha="center",va="center",color=INK,weight="bold")
+    for m,c in((3,B),(12,C)): a.plot([m],[.92],marker="v",ms=9,color=c); a.text(m+.25,.95,f"centre {m}",color=c,weight="bold",va="center")
+    a.set_xlim(.8,15.6); a.set_ylim(-.8,1.25); a.axis("off")
+@fig("database")
+def _(a):
+    s=np.logspace(-7.3,0,200); a.plot(s,3+np.maximum(1,s*2e7),color=C,lw=2.3); a.plot(s,np.full_like(s,4e5),color=B,lw=2.3); a.set_xscale("log"); a.set_yscale("log"); a.axvline(.02,color=GRID,lw=1.2,ls="--"); a.text(.026,2.4e1,"2%",color=MUT); a.text(3e-5,6e1,"with the index",color=C,weight="bold",ha="left"); a.text(1e-7,8e5,"reading everything",color=B,weight="bold",ha="left"); a.set_xticks([1e-6,1e-4,1e-2,1],["0.0001%","0.01%","1%","100%"]); a.set_yticks([1e1,1e3,1e5,1e7],["10","1,000","100,000","10 million"]); a.minorticks_off(); bare(a,"share of the rows that you want","pages read",True)
+@fig("health")
+def _(a):
+    D=[("vaccine",33,200745,B),("salt water",115,201229,C),("refused",121,338778,MUT)]
+    for i,(t,k,n,c) in enumerate(D): p=k/n*1e5; e=1.96*k**.5/n*1e5; a.bar([i],[p],.6,color=c,alpha=.78); a.plot([i,i],[p-e,p+e],color=INK,lw=1.6); a.text(i+.07,p+e+1.5,f"{p:.1f}",color=INK,weight="bold",ha="center",va="bottom")
+    a.set_xticks(range(3),[d[0] for d in D]); a.set_ylim(0,80); a.set_xlim(-.6,2.6); bare(a,None,"cases for each 100,000",True)
+@fig("fool")
+def _(a):
+    k=np.arange(1,41); a.plot(k,100*(1-.95**k),color=B,lw=2.4); a.scatter([20,24],[100*(1-.95**20),36],s=46,color=[B,C],zorder=4,lw=0); a.text(19.4,69,"20 tries: 64%",ha="right",color=B,weight="bold"); a.text(25,34,"24 linked ways: 36%",color=C,weight="bold",va="center"); a.axhline(5,color=GRID,lw=1.2,ls="--"); a.text(40,7,"one planned test: 5%",ha="right",color=MUT); a.set_ylim(0,100); a.set_xlim(0,41); bare(a,"tries","chance of a false alarm, %",True)
 def draw(k,web):
     f,w,h,n,_=F[k]
     if web and n<3 and k!="eigen": w,h=5.1,h*1.06

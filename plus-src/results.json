@@ -10,7 +10,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "218 | 4.59148",
   "xl": [
@@ -28,7 +29,8 @@
    ]
   ],
   "r": "218 4.591482 1.130154 \n[1] 2.83195",
-  "rsha": "2ae976d7ffa0d180"
+  "rsha": "2ae976d7ffa0d180",
+  "pspp": 2
  },
  "2": {
   "v": [
@@ -41,7 +43,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "111.703\n104.92",
   "xl": [
@@ -59,7 +62,8 @@
    ]
   ],
   "r": "[1] 111.7033\n[1] 104.92\n   25%    75% \n 85.38 128.68 ",
-  "rsha": "9cea37de5747ab02"
+  "rsha": "9cea37de5747ab02",
+  "pspp": 2
  },
  "3": {
   "v": [
@@ -72,7 +76,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "70.8971 | 13.595",
   "xl": [
@@ -90,7 +95,8 @@
    ]
   ],
   "r": "[1] 70.89706\n[1] 13.59497\n[1] 0.6286765",
-  "rsha": "d0f4b6aa49acfd05"
+  "rsha": "d0f4b6aa49acfd05",
+  "pspp": 2
  },
  "4": {
   "v": [
@@ -103,7 +109,8 @@
   "ran": {
    "python": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "xl": [
    [
@@ -120,7 +127,8 @@
    ]
   ],
   "r": "148.875 13 \n[1] 1852.692\n[1] 3.5",
-  "rsha": "0506baffc118d26d"
+  "rsha": "0506baffc118d26d",
+  "pspp": 1
  },
  "5": {
   "v": [
@@ -133,7 +141,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "at home | 0.507653\nneutral ground | 0.441299",
   "xl": [
@@ -147,7 +156,8 @@
    ]
   ],
   "r": "       at home neutral ground \n     0.5076531      0.4412986 ",
-  "rsha": "611a52e1f4ee56de"
+  "rsha": "611a52e1f4ee56de",
+  "pspp": 2
  },
  "6": {
   "v": [
@@ -161,7 +171,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "0.0935986\n0.3125",
   "xl": [
@@ -183,7 +194,8 @@
    ]
   ],
   "r": "0.09359857 0.05449591 0.01632237 0.3125 ",
-  "rsha": "de21773f51dd4d26"
+  "rsha": "de21773f51dd4d26",
+  "pspp": 2
  },
  "7": {
   "v": [
@@ -196,7 +208,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "137.27\n1 | 227.686\n2 | 154.162\n3 | 135.226\n4 | 132.516\n5 | 98.8648\n6 | 104.409",
   "xl": [
@@ -214,7 +227,8 @@
    ]
   ],
   "r": "137.2702 0.06814431 2014.404 \n        1         2         3         4         5         6 \n227.68598 154.16239 135.22592 132.51609  98.86477 104.40943 ",
-  "rsha": "23ba0829f6ba1265"
+  "rsha": "23ba0829f6ba1265",
+  "pspp": 1
  },
  "8": {
   "v": [
@@ -228,7 +242,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "0 | 9\n1 | 12\n2 | 26\n3 | 20\n4 | 12\n5 | 7\n6 | 6\n7 | 4\n8 | 1\n9 | 1\n10 | 1\n12 | 1",
   "xl": [
@@ -250,7 +265,8 @@
    ]
   ],
   "r": "3.1 1.63897 0.09 0.0450492 ",
-  "rsha": "e63d9bab16f4c3cc"
+  "rsha": "e63d9bab16f4c3cc",
+  "pspp": 2
  },
  "9": {
   "v": [
@@ -265,7 +281,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "0.085",
   "xl": [
@@ -291,7 +308,8 @@
    ]
   ],
   "r": "3.265048 0.5927275 -1.290725 0.09839959 0.085 ",
-  "rsha": "da5780453a3c8da6"
+  "rsha": "da5780453a3c8da6",
+  "pspp": 3
  },
  "10": {
   "v": [
@@ -338,7 +356,8 @@
   "ran": {
    "python": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "xl": [
    [
@@ -363,7 +382,8 @@
    ]
   ],
   "r": "180796.1 79886.69 14585.25 1.742607 0.3181551 ",
-  "rsha": "0c7377303337cd53"
+  "rsha": "0c7377303337cd53",
+  "pspp": 3
  },
  "12": {
   "v": [
@@ -376,7 +396,8 @@
   "ran": {
    "python": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "xl": [
    [
@@ -397,7 +418,8 @@
    ]
   ],
   "r": "[1] 474.8224 565.2076\nattr(,\"conf.level\")\n[1] 0.95\n520.015 22.98794 474.8224 565.2076 ",
-  "rsha": "c1fbd95642de56ab"
+  "rsha": "c1fbd95642de56ab",
+  "pspp": 2
  },
  "13": {
   "v": [
@@ -411,7 +433,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "0.41",
   "xl": [
@@ -429,7 +452,8 @@
    ]
   ],
   "r": "0.41 3.348877 0.008538781 0.7165011 ",
-  "rsha": "7e3e56b37ce5e6bf"
+  "rsha": "7e3e56b37ce5e6bf",
+  "pspp": 3
  },
  "14": {
   "v": [
@@ -491,7 +515,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "juice | 20.6633 | 30\npowder | 16.9633 | 30",
   "xl": [
@@ -501,7 +526,8 @@
    ]
   ],
   "r": "3.7 1.915268 0.06063451 0.4945201 ",
-  "rsha": "fadcf41b0112bd75"
+  "rsha": "fadcf41b0112bd75",
+  "pspp": 3
  },
  "17": {
   "v": [
@@ -543,7 +569,8 @@
    "python": true,
    "sql": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "sql": "108.083",
   "xl": [
@@ -557,7 +584,8 @@
    ]
   ],
   "r": "108.0833 -68.19483 64.444 201.8391 ",
-  "rsha": "96687d4713ca3c98"
+  "rsha": "96687d4713ca3c98",
+  "pspp": 1
  },
  "19": {
   "v": [
@@ -632,7 +660,8 @@
   "ran": {
    "python": true,
    "excel": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "xl": [
    [
@@ -653,7 +682,8 @@
    ]
   ],
   "r": "23.94153 0.6462906 0.04113588 0.2104629 ",
-  "rsha": "ea9d836e1a335266"
+  "rsha": "ea9d836e1a335266",
+  "pspp": 4
  },
  "22": {
   "v": [
@@ -724,10 +754,12 @@
   "out": "{1: np.float64(4.905785725298799), 2: np.float64(4.3706495322722), 8: np.float64(4.331706943446819)}",
   "ran": {
    "python": true,
-   "r": true
+   "r": true,
+   "pspp": true
   },
   "r": "4.905786 4.37065 4.331707 ",
-  "rsha": "7b124c92d9045d6e"
+  "rsha": "7b124c92d9045d6e",
+  "pspp": 1
  },
  "25": {
   "v": [
@@ -826,6 +858,7 @@
  },
  "software": {
   "R": "R version 4.6.0 (2026-04-24)",
+  "PSPP": "2.0.0",
   "Python": "3.13.18",
   "numpy": "2.5.3",
   "pandas": "3.0.5",

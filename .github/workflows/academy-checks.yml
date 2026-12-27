@@ -57,3 +57,31 @@ jobs:
           (python plus-src/tests/serve.py 8130 .. >/dev/null 2>&1 &)
           sleep 2
           BASE=http://localhost:8130/stats-you-can-see/ AXE=/tmp/axe/node_modules/axe-core/axe.min.js python plus-src/tests/site.py
+          BASE=http://localhost:8130/stats-you-can-see/ AXE=/tmp/axe/node_modules/axe-core/axe.min.js python plus-src/tests/tools.py
+  engines:
+    name: Firefox and WebKit
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [firefox, webkit]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: stats-you-can-see
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.13"
+      - run: pip install -r academy-src/requirements.txt
+        working-directory: stats-you-can-see
+      - name: The main ways through the site
+        working-directory: stats-you-can-see
+        env:
+          ENGINE: ${{ matrix.engine }}
+        run: |
+          playwright install --with-deps "$ENGINE"
+          (python plus-src/tests/serve.py 8130 .. >/dev/null 2>&1 &)
+          sleep 2
+          python plus-src/tests/engines.py
