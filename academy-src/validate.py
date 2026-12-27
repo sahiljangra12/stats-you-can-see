@@ -1,6 +1,6 @@
 """Content checks. Every line that says FAIL blocks a release. Run after build.py:  python3 academy-src/validate.py
 A pass means: complete, consistent, calculated correctly where a machine can calculate. It does not mean that a lesson is good science. That needs a person."""
-import json,re,sys,pathlib,hashlib,html,urllib.parse,posixpath
+import json,os,re,sys,pathlib,hashlib,html,urllib.parse,urllib.request,posixpath
 import numpy as np,jsonschema
 S=pathlib.Path(__file__).resolve().parent; R=S.parent; sys.path[:0]=[str(S/"content")]
 import curriculum as CU,books as BK,papers as PA,concepts as CO,datasets as DS,labs as LB,lessons as LE,quiz as QZ
@@ -98,12 +98,23 @@ for p,s in txt.items():
         u,_,f=u.partition("#"); u=urllib.parse.unquote(u.split("?")[0]); t=posixpath.normpath(posixpath.join(posixpath.dirname(rel),u)) if u else rel; q=R/t; q=q/"index.html" if q.is_dir() else q
         links+=1; ok(f"{rel} -> {u}#{f}",q.is_file())
         if f and q.is_file() and "academy" in q.as_posix(): ok(f"{rel} -> {t}#{f}",f in ids_of(q) or ("atlas" in t and f in E))
+FILMS=pathlib.Path(os.environ.get("DATAWISE_FILMS",R.parent/"datawise-films")); _S={}
+def stored():
+    """Checksums of the film store: from a copy next to this repository if there is one, otherwise from GitHub."""
+    if not _S:
+        q=FILMS/"SHA256SUMS"; t=q.read_text() if q.exists() else urllib.request.urlopen("https://raw.githubusercontent.com/sahiljangra12/datawise-films/main/SHA256SUMS",timeout=60).read().decode()
+        _S.update((l.split()[1].split("/")[-1],l.split()[0]) for l in t.splitlines() if l.strip())
+    return _S
 def film(e,page):
     """A film is claimed only where its files exist, are the recorded ones, and the captions, the transcript and the length agree."""
     f=json.loads((S/"data/films.json").read_text()).get(e["slug"]); n="academy-"+e["slug"]; i=e["id"]
     if not f: ok(i+" no film claimed","There is no film for this lesson yet" in page and "<video" not in page); return
-    m,v,p=R/f"assets/video/{n}.mp4",R/f"assets/video/{n}.vtt",R/f"assets/img/{n}.jpg"; ok(i+" film files",m.exists() and v.exists() and p.exists()); b=m.read_bytes(); ok(i+" film is the recorded one",hashlib.sha256(b).hexdigest()==f["sha"]); ok(i+" film size",2e6<len(b)<4e7,len(b)); ok(i+" film starts fast",0<b.find(b"moov")<b.find(b"mdat"))
-    k=b.find(b"mvhd"); ts,du=int.from_bytes(b[k+16:k+20],"big"),int.from_bytes(b[k+20:k+24],"big"); ok(i+" film length",abs(du/ts-f["s"])<.3,(du/ts,f["s"]))
+    v,p=R/f"assets/video/{n}.vtt",R/f"assets/img/{n}.jpg"; ok(i+" captions and poster",v.exists() and p.exists()); ok(i+" film is not in this repository",not (R/f"assets/video/{n}.mp4").exists())
+    ok(i+" film is the recorded one",stored().get(n+".mp4")==f["sha"]); ok(i+" address of the film",page.count(f"https://sahillab.com/datawise-films/video/{n}.mp4")==2)
+    m=FILMS/f"video/{n}.mp4"
+    if m.exists():
+        b=m.read_bytes(); ok(i+" film file",hashlib.sha256(b).hexdigest()==f["sha"]); ok(i+" film size",2e6<len(b)<4e7,len(b)); ok(i+" film starts fast",0<b.find(b"moov")<b.find(b"mdat"))
+        k=b.find(b"mvhd"); ts,du=int.from_bytes(b[k+16:k+20],"big"),int.from_bytes(b[k+20:k+24],"big"); ok(i+" film length",abs(du/ts-f["s"])<.3,(du/ts,f["s"]))
     s=v.read_text(); T=[sum(float(x)*60**(2-j) for j,x in enumerate(t.split(":"))) for t in re.findall(r"\d\d:\d\d:\d\d\.\d{3}",s)]; ok(i+" caption times",len(T)>20 and T==sorted(T) and T[-1]<=f["s"]); L=[x for x in s.splitlines()[1:] if x and "-->" not in x and not x.isdigit()]; ok(i+" caption lines are short",max(map(len,L))<=46,max(map(len,L)))
     w=lambda x:re.sub(r"\W+"," ",x).split(); ok(i+" captions are the transcript",w(" ".join(L))==w(" ".join(c[1] for c in f["c"]))); ok(i+" player and transcript",page.count("data-at=")==len(f["c"]) and f'{n}.mp4"' in page and f'{n}.vtt"' in page and "computer voice" in page and "Nobody outside the lab has reviewed" in page)
 (S/"reports").mkdir(exist_ok=True); (S/"reports/external_links.json").write_text(json.dumps(sorted(ext),indent=0))
