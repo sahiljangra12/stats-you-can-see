@@ -51,7 +51,7 @@ async def flows(b):
         if k=="birthday": await g.locator("[data-c=n]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
         if k=="cards": await g.locator(".sim input[type=checkbox]").first.check(); first=await T(".srd")
         if k=="btree": await g.locator("[data-c=q]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
-        await g.locator(".sim [data-b]").first.click()
+        await g.locator(".sim [data-b]").nth(1 if k=="arrows" else 0).click()   # other arrows often read the same, one seat each never does
         for _ in range(4):   # two draws can be equal by chance, five in a row cannot
             if await T(".srd")==first: await g.locator(".sim [data-b]").first.click()
         ok(k+" button",await T(".srd")!=first)
