@@ -24,10 +24,17 @@ async def axe(b):
         for p in PG:
             await g.goto(U+p); await g.wait_for_load_state("networkidle"); await g.evaluate("document.querySelectorAll('details').forEach(d=>{d.removeAttribute('name');d.open=true})"); await g.evaluate(src); r=await g.evaluate("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa','best-practice']}).then(r=>r.violations.map(v=>v.id+' '+v.nodes.slice(0,3).map(n=>n.target+' '+(n.any[0]?.message||'').slice(0,140)).join(' | ')))"); ok(f"accessibility {th} {p}",not r,r)
         await c.close()
+FILMS=pathlib.Path(os.environ.get("DATAWISE_FILMS",R.parent/"datawise-films"))/"video"
+async def local(route):
+    """A copy of the film store next to this repository is used in place of the public one, so that films can be tested before they are published."""
+    d=(FILMS/route.request.url.split("/")[-1]).read_bytes(); m=re.match(r"bytes=(\d+)-(\d*)",route.request.headers.get("range","")); i=int(m[1]) if m else 0; j=int(m[2]) if m and m[2] else len(d)-1
+    await route.fulfill(status=206 if m else 200,body=d[i:j+1],headers={"content-type":"video/mp4","accept-ranges":"bytes",**({"content-range":f"bytes {i}-{j}/{len(d)}"} if m else {})})
 async def flows(b):
-    c=await b.new_context(viewport=dict(width=1280,height=900),accept_downloads=True); g=await c.new_page(); er=[]; watch(g,er); go=lambda p:g.goto(U+p); T=lambda s:g.locator(s).first.inner_text()
+    c=await b.new_context(viewport=dict(width=1280,height=900),accept_downloads=True); 
+    if FILMS.is_dir(): await c.route("https://sahillab.com/datawise-films/**",local)
+    g=await c.new_page(); er=[]; watch(g,er); go=lambda p:g.goto(U+p); T=lambda s:g.locator(s).first.inner_text()
     # experiments: every control at both ends, every shape and tick, reset, goals, link, keyboard, drag
-    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths","svd","walk","did","digits","forest","words","coin","earth","theory","glm"):
+    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths","svd","walk","did","digits","forest","words","coin","earth","theory","glm","cards","squares","arrows","birthday","grid"):
         await go(f"academy/lab/{k}/"); await g.wait_for_selector(".srd b"); first=await T(".srd"); segs=await g.locator(".sim .seg button").count(); rng=g.locator(".sim input[type=range]"); cks=g.locator(".sim input[type=checkbox]")
         for s in range(max(1,segs)):
             if segs: await g.locator(".sim .seg button").nth(s).click()
@@ -40,8 +47,14 @@ async def flows(b):
         await rng.first.focus(); await g.keyboard.press("ArrowRight"); ok(k+" keyboard",await T(".srd")!=first); await g.locator("[data-reset]").click()
         
         if k=="coin": await g.locator("[data-c=k]").evaluate("e=>{e.value=4;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")   # with 100 people two draws are equal by chance too often
+        if k=="grid": await g.locator("[data-c=a]").evaluate("e=>{e.value=1.2;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
+        if k=="birthday": await g.locator("[data-c=n]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
+        if k=="cards": await g.locator(".sim input[type=checkbox]").first.check(); first=await T(".srd")
         if k=="btree": await g.locator("[data-c=q]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
-        await g.locator(".sim [data-b]").first.click(); ok(k+" button",await T(".srd")!=first)
+        await g.locator(".sim [data-b]").first.click()
+        for _ in range(4):   # two draws can be equal by chance, five in a row cannot
+            if await T(".srd")==first: await g.locator(".sim [data-b]").first.click()
+        ok(k+" button",await T(".srd")!=first)
     await go("academy/lab/eigen/?sim=eigen&a=2&b=0&c=0&d=0.5&t=0&m="); await g.wait_for_selector(".srd b"); ok("settings from a link","2.00, 0.50" in await T(".srd"),await T(".srd"))
     await go("academy/lab/eigen/?sim=eigen&a=99&t=abc"); await g.wait_for_selector(".srd b"); ok("nonsense in a link is ignored","NaN" not in await T(".srd"))
     await go("academy/lab/eigen/"); await g.wait_for_selector(".srd b"); await g.locator("[data-c=t]").evaluate("e=>{e.value=63;e.dispatchEvent(new Event('input'))}"); ok("goal is noticed",await g.locator(".goals li.ok").count()==1)
@@ -53,7 +66,7 @@ async def flows(b):
         ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film
-    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("svd","m7"),("monte-carlo","s10"),("before-after","r10"),("machine-numbers","c6"),("forests","d5"),("embeddings","a4"),("privacy","e7"),("climate","p1"),("theories","t4"),("regression","s8")):
+    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("svd","m7"),("monte-carlo","s10"),("before-after","r10"),("machine-numbers","c6"),("forests","d5"),("embeddings","a4"),("privacy","e7"),("climate","p1"),("theories","t4"),("regression","s8"),("logic","m1"),("proof","m2"),("functions","m3"),("counting","m4"),("matrices","m5")):
         await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4); await g.wait_for_load_state("networkidle"); ok(s+" offers notes only if there are some",(await g.locator(".nt-bar").count()==1)==(R/"notes"/s/"index.html").exists())
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
@@ -65,7 +78,7 @@ async def flows(b):
         await g.locator(".lrail a[href='#discover']").click(); await g.wait_for_timeout(1800); y=await g.evaluate("document.querySelector('#discover').getBoundingClientRect().top"); ok(s+" jump",60<y<220,y)
     # pathway and journey
     await go("academy/pathways/#phd"); ok("link opens a pathway",await g.locator("#phd[open]").count()==1); await g.locator("#phd [data-path]").click(); ok("pathway chosen","This is your" in await T("#phd [data-path]"))
-    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 57 goals",t),t[:600]); ok("one mistake per lesson is due","19 questions are due" in t,t[:700])
+    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 72 goals",t),t[:600]); ok("one mistake per lesson is due","24 questions are due" in t,t[:700])
     await g.locator("#rv").click(); 
     for i in range(await g.locator("#rb .q0").count()): await g.locator("#rb .q0").nth(i).locator("button").first.click()
     ok("review ends","Review finished" in await T("#rb")); await g.locator("#wf [name=t]").fill("<b>Test</b> & more"); await g.locator("#wf [name=u]").fill("https://example.org/a"); await g.locator("#wf [name=d]").fill("Line 1\nLine 2"); await g.locator("#wf button").click(); ok("portfolio entry is text, not code","<b>Test</b> & more" in await T("#jr") and await g.locator("#jr h3 b").count()==0)

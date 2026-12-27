@@ -108,7 +108,8 @@ def _p(l):
     a=[x.strip() for x in l.split("|")]
     return dict(id=a[0],school=a[0][0],n=int(a[0][1:]),t=a[1],q=a[2],lv=int(a[3]),pre=[x for x in a[4].split(",") if x],topics=a[5].split(";"),books=[int(x) for x in a[6].split(",")],orig=[int(x) for x in a[7].split(",") if x])
 EPISODES=[_p(l) for l in _E.strip().split("\n")]
-WRITTEN={"m6":"eigenvectors","r7":"causal-graphs","a5":"attention","s11":"survival","c3":"sql","d7":"clustering","e2":"database","p2":"health","t3":"fool-ourselves","m7":"svd","s10":"monte-carlo","r10":"before-after","c6":"machine-numbers","d5":"forests","a4":"embeddings","e7":"privacy","p1":"climate","t4":"theories","s8":"regression"}   # episodes whose lesson exists. Everything else is shown as planned.
+WRITTEN={"m6":"eigenvectors","r7":"causal-graphs","a5":"attention","s11":"survival","c3":"sql","d7":"clustering","e2":"database","p2":"health","t3":"fool-ourselves","m7":"svd","s10":"monte-carlo","r10":"before-after","c6":"machine-numbers","d5":"forests","a4":"embeddings","e7":"privacy","p1":"climate","t4":"theories","s8":"regression",
+ "m1":"logic","m2":"proof","m3":"functions","m4":"counting","m5":"matrices"}   # episodes whose lesson exists. Everything else is shown as planned.
 for e in EPISODES: e["status"]="lesson" if e["id"] in WRITTEN else "planned"; e["slug"]=WRITTEN.get(e["id"])
 # name | for whom | milestones | project | research direction | episodes in order
 _W="""
