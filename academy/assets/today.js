@@ -1,7 +1,9 @@
 /* One set for each day, the same for everybody. It rotates through checked material. New papers are only fetched when the reader asks. */
 import {$,$$,root,esc} from "../../sl/js/app.js";
 export const dayNo=(d=new Date())=>Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
-export const choose=(L,n,step=1)=>L[((n*step)%L.length+L.length)%L.length];
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+/* a step that shares no factor with the length, so that every entry has its day */
+export const choose=(L,n,step=1)=>{while(gcd(step,L.length)>1)step++;return L[((n*step)%L.length+L.length)%L.length];};
 const box=$("#td");
 if(box)fetch(root+"academy/data/today.json").then(r=>r.json()).then(T=>{const n=dayNo(),c=choose(T.concepts,n,5),i=choose(T.insight,n+3,5),p=choose(T.papers,n,5),d=choose(T.data,n,3),l=choose(T.labs,n,5),u=x=>/^https/.test(x)?x:root+x;
  box.innerHTML=`<article><p class="small">A concept</p><h2><a href="${u(c.u)}">${esc(c.t)}</a></h2><p>${esc(c.d)}</p><p style="margin-top:10px"><b>Often misunderstood:</b> ${esc(c.mis)}</p></article><article><p class="small">A piece of mathematics, in words</p><h2><a href="${u(i.u)}">${esc(i.t)}</a></h2><p>${esc(i.say)}</p><p style="margin-top:10px"><b>Try it:</b> ${esc(i.ex)}</p></article><article><p class="small">A paper to read slowly</p><h2><a href="${u(p.u)}" rel="noopener">${esc(p.t)}</a></h2><p>${esc(p.a)} ${esc(p.v)}, ${p.y}.</p><p style="margin-top:10px"><b>Read with this question:</b> ${esc(p.look)}</p></article><article><p class="small">A dataset</p><h2><a href="${u(d.u)}">${esc(d.t)}</a></h2><p>${esc(d.org)}</p><p style="margin-top:10px"><b>Ask it:</b> ${esc(choose(d.q,n))}</p></article><article style="grid-column:1/-1"><p class="small">A research question, ${esc(l.t.toLowerCase())}</p><h2>${esc(l.q)}</h2><p>Write down in three sentences what you would compare, what could mislead you, and what result would surprise you.</p></article>`;}).catch(()=>box.textContent="Today’s set could not load. Check your connection.");

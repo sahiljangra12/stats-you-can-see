@@ -995,5 +995,886 @@
     "Do not ask whether you are right. Ask how you would find out that you are not."
    ]
   ]
+ },
+ "svd": {
+  "t": "The loud and the quiet",
+  "s": 121.29,
+  "date": "2026-12-27",
+  "sha": "5e3572a76361f424821f9443baa3f044b46ac026ce493ed87e927462d2432d5d",
+  "src": [
+   "The picture: our own drawing from the film “Penguins and strangers”, 96 by 144 points. Noise: 25 of 255 steps of grey, simulated.",
+   "Method: singular value decomposition; best approximation by Eckart and Young, Psychometrika, 1936.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Take any picture. Now throw most of it away."
+   ],
+   [
+    4.67,
+    "How long until somebody notices?"
+   ],
+   [
+    14.07,
+    "To a computer, a picture is a table of numbers. This one has 13,824 of them."
+   ],
+   [
+    20.54,
+    "Each number says how bright one point is."
+   ],
+   [
+    23.55,
+    "Must it really keep all of them?"
+   ],
+   [
+    26.62,
+    "Begin with the simplest pattern there is. One list says how bright each column is. Another, how bright each row is."
+   ],
+   [
+    34.38,
+    "Multiply them, and you get a whole picture out of two short lists. That is one layer."
+   ],
+   [
+    39.99,
+    "It is a poor picture. Bright bands, dark bands, nothing else."
+   ],
+   [
+    45.28,
+    "Now add a second layer on top. A third. A fifth."
+   ],
+   [
+    49.57,
+    "At ten layers, you know what you are looking at."
+   ],
+   [
+    52.98,
+    "At twenty, hardly anybody would complain. And we have kept 35 percent of the numbers."
+   ],
+   [
+    60.57,
+    "This works for every table in the world. It is called the singular value decomposition."
+   ],
+   [
+    66.37,
+    "A sum of layers. Each has one column, one row, and one number that says how loud it is."
+   ],
+   [
+    72.44,
+    "The loud layers hold what many rows have in common. The quiet ones hold the small things, and the dust."
+   ],
+   [
+    80.37,
+    "And now something strange. Spoil the picture on purpose. Add noise to every point."
+   ],
+   [
+    86.19,
+    "Keep all 96 layers, and you keep all the noise."
+   ],
+   [
+    90.02,
+    "But keep only the 12 loudest, and the error falls from 25 to 16."
+   ],
+   [
+    95.32,
+    "We threw away most of the layers. And the picture came closer to the truth."
+   ],
+   [
+    100.95,
+    "Not every detail is information."
+   ],
+   [
+    103.49,
+    "Sometimes you see better when you listen only to what is loud."
+   ]
+  ]
+ },
+ "monte-carlo": {
+  "t": "A hundred games",
+  "s": 142.5,
+  "date": "2026-12-27",
+  "sha": "208c16146e9cf8138a1196bab2275a8210b20927e66f09622f5b8fb0eaae3b94",
+  "src": [
+   "Cards: 100,000 shuffled decks, simulated. Islands: a walk by the rule of Metropolis, simulated.",
+   "Eight schools: Rubin, Journal of Educational Statistics, 1981. History: Robert and Casella, Statistical Science, 2011.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "In 1946, a mathematician lies ill in bed, and plays solitaire."
+   ],
+   [
+    6.83,
+    "He asks himself: how often does this game come out?"
+   ],
+   [
+    17.16,
+    "His name was Stanisław Ulam. He tried to calculate the answer, and gave up."
+   ],
+   [
+    22.49,
+    "Then he had a thought that is almost embarrassing. Why not play a hundred games, and count?"
+   ],
+   [
+    29.41,
+    "Here is such a question. Shuffle a deck. How often do two cards of the same rank lie side by side?"
+   ],
+   [
+    36.38,
+    "We let a computer shuffle. After a hundred decks, the answer still jumps around."
+   ],
+   [
+    41.79,
+    "After a hundred thousand, it stands almost still. 95.4 percent."
+   ],
+   [
+    47.42,
+    "There is a price. For ten times the precision, you have to play a hundred times as often."
+   ],
+   [
+    54.12,
+    "But sometimes you cannot even play. You know which of two places is more likely, and nothing more."
+   ],
+   [
+    60.37,
+    "Imagine a traveller among islands. He wants to spend his days where the people are, in just the right proportion."
+   ],
+   [
+    67.68,
+    "He does not know how many people there are in all. He can only ask two things. How many here? How many next door?"
+   ],
+   [
+    75.91,
+    "If there are more people next door, he goes."
+   ],
+   [
+    78.96,
+    "If there are fewer, he goes only sometimes. Half as many people, half of the time."
+   ],
+   [
+    84.61,
+    "After fifty days, his diary is nonsense. After a thousand, it is fair."
+   ],
+   [
+    89.93,
+    "After fifty thousand, it is right. And he never learned the total."
+   ],
+   [
+    95.16,
+    "This little walk changed statistics. In Bayes’ rule, the total is often the part that nobody can calculate."
+   ],
+   [
+    102.55,
+    "The traveller does not need it. In a ratio, it cancels."
+   ],
+   [
+    107.28,
+    "Eight schools tested the same kind of coaching. School A reported a gain of 28 points. School C, a loss of three."
+   ],
+   [
+    115.87,
+    "Let the eight learn from each other, and A falls to 12. C rises to 6."
+   ],
+   [
+    121.29,
+    "The extremes were mostly luck."
+   ],
+   [
+    124.41,
+    "Some questions cannot be solved."
+   ],
+   [
+    126.89,
+    "But they can be played."
+   ]
+  ]
+ },
+ "before-after": {
+  "t": "The question at the counter",
+  "s": 136.29,
+  "date": "2026-12-27",
+  "sha": "d8f42d05a564c9bfac71a77549e7426ca90c6fb907d8017d97abaf495c408c2a",
+  "src": [
+   "Data: J. B. Kessler and A. E. Roth, NBER working paper 20378 (2014), from the R package causaldata. 27 states, six quarters.",
+   "Published version: American Economic Journal: Economic Policy, 2025. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "You are at the office, renewing your driving licence. One last question on the form."
+   ],
+   [
+    6.86,
+    "Do you want to be an organ donor?"
+   ],
+   [
+    15.87,
+    "In California, until the summer of 2011, you could simply leave it empty."
+   ],
+   [
+    21.3,
+    "Then the form was changed. Now everybody had to answer. Yes, or not at this time."
+   ],
+   [
+    27.25,
+    "The hope was simple. Many people are willing, and only forget to say so."
+   ],
+   [
+    33.58,
+    "Before the change, 27.1 percent signed up. Afterwards, 26.3."
+   ],
+   [
+    40.31,
+    "A little less. So the new form did almost nothing?"
+   ],
+   [
+    43.93,
+    "That is the wrong comparison. Something is always changing. The question is what would have happened without the form."
+   ],
+   [
+    52.16,
+    "Nobody can see that. But 26 other states kept their old forms."
+   ],
+   [
+    57.11,
+    "They have more donors, far more. That does not matter. What matters is how they moved."
+   ],
+   [
+    62.62,
+    "They rose by 1.4 points. Move California the same way, and it should have ended here."
+   ],
+   [
+    69.07,
+    "The gap is minus two and a quarter points."
+   ],
+   [
+    73.62,
+    "Subtract before from after. Then subtract what happened to the others."
+   ],
+   [
+    78.42,
+    "What stays the same in a state disappears. What hits every state disappears."
+   ],
+   [
+    83.66,
+    "It is called difference in differences. And it rests on one belief: that without the change, they would have moved alike."
+   ],
+   [
+    91.91,
+    "How sure is that? Millions of people signed. But only one state changed its form."
+   ],
+   [
+    97.67,
+    "So pretend that each of the others had changed it, too, and calculate the effect that cannot exist."
+   ],
+   [
+    104.37,
+    "California is third from below. But five of the 27 lie at least as far from zero."
+   ],
+   [
+    111.17,
+    "So the new form probably did not help. Whether it did harm, this table cannot say."
+   ],
+   [
+    117.66,
+    "After is not because."
+   ],
+   [
+    119.54,
+    "First ask what happened where nothing was done."
+   ]
+  ]
+ },
+ "machine-numbers": {
+  "t": "Half of a thousandth",
+  "s": 138.04,
+  "date": "2026-12-27",
+  "sha": "2baa53f985924c5d22c3dd5102e9756aad7a000cdb4e2c2c144cef82f40a06c7",
+  "src": [
+   "Vancouver: Toronto Star, 29 November 1983. Index 524.811 before and 1,098.892 after the correction.",
+   "The curves show an index that we made up: 1,288,000 random steps, stored with three decimals after each step.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Vancouver, 1983. The stock exchange has a problem."
+   ],
+   [
+    5.82,
+    "Business is good. And the index falls, week after week after week."
+   ],
+   [
+    17.2,
+    "The index began in January 1982, at one thousand points."
+   ],
+   [
+    22.21,
+    "22 months later, it stood near 525."
+   ],
+   [
+    26.7,
+    "Nobody had stolen anything. The mistake was in the third decimal."
+   ],
+   [
+    32.16,
+    "After every trade, the new value was stored with three decimals. The rest was not rounded. It was cut off."
+   ],
+   [
+    39.26,
+    "On average, that loses half of a thousandth. Nobody would ever miss it."
+   ],
+   [
+    44.19,
+    "But it was always lost in the same direction. Nearly three thousand times a day."
+   ],
+   [
+    50.45,
+    "We built such an index ourselves. More than a million small steps."
+   ],
+   [
+    55.01,
+    "Rounded after each step, it ends where it should, within a fifth of a point."
+   ],
+   [
+    59.89,
+    "Cut off after each step, it loses 644 points."
+   ],
+   [
+    64.62,
+    "When errors go both ways, they mostly cancel. When they all go one way, they add up."
+   ],
+   [
+    71.2,
+    "Every computer has this problem. Its numbers are marks on a ruler, and between two marks there is nothing."
+   ],
+   [
+    77.98,
+    "One tenth, for example, is not on the ruler. So the machine takes the nearest mark."
+   ],
+   [
+    83.66,
+    "That is why, for a computer, 0.1 plus 0.2 is not quite 0.3."
+   ],
+   [
+    92.03,
+    "And the marks are not evenly spaced. Near one, they are unimaginably fine."
+   ],
+   [
+    97.34,
+    "But at ten million billion, the next mark is two away."
+   ],
+   [
+    101.06,
+    "Add one there, and nothing happens at all."
+   ],
+   [
+    104.83,
+    "In Vancouver, they corrected the program, and calculated everything again."
+   ],
+   [
+    109.76,
+    "Overnight, the index jumped from 525 to 1,099."
+   ],
+   [
+    117.78,
+    "One small error means nothing."
+   ],
+   [
+    119.95,
+    "A million of them, all in the same direction, can sink a market."
+   ]
+  ]
+ },
+ "forests": {
+  "t": "Careless in different ways",
+  "s": 125.96,
+  "date": "2026-12-27",
+  "sha": "a07c37a4d03166060c71fc0a09602e2cc2fabce1f8486bd08ff675b6941dbc84",
+  "src": [
+   "Data: 4,601 e-mails, Hewlett-Packard Labs, 1999 (Spambase), six counts for each mail, from the R package DAAG.",
+   "Trees and errors are calculated with the code of the lesson: 1,500 mails for the test. Method: Breiman, Machine Learning, 2001.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "4,601 letters. Four in ten of them are spam."
+   ],
+   [
+    5.61,
+    "You may ask one question about each. Which one do you ask?"
+   ],
+   [
+    16.07,
+    "Does it contain a dollar sign? That is a good one."
+   ],
+   [
+    19.47,
+    "With dollars, 88 percent are spam. Without, only 24."
+   ],
+   [
+    24.23,
+    "Now take both piles, and ask again. And again. A tree grows."
+   ],
+   [
+    30.49,
+    "At the ends of its branches lie small piles, almost pure."
+   ],
+   [
+    34.59,
+    "But ask long enough, and the questions stop being about spam. They are about these few letters."
+   ],
+   [
+    40.45,
+    "On letters it knows, the tree is wrong 5 times in 100. On new ones, 15 times."
+   ],
+   [
+    48.49,
+    "So do something odd. Do not grow a better tree. Grow sixty worse ones."
+   ],
+   [
+    53.48,
+    "Each sees a different handful of letters. Each may use only two of the clues for any question."
+   ],
+   [
+    59.34,
+    "Alone, every one of them is worse than the careful tree."
+   ],
+   [
+    63.95,
+    "Then let them vote."
+   ],
+   [
+    65.85,
+    "Three trees, and the crowd is already better. Around ten, most of the gain is made."
+   ],
+   [
+    71.78,
+    "It is wrong 13 times in 100. Better than our one careful tree."
+   ],
+   [
+    77.66,
+    "Why does that work? Because they do not make the same mistakes."
+   ],
+   [
+    81.81,
+    "What the trees have in common survives the vote. What is only their own is outvoted."
+   ],
+   [
+    87.45,
+    "A hundred copies of one tree would still be one tree."
+   ],
+   [
+    92.33,
+    "One warning. In this famous pile, four in ten of the test letters have an exact twin that the trees had already seen."
+   ],
+   [
+    100.29,
+    "On truly new letters, the error is 16 percent. An honest test needs strangers."
+   ],
+   [
+    107.03,
+    "You do not need a perfect adviser."
+   ],
+   [
+    109.36,
+    "You need many who are wrong in different ways."
+   ]
+  ]
+ },
+ "embeddings": {
+  "t": "The company of words",
+  "s": 124.0,
+  "date": "2026-12-27",
+  "sha": "929620bcc86e0a0d884e5781c03fed54953cf70c51351052ad0d1a32506c0d33",
+  "src": [
+   "18 books in the public domain, 1611 to 1914, from the Gutenberg selection of NLTK: 2.1 million words. Neighbours within four places.",
+   "102 chosen words, 600 neighbours, 20 directions. The map is a drawing of these distances on a flat page.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "A computer has never tasted bread."
+   ],
+   [
+    3.95,
+    "How could it ever know that bread belongs with wine, and not with whales?"
+   ],
+   [
+    15.28,
+    "Let it read. Eighteen old books, two million words."
+   ],
+   [
+    18.97,
+    "And let it do only one thing. Count which words stand near each other."
+   ],
+   [
+    23.23,
+    "Near bread, it finds eat, a hundred and four times. Drink, 19 times. Lord, 9 times."
+   ],
+   [
+    30.31,
+    "So every word becomes a row of numbers. And a row of numbers is a place."
+   ],
+   [
+    36.16,
+    "At first, this fails. By plain counting, everything is close to everything."
+   ],
+   [
+    41.25,
+    "Because the and and stand beside every word, and drown out the rest."
+   ],
+   [
+    46.0,
+    "So ask a better question. Not: how often? But: how surprising?"
+   ],
+   [
+    52.2,
+    "Now the map comes to life. Next to bread: wine, meat, corn."
+   ],
+   [
+    56.93,
+    "Next to whale: boat, ship, harpoon."
+   ],
+   [
+    59.92,
+    "Morning lives beside evening. Sister, beside mother and brother."
+   ],
+   [
+    64.89,
+    "Nobody told the machine what any of these words mean."
+   ],
+   [
+    69.95,
+    "Does it really work, or did we choose nice examples? We wrote down twelve groups before we looked."
+   ],
+   [
+    76.11,
+    "By luck, a word’s nearest neighbour is from its own group 8 times in 100. Here, with ten numbers for each word, 86 times."
+   ],
+   [
+    86.24,
+    "And where does the word bank live?"
+   ],
+   [
+    88.59,
+    "In these books, beside a hill, a mountain, and the sea. It is the bank of a river."
+   ],
+   [
+    93.89,
+    "A machine that reads today’s newspapers would put it next to money."
+   ],
+   [
+    98.39,
+    "It learns the world of its books. With everything those books took for granted."
+   ],
+   [
+    104.58,
+    "You shall know a word by its company."
+   ],
+   [
+    106.94,
+    "So choose carefully what you let a machine read."
+   ]
+  ]
+ },
+ "privacy": {
+  "t": "The only one",
+  "s": 129.58,
+  "date": "2026-12-27",
+  "sha": "69f83f76fcda65f8cafe460ff9f2ab106e6421b05da498c196ff90f7e4f9e016",
+  "src": [
+   "500 people from the US census of 2000, without names, from the R package openintro. The two lists are made up.",
+   "Sweeney, k-anonymity, 2002. Warner, Randomized Response, 1965. Dwork and others, Calibrating Noise to Sensitivity, 2006.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "A hospital shares its records with researchers. It removes every name."
+   ],
+   [
+    6.11,
+    "Surely that is enough."
+   ],
+   [
+    14.62,
+    "In the 1990s, a student named Latanya Sweeney bought a list of voters. It cost twenty dollars."
+   ],
+   [
+    21.71,
+    "It had names, dates of birth, sex, and postal codes. The hospital data had the last three as well."
+   ],
+   [
+    28.75,
+    "She laid one on top of the other. In that city, only one man matched the governor of the state."
+   ],
+   [
+    35.14,
+    "His medical record had a name again."
+   ],
+   [
+    38.91,
+    "You are rarer than you think. Take 500 people from a census."
+   ],
+   [
+    43.56,
+    "By age alone, almost nobody stands out. Add sex, and 8 in 100 are the only one of their kind."
+   ],
+   [
+    51.02,
+    "Add the state they live in: 82."
+   ],
+   [
+    54.05,
+    "No secret was told. Three harmless facts were enough."
+   ],
+   [
+    58.83,
+    "So how can you ask people something they would rather not say?"
+   ],
+   [
+    62.7,
+    "In 1965, Stanley Warner had an idea. Before you answer, toss a coin that nobody else can see."
+   ],
+   [
+    71.03,
+    "Heads: tell the truth. Tails: toss again, and let the coin say yes or no."
+   ],
+   [
+    76.43,
+    "Now your yes proves nothing. Perhaps it was the coin."
+   ],
+   [
+    80.26,
+    "But among a thousand answers, we know how many the coin has made. A quarter of all people say yes for no reason."
+   ],
+   [
+    87.86,
+    "Subtract them, double the rest, and the true share comes back."
+   ],
+   [
+    93.58,
+    "Today this is called differential privacy. Whatever is published should look almost the same without you."
+   ],
+   [
+    100.36,
+    "But the noise protects only while somebody counts the questions."
+   ],
+   [
+    104.5,
+    "Ask the same thing a thousand times, take the mean, and the secret is out."
+   ],
+   [
+    111.2,
+    "A name is not what gives you away."
+   ],
+   [
+    113.76,
+    "It is being the only one."
+   ]
+  ]
+ },
+ "climate": {
+  "t": "Who warmed the Earth?",
+  "s": 127.46,
+  "date": "2026-12-27",
+  "sha": "6a5dbdde6af18aef76a46deae0de305d2813431c5ced20f15be611836e604174",
+  "src": [
+   "Temperature: NASA GISTEMP, against the mean of 1880 to 1909. Pushes: forcing of the IPCC report of 2021 (C. Smith, repository ar6).",
+   "The model has one equation and one fitted number. Height pattern: Santer and others, PNAS, 2013. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "The Earth has become warmer, by about one degree."
+   ],
+   [
+    4.77,
+    "That is not in question. The question is: who did it?"
+   ],
+   [
+    15.12,
+    "There are four suspects. The Sun. Volcanoes. The gases that we burn into the air. And the dust from our chimneys."
+   ],
+   [
+    23.1,
+    "Each of them pushes on the warmth of the Earth. And each push can be measured."
+   ],
+   [
+    27.93,
+    "So build a small Earth, in a single equation, and let them push."
+   ],
+   [
+    32.99,
+    "What comes in, minus what goes out, warms the sea."
+   ],
+   [
+    36.7,
+    "A push of one watt warms this Earth by about three quarters of a degree. The sea makes it slow."
+   ],
+   [
+    43.74,
+    "First, let nature act alone. The Sun, and the volcanoes. Give them every advantage."
+   ],
+   [
+    50.08,
+    "The curve goes up, and down again. At the end it is far too low."
+   ],
+   [
+    54.56,
+    "It cannot be done. Not with these pushes."
+   ],
+   [
+    58.53,
+    "Now add what people have done. And the small Earth follows the real one."
+   ],
+   [
+    63.39,
+    "Within about a seventh of a degree, over a hundred and forty years."
+   ],
+   [
+    69.12,
+    "But a curve that was fitted to the data always fits the data. So hide everything after 1970, and let the model guess."
+   ],
+   [
+    77.65,
+    "It says: 1.12 degrees. Measured: 1.06."
+   ],
+   [
+    82.99,
+    "In 1991, a volcano erupted. The model cools by a fifth of a degree. And so did the Earth."
+   ],
+   [
+    91.99,
+    "And there is a fingerprint. A stronger Sun would warm the whole air, up to the top."
+   ],
+   [
+    97.44,
+    "A thicker blanket warms the air below it, and cools the air above."
+   ],
+   [
+    101.89,
+    "Below, it is warmer. Above, it is colder. That is what satellites see."
+   ],
+   [
+    108.58,
+    "The Sun was heard. The volcanoes were heard."
+   ],
+   [
+    111.6,
+    "The trace leads to us."
+   ]
+  ]
+ },
+ "theories": {
+  "t": "The planet that was not there",
+  "s": 155.58,
+  "date": "2026-12-27",
+  "sha": "fb70b48a89f6e8b38013f839b28d57a8cb267ce3e1f201318020cd9962ede3a1",
+  "src": [
+   "Turning of the orbits: Mercury 42.98, Venus 8.62, Earth 3.84 seconds of arc in a century, calculated and measured with modern data.",
+   "Eclipse: Dyson, Eddington and Davidson, 1920; Sobral 1.98, Principe 1.61. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "In 1846, a planet was found at a writing desk."
+   ],
+   [
+    5.77,
+    "Uranus had left its path. So something unseen had to be pulling at it."
+   ],
+   [
+    17.41,
+    "Urbain Le Verrier calculated where. Astronomers looked, and there was Neptune."
+   ],
+   [
+    22.73,
+    "Thirteen years later, he had the same problem again. The orbit of Mercury turned a little too far."
+   ],
+   [
+    29.41,
+    "The same man, the same method, the same answer. There had to be a hidden planet, close to the Sun."
+   ],
+   [
+    35.75,
+    "It was given a name. Vulcan. People searched for it for decades. Some even saw it."
+   ],
+   [
+    43.33,
+    "The error was tiny. 43 seconds of arc in a hundred years."
+   ],
+   [
+    47.99,
+    "That is the width of a small coin, seen from a hundred metres away."
+   ],
+   [
+    52.73,
+    "What do you do with such a number? Doubt the measurement? Look for a planet? Or doubt Newton?"
+   ],
+   [
+    59.74,
+    "There was another way out. In 1894, Asaph Hall changed the law of gravity itself."
+   ],
+   [
+    66.21,
+    "Not the square of the distance, but the power of 2.00000016. And Mercury was saved."
+   ],
+   [
+    72.06,
+    "But look at the planets he did not ask. Venus is wrong. The Earth is wrong."
+   ],
+   [
+    77.07,
+    "One number had been chosen to fit one fact. That is not an explanation. It is a patch."
+   ],
+   [
+    84.7,
+    "In 1915, Einstein had a new law of gravity. It had not been made for Mercury, and nothing in it could be adjusted."
+   ],
+   [
+    93.05,
+    "He calculated the orbit. 43."
+   ],
+   [
+    96.17,
+    "For days, he was beside himself with joy."
+   ],
+   [
+    101.28,
+    "And the law said something else, that nobody had ever seen. Light must bend near the Sun."
+   ],
+   [
+    107.26,
+    "In May 1919, during an eclipse, two expeditions went to look."
+   ],
+   [
+    113.78,
+    "If Newton was right, the stars should move by 0.87. If Einstein was right, by 1.75."
+   ],
+   [
+    122.23,
+    "In Brazil, the best telescope measured 1.98. On the island of Principe, 1.61."
+   ],
+   [
+    129.71,
+    "It could have gone the other way. That is why it counted."
+   ],
+   [
+    134.95,
+    "Looking for Vulcan was not a mistake."
+   ],
+   [
+    137.7,
+    "The mistake would be a theory that nothing could ever prove wrong."
+   ]
+  ]
  }
 }

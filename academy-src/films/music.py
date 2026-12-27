@@ -1,4 +1,4 @@
-import json,numpy as np,scipy.signal as sg,sys,soundfile as sf
+import json,math,numpy as np,scipy.signal as sg,sys,soundfile as sf
 from samp import load,SR
 J=json.load(open("samp.json")); _C={}
 SUS=dict(cello=1,bass=1,solo=1,viola=1,trem=1,violins=1,bassoon=1,clar=1,flute=1,oboe=1,horn=1,organ=1,roll=1)
@@ -125,6 +125,102 @@ def build(slug,x):
             [m.n("cpizz",t+q*b,deg(S,d+a_)-0,.35,.38*L,.55) for q,a_ in((.5,2),(.5,4),(1.5,2),(2.5,4),(3.5,2))]
             if i>=1 and k%4>1: [m.n("clst",t+q*b/2,deg(S,d%5+a_)+12,.25,.36*L,.34) for q,a_ in((0,4),(1,5),(2,4),(3,2),(5,1),(6,0))]
             if i in(1,last-1,last) and k%2: [m.n("xylo",t+q*b/2,deg(S,d%4+a_)+12,.4,.35*L,.26) for q,a_ in((4,4),(5,5),(6,7))]
+    # ---- the second nine
+    lo=lambda p,m_:p-12*max(0,math.ceil((p-m_)/12))      # not higher than m_
+    hi=lambda p,m_:p+12*max(0,math.ceil((m_-p)/12))      # not lower than m_
+    if slug=="svd":                    # E major: one voice after the other joins, and at the end only the first is left
+        b,B,nb=bars(80,4); S=sc(52,MAJ); P=[0,4,5,3,0,2,3,4]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-1: [m.n("vpizz",t+q*.12,deg(S,w)+12,2,.5,.8) for q,w in enumerate((0,2,4,7))]; m.n("bass",t,40,4,.4,.6); continue
+            [m.n("vpizz",t+q*b/2,hi(deg(S,d+w),62),.5,.42*L+.1*(q==0),.75) for q,w in enumerate((0,2,4,7,4,2,4,2))]
+            if i>=2: [m.n("cpizz",t+q*b,lo(deg(S,d+w),55),.7,.4*L,.7) for q,w in((0,0),(1.5,4),(2.5,2))]
+            if i>=3 or i==1: m.n("viola",t,hi(deg(S,d+2),52),B*1.02,.3*L,.42)
+            if i>=4 or i==1: m.n("cello",t,lo(deg(S,d),52),B*1.02,.32*L,.5)
+            if i>=5: m.n("violins",t,hi(deg(S,d+4),66),B*1.02,.28*L,.34)
+            if i in(1,last-1,last) or (i==6 and k%2): f=(9,8,7,4) if k%2 else (4,5,7,8); [m.n("flute",t+q*b,hi(deg(S,f[q]),70),b*.95,.38*L,.4) for q in range(4)]
+    if slug=="monte-carlo":            # C dorian, three in a bar: a night piano, plucked bass, clarinet
+        b,B,nb=bars(112,3); S=sc(48,DOR); P=[0,3,0,6,2,3,4,4]
+        for k in range(nb):
+            t=k*B; d=P[(k//2)%8]; i=sec(t); L=lvl(t)
+            if k>=nb-2:
+                if k==nb-2: [m.n("piano",t+q*.07,p,5,.45,.85) for q,p in enumerate((36,48,55,58,62,67))]; m.n("clar",t+.5,74,3,.35,.36)
+                continue
+            m.n("bpizz",t,lo(deg(S,d),46),1,.5*L+.05,.9); 
+            if k%2: m.n("bpizz",t+2*b,lo(deg(S,d+4),50),.6,.4*L,.8)
+            [m.n("piano",t+q*b,deg(S,d+w)+12,b*1.2,.34*L,.62) for q in(1,1.66 if k%2 else 2) for w in(2,6,8)]
+            if i>=1 and (i in(1,last-1,last) or k%8<5): f=(11,9,8,7,9,6,7,4)[k%8]; m.n("clar",t+(0 if k%3 else b*.66),hi(deg(S,f)+0,62),b*1.6,.36*L,.40)
+            if i in(1,4,last): m.n("piano",t+2.5*b,deg(S,7+(k*3)%5)+12,.6,.3*L,.5)
+    if slug=="before-after":           # G major: two voices tell the same line, oboe here, bassoon there, over a harp
+        b,B,nb=bars(70,4); S=sc(55,MAJ); P=[0,5,3,4,0,1,3,4]; A1=[4,5,4,2,7,6,5,4]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-1: [m.n("harp",t+q*.1,deg(S,w)-12,4,.5,.8) for q,w in enumerate((0,4,7,9,11,14))]; continue
+            [m.n("harp",t+q*b/2,deg(S,d+w)-12+(12 if q%4 else 0)*0,1.4,.42*L+.08*(q==0),.72) for q,w in enumerate((0,4,7,9,7,4,2,4))]
+            if i>=1:
+                w=A1[k%8]; m.n("oboe",t,hi(deg(S,w)+12,67),b*2.8,.34*L,.36) if k%2==0 else m.n("bassoon",t,lo(deg(S,w),62),b*2.8,.38*L,.46)
+            if i in(1,last-1,last) or i%2: m.n("viola",t,hi(deg(S,d+2),55),B*1.02,.26*L,.34); m.n("cello",t,lo(deg(S,d),52),B*1.02,.3*L,.45)
+    if slug=="machine-numbers":        # A minor: a clockwork that slips down half a step at a time
+        b,B,nb=bars(126,4); S=sc(57,MIN)
+        for k in range(nb):
+            t=k*B; i=sec(t); L=lvl(t); ph=k%8; dn=-(ph//2) if i<last-1 else 0; root=57+dn
+            if k>=nb-2:
+                if k==nb-2: [m.n("marimba",t+q*b/2,p,.8,.5,.9) for q,p in enumerate((69,64,60,57,52,45))]; m.n("timp",t+3*b,45,2,.5,.6)
+                continue
+            [m.n("marimba",t+q*b/2,root+w,.4,.36*L+.12*(q%4==0),.85) for q,w in enumerate((0,7,12,7,3,7,12,15))]
+            if i>=1 and k%2==0: [m.n("glock",t+q*b,root+24+w,1,.28*L,.22) for q,w in((0,0),(1.5,7),(3,3))]
+            if i>=1: m.n("cpizz",t,lo(root,50),.8,.45*L,.8); m.n("cpizz",t+2.5*b,lo(root+7,55),.6,.38*L,.7)
+            if i in(1,last-1,last) or i in(4,7): m.n("trem",t,hi(root+3,60),B,.24*L,.26); m.n("horn",t,lo(root+7,60),B*.95,.32*L,.32) if k%2==0 else None
+            if k%8==0: m.n("timp",t,45,1.5,.4*L,.5)
+    if slug=="forests":                # D major, 6/8: a choir of woodwinds, everyone a little late
+        b,B,nb=bars(58,2); S=sc(50,MAJ); P=[0,0,3,3,1,4,0,4]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); e=b/3
+            if k>=nb-2:
+                if k==nb-2: [m.n(a_,t+.12*q,p,4.5,.4,g) for q,(a_,p,g) in enumerate((("bassoon",50,.5),("horn",57,.36),("clar",66,.36),("oboe",69,.3),("flute",74,.34)))]
+                continue
+            m.n("bassoon",t,lo(deg(S,d),57),B*.95,.38*L,.5); [m.n("clar",t+q*e+(.03*(q%2)),hi(deg(S,d+w),62),e*1.1,.32*L,.36) for q,w in enumerate((0,2,4,2,4,7))]
+            if i>=1 and k%2==0: m.n("horn",t,lo(deg(S,d+4),62),2*B*.95,.3*L,.34)
+            if i in(1,last-1,last) or k%8>3: f=[(9,8,7),(7,8,9),(11,9,8),(8,7,6)][k%4]; [m.n("flute",t+q*b*.66,hi(deg(S,w)+12,72),b*.62,.36*L,.40) for q,w in enumerate(f)]
+            if i in(1,4,5,last): m.n("oboe",t+b,hi(deg(S,d+4)+0,66),b*.95,.32*L,.30)
+    if slug=="embeddings":             # F lydian, slow: harp and cello, notes that meet in pairs
+        b,B,nb=bars(56,4); S=sc(53,LYD); P=[0,4,1,5,0,2,3,1]; Cz=[2,4,3,1,0,2,5,4]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-1: [m.n("harp",t+q*.13,deg(S,w),4,.45,.75) for q,w in enumerate((0,4,7,8,11,14))]; m.n("cello",t,53,4,.35,.5); continue
+            [(m.n("harp",t+q*b,deg(S,d+w),2,.42*L,.68),m.n("harp",t+q*b+.09,deg(S,d+w+2),2,.36*L,.55)) for q,w in((0,0),(1,4),(1.75,7),(3,5))]; m.n("harp",t,lo(deg(S,d),48),3,.45*L,.75)
+            if i>=1: m.n("cello",t+b*.5,lo(deg(S,Cz[k%8])+0,64),B*.85,.42*L,.6)
+            if i in(1,last-1,last) or i in(4,): m.n("glock",t+2.5*b,hi(deg(S,d+7),79),2,.25*L,.2); m.n("violins",t,hi(deg(S,d+4),65),B*1.02,.24*L,.30)
+    if slug=="privacy":                # F sharp minor: whispering strings, a low piano, one bell
+        b,B,nb=bars(62,4); S=sc(54,MIN); P=[0,0,5,5,3,3,4,6]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-1: m.n("piano",t,42,5,.45,.9); m.n("piano",t+.1,61,5,.35,.6); m.n("solo",t,78,4,.3,.3); continue
+            m.n("trem",t,hi(deg(S,d+2),60),B*1.02,.26*L,.34); m.n("trem",t,hi(deg(S,d+4),64),B*1.02,.24*L,.28); m.n("piano",t,lo(deg(S,d),44),3,.42*L,.9)
+            if k%2: m.n("piano",t+2.5*b,deg(S,d+(4,7,2,9)[k//2%4]),2,.34*L,.62)
+            if i>=1: m.n("bass",t,lo(deg(S,d),44),B*1.02,.3*L,.45)
+            if i in(1,last-1,last) or i in(3,5): m.n("solo",t+b*(k%2),hi(deg(S,(7,8,9,8,6,7,4,6)[k%8]),72),b*2.6,.36*L,.34)
+            if k%4==0: m.n("glock",t+3*b,85,3,.3*L,.22)
+    if slug=="climate":                # C minor: an organ point under strings that climb one step with every scene
+        b,B,nb=bars(52,4); S=sc(48,MIN); P=[0,5,3,4]
+        for k in range(nb):
+            t=k*B; i=sec(t); L=lvl(t); d=P[k%4]; up=min(5,max(0,i-2))
+            if k>=nb-1: [m.n("organ",t,p,5,.35,.24) for p in(36,48,55,60,63)]; m.n("violins",t,75,4,.3,.36); m.n("timp",t,36,4,.4,.5); continue
+            m.n("organ",t,36,B*1.03,.3,.24); m.n("organ",t,hi(deg(S,d),48),B*1.03,.28*L+.08,.16); m.n("cello",t,lo(deg(S,d),50),B*1.03,.36*L,.5); m.n("viola",t,hi(deg(S,d+2),55),B*1.03,.32*L,.4); m.n("violins",t,hi(deg(S,d+4+up),62),B*1.03,.30*L,.36)
+            if i in(1,last-1,last) or i>=5: m.n("horn",t+b,lo(deg(S,d+4),63),b*2.6,.34*L,.36)
+            if k%4==0 and i>=1: m.n("roll" if i in(1,last) else "timp",t,36,2,.32*L,.4)
+            if i>=2: [m.n("cpizz",t+q*b,lo(deg(S,d+w),55),.6,.32*L,.55) for q,w in((0,0),(1,2),(2,4),(3,2))]
+    if slug=="theories":               # A minor, three in a bar; it turns to major when Einstein's number comes out
+        b,B,nb=bars(88,3); mi,ma=sc(57,MIN),sc(57,MAJ); P=[0,5,3,4,0,2,3,4]; tw=[c.t0+c.q[1]+1.2 for c in x.SC if c.n=="einstein"][0]; f=[4,7,6,5,4,2,3,1]
+        for k in range(nb):
+            t=k*B; i=sec(t); L=lvl(t); S=ma if t>=tw else mi; d=P[(k//2)%8]
+            if k>=nb-2:
+                if k==nb-2: [m.n("harp",t+q*.1,p,4,.5,.75) for q,p in enumerate((45,52,57,61,64,69,73))]; m.n("solo",t+.3,81,3.5,.35,.36)
+                continue
+            m.n("cello",t,lo(deg(S,d),52),B*1.02,.34*L,.46); [m.n("harp",t+q*b,deg(S,d+w)+(0 if w else 0),1,.36*L,.58) for q,w in((0,0),(1,4),(2,2 if k%2 else 7))]
+            if i>=1: m.n("solo",t,hi(deg(S,f[(k//1)%8]),69),B*.92,.38*L,.36) if (i in(1,3,6,7,last-1,last) or k%4<2) else None
+            if k%2==0: m.n("glock",t+2*b,hi(deg(S,d+4),84),2,.22*L,.18)
+            if t>=tw or i in(1,last): m.n("violins",t,hi(deg(S,d+2),64),B*1.02,.28*L,.32); m.n("viola",t,hi(deg(S,d+4),55),B*1.02,.26*L,.32)
     return m.done(dict(sql=.16,**{"fool-ourselves":.16,"survival":.34,"health":.38}).get(slug,.28))
 def mix(x,out):
     T=x.D+x.E; n=int(T*SR); mu=build(x.slug if hasattr(x,"slug") else x.k,x)[:n]; v=np.zeros((n,2),np.float32); env=np.zeros(n//480+2)
@@ -135,7 +231,7 @@ def mix(x,out):
     y[-int(2.2*SR):]*=np.cos(np.linspace(0,np.pi/2,int(2.2*SR)))[:,None]; y[:int(.3*SR)]*=np.linspace(0,1,int(.3*SR))[:,None]
     sf.write("/tmp/m_%s.wav"%out,y,SR,subtype="FLOAT"); return y
 if __name__=="__main__":
-    import films as f,subprocess,re,os
+    import films2 as f,subprocess,re,os
     for k in sys.argv[1:]:
         x=f.make(k); x.slug=k; mix(x,k); os.makedirs(f"out/{k}",exist_ok=True)
         p=subprocess.run(["ffmpeg","-hide_banner","-i",f"/tmp/m_{k}.wav","-af","loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json","-f","null","-"],capture_output=True,text=True).stderr; j=json.loads(p[p.rindex("{"):])

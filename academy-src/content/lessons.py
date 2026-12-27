@@ -232,3 +232,5 @@ film=("What does “it” mean?","6 to 7 minutes",[
 ]),quiz="")
 import lessons2
 L.update(lessons2.L)
+import lessons3
+L.update(lessons3.L)

@@ -7,7 +7,7 @@ def ok(w,c,i=""):
     if not c: bad+=1; print("FAIL",w,i)
 # sim.js imports the page frame, which needs a browser. For this test the frame is replaced by empty functions.
 t=pathlib.Path(tempfile.mkdtemp()); s=(R/"academy/assets/sim.js").read_text(); i=s.index("/* ---------- calculations")
-(t/"sim.mjs").write_text(f'import {{rng}} from "./stats.mjs";import {{MORE}} from "./sims-b.mjs";const $$=()=>[],fmt=(v,d)=>v.toFixed(d),pct=v=>v,Viz=0,el=0,ic=0,toast=0,copy=0,mark=0;\n'+s[i:].replace("const SIMS=","export const SIMS=")); (t/"stats.mjs").write_text((R/"sl/js/stats.js").read_text()); q=(R/"academy/assets/sims-b.js").read_text(); (t/"sims-b.mjs").write_text('import {rng,normCdf,tCdf} from "./stats.mjs";const fmt=(v,d)=>isFinite(v)?v.toFixed(d):"–",pct=v=>v;\n'+q[q.index("/* ---------- calculations"):])
+(t/"sim.mjs").write_text(f'import {{rng}} from "./stats.mjs";import {{MORE}} from "./sims-b.mjs";const MORE2={{}};const $$=()=>[],fmt=(v,d)=>v.toFixed(d),pct=v=>v,Viz=0,el=0,ic=0,toast=0,copy=0,mark=0;\n'+s[i:].replace("const SIMS=","export const SIMS=")); (t/"stats.mjs").write_text((R/"sl/js/stats.js").read_text()); q=(R/"academy/assets/sims-b.js").read_text(); (t/"sims-b.mjs").write_text('import {rng,normCdf,tCdf} from "./stats.mjs";const fmt=(v,d)=>isFinite(v)?v.toFixed(d):"–",pct=v=>v;\n'+q[q.index("/* ---------- calculations"):])
 (t/"store.mjs").write_text((R/"academy/assets/store.js").read_text())
 r=np.random.default_rng(0); M=r.uniform(-2,2,(300,4)).round(2).tolist()+[[1,0,0,1],[2,0,0,2],[1,1,0,1],[0,-1,1,0],[.8,.1,.2,.9],[0,0,0,0],[2,1,1,2],[1,0,0,-1]]; SF=r.normal(0,8,(60,8)).tolist()
 WD=[[s,float(b),float(a),float(c),int(k),int(q)] for s in("fork","pipe","collider") for b,a,c,k,q in zip(r.uniform(-1,1,12).round(1),r.uniform(-2,2,12).round(1),r.uniform(-2,2,12).round(1),r.integers(50,2000,12),r.integers(1,9999,12))]
@@ -77,4 +77,5 @@ for p,(R_,rec) in zip(GD,b["garden"]):
 ok("one plan: about 5%",abs(b["al"][0]-.05)<.02,b["al"]); ok("many ways: more",b["al"][4]>.25 and b["al"][4]>b["al"][1],b["al"])
 G_=b["got"]; ok("goals of the new experiments",G_["survival"][2]==[True] and G_["join"]==[[True],[True],[True]] and G_["btree"][:2]==[[True],[True]] and G_["trial"]==[[True],[True],[True]] and G_["paths"][1:]==[[True],[True]] and G_["survival"][0][0],G_); ok("every goal can be reached",all(v>0 for v in b["find"].values()),b["find"])
 for k,R_,w in b["reads"]: ok(k+" reads well",not any(x in json.dumps([R_,w]) for x in ("NaN","undefined","Infinity")),(R_,w)); print("  ",k,R_,"|",w)
+import importlib.util as iu; _s=iu.spec_from_file_location("mc",pathlib.Path(__file__).with_name("maths_c.py")); _m=iu.module_from_spec(_s); _s.loader.exec_module(_m); _m.run(ok)
 print(f"{n-bad} of {n} calculations correct"); sys.exit(bool(bad))

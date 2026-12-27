@@ -1,5 +1,5 @@
 """Join the scenes, add the sound, write captions, poster and the record for the lesson page.  python3 export.py slug..."""
-import films as f,sys,subprocess,json,hashlib,pathlib,re,textwrap,cv2,shutil
+import films2 as f,sys,subprocess,json,hashlib,pathlib,re,textwrap,cv2,shutil
 R=pathlib.Path("/home/claude/stats-you-can-see"); J=R/"academy-src/data/films.json"
 def run(*a): subprocess.run(["ffmpeg","-y","-loglevel","error",*a],check=True)
 ts=lambda t:f"{int(t)//3600:02d}:{int(t)//60%60:02d}:{t%60:06.3f}"
@@ -13,4 +13,4 @@ for k in sys.argv[1:]:
         z=sum(len(" ".join(g)) for g in G); a=t
         for g in G: q+=1; e=a+d*len(" ".join(g))/z; L+=[str(q),f"{ts(a)} --> {ts(min(T,e-.02 if g is not G[-1] else e+.15))}",*g,""]; a=e
     (R/f"assets/video/{n}.vtt").write_text("\n".join(L)); tt=[c for c in x.SC if c.n=="title"][0]; v=cv2.VideoCapture(str(m)); v.set(cv2.CAP_PROP_POS_MSEC,(tt.t0+tt.d*.62)*1000); ok,im=v.read(); assert ok; cv2.imwrite(str(R/f"assets/img/{n}.jpg"),cv2.resize(im,(1280,720),interpolation=cv2.INTER_AREA),[cv2.IMWRITE_JPEG_QUALITY,86,cv2.IMWRITE_JPEG_PROGRESSIVE,1])
-    b=m.read_bytes(); D=json.loads(J.read_text()) if J.exists() else {}; s=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(m)])); D[k]=dict(t=x.t,s=round(s,2),date="2026-12-26",sha=hashlib.sha256(b).hexdigest(),src=x.src,c=C); J.write_text(json.dumps(D,ensure_ascii=False,indent=1)+"\n"); print(k,round(s,1),"s",round(len(b)/1e6,1),"MB",q,"captions",flush=True)
+    b=m.read_bytes(); D=json.loads(J.read_text()) if J.exists() else {}; s=float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(m)])); D[k]=dict(t=x.t,s=round(s,2),date="2026-12-27",sha=hashlib.sha256(b).hexdigest(),src=x.src,c=C); J.write_text(json.dumps(D,ensure_ascii=False,indent=1)+"\n"); print(k,round(s,1),"s",round(len(b)/1e6,1),"MB",q,"captions",flush=True)
