@@ -1,6 +1,6 @@
 """Makes a private preview copy (new pages only) for a host without folder addresses. Episodes, courses and films open on the live site."""
 import glob,os,re,shutil,sys,json,posixpath
-O=sys.argv[1]; LIVE="https://sahiljangra12.github.io/stats-you-can-see/"; OLD=("episodes/","learn/"); used=set()
+O=sys.argv[1]; LIVE="https://learn.sahillab.com/"; OLD=("episodes/","learn/"); used=set()
 shutil.rmtree(O,ignore_errors=True); os.makedirs(O)
 P=[p for p in glob.glob("**/*.html",recursive=True) if not p.startswith(("episodes/","learn/","assets/","data/","redesign/")) and p!="404.html"]
 JS='<script>addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a||a.hasAttribute("download"))return;const R=new URL(document.documentElement.dataset.root||"./",location.href),u=new URL(a.href);if(!u.href.startsWith(R.href))return;const p=u.pathname.slice(R.pathname.length);if(/^(episodes|learn)\\//.test(p)){a.href="'+LIVE+'"+p+u.hash;a.target="_blank";}else if(p===""||p.endsWith("/")){u.pathname+="index.html";a.href=u.href;}},true)</script>'

@@ -2,7 +2,7 @@
 import {$,$$,D,root,esc,json,dialog,toast,save} from "./app.js";
 import * as S from "./store.js";
 const loc=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
-export const STUDIO=loc?"http://localhost:8766/":"https://sahiljangra12.github.io/data-ai-studio/";
+export const STUDIO=loc?"http://localhost:8766/":"https://studio.sahillab.com/";
 export const link=(n,mode)=>`${STUDIO}#/datawise/${n}/${mode}`;
 let M;export const manifest=async()=>M??=await fetch(new URL(root+"integration/datawise-v1.json",location.href)).then(r=>{if(!r.ok)throw 0;return r.json();});
 export async function open(n,mode="practice"){const P=await json("practice").catch(()=>null),p=P?.[n];if(!p){toast("This lesson could not be prepared. Check your connection.");return;}

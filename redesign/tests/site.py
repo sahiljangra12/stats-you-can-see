@@ -24,7 +24,7 @@ def links():
         for u in h.u:
             if re.match(r"(https?:|mailto:|data:|javascript:|blob:)",u): continue
             u,_,f=u.partition("#"); u=urllib.parse.unquote(u.split("?")[0])
-            if u.startswith("/stats-you-can-see/"): t=u[len("/stats-you-can-see/"):]
+            if u.startswith("/"): t=u[1:]
             else: t=posixpath.normpath(posixpath.join(posixpath.dirname(p),u)) if u else p
             if t in(".",""): t="index.html"
             if os.path.isdir(t): t+="/index.html"

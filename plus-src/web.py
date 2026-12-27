@@ -4,7 +4,7 @@ S=pathlib.Path(__file__).resolve().parent; sys.path.insert(0,str(S))
 import deep,mistakes as MI,recipes as RC,paths as PT
 import shell as H
 from shell import R,page,esc,ph,ic
-DATE="2026-12-26"; DAY="26 December 2026"; STUDIO="https://sahiljangra12.github.io/data-ai-studio/"; REPO="https://github.com/sahiljangra12/stats-you-can-see"
+DATE="2026-12-26"; DAY="26 December 2026"; STUDIO="https://studio.sahillab.com/"; REPO="https://github.com/sahiljangra12/stats-you-can-see"
 RES=json.loads((S/"results.json").read_text()); T=[]
 KIND={"fix":("Correction","The lesson says something that is not quite right."),"when":("Condition","True, but only under conditions that the lesson does not name."),"more":("Going further","A useful addition for a deeper look.")}
 def h(s):
@@ -70,7 +70,7 @@ def manifest(C):
             formulas=[dict(tex=a,words=b) for a,b in c["fx"]],predict=dict(q=c["pre"][0],options=c["pre"][1],answer=c["pre"][2]),
             expected=[dict(label=l,value=v,digits=g,tolerance=t) for (l,_,g),v,t in zip(c["x"],r["v"],c.get("tol") or [0]*9)],
             code=fences(n),output=dict(python=r["out"],r=r.get("r",""),sql=r.get("sql","")),verified=sorted(r["ran"]),clarifications=[x[1] for x in deep.D[n]]))
-    M=dict(spec="datawise-integration",version="1.0.0",updated=DATE,origin="https://sahiljangra12.github.io",base="/stats-you-can-see/",studio="/data-ai-studio/",software=RES["software"],notes="Expected results come from a real run of the Python code. verified lists the programs in which the code was run and gave the same results. SPSS code marked pspp was run without errors in PSPP, a free program that understands part of the SPSS syntax. SPSS itself and Stata were not available.",episodes=O)
+    M=dict(spec="datawise-integration",version="1.0.0",updated=DATE,origin="https://learn.sahillab.com",base="/",studio="https://studio.sahillab.com/",software=RES["software"],notes="Expected results come from a real run of the Python code. verified lists the programs in which the code was run and gave the same results. SPSS code marked pspp was run without errors in PSPP, a free program that understands part of the SPSS syntax. SPSS itself and Stata were not available.",episodes=O)
     t=json.dumps(M,ensure_ascii=False,separators=(",",":")); (R/"integration").mkdir(exist_ok=True); (R/"integration/datawise-v1.json").write_text(t,encoding="utf-8")
     # a very small list for the lessons, so that they need not load the large file
     (R/"sl/json/practice.json").write_text(json.dumps({o["n"]:dict(q=o["question"],m=o["method"]["name"],d=o["dataset"]["name"],f=o["dataset"]["path"],r=o["dataset"]["rows"],s=o["dataset"]["source"],l=o["dataset"]["licence"],k=o["dataset"]["kind"],c=o["concept"]) for o in O},ensure_ascii=False,separators=(",",":")),encoding="utf-8")

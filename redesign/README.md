@@ -18,7 +18,7 @@ Live since 25 December 2026. The design before it is commit `0760586`.
 
 ## Architecture
 
-- Static files on GitHub Pages under `/stats-you-can-see/`. No server, account, key, tracker or paid service.
+- Static files on GitHub Pages, at the root of `learn.sahillab.com`. The former address `sahiljangra12.github.io/stats-you-can-see/` leads there by itself. No server, account, key, tracker or paid service.
 - All links are relative (only `404.html` uses full paths). All CSS is inside `body.sl {}`: `sl.css` for everything, `lesson.css` for lessons, `ide.css` for code. `words.js` explains words in the lessons, `ide.js` dresses their code boxes and sheets.
 - JavaScript modules: `app.js` (theme, search, shortcuts, profile), `store.js` (saving), `stats.js` (calculations), `viz.js` (drawing), then one file for each area.
 - Saving: `localStorage` under `sl:*`. Episode progress (`sycs:*`) is only read. Two actions of the learner write or delete it: restoring a backup and deleting everything.
