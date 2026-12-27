@@ -17,7 +17,7 @@ HEAD=r"""\documentclass[11pt,letterpaper]{article}
 \usepackage[hidelinks,pdftitle={PDFTITLE},pdfauthor={Sahil Lab}]{hyperref}
 \definecolor{ink}{HTML}{1B1B1F}\definecolor{mut}{HTML}{62626A}\definecolor{ln}{HTML}{D3D3D9}\definecolor{blu}{HTML}{0A50A8}\definecolor{cor}{HTML}{B83A25}\definecolor{pap}{HTML}{F5F6F8}
 \color{ink}\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlist{nosep,itemsep=3pt,leftmargin=1.5em}\emergencystretch=2em\clubpenalty=9000\widowpenalty=9000\tolerance=2500\hbadness=10000
-\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyhead[L]{\includegraphics[height=11pt]{logo}}\fancyhead[R]{\small\sffamily\color{mut}RIGHTHEAD}\fancyfoot[L]{\footnotesize\sffamily\color{mut}Sahil Lab \enspace sahiljangra12.github.io/stats-you-can-see}\fancyfoot[R]{\footnotesize\sffamily\color{mut}\thepage}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}\fancyhead[L]{\includegraphics[height=11pt]{logo}}\fancyhead[R]{\small\sffamily\color{mut}RIGHTHEAD}\fancyfoot[L]{\footnotesize\sffamily\color{mut}Sahil Lab \enspace learn.sahillab.com}\fancyfoot[R]{\footnotesize\sffamily\color{mut}\thepage}
 \newcommand{\head}[1]{\par\Needspace*{7\baselineskip}\vspace{11pt}{\sffamily\bfseries\large\color{blu}#1}\par\nopagebreak\vspace{1pt}}
 \newcommand{\titel}[3]{{\sffamily\color{mut}#1}\par\vspace{3pt}{\sffamily\bfseries\fontsize{25}{29}\selectfont #2\par}\vspace{5pt}{\sffamily\color{mut}#3}\par\vspace{5pt}{\color{ln}\hrule height .8pt}\vspace{9pt}}
 \newtcolorbox{idea}{enhanced,colback=pap,colframe=pap,boxrule=0pt,arc=3pt,left=11pt,right=11pt,top=8pt,bottom=8pt,borderline west={2.5pt}{0pt}{blu}}

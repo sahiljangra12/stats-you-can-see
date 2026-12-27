@@ -1,6 +1,6 @@
 """Makes a private preview copy of the front page, curriculum, episodes, notes, playground and Academy for a host without folder addresses. Everything else opens on the live site.  python3 academy-src/preview.py /some/folder"""
 import glob,os,re,shutil,sys,json,posixpath
-O=sys.argv[1]; LIVE="https://sahiljangra12.github.io/stats-you-can-see/"; used=set()
+O=sys.argv[1]; LIVE="https://learn.sahillab.com/"; used=set()
 shutil.rmtree(O,ignore_errors=True); os.makedirs(O)
 EP=("6","11","21"); P=["index.html","curriculum/index.html","notes/index.html","playground/index.html","playground/regression/index.html","academy/index.html","academy/episodes/attention/index.html"]+[f"{k}/{n}/index.html" for n in EP for k in("episodes","notes")]+["notes/attention/index.html"]
 JS='''<script>addEventListener("click",e=>{const a=e.target.closest("a[href]");if(!a||a.hasAttribute("download"))return;const R=new URL(document.documentElement.dataset.root||"./",location.href),u=new URL(a.href);if(!u.href.startsWith(R.href))return;const p=u.pathname.slice(R.pathname.length),q=p===""||p.endsWith("/")?p+"index.html":p;if(q.endsWith(".html")&&!PAGES.includes(q)){a.href="LIVE"+p+u.hash;a.target="_blank";}else if(q!==p){u.pathname=R.pathname+q;a.href=u.href;}},true)</script>'''.replace('PAGES',json.dumps(P)).replace('LIVE',LIVE)

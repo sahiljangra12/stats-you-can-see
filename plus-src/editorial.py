@@ -1,7 +1,7 @@
 """Editorial plan: 145 short pieces, five for each episode, written from checked material only (recipes, clarifications, lesson facts). Output: docs/editorial/pieces.csv. Nothing is published by this script."""
 import csv,json,pathlib,re,sys
 R=pathlib.Path(__file__).resolve().parents[1]; sys.path[:0]=[str(R/"plus-src")]; import deep,mistakes as MI
-M=json.loads((R/"integration/datawise-v1.json").read_text()); C={e["n"]:e for e in json.loads((R/"sl/json/course.json").read_text())["eps"]}; U="https://sahiljangra12.github.io/stats-you-can-see/"
+M=json.loads((R/"integration/datawise-v1.json").read_text()); C={e["n"]:e for e in json.loads((R/"sl/json/course.json").read_text())["eps"]}; U="https://learn.sahillab.com/"
 T=lambda s:re.sub(r"\*\*|\$","",s).replace("\\",""); O=[]
 for e in M["episodes"]:
     n=e["n"]; c=C[n]; k=deep.D[n]; fix=next((x for x in k if x[0]!="more"),k[0]); x=e["expected"]; mi=[m for m in MI.M if n in m["ep"]]

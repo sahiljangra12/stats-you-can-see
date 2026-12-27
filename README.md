@@ -4,7 +4,7 @@ Home of the film series **Stats You Can See**, by Sahil Lab.
 
 Learn statistics from zero, with films, real data, and code that runs in your browser.
 
-**Website:** https://sahiljangra12.github.io/stats-you-can-see/
+**Website:** https://learn.sahillab.com/
 
 Each lesson has seven steps: watch, understand, build the formula, ask a good question, do real research, do it in code (Python, R or Excel), and check yourself. There are also three short courses: Python, R and Excel for data science.
 

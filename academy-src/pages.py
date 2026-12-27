@@ -7,7 +7,7 @@ def player(e):
     """The film of a lesson with captions, transcript and an honest line about how it was made. films.json is written by the film workshop."""
     f=FILM.get(e["slug"])
     if not f: return '<div class="wrap"><p class="note">There is no film for this lesson yet.</p></div>'
-    mm=lambda t:f"{int(t)//60}:{int(t)%60:02d}"; a="{up}assets/"; n=f"academy-{e['slug']}"; u="https://sahiljangra12.github.io/stats-you-can-see/"
+    mm=lambda t:f"{int(t)//60}:{int(t)%60:02d}"; a="{up}assets/"; n=f"academy-{e['slug']}"; u="https://learn.sahillab.com/"
     ld=json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":f["t"],"description":e["q"],"thumbnailUrl":f"{u}assets/img/{n}.jpg","contentUrl":f"{u}assets/video/{n}.mp4","uploadDate":f["date"],"duration":f"PT{int(f['s'])//60}M{int(f['s'])%60}S","inLanguage":"en"},ensure_ascii=False)
     tr="".join(f'<li><button type="button" data-at="{c[0]}"><time>{mm(c[0])}</time><span>{html.escape(c[1],quote=False)}</span></button></li>' for c in f["c"])
     return f'''<section class="wrap afw" aria-label="Film"><div class="film" data-film="{e["id"]}"><button class="playbig" type="button" aria-label="Play the film: {html.escape(f["t"])}"></button><video controls playsinline preload="none" poster="{a}img/{n}.jpg"><source src="{a}video/{n}.mp4" type="video/mp4"><track kind="captions" src="{a}video/{n}.vtt" srclang="en" label="English"></video></div>

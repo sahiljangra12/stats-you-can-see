@@ -86,7 +86,7 @@ for e in CU.EPISODES:
         q=R/f'academy/episodes/{e["slug"]}'; ok(e["id"]+" page exists",(q/"index.html").exists()); nb=json.loads((R/f'academy/notebooks/{e["slug"]}.ipynb').read_text()); fits("notebook",nb,e["slug"]); film(e,(q/"index.html").read_text())
 C=json.loads((R/"academy/data/coverage.json").read_text()); ok("counts are counted",(C["ready"],C["concepts"],C["books"],C["datasets"],C["papers"],C["topics"])==(sum(e["status"]=="lesson" for e in CU.EPISODES),len(list((R/"academy/concepts").glob("*/index.html"))),len(B),len(DS.D),len(PA.P),len(want)))
 # --- security of the automation and of the pages
-OKH={"sahiljangra12.github.io","github.com","www.instagram.com","schema.org"}
+OKH={"learn.sahillab.com","studio.sahillab.com","github.com","www.instagram.com","schema.org"}
 for p,s in txt.items():
     for u in re.findall(r'<(?:script|link|iframe|img)[^>]*(?:src|href)="(https?://[^"]+)',s): ok("outside code in "+p.name,urllib.parse.urlparse(u).hostname in OKH,u)
 for w in (R/".github/workflows").glob("*.yml"):

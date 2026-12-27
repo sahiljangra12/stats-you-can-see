@@ -48,7 +48,7 @@ def references():
         if any("retract" in (x or "") or "concern" in (x or "") for x in u): bad.append(f"{k}: notice of type {u}")
     n=sum(bool(p.get("doi")) for p in PA.P.values()); say(f"{n-no-len(bad)} of {n} confirmed with Crossref"+(f", {no} without an answer today" if no else "")+"."); [say("- LOOK AT "+b) for b in bad]; return bad
 def links():
-    L=json.loads((S/"reports/external_links.json").read_text()); L=[u for u in L if "github.com/sahiljangra12" not in u and "sahiljangra12.github.io" not in u]; dead=[]; hid=0
+    L=json.loads((S/"reports/external_links.json").read_text()); L=[u for u in L if "github.com/sahiljangra12" not in u and "sahillab.com" not in u]; dead=[]; hid=0
     for u in L:
         s=net.status(u)
         if s in (404,410): dead.append((s,u))

@@ -5,7 +5,7 @@
 Datawise teaches. Data AI Studio analyses. Both work without the other. The link between them carries only public things.
 
 ```
-Datawise lesson  ->  preview for the learner  ->  https://sahiljangra12.github.io/data-ai-studio/#/datawise/16/practice
+Datawise lesson  ->  preview for the learner  ->  https://studio.sahillab.com/#/datawise/16/practice
 Data AI Studio   ->  consent, then the public CSV of Datawise, compared with its SHA-256  ->  calculation in the browser
 Result           ->  file "datawise-result-16.json", opened by the learner in Datawise
 ```
@@ -45,4 +45,4 @@ Results travel back as `{"spec":"datawise-result","version":"1.x","episode":n,"t
 
 ## Storage
 
-The two sites share one web address today, but no code relies on it. Neither reads the browser storage of the other.
+The two sites have their own addresses: `learn.sahillab.com` and `studio.sahillab.com`. The Studio reads the address of Datawise from `origin` and `base` in the shared file, so both copies must carry the new one: a browser refuses data that are first sent on from the old address. Neither reads the browser storage of the other.
