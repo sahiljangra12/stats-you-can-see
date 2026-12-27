@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 19 of 90 lessons are finished, at least two in each school. 71 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 24 of 90 lessons are finished, at least two in each school. 66 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 

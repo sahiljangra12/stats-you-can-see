@@ -1876,5 +1876,442 @@
     "The mistake would be a theory that nothing could ever prove wrong."
    ]
   ]
+ },
+ "logic": {
+  "t": "Four cards",
+  "s": 120.12,
+  "date": "2026-12-27",
+  "sha": "7508664323bc85fe26497253af1382b5fad07ed92521272e28d7839238db0c54",
+  "src": [
+   "The task with four cards: Wason, Quarterly Journal of Experimental Psychology, 1968. All sixteen worlds are listed by the program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Four cards lie on a table. Each has a letter on one side, and a number on the other."
+   ],
+   [
+    7.06,
+    "Somebody makes a claim. If there is a vowel on one side, there is an even number on the other."
+   ],
+   [
+    19.37,
+    "You see A, K, 4, and 7."
+   ],
+   [
+    22.29,
+    "Which cards must you turn, to find out whether the claim is true?"
+   ],
+   [
+    26.63,
+    "Take a moment. And decide."
+   ],
+   [
+    32.58,
+    "Most people choose the A. That is right. There could be an odd number behind it."
+   ],
+   [
+    37.93,
+    "And many choose the 4. But whatever is behind the 4, the claim survives. Nobody said that only vowels have even numbers."
+   ],
+   [
+    46.91,
+    "The card that matters is the 7. A vowel behind it, and the claim is broken."
+   ],
+   [
+    53.2,
+    "Do not trust me. Look at every world that is possible."
+   ],
+   [
+    57.2,
+    "Four hidden sides, two possibilities each. Sixteen worlds. In twelve of them, the claim is false."
+   ],
+   [
+    64.08,
+    "Turn only the A, and you miss some. Turn the A and the 4, and you still miss them."
+   ],
+   [
+    69.65,
+    "Turn the A and the 7, and nothing escapes."
+   ],
+   [
+    74.41,
+    "It is the same with rain. If it rains, the street is wet."
+   ],
+   [
+    78.56,
+    "The street is wet. So, did it rain? Not necessarily. Somebody may have washed a car."
+   ],
+   [
+    84.61,
+    "But the street is dry. So it did not rain. That step is always safe."
+   ],
+   [
+    90.33,
+    "If P, then Q. And: if not Q, then not P. Two sentences, one meaning."
+   ],
+   [
+    96.17,
+    "Turn it around without the word not, and you have said something else."
+   ],
+   [
+    101.41,
+    "Do not look for what agrees with you."
+   ],
+   [
+    103.65,
+    "Look for the card that could prove you wrong."
+   ]
+  ]
+ },
+ "proof": {
+  "t": "Forty times in a row",
+  "s": 121.79,
+  "date": "2026-12-27",
+  "sha": "7ee1813a016c4360906d52c612af4958108d9dff32335cad6f8d66fa57b3d450",
+  "src": [
+   "Formula with 41: Euler, 18th century. The argument about primes: Euclid, Elements, book IX.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.0,
+    "Take a number. Multiply it by itself, add the number, and add 41."
+   ],
+   [
+    6.28,
+    "One gives 43. Two gives 47. Three gives 53. All of them are prime."
+   ],
+   [
+    19.45,
+    "It works for ten. It works for twenty. It works for thirty-nine."
+   ],
+   [
+    24.35,
+    "Would you believe it now?"
+   ],
+   [
+    26.49,
+    "Forty gives 1,681. And that is 41 times 41."
+   ],
+   [
+    32.59,
+    "Forty examples. And the rule is false."
+   ],
+   [
+    37.08,
+    "Or put points on a circle, and join them all. Count the pieces."
+   ],
+   [
+    41.5,
+    "Two. Four. Eight. Sixteen."
+   ],
+   [
+    44.36,
+    "And with six points? Not thirty-two. Thirty-one."
+   ],
+   [
+    49.53,
+    "So how can anyone ever be certain? Look at this."
+   ],
+   [
+    53.14,
+    "One. One plus three is four. Plus five is nine. Plus seven is sixteen. Always a square."
+   ],
+   [
+    59.58,
+    "But this time, you can see why. Each odd number lies around the last square, like an angle, and makes the next one."
+   ],
+   [
+    67.45,
+    "It cannot fail at forty. It cannot fail at a million."
+   ],
+   [
+    72.66,
+    "This is called induction. Two things are enough."
+   ],
+   [
+    76.23,
+    "The first one falls. And each one knocks over the next."
+   ],
+   [
+    80.17,
+    "You never have to walk along the row."
+   ],
+   [
+    84.12,
+    "More than two thousand years ago, Euclid asked whether the prime numbers end."
+   ],
+   [
+    89.17,
+    "Take all the primes you know. Multiply them, and add one."
+   ],
+   [
+    93.39,
+    "Divide by any of them, and one is left over. So there must be a prime that was not on your list."
+   ],
+   [
+    99.79,
+    "Whatever the list was."
+   ],
+   [
+    103.24,
+    "Examples can make you believe."
+   ],
+   [
+    105.51,
+    "Only a reason can make you certain."
+   ]
+  ]
+ },
+ "functions": {
+  "t": "A list of everything",
+  "s": 114.88,
+  "date": "2026-12-27",
+  "sha": "690f1f0dca9e5d8fc0860e6d535f835f50ac665e1f67d22daae648957d820ef2",
+  "src": [
+   "Numbering of the fractions and the changed diagonal: Georg Cantor, 1870s to 1890s. Places in the list are calculated by the program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "You hand in your coat, and you get a number. Later you hand in the number, and you get your coat."
+   ],
+   [
+    6.88,
+    "It works because of one promise. For every number, exactly one coat."
+   ],
+   [
+    18.2,
+    "That is all a function is. For everything that goes in, exactly one thing comes out."
+   ],
+   [
+    24.19,
+    "Every country has one capital. That is a function."
+   ],
+   [
+    28.0,
+    "A country and its languages? That is not. Which one should come out?"
+   ],
+   [
+    33.95,
+    "Can you walk the arrows backwards?"
+   ],
+   [
+    36.5,
+    "Not if two of them end in the same place. And not if some place was never reached."
+   ],
+   [
+    41.86,
+    "If everyone has a chair, and no chair is empty, you know that there are as many chairs as people. And you never had to count."
+   ],
+   [
+    51.2,
+    "Now let us count something that never ends. Are there more fractions than whole numbers?"
+   ],
+   [
+    56.76,
+    "Walk through them along the diagonals, and give each new one a number."
+   ],
+   [
+    61.3,
+    "Three sevenths gets number 29. Twenty-two sevenths, number 263."
+   ],
+   [
+    67.64,
+    "Every fraction has its place. So there are exactly as many."
+   ],
+   [
+    73.24,
+    "But then Georg Cantor found something that no list can hold."
+   ],
+   [
+    77.49,
+    "Write down endless rows of zeros and ones. As many as you like."
+   ],
+   [
+    82.52,
+    "Now walk down the diagonal, and change every sign."
+   ],
+   [
+    86.49,
+    "This new row differs from the first in the first place, from the second in the second, and so on. It is not on your list. Whatever your list was."
+   ],
+   [
+    96.91,
+    "Some infinities can be counted."
+   ],
+   [
+    99.21,
+    "And some are larger."
+   ]
+  ]
+ },
+ "counting": {
+  "t": "Seven bridges",
+  "s": 121.25,
+  "date": "2026-12-27",
+  "sha": "7afafc5756d67669090146bb6ca7d2e57d929218385341ca457838d4e17fa40e",
+  "src": [
+   "Königsberg: Leonhard Euler, 1736. Degrees and walks are checked by the program of the lesson. The model of the city is simplified.",
+   "Birthdays: 365 equally likely days.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "In the old city of Königsberg, seven bridges crossed the river."
+   ],
+   [
+    5.63,
+    "And people wondered. Is there a walk that crosses each of them exactly once?"
+   ],
+   [
+    17.45,
+    "Many had tried. Nobody had found one. In 1736, Leonhard Euler looked at the problem, and began to forget."
+   ],
+   [
+    26.15,
+    "He forgot the houses. He forgot the length of the bridges. He forgot the shape of the island."
+   ],
+   [
+    32.5,
+    "What was left were four points, and seven lines."
+   ],
+   [
+    37.24,
+    "Whenever you come to a place, you must also leave it. So its bridges are used up in pairs."
+   ],
+   [
+    43.3,
+    "Only where you begin, and where you end, may one be left over."
+   ],
+   [
+    47.6,
+    "Now count. Three. Five. Three. And three. Four odd places. There is no such walk."
+   ],
+   [
+    55.03,
+    "Build one more bridge, and only two odd places are left."
+   ],
+   [
+    59.41,
+    "And suddenly, there is a walk."
+   ],
+   [
+    65.53,
+    "The same art answers a question about a room full of people. How many must there be, before two of them probably share a birthday?"
+   ],
+   [
+    73.95,
+    "Most people say 183. The answer is 23."
+   ],
+   [
+    78.89,
+    "Because it is not people that have to match. It is pairs. And 23 people make 253 pairs."
+   ],
+   [
+    87.95,
+    "Shuffle a pack of cards, and look at the order. Probably, nobody has ever seen it before."
+   ],
+   [
+    94.23,
+    "There are so many orders that their number has 68 digits. And nobody had to count them. You only multiply."
+   ],
+   [
+    103.53,
+    "The art of counting"
+   ],
+   [
+    105.24,
+    "is knowing what you may forget."
+   ]
+  ]
+ },
+ "matrices": {
+  "t": "Two arrows",
+  "s": 118.96,
+  "date": "2026-12-27",
+  "sha": "0337cb0a478530c725cd316787e2c27de38353b8cd4533c776738e9241c1128d",
+  "src": [
+   "The recipes and their prices are invented; the effect of one cent is calculated by the program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Four numbers in a box. In school, it looks like a table that somebody forgot to explain."
+   ],
+   [
+    7.61,
+    "But it is not a table. It is a movement."
+   ],
+   [
+    17.24,
+    "Draw a cat on squared paper. And two arrows. One step to the right, and one step up."
+   ],
+   [
+    23.17,
+    "Now pull the two arrows somewhere else. The grid follows them. And the cat follows the grid."
+   ],
+   [
+    29.37,
+    "The first column says where the right arrow ends. The second says where the up arrow ends. That is all a matrix is."
+   ],
+   [
+    38.41,
+    "It can stretch. It can turn. It can mirror. It can push everything sideways."
+   ],
+   [
+    44.43,
+    "And one number tells you how much the area grows. The determinant."
+   ],
+   [
+    50.58,
+    "But look what happens when both arrows point the same way."
+   ],
+   [
+    54.57,
+    "The whole paper is pressed onto a line. The area is zero."
+   ],
+   [
+    58.93,
+    "Now nobody can say where a point came from. This movement cannot be undone."
+   ],
+   [
+    65.53,
+    "Turn, then push. Or push, then turn. The cat does not end in the same place."
+   ],
+   [
+    71.39,
+    "So with matrices, the order counts. Socks first, then shoes."
+   ],
+   [
+    77.53,
+    "And here it becomes dangerous. Three recipes, three bills. What do flour, sugar and butter cost?"
+   ],
+   [
+    84.68,
+    "If one recipe is almost a mixture of the other two, the paper is almost flat."
+   ],
+   [
+    90.32,
+    "Then one single cent on a bill changes the price of butter by a whole unit. And nobody has made a mistake in the calculation."
+   ],
+   [
+    100.62,
+    "Never ask only what the answer is."
+   ],
+   [
+    103.11,
+    "Ask how much it trembles."
+   ]
+  ]
  }
 }
