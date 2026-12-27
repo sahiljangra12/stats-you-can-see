@@ -28,7 +28,7 @@ Published in two steps on 26 December 2026: pull request 5 (branch `upgrade`) an
 
 ## Not built, or only in part
 
-- **72 of 90 Academy lessons** are still planned and are shown as planned. They have no films. The 18 finished lessons have one each.
+- **71 of 90 Academy lessons** are still planned and are shown as planned. Of the 19 finished lessons, 18 have a film, notes and a practice sheet. The lesson on regression has neither yet.
 - **Space.** The site has about 0.9 GB with all films. GitHub Pages asks for less than 1 GB. Films for further lessons need another free place or smaller files.
 - **Side columns in the lesson.** Notes, prerequisites and clarifications are in tabs and a menu instead of permanent columns, so that the lesson stays the main thing.
 - **Running code offline** is not possible: Python and R are loaded from the internet when they are used.

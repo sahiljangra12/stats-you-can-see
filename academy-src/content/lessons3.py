@@ -60,7 +60,7 @@ discover=r'''
 papers=["eckart1936","turk1991"],film=F("The loud and the quiet"),quiz="")
 
 L["s10"]=dict(
-lead="Some questions have an answer and no formula. Then you can still play. Shuffle, look, count, and do it again. In 1946 a sick man with a pack of cards had this thought, and today half of science calculates that way.",
+lead="Some questions have an answer and no formula. Then you can still play. Shuffle, look, count, and do it again. In 1946 a sick man with a pack of cards had this thought, and today much of science calculates that way.",
 data=[],
 understand=r'''
 <h2>A man, a bed and a game of cards</h2>

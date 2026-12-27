@@ -214,5 +214,17 @@
  "t4_3": {
   "sha": "2799325741db412d66db0c8f8045b3abdb67326062cbbaf80a2ef24ce733002a",
   "out": "distance from the prediction, in standard errors\n  Sobral, 4-inch  {'no bending': 11.0, 'half (Newton)': 6.2, 'full (Einstein)': 1.3}\n  Principe        {'no bending': 3.6, 'half (Newton)': 1.6, 'full (Einstein)': -0.3}\n\nhow many times better than Newton does Einstein fit? 294,631,084\nwith Principe alone: 3.7\nthird instrument, read as 0.93: factor 0.19\nthird instrument, read as 1.52: factor 2.49\n"
+ },
+ "s8_1": {
+  "sha": "059b617958979d2675cda58bfc23f5b343e803aba176e46ba3c2a2484df6eb6f",
+  "out": "price of a diamond     how much   slope   1.162   e^slope  3.20   2 steps   leftovers cancel: True\ndamaged shuttle rings  yes or no  slope  -0.232   e^slope  0.79   6 steps   leftovers cancel: True\nfish in a net          how many   slope  -0.937   e^slope  0.39   7 steps   leftovers cancel: True\n"
+ },
+ "s8_2": {
+  "sha": "059b617958979d2675cda58bfc23f5b343e803aba176e46ba3c2a2484df6eb6f",
+  "out": "7 flights with damage, at 53 to 75 °F\n16 flights without,     at 66 to 81 °F\n\ntemperature   straight line   bent line   95% interval\n    31 °F            175%       99.96%        48% to 100%\n    53 °F             92%       93.92%        35% to 100%\n    65 °F             48%       48.81%        21% to 77%\n    81 °F            -12%        2.27%         0% to 31%\n"
+ },
+ "s8_3": {
+  "sha": "059b617958979d2675cda58bfc23f5b343e803aba176e46ba3c2a2484df6eb6f",
+  "out": "depth            trawls  factor   wobble   trusting         careful\n800-1600 m          51    0.56      213   0.54 to 0.58     0.32 to 0.98\n1600-2500 m         43    0.43       74   0.41 to 0.46     0.29 to 0.65\nbelow 2500 m        53    1.09       26   1.02 to 1.17     0.73 to 1.64\nall                147    0.58      120   0.57 to 0.60     0.40 to 0.83\n"
  }
 }

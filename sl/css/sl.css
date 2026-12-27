@@ -200,3 +200,60 @@ html body.sl{
 /* first screen: it grows with its words, so nothing can slide under the bar on a low screen (a page opened inside Instagram, a phone on its side) */
 html body.sl .uni{height:auto;min-height:clamp(600px,calc(100svh - 57px),1040px);max-height:none}html body.sl .uni .ut{padding-top:48px}
 @media(max-width:820px){html body.sl .uni{min-height:max(600px,calc(100svh - 55px))}html body.sl .uni .ut{padding-top:clamp(196px,33svh,300px)}html body.sl .uni::after{height:calc(100% - var(--hy,216px) + 64px);background:linear-gradient(0deg,rgba(0,0,0,.94) 40%,rgba(0,0,0,.72) 82%,transparent)}}
+/* the Academy: its logo on its own pages, a button for it in the bar of every other page, a line above the title of the front page where the button has no words. 27 December 2026 */
+html body.sl{
+.am{width:22px;height:23px;flex:none;fill:none;stroke:currentColor;stroke-width:4.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}.am .ab{stroke:#0a66c2;stroke-linecap:butt;stroke-dasharray:26}
+.top .acad{display:inline-flex;align-items:center;gap:8px;flex:none;min-height:36px;padding:0 17px 0 12px;margin:0 8px 0 10px;border-radius:99px;background:#f5f5f7;color:#0b0b0b;font:640 .9rem/1 "Datawise",sans-serif;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;transition:background .2s,scale .22s var(--ease)}.top .acad:hover{background:#fff}.top .acad:active{scale:.96}
+.top .acad.back{padding:0 16px;background:rgba(255,255,255,.12);color:#f5f5f7}.top .acad.back:hover{background:rgba(255,255,255,.2)}
+.top .brand.ac{--dw:203px}
+.acl{display:none;width:fit-content;align-items:center;gap:9px;min-height:44px;margin-bottom:18px;padding:0 18px 0 13px;border-radius:99px;background:rgba(38,38,42,.82);white-space:nowrap;color:#f5f5f7;text-decoration:none;font-size:.95rem;letter-spacing:-.01em;& b{font-weight:640}& span{color:#c9c9cf}&::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:1.6px 1.6px 0 0;rotate:45deg;margin-left:2px;transition:translate .2s}&:hover::after{translate:3px 0}& .ab{stroke:#8fc7ff}}
+}
+@media(prefers-reduced-motion:no-preference){html body.sl :is(.acad,.acl):hover .ab{animation:ac-bar .6s cubic-bezier(.3,0,.1,1)}}@keyframes ac-bar{0%{stroke-dashoffset:26}to{stroke-dashoffset:0}}
+@media(min-width:1081px) and (max-width:1165px){html body.sl .top .brand.ac{--dw:172px}html body.sl .nav .gb>button{padding-inline:10px}}
+@media(max-width:1080px){html body.sl{.acl{display:flex}.top .acad.back{display:none}.top .acad{width:36px;padding:0;margin:0 6px 0 4px;justify-content:center;position:relative;& span{display:none}&::after{content:"";position:absolute;inset:-4px}}}}
+@media(min-width:800px) and (max-width:1080px){html body.sl{.tabbar{left:auto;right:206px;translate:none}.tabbar a,.tabbar button{padding:0 12px}&:has(.brand.ac) .tabbar{right:160px}@media(min-width:880px){.tabbar{right:220px}&:has(.brand.ac) .tabbar{right:172px}}.top .brand.ac{--dw:150px;--sl:66px}}}
+@media(max-width:560px){html body.sl .top .brand.ac{--dw:160px;--sl:74px;& .bn{padding-right:10px;margin-right:10px}}}
+@media(max-width:820px){html body.sl .uni .ut:has(.acl){padding-top:clamp(150px,27svh,250px)}}
+@media(max-width:560px){html body.sl .acl span{display:none}}
+@media(max-width:374px){html body.sl{.top .acad{display:none}.top .brand.ac{--dw:134px;--sl:66px;& .bn{padding-right:8px;margin-right:8px}}}}
+@media(max-width:336px){html body.sl .top .brand.ac{--dw:118px;--sl:58px;& .bn{padding-right:7px;margin-right:7px}}}
+
+/* What can be pressed looks like it, on every page (27 December 2026).
+   A row with a round arrow opens a page, with an arrow into a tray it saves a file, with an arrow down it opens in place; blue words are links; everything answers to a press. */
+:root{--lk:#0b5bc4;--g-go:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 5l5 5-5 5'/%3E%3C/svg%3E");--g-save:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 3.5v8.5M6.5 8.7 10 12.2l3.5-3.5M4 13v2a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 16 15v-2'/%3E%3C/svg%3E");--g-out:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 14 14 6M7.5 6H14v6.5'/%3E%3C/svg%3E")}
+[data-theme=dark]{--lk:#86bbff}
+@media screen{html body.sl main{
+/* rows that lead somewhere */
+& :is(.clist,.tlist,.schools,.fl)>li>a,& .lst>li>a:only-child{position:relative;margin-inline:-12px;padding-inline:12px 54px!important;border-radius:14px;text-decoration:none!important;transition:background .18s;-webkit-tap-highlight-color:transparent}
+& .lst>li>a:only-child{flex:1;margin-block:-11px;padding-block:11px}
+& :is(.clist,.tlist,.schools,.fl)>li>a::after,& .lst>li>a:only-child::after,& details>summary::after,& .tc::after,& .rlist>li>a::after{content:"";position:absolute;right:10px;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--lk) 12%,transparent);transition:background-color .18s,translate .25s var(--ease)}
+& :is(.clist,.tlist,.schools,.fl)>li>a::before,& .lst>li>a:only-child::before,& details>summary::before,& .tc::before,& .rlist>li>a::before{content:"";position:absolute;right:17px;top:50%;translate:0 -50%;width:18px;height:18px;background:var(--lk);-webkit-mask:var(--g-go) center/contain no-repeat;mask:var(--g-go) center/contain no-repeat;z-index:1;transition:translate .25s var(--ease),rotate .25s var(--ease)}
+& li>a[download]::before{-webkit-mask-image:var(--g-save)!important;mask-image:var(--g-save)!important}
+& li>a:is([href^="http:"],[href^="https:"]):not([download])::before{-webkit-mask-image:var(--g-out);mask-image:var(--g-out)}
+& :is(.clist.sm,.tlist,.fl,.lst)>li>a{padding-right:46px!important;&::after{width:26px;height:26px}&::before{right:15px;width:16px;height:16px}}
+@media(hover:hover){& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover{background:color-mix(in srgb,var(--lk) 7%,transparent);text-decoration:none;color:var(--lk)}& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:not([download]):hover::before{translate:2px -50%}& details>summary:hover::after,& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover::after{background-color:color-mix(in srgb,var(--lk) 20%,transparent)}}
+& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:active{background:color-mix(in srgb,var(--lk) 14%,transparent)}
+/* parts that open in place */
+& details:not(.nt details)>summary{position:relative;list-style:none;cursor:pointer;padding-right:54px!important;-webkit-tap-highlight-color:transparent;&::-webkit-details-marker{display:none}&::before{rotate:90deg}&:active::after{background-color:color-mix(in srgb,var(--lk) 26%,transparent)}}
+& details[open]>summary::before{rotate:-90deg}
+/* links inside words */
+& :is(p,dd,td,figcaption,li>span,.po li,.books li,.lst li,.nt-list li,.jr li,ol li)>a:not([class],[role=button],nav *){color:var(--lk);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--lk) 45%,transparent);text-underline-offset:3px;&:hover{text-decoration-color:currentColor}}
+& .crumb a{text-decoration:none!important}
+& .crumb a:hover{text-decoration:underline}
+& :is(h2,h3)>a:not([class]):not(:has(*))::after{content:"";display:inline-block;width:.8em;height:.8em;margin-left:.22em;vertical-align:-.06em;background:var(--lk);-webkit-mask:var(--g-go) center/contain no-repeat;mask:var(--g-go) center/contain no-repeat}
+& :is(h2,h3)>a:is([href^="http:"],[href^="https:"])::after{-webkit-mask-image:var(--g-out);mask-image:var(--g-out)}
+& .rlist>li{position:relative;padding-right:50px;& >a{text-decoration:none}}
+/* picture cards */
+& .tc{position:relative;&::after{top:auto;bottom:16px;right:16px;translate:none}&::before{top:auto;bottom:23px;right:23px;translate:none}& div+div{padding-right:62px}&:hover::before{translate:2px 0}&:hover::after{background-color:color-mix(in srgb,var(--lk) 20%,transparent)}}
+/* the whole row or card of a lesson can be pressed */
+& :is(.jr li,.ec) h3>a::before{content:"";position:absolute;inset:0;border-radius:inherit}
+& :is(.jr li,.ec) :is(button,.btn,.icb){position:relative;z-index:1}
+& .ec .bk{position:absolute}
+/* quiet and round buttons have a body */
+& .btn.quiet{background:color-mix(in srgb,currentColor 7%,transparent)}
+& .btn.quiet:hover{background:color-mix(in srgb,currentColor 13%,transparent)}
+& .icb:not(.bk,:hover,[aria-pressed=true]){background:color-mix(in srgb,currentColor 9%,transparent)}
+& .aft li button time{color:var(--lk);font-weight:600}
+}
+@media(max-width:820px){html body.sl main :is(.clist,.fl)>li:first-child{border-top:0}}}
+@media(max-width:560px){html body.sl .nt-bar .seg button{flex:1 1 auto;font-size:.88rem;padding:0 4px}}

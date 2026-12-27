@@ -29,6 +29,9 @@ o2.goal={survival:[[{m:60,f:20,n:150},{w:"km"}],[],[{w:"km",m:60,f:30,n:100}]],j
 o2.got=Object.fromEntries(Object.entries(o2.goal).map(([k,L])=>[k,L.map((c,i)=>c.map(x=>g(k,i,x)))]));
 o2.find={btree:0,paths:0,survival:0,k0:0,k1:0,k2:0};for(let e=6;e<=10;e++)for(let m=10;m<=500;m+=10)for(let q=0;q<=100;q++)if(g("btree",2,{e,m,q}))o2.find.btree++;for(let q=1;q<200;q++){if(g("paths",0,{two:1,out:1,sub:1,seed:q}))o2.find.paths++;if(g("survival",1,{w:"km",m:20,f:24,n:100,seed:q}))o2.find.survival++;}for(let q=1;q<=60;q++){if(g("kmeans",0,{seed:q,it:99}))o2.find.k0++;if(g("kmeans",1,{seed:q,it:99,k:6}))o2.find.k1++;for(const k of [2,3,4])if(g("kmeans",2,{s:"one",seed:q,it:99,k}))o2.find.k2++;}
 o2.reads=Object.keys(B.MORE).map(k=>[k,T[k].reads(G(k,{}),T[k].calc(G(k,{}))),T[k].why(G(k,{}),T[k].calc(G(k,{})))]);
+o2.glm=[];for(const g of ["much","yes","many"])for(let q=1;q<=20;q++){const d=B.glmDays(g,q),b=B.glmBest(g,d);let s=[4,-3];for(let i=0;i<60;i++)s=B.glmStep(g,d,...s);o2.glm.push({g,...d,b,s});}
+o2.gg=[[["glm",0,{}],["glm",0,{g:"yes",a:0,b:3,bend:0}],["glm",0,{g:"yes",a:0,b:3}],["glm",0,{g:"many",a:3,b:2,bend:0}]],[["glm",2,{b:0,a:2.46}],["glm",2,{b:.9,a:2.6}]]].map(L=>L.map(([k,i,x])=>g(k,i,x)));
+o2.hand=[0,0];for(let a=-300;a<=500;a+=2)for(let b=-300;b<=300;b+=2){if(g("glm",1,{g:"many",a:a/100,b:b/100}))o2.hand[0]++;if(g("glm",1,{g:"many",a:a/100,b:b/100,help:1}))o2.hand[1]++;}
 globalThis.localStorage=(()=>{const m=new Map();return {getItem:k=>m.has(k)?m.get(k):null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),key:i=>[...m.keys()][i],get length(){return m.size;}};})();globalThis.dispatchEvent=()=>{};globalThis.CustomEvent=class{};globalThis.Event=class{};
 const A=await import("./store.mjs"),D=864e5;let now=0;const due=[];for(let i=0;i<6;i++){A.answer("q",true,now);const b=A.get("boxes",{}).q;due.push((b.due-now)/D);now=b.due;}A.answer("q",false,now);o.box=[due,A.get("boxes",{}).q.due-now,A.due(now),A.due(now-1)];
 console.log(JSON.stringify(o));''')
@@ -48,7 +51,7 @@ for b in o["big"]: ok("200,000 people follow the formula",abs(b[0]-b[2])<.012 an
 ok("no goal is reached before the reader starts",not any(sum(o["start"],[])),o["start"])
 ok("goals",o["goal"]==[True,False,False,False,True,False,True,False,True,False,True,False,True,False,True,True,True,False],o["goal"])
 ok("review after 1, 3, 7, 16, 35, 35 days, at once after a mistake",o["box"]==[[1,3,7,16,35,35],0,["q"],[]],o["box"])
-# ---------- the six experiments of sims-b.js
+# ---------- the seven experiments of sims-b.js
 import scipy.stats as st
 b=o["b"]
 for (T_,D_),(C,h) in zip(KM,b["km"]):
@@ -76,6 +79,10 @@ for p,(R_,rec) in zip(GD,b["garden"]):
     ok("p-values of all ways",len(P)==len(R_) and np.allclose(P,[x[1] for x in R_],atol=1e-6))
 ok("one plan: about 5%",abs(b["al"][0]-.05)<.02,b["al"]); ok("many ways: more",b["al"][4]>.25 and b["al"][4]>b["al"][1],b["al"])
 G_=b["got"]; ok("goals of the new experiments",G_["survival"][2]==[True] and G_["join"]==[[True],[True],[True]] and G_["btree"][:2]==[[True],[True]] and G_["trial"]==[[True],[True],[True]] and G_["paths"][1:]==[[True],[True]] and G_["survival"][0][0],G_); ok("every goal can be reached",all(v>0 for v in b["find"].values()),b["find"])
+for x in b["glm"]:
+    fam=dict(much=sm.families.Gaussian(),yes=sm.families.Binomial(),many=sm.families.Poisson())[x["g"]]; f=sm.GLM(x["y"],sm.add_constant(np.array(x["z"])),family=fam).fit(); inside=abs(f.params[0])<3 and abs(f.params[1])<2.95
+    if inside: ok("best line against statsmodels "+x["g"],np.allclose(f.params,x["b"],atol=1e-6) and np.allclose(f.params,x["s"],atol=1e-6),(f.params,x["b"],x["s"]))
+ok("most best lines are inside the sliders",sum(abs(x["b"][1])<2.95 for x in b["glm"])>=50); ok("goals of the regression experiment",b["gg"]==[[False,True,False,True],[True,False]] and b["hand"][0]>5 and b["hand"][1]==0,(b["gg"],b["hand"]))
 for k,R_,w in b["reads"]: ok(k+" reads well",not any(x in json.dumps([R_,w]) for x in ("NaN","undefined","Infinity")),(R_,w)); print("  ",k,R_,"|",w)
 import importlib.util as iu; _s=iu.spec_from_file_location("mc",pathlib.Path(__file__).with_name("maths_c.py")); _m=iu.module_from_spec(_s); _s.loader.exec_module(_m); _m.run(ok)
 print(f"{n-bad} of {n} calculations correct"); sys.exit(bool(bad))

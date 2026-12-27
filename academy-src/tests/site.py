@@ -27,7 +27,7 @@ async def axe(b):
 async def flows(b):
     c=await b.new_context(viewport=dict(width=1280,height=900),accept_downloads=True); g=await c.new_page(); er=[]; watch(g,er); go=lambda p:g.goto(U+p); T=lambda s:g.locator(s).first.inner_text()
     # experiments: every control at both ends, every shape and tick, reset, goals, link, keyboard, drag
-    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths","svd","walk","did","digits","forest","words","coin","earth","theory"):
+    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths","svd","walk","did","digits","forest","words","coin","earth","theory","glm"):
         await go(f"academy/lab/{k}/"); await g.wait_for_selector(".srd b"); first=await T(".srd"); segs=await g.locator(".sim .seg button").count(); rng=g.locator(".sim input[type=range]"); cks=g.locator(".sim input[type=checkbox]")
         for s in range(max(1,segs)):
             if segs: await g.locator(".sim .seg button").nth(s).click()
@@ -39,6 +39,7 @@ async def flows(b):
         await g.locator("[data-reset]").click(); ok(k+" reset",await T(".srd")==first,(first,await T(".srd")))
         await rng.first.focus(); await g.keyboard.press("ArrowRight"); ok(k+" keyboard",await T(".srd")!=first); await g.locator("[data-reset]").click()
         
+        if k=="coin": await g.locator("[data-c=k]").evaluate("e=>{e.value=4;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")   # with 100 people two draws are equal by chance too often
         if k=="btree": await g.locator("[data-c=q]").evaluate("e=>{e.value=60;e.dispatchEvent(new Event('input'))}"); first=await T(".srd")
         await g.locator(".sim [data-b]").first.click(); ok(k+" button",await T(".srd")!=first)
     await go("academy/lab/eigen/?sim=eigen&a=2&b=0&c=0&d=0.5&t=0&m="); await g.wait_for_selector(".srd b"); ok("settings from a link","2.00, 0.50" in await T(".srd"),await T(".srd"))
@@ -52,16 +53,19 @@ async def flows(b):
         ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film
-    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("svd","m7"),("monte-carlo","s10"),("before-after","r10"),("machine-numbers","c6"),("forests","d5"),("embeddings","a4"),("privacy","e7"),("climate","p1"),("theories","t4")):
-        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4)
+    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("svd","m7"),("monte-carlo","s10"),("before-after","r10"),("machine-numbers","c6"),("forests","d5"),("embeddings","a4"),("privacy","e7"),("climate","p1"),("theories","t4"),("regression","s8")):
+        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4); await g.wait_for_load_state("networkidle"); ok(s+" offers notes only if there are some",(await g.locator(".nt-bar").count()==1)==(R/"notes"/s/"index.html").exists())
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
         await g.locator("[data-fin]").first.click(); ok(s+" level","Level finished" in await T("[data-fin]") and await g.locator(".lrail i.ok").count()==1); await g.reload(); await g.wait_for_selector(".q0"); ok(s+" level kept","Level finished" in await T("[data-fin]"))
-        await film(s); await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
+        FM=json.loads((R/"academy-src/data/films.json").read_text())
+        if s in FM: await film(s)
+        else: ok(s+" says that there is no film","There is no film for this lesson yet" in await T("main") and await g.locator("video").count()==0)
+        await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
         await g.locator(".lrail a[href='#discover']").click(); await g.wait_for_timeout(1800); y=await g.evaluate("document.querySelector('#discover').getBoundingClientRect().top"); ok(s+" jump",60<y<220,y)
     # pathway and journey
     await go("academy/pathways/#phd"); ok("link opens a pathway",await g.locator("#phd[open]").count()==1); await g.locator("#phd [data-path]").click(); ok("pathway chosen","This is your" in await T("#phd [data-path]"))
-    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 54 goals",t),t[:600]); ok("one mistake per lesson is due","18 questions are due" in t,t[:700])
+    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 57 goals",t),t[:600]); ok("one mistake per lesson is due","19 questions are due" in t,t[:700])
     await g.locator("#rv").click(); 
     for i in range(await g.locator("#rb .q0").count()): await g.locator("#rb .q0").nth(i).locator("button").first.click()
     ok("review ends","Review finished" in await T("#rb")); await g.locator("#wf [name=t]").fill("<b>Test</b> & more"); await g.locator("#wf [name=u]").fill("https://example.org/a"); await g.locator("#wf [name=d]").fill("Line 1\nLine 2"); await g.locator("#wf button").click(); ok("portfolio entry is text, not code","<b>Test</b> & more" in await T("#jr") and await g.locator("#jr h3 b").count()==0)
@@ -105,7 +109,7 @@ async def old(b):
     g=await b.new_page(viewport=dict(width=1280,height=900)); er=[]; watch(g,er); P=[""]+[f"episodes/{i}/index.html" for i in range(1,30)]+["learn/python/","learn/r/","learn/excel/","learn/python/advanced/","curriculum/","playground/","playground/regression/","research/","coding/","coding/playground/","resources/","my-learning/","about/","data/index.html"]
     await g.goto(U); await g.evaluate("localStorage.setItem('sycs:done:5',JSON.stringify(['watch','understand']))")
     for p in P:
-        await g.goto(U+p); await g.wait_for_timeout(150); ok("old page "+p,await g.locator("h1").count()>=1 and await g.locator(".nav .gb>button",has_text="Academy").count()==1)
+        await g.goto(U+p); await g.wait_for_timeout(150); ok("old page "+p,await g.locator("h1").count()>=1 and await g.locator(".top a.acad[href$='academy/']").count()==1)
         for v in await g.evaluate("[...document.querySelectorAll('video')].flatMap(v=>[v.src,v.poster,...[...v.querySelectorAll('source,track')].map(s=>s.src)]).filter(Boolean)"): r=await g.request.head(v); ok("film file "+v[-30:],r.status==200)
     ok("old progress kept",await g.evaluate("localStorage.getItem('sycs:done:5')")=='["watch","understand"]')
     for w in (1081,1120,1166,1240,1331,1366): await g.set_viewport_size(dict(width=w,height=800)); await g.goto(U+"episodes/3/index.html"); r=await g.evaluate("(()=>{const a=document.querySelector('.brand').getBoundingClientRect(),n=document.querySelector('.nav').getBoundingClientRect();return [n.left-a.right,document.documentElement.scrollWidth-innerWidth]})()"); ok(f"menu fits {w}",r[0]>=8 and r[1]<=0,r)

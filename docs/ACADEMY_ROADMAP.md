@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 18 of 90 lessons are finished, two in each school. 72 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 19 of 90 lessons are finished, at least two in each school. 71 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -56,7 +56,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s5 | Sampling and estimation | 2 | s4 | planned |
 | s6 | Maximum likelihood | 3 | s3, m9 | planned |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | planned |
-| s8 | Regression, one family | 3 | s6, m5 | planned |
+| s8 | Regression, one family | 3 | s6, m5 | ready |
 | s9 | Bias, variance and regularization | 3 | s8, m11 | planned |
 | s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | ready |
 | s11 | Missing data and survival | 4 | s8 | ready |

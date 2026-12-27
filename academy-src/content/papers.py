@@ -1,4 +1,4 @@
-"""Papers used in the lessons. 'kind' is journal, conference or preprint. Fields of the first 32 were compared with Europe PMC and arXiv on 26 Dec 2026, DOIs with Crossref (Europe PMC has a wrong DOI for greenland1999). The papers from eckart1936 on were checked on 27 Dec 2026 with publisher pages, Crossref records and arXiv."""
+"""Papers used in the lessons. 'kind' is journal, conference or preprint. Fields of the first 32 were compared with Europe PMC and arXiv on 26 Dec 2026, DOIs with Crossref (Europe PMC has a wrong DOI for greenland1999). Those for the lesson on regression were compared with Crossref on 27 Dec 2026. The papers from eckart1936 on were checked on 27 Dec 2026 with publisher pages, Crossref records and arXiv."""
 P=dict(
 novembre2008=dict(t="Genes mirror geography within Europe",a="Novembre J, Johnson T, Bryc K, et al.",v="Nature",y=2008,doi="10.1038/nature07331",kind="journal",c=["pca"],
  say="Two principal components of DNA from about 3,000 Europeans draw a picture that resembles the map of Europe.",look="How were the people chosen, and who was left out before the analysis?"),
@@ -106,4 +106,14 @@ will2014=dict(t="The Confrontation between General Relativity and Experiment",a=
  say="A review of a hundred years of attempts to refute Einstein’s law of gravity.",look="Which part of the theory has been tested least?"),
 platt1964=dict(t="Strong Inference",a="Platt JR.",v="Science",y=1964,doi="10.1126/science.146.3642.347",kind="journal",c=["falsifiability"],
  say="Argues that some fields move fast because they always think of several explanations and of the experiment that excludes one.",look="Is that a law of science, or a description of a few lucky fields?"),
+nelder1972=dict(t='Generalized Linear Models',a='Nelder JA, Wedderburn RWM.',v='Journal of the Royal Statistical Society. Series A (General)',y=1972,doi='10.2307/2344614',kind="journal",c=[],
+ say='Brings models for measurements, for shares and for counts into one family and shows that one algorithm, weighted least squares repeated several times, fits them all.',look='Which methods that were known before turn out to be members of the family?'),
+wedderburn1974=dict(t='Quasi-likelihood functions, generalized linear models, and the Gauss—Newton method',a='Wedderburn RWM.',v='Biometrika',y=1974,doi='10.1093/biomet/61.3.439',kind="journal",c=[],
+ say='Shows that you need not know the whole distribution of the answers. It is enough to say how their scatter depends on the average.',look='What do you gain by assuming less, and what can you no longer calculate?'),
+verhoef2007=dict(t='Quasi-Poisson vs. negative binomial regression: how should we model overdispersed count data?',a='Ver Hoef JM, Boveng PL.',v='Ecology',y=2007,doi='10.1890/07-0043.1',kind="journal",c=[],
+ say='Compares two ways to treat counts that scatter too much. They give large and small counts different weights, and for counts of harbour seals the results differed strikingly.',look='Which of the two would you choose for the fish, and could you say so before you see the results?'),
+dalal1989=dict(t='Risk Analysis of the Space Shuttle: Pre-Challenger Prediction of Failure',a='Dalal SR, Fowlkes EB, Hoadley B.',v='Journal of the American Statistical Association',y=1989,doi='10.1080/01621459.1989.10478858',kind="journal",c=[],
+ say='Analyses the 23 flights before the accident and finds strong evidence that the rings suffered more in the cold.',look='The authors go from 53 °F down to 31 °F. What do they do to be honest about that step?'),
+bailey2009=dict(t='Long-term changes in deep-water fish populations in the northeast Atlantic: a deeper reaching effect of fisheries?',a='Bailey DM, Collins MA, Gordon JDM, Zuur AF, Priede IG.',v='Proceedings of the Royal Society B: Biological Sciences',y=2009,doi='10.1098/rspb.2009.0098',kind="journal",c=[],
+ say='The study behind the fish data. Numbers fell down to 2,500 metres, considerably deeper than commercial fishing reached.',look='Which other explanations do the authors test, and which can they not test?'),
 )
