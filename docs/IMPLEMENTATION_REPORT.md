@@ -1,6 +1,6 @@
 # Implementation report, 26 December 2026
 
-Release candidate on the branch `upgrade`. Not merged. The public site has not changed.
+Published in two steps on 26 December 2026: pull request 5 (branch `upgrade`) and the branch `leftovers`.
 
 ## Built
 
@@ -14,21 +14,25 @@ Release candidate on the branch `upgrade`. Not merged. The public site has not c
 | Academic clarifications | 71 notes for 29 episodes, as a fourth tab "Deeper" and as a public register | `plus-src/deep.py`, `about/corrections/` |
 | Mistakes laboratory | 12 mistakes: predict, experiment, reason, real case, transfer | `mistakes/` |
 | Playground | Four new tools: many tests, Simpson's paradox, calibration, regularisation. 23 in total | `sl/js/tools-d.js` |
-| Dataset register | 98 files with source, licence, variables, gaps, checksum | `research/datasets/` |
+| Dataset register | 99 files with source, licence, variables, gaps, checksum | `research/datasets/` |
 | Reproduction of a paper | Bertrand and Mullainathan (2004), partial, 21 of 21 comparable values equal | `research/reproduce/` |
-| Data AI Studio | Datawise Lab with Learn, Practice, Research for all 29 lessons, two-way links, shared file | other repository, branch `datawise-lab` |
+| Data AI Studio | Datawise Lab with Learn, Practice, Research for all 29 lessons, two-way links, shared file | other repository |
+| Academy, second round | Six lessons (s11, c3, d7, e2, p2, t3), each with three levels, experiment, notes, practice, questions, notebook | `academy-src/content/lessons2.py`, `academy/assets/sims-b.js`, `notes-src/part4.py` |
+| Offline | A lesson is saved on request, without film and without Python. The tools show the space used and remove it again | `sl/js/offline.js`, `sw.js` |
+| Swipe | One finger, left or right, to the next step. Can be turned off. Never on charts, tables, sliders or from the edge | `sl/js/work.js` |
+| Comparing experiments | Two saved experiments side by side, with differences | `sl/js/notebook.js` |
 | Search engines | Structured data and breadcrumbs | `redesign/shell.py` |
 | Editorial plan | 145 drafts, none posted | `docs/editorial/pieces.csv` |
 
 ## Not built, or only in part
 
-- **No new Academy lessons.** 3 of 90 are ready, as before. Writing them carefully needs far more time than one release.
-- **No new datasets.** The register documents the existing 98 files.
+- **81 of 90 Academy lessons** are still planned and are shown as planned. The films of the nine finished ones are written as storyboards, not made.
 - **Side columns in the lesson.** Notes, prerequisites and clarifications are in tabs and a menu instead of permanent columns, so that the lesson stays the main thing.
-- **Comparing two saved experiments, swipe gestures and saving a lesson for offline use** are not there.
+- **Running code offline** is not possible: Python and R are loaded from the internet when they are used.
 - **SQL exercises** are in the Studio (code for each suitable lesson), not in Datawise.
 - **The Research Lab with its eleven steps** was kept as it is. Free variables and method advice are in the Studio.
-- **Safari and Firefox** were not tested. Only Chromium was available.
+- **Safari itself and real phones** were not tested. The engines of Safari (WebKit) and Firefox are tested on GitHub with every change.
+- **SPSS and Stata** were not available. See `TEST_RESULTS.md` for what PSPP could check.
 - **No outside expert has reviewed the texts.**
 
 ## Costs

@@ -31,6 +31,8 @@ def item(n,i,x,lv="h3"):
 def deeper(n):
     return f'''<section class="nt-p dp" id="nt-deeper" aria-label="Deeper"><p class="nt-k">Episode {n} <span>Clarifications</span></p><h2 class="nt-t">A closer look</h2><p class="dp-n">These notes were added on {DAY}. The original lesson was not changed. They were written and checked for Datawise, with the sources named below. Nobody outside the project has reviewed them yet.</p>{"".join(item(n,i,x) for i,x in enumerate(deep.D[n]))}<p class="dp-e"><a href="{{up}}about/corrections/#episode-{n}">All corrections and sources</a> <a href="{REPO}/issues/new">Report a mistake</a></p></section>'''
 # ------------------------------------------------------------ the shared file for Data AI Studio
+# files that belong to an Academy lesson and not to the 29 episodes, whose page data/index.html stays as it is
+ACADEMY={"academy/remission.csv":dict(name="Weeks until leukaemia came back",used="Academy, Missing data and survival",src="Freireich et al., 1963, and Gehan, 1965, from the R package MASS",lic="GPL-2 or GPL-3",url="https://vincentarelbundock.github.io/Rdatasets/doc/MASS/gehan.html",v=dict(pair=("Number of the pair. In each pair one patient had the drug and one the placebo",""),weeks=("Time until the illness came back, or until the patient was last seen well","weeks"),ended=("1: the illness came back. 0: still well when last seen",""),treatment=("6-MP (6-mercaptopurine) or placebo","")))}
 def sources():
     s=(R/"data/index.html").read_text(); D={}
     for r in re.findall(r"<tr>(.*?)</tr>",s,re.S):
@@ -38,6 +40,7 @@ def sources():
         if not f or len(c)<4: continue
         tx=lambda x:html.unescape(re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",x))).strip(); u=re.search(r'href="(http[^"]+)"',r); nm=tx(c[0].split("<br")[0]); src=re.search(r"<a [^>]*>(.*?)</a>",c[2],re.S); rest=tx(c[2][src.end():] if src else c[2])
         D[f[1]]=dict(name=nm,used=tx(c[1]),src=tx(src[1]) if src else tx(c[2]),lic=rest,url=u and u[1])
+    D.update({f:{k:v for k,v in x.items() if k!="v"} for f,x in ACADEMY.items()})
     return D
 def profile(f):
     p=R/"data"/f; b=p.read_bytes(); r=list(csv.reader(b.decode("utf-8-sig").splitlines())); hd,rows=r[0],r[1:]; V=[]
@@ -67,7 +70,7 @@ def manifest(C):
             formulas=[dict(tex=a,words=b) for a,b in c["fx"]],predict=dict(q=c["pre"][0],options=c["pre"][1],answer=c["pre"][2]),
             expected=[dict(label=l,value=v,digits=g,tolerance=t) for (l,_,g),v,t in zip(c["x"],r["v"],c.get("tol") or [0]*9)],
             code=fences(n),output=dict(python=r["out"],r=r.get("r",""),sql=r.get("sql","")),verified=sorted(r["ran"]),clarifications=[x[1] for x in deep.D[n]]))
-    M=dict(spec="datawise-integration",version="1.0.0",updated=DATE,origin="https://sahiljangra12.github.io",base="/stats-you-can-see/",studio="/data-ai-studio/",software=RES["software"],notes="Expected results come from a real run of the Python code. verified lists the programs in which the code was run and gave the same results. SPSS and Stata code was not run.",episodes=O)
+    M=dict(spec="datawise-integration",version="1.0.0",updated=DATE,origin="https://sahiljangra12.github.io",base="/stats-you-can-see/",studio="/data-ai-studio/",software=RES["software"],notes="Expected results come from a real run of the Python code. verified lists the programs in which the code was run and gave the same results. SPSS code marked pspp was run without errors in PSPP, a free program that understands part of the SPSS syntax. SPSS itself and Stata were not available.",episodes=O)
     t=json.dumps(M,ensure_ascii=False,separators=(",",":")); (R/"integration").mkdir(exist_ok=True); (R/"integration/datawise-v1.json").write_text(t,encoding="utf-8")
     # a very small list for the lessons, so that they need not load the large file
     (R/"sl/json/practice.json").write_text(json.dumps({o["n"]:dict(q=o["question"],m=o["method"]["name"],d=o["dataset"]["name"],f=o["dataset"]["path"],r=o["dataset"]["rows"],s=o["dataset"]["source"],l=o["dataset"]["licence"],k=o["dataset"]["kind"],c=o["concept"]) for o in O},ensure_ascii=False,separators=(",",":")),encoding="utf-8")
@@ -112,7 +115,7 @@ def p_data(C,M):
     D=sources(); rec={o["dataset"]["path"][5:]:o for o in M["episodes"]}; import research
     lab={x["f"]:x for x in research.D}; rows=[]; J=[]
     for f,s in D.items():
-        p=PR.get(f) or profile(f); r=rec.get(f); q=lab.get(f); V=(r and {v["name"]:(v["meaning"],v["unit"]) for v in r["dataset"]["variables"]}) or (q and {k:(a,u) for k,(a,t,u) in q["v"].items()}) or {}
+        p=PR.get(f) or profile(f); r=rec.get(f); q=lab.get(f); V=(r and {v["name"]:(v["meaning"],v["unit"]) for v in r["dataset"]["variables"]}) or (q and {k:(a,u) for k,(a,t,u) in q["v"].items()}) or (f in ACADEMY and ACADEMY[f]["v"]) or {}
         sim="simulated" in s["src"].lower() or "simulated" in s["name"].lower() or f=="episode-12/credit.csv"
         vt="".join(f'<tr><td><code>{esc(v["name"])}</code></td><td>{esc(V[v["name"]][0]) if v["name"] in V else "<span class=t2>see the source</span>"}</td><td>{esc(V[v["name"]][1]) if v["name"] in V else ""}</td><td>{v["type"]}</td><td>{v["missing"] or "none"}</td></tr>' for v in p["cols"])
         ex=(f'<p><b>One row is</b> {esc(r["dataset"]["unit"])}. {esc(r["dataset"]["population"])}</p><p><b>A question for these data:</b> {esc(r["question"])}</p><p><b>Limits:</b> {esc(" ".join(x if x.endswith(".") else x+"." for x in r["method"]["limits"]))}</p>' if r else f'<p><b>One row is</b> {esc(q["unit"])}. {esc(q["time"])}, {esc(q["pop"])}.</p><p><b>Questions:</b> {esc(" ".join(q["ideas"]))}</p><p><b>Limits:</b> {esc(" ".join(q["lim"]))}</p>' if q else "")

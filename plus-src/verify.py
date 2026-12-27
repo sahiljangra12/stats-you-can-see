@@ -56,8 +56,26 @@ else:
         z=old.get(str(n),{})
         if z.get("rsha")==sha(c["r"]): res[n].update(r=z["r"],rsha=z["rsha"]); res[n]["ran"]["r"]=True
     res["software"]=dict(R=old.get("software",{}).get("R",""))
+# SPSS syntax in PSPP, which knows part of it. "pspp" is only noted if the whole file runs without an error and at least one expected number appears.
+if shutil.which("pspp"):
+    sys.path.insert(0,str(R/"plus-src")); sys.path.insert(0,str(R/"redesign")); import web; ps=[]
+    for n,c in REC.items():
+        web.PR[c["f"]]=web.profile(c["f"]); (T/"a.sps").write_text(web.fences(n)["spss"]+"\n"); p=subprocess.run(["pspp","-O","format=csv","a.sps"],cwd=T,capture_output=True,text=True); o=p.stdout+p.stderr
+        if re.search(r"\d: error:",o): ps.append((n,re.search(r"error: (.*)",o)[1][:70])); continue
+        tk=re.findall(r"-?\d*\.\d+|-?\d+",o.replace(",\"",",")); hit=0
+        for e in res[n]["v"]:
+            for t in tk:
+                g=len(t.split(".")[1]) if "." in t else 0
+                if g+len(t.split(".")[0].strip("-0"))>1 and any(abs(float(t)-b)<=.5000001*10**-g for b in (e,-e,100*e)): hit+=1; break
+        if hit: res[n]["ran"]["pspp"]=True; res[n]["pspp"]=hit
+        else: ps.append((n,"runs, but shows none of the expected numbers"))
+    res["software_pspp"]=subprocess.run(["pspp","--version"],capture_output=True,text=True).stdout.split("\n")[0].split()[-1]; print("PSPP ran",sum("pspp" in res[n]["ran"] for n in REC),"of",len(REC)); [print("  not:",*x) for x in ps]
+else:
+    for n in REC:
+        if old.get(str(n),{}).get("ran",{}).get("pspp"): res[n]["ran"]["pspp"]=True; res[n]["pspp"]=old[str(n)]["pspp"]
+    res["software_pspp"]=old.get("software_pspp","")
 import statsmodels,sklearn
-res["software"].update(Python=sys.version.split()[0],numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,statsmodels=statsmodels.__version__,sklearn=sklearn.__version__,SQLite=sqlite3.sqlite_version,LibreOffice=subprocess.run(["soffice","--version"],capture_output=True,text=True).stdout.split()[1])
+res["software"].update(PSPP=res.pop("software_pspp"),Python=sys.version.split()[0],numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,statsmodels=statsmodels.__version__,sklearn=sklearn.__version__,SQLite=sqlite3.sqlite_version,LibreOffice=subprocess.run(["soffice","--version"],capture_output=True,text=True).stdout.split()[1])
 for b in bad: print("DIFFERENT",*b)
 OUT.write_text(json.dumps(res,ensure_ascii=False,indent=1)); print(len(REC),"analyses,",len(bad),"differences,",res["software"])
 for n,c in REC.items(): print(n,[(l,round(v,g)) for (l,_,g),v in zip(c["x"],res[n]["v"])],"|",c["pre"][0][-60:],"->",c["pre"][1][c["pre"][2]])

@@ -39,12 +39,22 @@ F={"bikes after 1, 2, 3 days":[r((P(A,k)@[90,0])[0],1) for k in (1,2,3)]==[72,59
 "one direction only":np.linalg.matrix_rank(np.array([[1,1],[0,1]])-np.eye(2))==1,"quarter turn":np.allclose(np.sort_complex(np.linalg.eigvals([[0,-1],[1,0]])),[-1j,1j]),
 "helicopter table":(400+100,120+2,100+900,40+27)==(500,122,1000,67) and [r(100*x,1) for x in (122/500,67/1000)]==[24.4,6.7],"helicopter corrected":[r(x,3) for x in (.3/3+.02*2/3,.4/3+.03*2/3)]==[.113,.153],"helicopter differences":r(24.4-6.7,1)==17.7 and r(100*((.4-.3)/3+(.03-.02)*2/3),1)==4.0,"fork, pipe, collider with 1, 1, 0.5":[.5+1/2,.5+1,(.5-1)/2]==[1,1.5,-.25],
 "softmax of 2, 1, 0":np.allclose(sm(np.array([2.,1,0])),[.665,.245,.090],atol=5e-4),"powers of e":[r(np.exp(2),3),r(np.exp(1),3),r(np.exp([2,1,0]).sum(),3)]==[7.389,2.718,11.107],"softmax after dividing by 2":np.allclose(sm(np.array([1.,.5,0])),[.506,.307,.186],atol=5e-4),"eight times the text":8**2==64,"square root of 1024":1024**.5==32}
+lg=np.log; sq=np.sqrt
+F|={"bulbs":np.mean([2,3,5,6,8,9])==5.5 and np.isclose(np.prod([9/10,8/9,7/8,6/7,5/6,4/5]),.4) and np.isclose(np.prod([9/10,8/9,7/8,6/7,5/6]),.5) and r(.8*6/7,3)==.686 and np.isclose(.8*7/8,.7),"survival exercise":r(.8*2/3,3)==.533 and r(.8/3,3)==.267,
+"join of the shop":1*2+1*1+1*1==4,"join exercise":2*1+1*2==4 and 2*1+1*2+1==5,"every sixth country":r(142/24,0)==6 and r(142/25,0)==6,"India twice":r(2348260634/1e9)==2.35 and r(1237864303/1e9)==1.24,
+"k-means by hand":(2+3+8+9+10)/5==6.4 and np.mean([1,2,3])==2 and np.mean([8,9,10])==9 and sum((np.array([1,2,3])-2)**2)+sum((np.array([8,9,10])-9)**2)==4,"silhouette by hand":(6-1.5)/6==.75 and (5+6+7)/3==6,"penguins on the wrong side":24+5==29 and 151+68==219,
+"height of the tree":r(9/np.log10(200))==3.91 and np.ceil(lg(1e9)/lg(200))==4 and np.ceil(lg(2e11)/lg(200))==5 and 1e9/200==5e6,"tree exercise":r(np.log10(5e6)/2)==3.35 and 1e6/50==20000,"thirty-one years":int(1e9/(365.25*86400))==31,
+"polio risks":[r(1e5*a/b,1) for a,b in ((33,200745),(115,201229))]==[16.4,57.1] and r(1e5*(115/201229-33/200745),1)==40.7 and r(16.4/57.1)==.29 and round(1/(115/201229-33/200745))==2456,"polio error":r(sq(1/33-1/200745+1/115-1/201229),1)==.2,"health exercise":r(1/(.02-.015),0)==200 and r(.015/.02)==.75,"polio, 1,000 children":1000*115/201229<1,
+"false alarms":[r(1-.95**k) for k in (10,20,24)]==[.40,.64,.71],"five times":r(16.4/3.2,0)==5}
 for k,v in F.items(): ok("number: "+k,bool(v))
 O=json.loads((S/"data/outputs.json").read_text())
-T={"m6_2":["164 of 218","0.963"],"r7_2":["981 births, 114","-269 g","-406 to  -131","-175 g"],"r7_3":["896 g"],"a5_3":["1024","1.12","6.97","0.0053"],"r7_1":["alone 1.00   holding Z constant 0.50","holding Z constant -0.25"]}
+T={"m6_2":["164 of 218","0.963"],"r7_2":["981 births, 114","-269 g","-406 to  -131","-175 g"],"r7_3":["896 g"],"a5_3":["1024","1.12","6.97","0.0053"],"r7_1":["alone 1.00   holding Z constant 0.50","holding Z constant -0.25"],
+"s11_1":["12 unfinished","0 unfinished","   23        6         1       0.448","    8       12         4       0.381"],"s11_2":["12.1 weeks","39.9 weeks"],"s11_3":["expected 19.3","relapses with 6-MP: 9","p = 0.000042","6-MP: 4.6"],"c3_1":["Europe         30   77.6"],"c3_2":["70.7            69.4","2348260634"],"c3_3":["1704 rows -> 142","Zimbabwe   Africa      -5.0","Swaziland  Africa      -1.8","Zambia     Africa       0.3","2002                   25","1992                   24","1997                   23"],
+"d7_1":["Adelie     24  127    0","Chinstrap  63    5    0","Gentoo      0    0  123"],"d7_2":["     2       0.53    0.37","     3       0.45    0.27"],"d7_3":["1 of 342 penguins, by luck we would expect 0.3","25.6  bill 58.0 x 17.8 mm, flipper 181 mm"],"e2_2":["SCAN diamonds","COVERING INDEX"],"e2_3":["+ 23%","+ 90%","on average 10,788.0","on average      4.6","on average    197.6"],
+"p2_2":["71% fewer","62% fewer","2,456 children","0.29 (0.20 to 0.42)","risk ratio 1.60"],"p2_3":["by symptoms: 5%","by the test: 70%"],"t3_1":["same data        : 24",": 5% of studies",": 36% of studies"],"t3_2":["10 or more + man                    16.4      1.3","gap 3.2 points. 39 groups"],"t3_3":["found : 11.0 points","again    : 2.6 points"]}
 for k,L in T.items(): [ok(f"text quotes the output of {k}: {t}",t in O[k]["out"]) for t in L]
-for g in ("m6","r7","a5"):
-    ks=[k for k in O if k.startswith(g)]; h=hashlib.sha256("".join((S/f"content/code/{k}.py").read_text() for k in ks).encode()).hexdigest(); ok(g+" output belongs to the code",all(O[k]["sha"]==h for k in ks))
+for g in CU.WRITTEN:
+    ks=[k for k in O if k.startswith(g+"_")]; ok(g+" three pieces of code",len(ks)==3); h=hashlib.sha256("".join((S/f"content/code/{k}.py").read_text() for k in ks).encode()).hexdigest(); ok(g+" output belongs to the code",all(O[k]["sha"]==h for k in ks))
 # --- pages
 PG=sorted((R/"academy").rglob("*.html")); txt={p:p.read_text(encoding="utf-8") for p in PG}; idc={}
 def ids_of(p):

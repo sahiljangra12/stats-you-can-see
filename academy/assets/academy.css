@@ -41,7 +41,7 @@ table caption{text-align:left;color:var(--t2);font-size:.93rem;padding-bottom:8p
 .sym{width:auto;margin:0 0 26px;max-width:760px}.sym td{padding:9px 26px 9px 0;vertical-align:top}.sym td:first-child{white-space:nowrap}
 .mis{margin:18px 0 0;max-width:820px}.mis div{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:6px 30px;padding:14px 0;border-top:1px solid var(--ln)}.mis dt{font-weight:560;color:var(--t2)}.mis dd{margin:0}
 .ex{background:var(--sf);border-radius:18px;padding:16px 22px;margin-bottom:10px;max-width:820px}.ex summary{cursor:pointer;font-weight:560;max-width:72ch}.ex p{padding:12px 0 4px 1.1em}
-.lv table{font-variant-numeric:tabular-nums}.lv .tw{margin:22px 0;max-width:820px}
+.lv table{font-variant-numeric:tabular-nums}.lv pre.sq{margin:18px 0 22px;overflow-x:auto}.lv .tw{margin:22px 0;max-width:820px}
 .shapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin:22px 0 30px}.shapes.one{grid-template-columns:minmax(0,460px)}
 .dag{margin:0;background:var(--sf);border-radius:var(--r);padding:20px 22px 22px}.dag svg{width:100%;height:auto;max-width:340px}.shapes.one .dag svg{max-width:460px}.dag figcaption{font-size:.98rem;color:var(--t2);margin-top:10px}.dag figcaption b{color:var(--tx)}.dag .h{display:block;font-weight:640;font-size:1.2rem;letter-spacing:-.02em;margin-bottom:4px}
 .nd rect{fill:var(--sf);stroke:var(--tx);stroke-width:1.6}.nd text{fill:var(--tx);font:600 16px "Funnel Sans",sans-serif}.nd.z rect{fill:color-mix(in srgb,var(--c) 20%,var(--sf));stroke:var(--ct)}.nd.dim rect{stroke-dasharray:5 4;stroke:var(--t2)}.nd.dim text{fill:var(--t2)}.ar{fill:none;stroke:var(--tx);stroke-width:1.8}.ar.dash{stroke-dasharray:5 5;stroke:var(--t2)}

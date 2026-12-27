@@ -1,4 +1,4 @@
-"""The three finished lessons. Formulas are between $ signs. [[...]] blocks are filled in by build.py."""
+"""The first three finished lessons. Six more are in lessons2.py. Formulas are between $ signs. [[...]] blocks are filled in by build.py."""
 L={}
 L["m6"]=dict(
 lead="Multiply an arrow by a matrix and it usually turns. A few directions only get longer or shorter. Find them and you know what happens after a thousand steps, without taking the thousand steps.",
@@ -230,3 +230,5 @@ film=("What does “it” mean?","6 to 7 minutes",[
 ("4:30","The bar with 4 numbers, 64, 1,024. The light collapses onto one word. A square root restores it.","The larger the arrows, the louder they shout. So we turn the volume down."),
 ("5:30","Hundreds of sentences, each drawing its own web. The webs stack and become a city seen from above.","Do this again and again. That is all it is. And that is a great deal."),
 ]),quiz="")
+import lessons2
+L.update(lessons2.L)
