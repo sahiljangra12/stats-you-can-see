@@ -28,6 +28,24 @@
 | All lessons, widths and axe | 3402 of 3402 checks passed |
 | Checks on GitHub, pull requests 5 and 6 | passed |
 
+## The nine Academy lessons of 27 December 2026
+
+| Test | Result |
+|---|---|
+| Content, links, films (files, checksums, length, captions) | 11980 of 11980 |
+| Calculations of all experiments against NumPy, SciPy, scikit-learn and the open files | 1616 of 1616 |
+| Protection of the original | 549 identical, 30 on purpose, 0 problems; films, data and lesson texts 341 of 341, 33 of 33 |
+| Academy in the browser: ways through it, all 18 films really played | 870 of 870 |
+| Accessibility, light and dark, 90 pages | 180 of 180 |
+| 90 pages in 12 widths | 2161 of 2161 |
+| All pieces of code in the lessons and the code of the concept pages in the browser | 142 of 142 |
+| Notes and practice sheets | 2465 of 2465 |
+| 21 papers | compared with publisher pages, Crossref records or arXiv |
+
+Found and repaired: the page for today would have shown only 6 of 30 concepts, because 30 can be divided by the step of 5. Two pieces of code gave other numbers when they were run in another order.
+
+Not done: nobody outside the lab has read the texts, and nobody has listened to the voice and the music from beginning to end.
+
 ## Data AI Studio
 
 | Test | Result |

@@ -107,6 +107,114 @@
   "sha": "5f061b1e8c8f5d2875b998db693e2f9e05a2ae3840e665e48ca17bac7b7ae203",
   "out": "the best group, where it was found : 11.0 points on average\nthe same group, looked at again    : 2.6 points\nall CVs                            : 3.2 points\n"
  },
+ "m7_1": {
+  "sha": "6b4f4081527efbac3348df2d482a427b1c0a02a75f857b11db997a9f32dd3f97",
+  "out": "strength of each layer: [22.19 14.86  2.17  0.  ]\n\n1 of 4 layers, mean error 3.08\n[[6.8 6.7 6.  5.  5. ]\n [6.5 6.5 5.8 4.8 4.9]\n [4.2 4.2 3.8 3.1 3.2]\n [4.5 4.5 4.  3.3 3.3]]\n\n2 of 4 layers, mean error 0.47\n[[8.7 8.6 7.7 1.5 1.5]\n [8.4 8.3 7.4 1.5 1.5]\n [1.3 1.3 1.4 8.5 8.5]\n [1.7 1.7 1.6 8.5 8.5]]\n\n4 of 4 layers, mean error 0.00\n[[9. 8. 8. 1. 2.]\n [8. 9. 7. 2. 1.]\n [1. 2. 1. 9. 8.]\n [2. 1. 2. 8. 9.]]\n\nweights of the people in layer 2: {'Ana': 0.4, 'Ben': 0.38, 'Cem': -0.6, 'Dora': -0.58}\n"
+ },
+ "m7_2": {
+  "sha": "6b4f4081527efbac3348df2d482a427b1c0a02a75f857b11db997a9f32dd3f97",
+  "out": "96 x 144 = 13,824 numbers, 96 layers\nlayers   numbers kept   part of the file   of the sum of squares   typical error\n     1            241                2%                  94.9%            37.0\n     5          1,205                9%                  98.7%            18.5\n    10          2,410               17%                  99.5%            12.0\n    20          4,820               35%                  99.9%             6.1\n    40          9,640               70%                 100.0%             2.1\n    96         23,136              167%                 100.0%             0.0\n\nerror of 20 layers, measured : 718.949\nfrom the layers left out     : 718.949\n"
+ },
+ "m7_3": {
+  "sha": "6b4f4081527efbac3348df2d482a427b1c0a02a75f857b11db997a9f32dd3f97",
+  "out": "typical error of the noisy picture: 25.0\n  1 layers kept: error  37.2\n  5 layers kept: error  20.0\n 10 layers kept: error  16.3\n 15 layers kept: error  16.2\n 20 layers kept: error  17.5\n 30 layers kept: error  19.9\n 50 layers kept: error  22.9\n 96 layers kept: error  25.0\nbest number of layers: 12 with error 16.0\n\nstrongest layer that pure noise makes: 537.4\nrule of thumb for that number        : 544.9\nlayers of the noisy picture above it : 14\n"
+ },
+ "s10_1": {
+  "sha": "78be5b0682ed9b8acc9474036e76c281c16b66bc203f9cb34976b42c351af9e8",
+  "out": "  decks    share    give or take\n    100   0.9700   0.0334\n  1,000   0.9500   0.0135\n 10,000   0.9540   0.0041\n100,000   0.9542   0.0013\n\nno card in its old place: 0.3681   exact: 0.3679\n"
+ },
+ "s10_2": {
+  "sha": "78be5b0682ed9b8acc9474036e76c281c16b66bc203f9cb34976b42c351af9e8",
+  "out": "truth        [0.036 0.071 0.107 0.143 0.179 0.214 0.25 ]\n    50 days  [0.14 0.28 0.16 0.04 0.06 0.12 0.2 ]\n 1,000 days  [0.044 0.096 0.124 0.124 0.16  0.196 0.256]\n50,000 days  [0.038 0.074 0.107 0.141 0.178 0.214 0.249]\n"
+ },
+ "s10_3": {
+  "sha": "78be5b0682ed9b8acc9474036e76c281c16b66bc203f9cb34976b42c351af9e8",
+  "out": "school   alone          together\n  A     28 ± 15       11.7 ± 8.4\n  B      8 ± 10        8.0 ± 6.3\n  C     -3 ± 16        6.2 ± 7.9\n  D      7 ± 11        7.8 ± 6.6\n  E     -1 ±  9        5.1 ± 6.4\n  F      1 ± 11        6.2 ± 6.8\n  G     18 ± 10       10.8 ± 6.8\n  H     12 ± 18        8.6 ± 8.0\n\nmean effect of all schools: 8.0 ± 5.2\nchance that A beats C     : 0.69\n"
+ },
+ "r10_1": {
+  "sha": "395c86f9d82512d8c0dd389b94a1a4fff10a22ac075b98d8c5bc4e4a85799223",
+  "out": "                 before  after  difference\n26 other states   44.49  45.89        1.39\nCalifornia        27.13  26.28       -0.85\n\ndifference in differences: -2.25 points\n"
+ },
+ "r10_2": {
+  "sha": "395c86f9d82512d8c0dd389b94a1a4fff10a22ac075b98d8c5bc4e4a85799223",
+  "out": "effect from the regression: -2.25 points\npretended change in quarter 2: +0.61 points\npretended change in quarter 3: -0.17 points\n"
+ },
+ "r10_3": {
+  "sha": "395c86f9d82512d8c0dd389b94a1a4fff10a22ac075b98d8c5bc4e4a85799223",
+  "out": "the five lowest and the three highest of 27\nNew Hampshire           -4.75\nSouth Carolina          -2.64\nCalifornia              -2.25\nWyoming                 -1.94\nColorado                -1.55\nVirginia                 2.14\nDistrict of Columbia     6.69\nMichigan                12.47\n\nCalifornia is number 3 from below\nas far from zero as California, or further: 5 of 27 states\nwithout Michigan the effect is -1.77\n"
+ },
+ "c6_1": {
+  "sha": "39d7afc9e9f72683dd390666783abd81674acab719177ad88274071f47cf8c20",
+  "out": "0.1 + 0.2        = 0.30000000000000004\nis that 0.3?       False\n0.1 in the machine: 0.1000000000000000055511151\nclose enough?      True\n\nthe next number after      is further away by\n                   1      2.22e-16\n               1,000      1.14e-13\n       1,000,000,000      1.19e-07\n10,000,000,000,000,000      2\n\n1e16 + 1 - 1e16 = 0.0\n"
+ },
+ "c6_2": {
+  "sha": "39d7afc9e9f72683dd390666783abd81674acab719177ad88274071f47cf8c20",
+  "out": "changes                 1,288,000\nexact                    1098.892\nrounded after each step  1098.699\ncut off after each step   454.733\nlost per step           0.00050\n"
+ },
+ "c6_3": {
+  "sha": "39d7afc9e9f72683dd390666783abd81674acab719177ad88274071f47cf8c20",
+  "out": "true sum         212,135,217\none by one       212,135,808   off by     591\nin blocks        212,135,200   off by     -17\nwith memory      212,135,216   off by      -1\n\nstep between neighbours near the sum: 16 dollars\n"
+ },
+ "d5_1": {
+  "sha": "20a39a8bf33c143aee9d2398d3e2776afe34cc94e7daaebc801fde1fbfa89605",
+  "out": "4,601 mails, 39.4% of them spam\nbest first question: is dollar above 0.056?\n  yes: 1,130 mails, 88% spam\n  no : 3,471 mails, 24% spam\n"
+ },
+ "d5_2": {
+  "sha": "20a39a8bf33c143aee9d2398d3e2776afe34cc94e7daaebc801fde1fbfa89605",
+  "out": "one careful tree : 5.5% wrong on mails it knows, 14.9% on new ones\none careless tree: 15.6% on new ones, on average\n  3 careless trees: 13.3%\n 10 careless trees: 13.5%\n 30 careless trees: 13.1%\n 60 careless trees: 13.3%\n"
+ },
+ "d5_3": {
+  "sha": "20a39a8bf33c143aee9d2398d3e2776afe34cc94e7daaebc801fde1fbfa89605",
+  "out": "forest: 13.1% wrong on new mails\n\nworse by, if this column is shuffled\n  capitals       4.3 points\n  dollar         5.5 points\n  exclamation   13.1 points\n  money          3.1 points\n  n000           4.1 points\n  make           0.5 points\n\n39% of the test mails have an exact twin in the training part\nwrong on twins: 8.7%, on mails without a twin: 15.9%\nspam among mails without a twin: 55%\n"
+ },
+ "a4_1": {
+  "sha": "c0cbd3fc1e81106d74a95d5676baed0fefb5293c6072a6b92abc917d1406e9e8",
+  "out": "        the   and  eat  drink  white  lord\nword_                                     \nbread   221   293  104     19      0     9\nwine    180   233    4     58      3     7\nking   3357  1555    3      2      5   174\nwhale  1289   231    3      0    130     3\n\nraw counts:\n  bread -> wine 0.94, oil 0.93, gold 0.92, sheep 0.92\n  whale -> ship 0.98, sea 0.96, boat 0.96, garden 0.96\n  red   -> black 0.97, green 0.97, white 0.97, golden 0.96\n"
+ },
+ "a4_2": {
+  "sha": "c0cbd3fc1e81106d74a95d5676baed0fefb5293c6072a6b92abc917d1406e9e8",
+  "out": "arrows with 20 numbers:\n  bread   -> wine 0.93, meat 0.82, corn 0.79, water 0.74\n  whale   -> boat 0.77, ship 0.74, harpoon 0.69, sailor 0.66\n  red     -> white 0.92, black 0.91, yellow 0.87, blue 0.84\n  morning -> evening 0.92, hour 0.81, day 0.81, night 0.77\n  sister  -> mother 0.91, brother 0.86, husband 0.77, daughter 0.76\n  happy   -> pleased 0.89, sorry 0.88, glad 0.79, angry 0.73\n  room    -> window 0.78, door 0.74, kitchen 0.72, street 0.72\n"
+ },
+ "a4_3": {
+  "sha": "c0cbd3fc1e81106d74a95d5676baed0fefb5293c6072a6b92abc917d1406e9e8",
+  "out": "bank -> hill 0.76, mountain 0.69, foot 0.53, sat 0.50, sea 0.45, street 0.44\ncloseness to river, hill, shore : 0.44\ncloseness to money, gold, silver: 0.33\n\nnearest neighbour comes from the same group (family, food, colours ...), 94 words\nby luck 8%   raw counts 63%   surprise, 600 numbers 76%\n    2 directions: 16%\n    5 directions: 69%\n   10 directions: 86%\n   20 directions: 81%\n   50 directions: 71%\n"
+ },
+ "e7_1": {
+  "sha": "594a8543c22611fb50de446ff25b5fcba6ee4b6bcafc78fc13da3a2f00451e2d",
+  "out": "known about a person          only one like this\nsex                               0%\nsex + status                      0%\nstate                             1%\nage                               1%\nage + sex                         8%\nage + sex + status               29%\nstate + age + sex                82%\nstate + age + sex + status       90%\n"
+ },
+ "e7_2": {
+  "sha": "594a8543c22611fb50de446ff25b5fcba6ee4b6bcafc78fc13da3a2f00451e2d",
+  "out": "published                      only one like this   smallest crowd\nstate + age + sex                      82.4%              1\nstate + decade + sex                   37.2%              1\nregion + decade + sex                   0.2%              1\nregion + half + sex                     0.0%             14\nhalf + sex                              0.0%            100\n\nchildren under 10: different kinds of marital status in each crowd: [1]\n"
+ },
+ "e7_3": {
+  "sha": "594a8543c22611fb50de446ff25b5fcba6ee4b6bcafc78fc13da3a2f00451e2d",
+  "out": "total, and total without person 1: 192 191 -> person 1 is married\n\nepsilon   guess about person 1 is right   typical error of the total\n    0.1                             51%                         10.0\n    0.5                             56%                          2.0\n    1.0                             62%                          1.0\n    5.0                             91%                          0.2\n\nask 1,000 times with epsilon 0.5 and take the mean of the differences: 0.92\n"
+ },
+ "p1_1": {
+  "sha": "09e0cf4f6bd653b5b71aa07f6aa9f8debaf758dc1cb52ee4c85096f7919edbc8",
+  "out": "change from 1880-89 to 2010-19\ntemperature    1.02\nco2            1.75\nother_gases    1.44\nparticles     -0.95\nsun            0.03\nvolcanoes      0.38\nhuman          2.23\nnature         0.42\n\na push of 1 watt for ever, feedback 1.3, sea 8: [0.12 0.64 0.77 0.77]\n"
+ },
+ "p1_2": {
+  "sha": "09e0cf4f6bd653b5b71aa07f6aa9f8debaf758dc1cb52ee4c85096f7919edbc8",
+  "out": "world          feedback   typical error   warming 2010-19   measured\nnature alone       0.35         0.38 °C         0.40 °C   1.06 °C\npeople alone       1.70         0.15 °C         1.17 °C   1.06 °C\nboth               1.95         0.14 °C         1.14 °C   1.06 °C\n"
+ },
+ "p1_3": {
+  "sha": "09e0cf4f6bd653b5b71aa07f6aa9f8debaf758dc1cb52ee4c85096f7919edbc8",
+  "out": "feedback found with 1880 to 1970: 2.0\nwarming 2010-19: predicted 1.12 °C, measured 1.06 °C\ntypical error 1971 to 2019: 0.16 °C\n\n1992-93 against 1990-91: model -0.21 °C, measured -0.20 °C\n\nwarming 2010-19 with everything: 1.14 °C. Without\n  co2           0.33 °C\n  other_gases   0.44 °C\n  particles     1.63 °C\n  sun           1.13 °C\n  volcanoes     1.05 °C\n"
+ },
+ "t4_1": {
+  "sha": "2799325741db412d66db0c8f8045b3abdb67326062cbbaf80a2ef24ce733002a",
+  "out": "Mercury   42.98 arcseconds per century\nVenus      8.62 arcseconds per century\nEarth      3.84 arcseconds per century\nMars       1.35 arcseconds per century\n"
+ },
+ "t4_2": {
+  "sha": "2799325741db412d66db0c8f8045b3abdb67326062cbbaf80a2ef24ce733002a",
+  "out": "exponent that saves Mercury: 2.0000001597\n\n          measured   Einstein   Hall, fitted to Mercury\nMercury      42.98      42.98        42.98\nVenus         8.62       8.62        16.83\nEarth         3.84       3.84        10.35\n"
+ },
+ "t4_3": {
+  "sha": "2799325741db412d66db0c8f8045b3abdb67326062cbbaf80a2ef24ce733002a",
+  "out": "distance from the prediction, in standard errors\n  Sobral, 4-inch  {'no bending': 11.0, 'half (Newton)': 6.2, 'full (Einstein)': 1.3}\n  Principe        {'no bending': 3.6, 'half (Newton)': 1.6, 'full (Einstein)': -0.3}\n\nhow many times better than Newton does Einstein fit? 294,631,084\nwith Principe alone: 3.7\nthird instrument, read as 0.93: factor 0.19\nthird instrument, read as 1.52: factor 2.49\n"
+ },
  "s8_1": {
   "sha": "059b617958979d2675cda58bfc23f5b343e803aba176e46ba3c2a2484df6eb6f",
   "out": "price of a diamond     how much   slope   1.162   e^slope  3.20   2 steps   leftovers cancel: True\ndamaged shuttle rings  yes or no  slope  -0.232   e^slope  0.79   6 steps   leftovers cancel: True\nfish in a net          how many   slope  -0.937   e^slope  0.39   7 steps   leftovers cancel: True\n"

@@ -201,6 +201,57 @@ def _(a):
 @fig("fool")
 def _(a):
     k=np.arange(1,41); a.plot(k,100*(1-.95**k),color=B,lw=2.4); a.scatter([20,24],[100*(1-.95**20),36],s=46,color=[B,C],zorder=4,lw=0); a.text(19.4,69,"20 tries: 64%",ha="right",color=B,weight="bold"); a.text(25,34,"24 linked ways: 36%",color=C,weight="bold",va="center"); a.axhline(5,color=GRID,lw=1.2,ls="--"); a.text(40,7,"one planned test: 5%",ha="right",color=MUT); a.set_ylim(0,100); a.set_xlim(0,41); bare(a,"tries","chance of a false alarm, %",True)
+D=pathlib.Path(__file__).resolve().parents[1]/"data/academy"
+@fig("svd")
+def _(a):
+    P=np.loadtxt(D/"picture.csv",delimiter=","); Q=P+25*np.random.default_rng(3).normal(0,1,P.shape); s=np.linalg.svd(P)[1]; q=np.linalg.svd(Q)[1]; k=np.arange(1,97); L=25*(96**.5+144**.5); n=int((q>L).sum()); assert n==14
+    a.plot(k,s,color=B,lw=2.2); a.plot(k,q,color=C,lw=2.2); a.axhline(L,color=MUT,lw=1.2,ls="--"); a.text(95,L*1.25,"pure noise ends here",color=MUT,ha="right"); a.text(60,150,"the picture",color=B,weight="bold",ha="right",va="top"); a.text(46,900,"with noise",color=C,weight="bold"); a.set_yscale("log"); a.set_ylim(20,30000); a.set_yticks([100,1000,10000],["100","1,000","10,000"]); a.minorticks_off(); bare(a,"layer","strength",True)
+@fig("montecarlo",h=3.0)
+def _(a):
+    y=np.array([28,8,-3,7,-1,1,18,12.]); s=np.array([15,10,16,11,9,11,10,18.]); m=[11.7,8.0,6.2,7.8,5.1,6.2,10.8,8.6]; i=np.arange(8)
+    a.axvline(8.0,color=GRID,lw=1.3); a.hlines(-i-.16,y-s,y+s,color=MUT,lw=1); a.scatter(y,-i-.16,s=30,facecolors="none",edgecolors=MUT,lw=1.4,zorder=3); a.scatter(m,-i+.16,s=42,color=C,lw=0,zorder=4); a.set_yticks(-i,[f"school {c}" for c in "ABCDEFGH"]); a.text(12.9,.36,"together",color=C,weight="bold",va="center"); a.text(44,-.16,"alone",color=MUT,va="center"); a.set_xlim(-22,52); a.set_ylim(-7.6,.8); bare(a,"effect of the coaching in points",None,True); a.spines["left"].set_visible(False); a.tick_params(axis="y",length=0)
+@fig("beforeafter")
+def _(a):
+    import csv,collections; r=collections.defaultdict(list)
+    for x in csv.DictReader(open(D/"donors.csv")): r[x["state"]].append((int(x["quarter"]),float(x["signed_up"])*100))
+    M={k:[v for _,v in sorted(v)] for k,v in r.items()}; d={k:np.mean(v[3:])-np.mean(v[:3]) for k,v in M.items()}; e=sorted((d[k]-np.mean([d[j] for j in d if j!=k]),k) for k in d); assert abs(dict((k,v) for v,k in e)["California"]+2.25)<.01
+    a.axvline(0,color=GRID,lw=1.3); a.scatter([v for v,_ in e],[0]*27,s=70,color=[C if k=="California" else B for _,k in e],alpha=.7,lw=0,zorder=3)
+    for k,h,q in(("California",.55,"center"),("New Hampshire",-.55,"center"),("Michigan",.55,"center")): v=[v for v,j in e if j==k][0]; a.text(v,h,k,ha=q,va="center",color=C if k=="California" else INK,weight="bold" if k=="California" else "normal")
+    a.set_ylim(-1,1); a.set_xlim(-6.5,14); bare(a,"difference in differences, in points")
+F["beforeafter"]=(F["beforeafter"][0],6.3,1.7)+F["beforeafter"][3:]
+@fig("machinenumbers")
+def _(a):
+    n=np.logspace(1,7,50); a.plot(n,.0005*n,color=C,lw=2.4); a.plot(n,.001/12**.5*n**.5,color=B,lw=2.4); a.scatter([1.288e6],[644],color=C,s=46,zorder=4,lw=0); a.text(8e5,760,"our index: 644 points",color=C,ha="right",weight="bold",va="bottom"); a.text(1e6,.6,"rounded",color=B,weight="bold",ha="center",va="bottom"); a.text(1e3,.9,"cut off",color=C,weight="bold",ha="center",va="bottom"); a.set_xscale("log"); a.set_yscale("log"); a.set_xticks([1e1,1e3,1e5,1e7],["10","1,000","100,000","10 million"]); a.set_yticks([1e-2,1,1e2],["0.01","1","100"]); a.set_ylim(5e-4,2e4); a.minorticks_off(); bare(a,"steps","error in points",True)
+@fig("forests")
+def _(a):
+    import contextlib,io as _io,os
+    o=os.getcwd(); ns={}; os.chdir(D)
+    try:
+        with contextlib.redirect_stdout(_io.StringIO()): [exec(compile((D.parents[1]/f"academy-src/content/code/d5_{i}.py").read_text(),"d5","exec"),ns) for i in(1,2)]
+    finally: os.chdir(o)
+    v=np.cumsum(ns["votes"],axis=0); k=np.arange(1,61); e=[100*ns["wrong"](v[i]/(i+1)) for i in range(60)]; one=100*ns["wrong"](ns["ask"](ns["one"],ns["X"][ns["test"]])); a.axhline(one,color=C,lw=1.5,ls="--"); a.text(60,one+.12,"one careful tree",color=C,ha="right",weight="bold"); a.plot(k,e,color=B,lw=2.3); a.text(30,min(e[20:])-.32,"careless trees that vote",color=B,weight="bold",ha="center",va="top"); a.set_xlim(0,61); a.set_ylim(min(e)-1,max(max(e),one)+.6); bare(a,"trees","error on new mails, %",True)
+@fig("embeddings")
+def _(a):
+    k=[2,5,10,20,50]; v=[16,69,86,81,71]; a.plot(range(5),v,color=B,lw=2.3,marker="o",ms=7); [a.text(i,y+4,f"{y}%",ha="center",color=B,weight="bold") for i,y in enumerate(v)]
+    for y,t in((8,"luck"),(63,"raw counts")): a.axhline(y,color=GRID,lw=1.2,ls="--"); a.text(4.45 if y<9 else .35,y+2,t,color=MUT,ha="right" if y<9 else "center")
+    a.set_xticks(range(5),k); a.set_ylim(0,100); a.set_xlim(-.4,4.5); bare(a,"directions kept","nearest word from the same group, %",True)
+@fig("privacy")
+def _(a):
+    t=["sex","age","age, sex","age, sex,\nstatus","state, age,\nsex","all four"]; v=[0,1,8,29,82,90]
+    a.bar(range(6),v,.62,color=[B]*4+[C]*2,alpha=.8); [a.text(i,y+2,f"{y}%",ha="center",color=INK,weight="bold") for i,y in enumerate(v)]; a.set_xticks(range(6),t); a.set_ylim(0,104); bare(a,None,"alone in the sample, %",True)
+@fig("climate")
+def _(a):
+    import csv; c=list(csv.DictReader(open(D/"climate.csv"))); g=lambda k:np.array([float(x[k]) for x in c]); y=g("year"); o=g("temperature")
+    def run(f,l):
+        T=0;R=[]
+        for v in f-f[:30].mean(): T+=(v-l*T)/8; R.append(T)
+        return np.array(R)-np.mean(R[:30])
+    n=run(g("sun")+g("volcanoes"),.35); b=run(g("sun")+g("volcanoes")+g("human"),1.95); a.plot(y,o,color=MUT,lw=1.1,alpha=.8); a.plot(y,b,color=C,lw=2.3); a.plot(y,n,color=B,lw=2.3); a.text(2020.5,b[-1],"everything",color=C,weight="bold",va="center"); a.text(2020.5,n[-1],"Sun and\nvolcanoes",color=B,weight="bold",va="center"); a.text(1972,.98,"measured",color=MUT,ha="center"); a.set_xlim(1880,2045); a.set_xticks([1880,1920,1960,2000]); bare(a,None,"degrees above 1880 to 1909",True)
+@fig("theories")
+def _(a):
+    P=["Mercury","Venus","Earth"]; M=[42.98,8.62,3.84]; H=[42.98,16.83,10.351]; E=[42.98,8.62,3.84]; x=np.arange(3)
+    for d,v,c,t in((-.25,M,MUT,"measured"),(0,E,B,"Einstein"),(.25,H,C,"Hall, adjusted to Mercury")): a.bar(x+d,v,.23,color=c,alpha=.82,label=t); [a.text(i+d,q+.9,f"{q:.1f}",ha="center",color=INK,fontsize=8.5) for i,q in enumerate(v)]
+    a.legend(frameon=False,loc="upper right",labelcolor=INK); a.set_xticks(x,P); a.set_ylim(0,50); bare(a,None,"seconds of arc a century",True)
 def draw(k,web):
     f,w,h,n,_=F[k]
     if web and n<3 and k!="eigen": w,h=5.1,h*1.06

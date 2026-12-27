@@ -1,0 +1,133 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:05.658
+A hospital shares its records with
+researchers. It removes every name.
+
+2
+00:00:06.108 --> 00:00:07.460
+Surely that is enough.
+
+3
+00:00:14.617 --> 00:00:18.655
+In the 1990s, a student named
+Latanya Sweeney bought a list
+
+4
+00:00:18.675 --> 00:00:21.164
+of voters. It cost twenty
+dollars.
+
+5
+00:00:21.714 --> 00:00:26.786
+It had names, dates of birth, sex, and
+postal codes. The hospital data had the
+
+6
+00:00:26.806 --> 00:00:28.197
+last three as well.
+
+7
+00:00:28.747 --> 00:00:32.120
+She laid one on top of the
+other. In that city, only one
+
+8
+00:00:32.140 --> 00:00:34.593
+man matched the governor of
+the state.
+
+9
+00:00:35.143 --> 00:00:37.555
+His medical record had a name again.
+
+10
+00:00:38.908 --> 00:00:42.912
+You are rarer than you think. Take 500
+people from a census.
+
+11
+00:00:43.562 --> 00:00:47.666
+By age alone, almost nobody
+stands out. Add sex, and 8 in
+
+12
+00:00:47.686 --> 00:00:50.368
+100 are the only one of their
+kind.
+
+13
+00:00:51.018 --> 00:00:53.396
+Add the state they live in: 82.
+
+14
+00:00:54.046 --> 00:00:57.482
+No secret was told. Three harmless facts
+were enough.
+
+15
+00:00:58.825 --> 00:01:02.251
+So how can you ask people something they
+would rather not say?
+
+16
+00:01:02.701 --> 00:01:07.258
+In 1965, Stanley Warner had an
+idea. Before you answer, toss
+
+17
+00:01:07.278 --> 00:01:09.869
+a coin that nobody else can
+see.
+
+18
+00:01:11.033 --> 00:01:15.877
+Heads: tell the truth. Tails: toss again,
+and let the coin say yes or no.
+
+19
+00:01:16.427 --> 00:01:19.706
+Now your yes proves nothing. Perhaps it
+was the coin.
+
+20
+00:01:20.256 --> 00:01:25.339
+But among a thousand answers, we know how
+many the coin has made. A quarter of all
+
+21
+00:01:25.359 --> 00:01:27.314
+people say yes for no reason.
+
+22
+00:01:27.864 --> 00:01:31.405
+Subtract them, double the rest, and the
+true share comes back.
+
+23
+00:01:33.575 --> 00:01:38.407
+Today this is called differential privacy.
+Whatever is published should look almost
+
+24
+00:01:38.427 --> 00:01:39.805
+the same without you.
+
+25
+00:01:40.355 --> 00:01:43.954
+But the noise protects only while somebody
+counts the questions.
+
+26
+00:01:44.504 --> 00:01:49.253
+Ask the same thing a thousand times, take
+the mean, and the secret is out.
+
+27
+00:01:51.200 --> 00:01:53.407
+A name is not what gives you away.
+
+28
+00:01:53.757 --> 00:01:55.352
+It is being the only one.

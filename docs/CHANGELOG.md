@@ -1,5 +1,13 @@
 # Changelog
 
+## 27 December 2026, branch `academy-next-nine`
+
+**Added**: nine more Academy lessons, a second one for each school: singular value decomposition, Bayesian modelling and Monte Carlo, before and after, numbers inside a machine, trees and forests, language as numbers, data people can rely on, climate, how knowledge changes. Each has three levels, three pieces of code with real output, an experiment, four questions, notes, a practice sheet, a notebook and a film. Twelve concept pages, 21 papers, six described datasets with new files in `data/academy/`.
+
+**Changed**: the pages that count lessons, concepts, papers, data and experiments show the new numbers. They are counted from the files.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress, and the nine Academy lessons and films from before.
+
 ## 26 December 2026, branch `academy-films`
 
 **Added**: a film for each of the nine finished Academy lessons, with captions, a transcript that moves the film, sources and a note about how it was made. The programs that draw the films are in `academy-src/films/`.

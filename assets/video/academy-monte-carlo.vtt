@@ -1,0 +1,145 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:06.385
+In 1946, a mathematician lies ill in bed,
+and plays solitaire.
+
+2
+00:00:06.835 --> 00:00:09.994
+He asks himself: how often does this game
+come out?
+
+3
+00:00:17.158 --> 00:00:22.037
+His name was Stanisław Ulam. He tried to
+calculate the answer, and gave up.
+
+4
+00:00:22.487 --> 00:00:26.524
+Then he had a thought that is almost
+embarrassing. Why not play a hundred
+
+5
+00:00:26.544 --> 00:00:27.638
+games, and count?
+
+6
+00:00:29.408 --> 00:00:34.561
+Here is such a question. Shuffle a deck.
+How often do two cards of the same rank
+
+7
+00:00:34.581 --> 00:00:35.830
+lie side by side?
+
+8
+00:00:36.380 --> 00:00:41.244
+We let a computer shuffle. After a hundred
+decks, the answer still jumps around.
+
+9
+00:00:41.794 --> 00:00:46.874
+After a hundred thousand, it stands almost
+still. 95.4 percent.
+
+10
+00:00:47.424 --> 00:00:50.648
+There is a price. For ten
+times the precision, you have
+
+11
+00:00:50.668 --> 00:00:52.764
+to play a hundred times as
+often.
+
+12
+00:00:54.117 --> 00:00:58.758
+But sometimes you cannot even play. You
+know which of two places is more likely,
+
+13
+00:00:58.778 --> 00:00:59.918
+and nothing more.
+
+14
+00:01:00.368 --> 00:01:05.020
+Imagine a traveller among islands. He
+wants to spend his days where the people
+
+15
+00:01:05.040 --> 00:01:07.226
+are, in just the right proportion.
+
+16
+00:01:07.676 --> 00:01:12.285
+He does not know how many people there are
+in all. He can only ask two things. How
+
+17
+00:01:12.305 --> 00:01:14.149
+many here? How many next door?
+
+18
+00:01:15.908 --> 00:01:18.311
+If there are more people next door, he
+goes.
+
+19
+00:01:18.961 --> 00:01:22.295
+If there are fewer, he goes
+only sometimes. Half as many
+
+20
+00:01:22.315 --> 00:01:23.962
+people, half of the time.
+
+21
+00:01:24.612 --> 00:01:29.284
+After fifty days, his diary is nonsense.
+After a thousand, it is fair.
+
+22
+00:01:29.934 --> 00:01:33.804
+After fifty thousand, it is right. And he
+never learned the total.
+
+23
+00:01:35.158 --> 00:01:40.186
+This little walk changed statistics. In
+Bayes’ rule, the total is often the part
+
+24
+00:01:40.206 --> 00:01:41.997
+that nobody can calculate.
+
+25
+00:01:42.547 --> 00:01:45.949
+The traveller does not need it. In a
+ratio, it cancels.
+
+26
+00:01:47.283 --> 00:01:52.755
+Eight schools tested the same kind of
+coaching. School A reported a gain of 28
+
+27
+00:01:52.775 --> 00:01:55.319
+points. School C, a loss of three.
+
+28
+00:01:55.868 --> 00:02:00.740
+Let the eight learn from each other, and A
+falls to 12. C rises to 6.
+
+29
+00:02:01.290 --> 00:02:03.068
+The extremes were mostly luck.
+
+30
+00:02:04.408 --> 00:02:06.543
+Some questions cannot be solved.
+
+31
+00:02:06.893 --> 00:02:08.240
+But they can be played.

@@ -115,7 +115,7 @@ class Film:
         if t<.8: im=cv2.addWeighted(s.shade(s.SC[-1],s.SC[-1].d+t),1-ez(t/.8),im,ez(t/.8),0)
         return im
     def pipe(s,p,n,fn):
-        t=str(p)+".part.mp4"; e=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr0","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","20","-tune","animation","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-vf","scale=out_color_matrix=bt709:out_range=tv","-g","48","-threads","2","-video_track_timescale","12288",t],stdin=subprocess.PIPE)
+        t=str(p)+".part.mp4"; e=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","bgr0","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-preset","medium","-crf","23","-tune","animation","-pix_fmt","yuv420p","-colorspace","bt709","-color_primaries","bt709","-color_trc","bt709","-vf","scale=out_color_matrix=bt709:out_range=tv","-g","48","-threads","2","-video_track_timescale","12288",t],stdin=subprocess.PIPE)
         for j in range(n): e.stdin.write(memoryview(fn(j)).cast("B"))
         e.stdin.close(); assert e.wait()==0; os.replace(t,p)
     def render(s,only=None):

@@ -1,0 +1,501 @@
+state,age,sex,status
+Florida,44,Male,married or spouse present
+Florida,20,Female,never married or single
+Florida,20,Male,never married or single
+Florida,6,Female,never married or single
+Florida,55,Male,married or spouse present
+Florida,43,Female,married or spouse present
+Florida,60,Female,married or spouse present
+Florida,47,Female,married or spouse present
+Florida,54,Female,married or spouse present
+Florida,58,Female,widowed
+Florida,33,Female,never married or single
+Florida,51,Female,divorced
+Florida,62,Female,divorced
+Florida,8,Male,never married or single
+Florida,25,Male,never married or single
+Florida,44,Female,married or spouse present
+Florida,28,Female,married or spouse present
+Florida,1,Male,never married or single
+Florida,31,Male,married or spouse present
+Florida,69,Female,married or spouse present
+Florida,31,Male,married or spouse present
+Florida,80,Female,widowed
+Florida,2,Male,never married or single
+Florida,47,Male,never married or single
+Florida,12,Male,never married or single
+Florida,47,Male,married or spouse present
+Florida,8,Female,never married or single
+Florida,67,Male,widowed
+Florida,17,Female,never married or single
+Florida,69,Female,divorced
+Florida,55,Male,married or spouse present
+Florida,18,Female,never married or single
+Florida,66,Female,married or spouse present
+Florida,58,Female,married or spouse present
+Florida,21,Male,never married or single
+Florida,52,Male,married or spouse present
+Florida,18,Male,never married or single
+Florida,2,Male,never married or single
+Florida,26,Male,married or spouse present
+New York,82,Female,widowed
+New York,46,Female,divorced
+New York,63,Male,married or spouse present
+New York,83,Male,widowed
+New York,35,Female,married or spouse present
+New York,1,Male,never married or single
+New York,2,Female,never married or single
+New York,54,Female,married or spouse present
+New York,36,Male,never married or single
+New York,28,Male,separated
+New York,7,Male,never married or single
+New York,21,Female,never married or single
+New York,1,Female,never married or single
+New York,17,Female,never married or single
+New York,29,Male,never married or single
+New York,14,Male,never married or single
+New York,33,Male,never married or single
+New York,16,Male,never married or single
+New York,40,Female,divorced
+New York,34,Male,married or spouse present
+New York,6,Female,never married or single
+New York,49,Male,married or spouse present
+New York,17,Male,never married or single
+New York,37,Male,never married or single
+New York,2,Male,never married or single
+New York,40,Female,married or spouse present
+New York,10,Female,never married or single
+New York,61,Female,divorced
+New York,24,Female,married or spouse present
+New York,23,Female,never married or single
+New York,16,Female,never married or single
+New York,36,Female,married or spouse present
+New York,7,Male,never married or single
+New York,32,Female,married or spouse present
+New York,19,Male,never married or single
+New York,81,Male,widowed
+New York,47,Male,married or spouse present
+New York,72,Female,widowed
+New York,2,Male,never married or single
+New York,46,Female,married or spouse present
+New York,27,Female,married or spouse present
+New York,2,Male,never married or single
+New York,10,Female,never married or single
+Rhode Island,30,Female,never married or single
+Rhode Island,39,Male,never married or single
+Wyoming,12,Female,never married or single
+Alabama,73,Female,divorced
+Alabama,40,Male,married or spouse present
+Alabama,60,Female,divorced
+Alabama,43,Female,married or spouse present
+Alabama,7,Male,never married or single
+California,40,Female,married or spouse present
+California,65,Female,married or spouse present
+California,80,Male,married or spouse present
+California,46,Female,married or spouse present
+California,3,Female,never married or single
+California,6,Male,never married or single
+California,26,Female,never married or single
+California,58,Male,married or spouse present
+California,48,Female,married or spouse present
+California,62,Male,married or spouse present
+California,22,Female,never married or single
+California,52,Female,divorced
+California,60,Female,married or spouse present
+California,3,Female,never married or single
+California,21,Female,married or spouse absent
+California,30,Female,married or spouse present
+California,58,Female,widowed
+California,5,Male,never married or single
+California,20,Male,divorced
+California,18,Female,married or spouse present
+California,45,Female,married or spouse present
+California,20,Male,never married or single
+California,28,Female,married or spouse present
+California,19,Female,never married or single
+California,60,Male,married or spouse present
+California,75,Female,never married or single
+California,22,Male,never married or single
+California,58,Female,married or spouse present
+California,52,Male,married or spouse present
+California,58,Male,divorced
+California,24,Female,married or spouse present
+California,46,Male,married or spouse present
+California,43,Female,married or spouse present
+California,41,Male,married or spouse present
+California,47,Female,never married or single
+California,40,Female,married or spouse present
+California,24,Male,never married or single
+California,13,Male,never married or single
+California,41,Male,never married or single
+California,4,Male,never married or single
+California,77,Male,married or spouse present
+California,60,Male,married or spouse present
+California,7,Male,never married or single
+California,35,Female,married or spouse present
+California,52,Male,married or spouse present
+California,72,Male,married or spouse present
+California,31,Male,married or spouse present
+California,45,Male,married or spouse present
+California,79,Female,widowed
+California,16,Male,never married or single
+California,41,Male,married or spouse present
+California,37,Female,separated
+California,26,Female,married or spouse present
+California,8,Male,never married or single
+California,6,Male,never married or single
+California,8,Male,never married or single
+California,60,Female,married or spouse present
+California,4,Male,never married or single
+California,22,Female,never married or single
+California,49,Female,married or spouse present
+California,4,Male,never married or single
+California,52,Female,married or spouse present
+Illinois,47,Male,divorced
+Illinois,39,Male,married or spouse present
+Illinois,34,Female,married or spouse present
+Illinois,23,Female,never married or single
+Illinois,49,Male,married or spouse present
+Illinois,21,Female,never married or single
+Illinois,56,Female,married or spouse present
+Illinois,62,Male,divorced
+Illinois,40,Female,married or spouse present
+Illinois,62,Female,married or spouse present
+Illinois,37,Male,married or spouse present
+Illinois,50,Female,married or spouse present
+Illinois,20,Female,married or spouse present
+Illinois,15,Male,never married or single
+Illinois,39,Male,married or spouse absent
+Illinois,87,Female,married or spouse absent
+Illinois,78,Female,married or spouse present
+Illinois,35,Female,divorced
+Illinois,48,Male,never married or single
+Illinois,41,Female,divorced
+Illinois,51,Male,married or spouse present
+Kansas,24,Male,never married or single
+Kansas,21,Female,never married or single
+Kansas,25,Male,never married or single
+Maryland,51,Male,never married or single
+Maryland,25,Male,married or spouse absent
+Maryland,32,Female,married or spouse present
+Maryland,40,Male,never married or single
+Maryland,29,Female,married or spouse present
+Maryland,54,Male,never married or single
+Maryland,69,Male,married or spouse present
+Maryland,2,Female,never married or single
+Maryland,40,Female,married or spouse present
+Maryland,6,Male,never married or single
+Nebraska,38,Male,never married or single
+New Jersey,46,Female,divorced
+New Jersey,54,Female,married or spouse present
+New Jersey,73,Male,married or spouse present
+New Jersey,38,Female,married or spouse present
+New Jersey,31,Female,divorced
+New Jersey,32,Female,never married or single
+New Jersey,14,Female,never married or single
+New Jersey,38,Male,divorced
+New Jersey,46,Female,married or spouse present
+New Jersey,25,Male,never married or single
+New Jersey,35,Male,married or spouse present
+New Jersey,40,Male,married or spouse present
+New Jersey,17,Female,never married or single
+New Jersey,55,Female,married or spouse present
+New Jersey,70,Female,married or spouse present
+Ohio,24,Female,married or spouse present
+Ohio,6,Male,never married or single
+Ohio,29,Male,married or spouse present
+Ohio,52,Male,married or spouse present
+Ohio,56,Male,married or spouse present
+Ohio,69,Female,married or spouse present
+Ohio,15,Female,never married or single
+Ohio,65,Male,divorced
+Ohio,50,Female,widowed
+Ohio,11,Female,never married or single
+Ohio,37,Male,never married or single
+Ohio,12,Male,never married or single
+Ohio,40,Male,married or spouse present
+Ohio,21,Female,married or spouse present
+Ohio,75,Female,widowed
+Ohio,53,Female,divorced
+Ohio,10,Female,never married or single
+Ohio,27,Male,never married or single
+Ohio,33,Female,married or spouse present
+Ohio,2,Male,never married or single
+Ohio,57,Male,married or spouse present
+Ohio,12,Male,never married or single
+Ohio,21,Female,never married or single
+Oklahoma,45,Female,married or spouse present
+Oklahoma,15,Male,never married or single
+Oklahoma,4,Male,never married or single
+Oklahoma,49,Male,never married or single
+Oklahoma,48,Male,married or spouse present
+Oklahoma,52,Female,married or spouse present
+Texas,14,Female,never married or single
+Texas,64,Female,married or spouse present
+Texas,46,Male,married or spouse present
+Texas,35,Male,married or spouse present
+Texas,27,Female,divorced
+Texas,45,Female,married or spouse present
+Texas,21,Female,never married or single
+Texas,63,Male,married or spouse present
+Texas,36,Female,married or spouse present
+Texas,29,Male,never married or single
+Texas,5,Male,never married or single
+Texas,0,Male,never married or single
+Texas,45,Male,divorced
+Texas,45,Male,married or spouse present
+Texas,36,Male,never married or single
+Texas,15,Female,never married or single
+Texas,4,Male,never married or single
+Texas,35,Male,divorced
+Texas,17,Female,never married or single
+Texas,49,Male,married or spouse absent
+Texas,6,Female,never married or single
+Texas,43,Male,never married or single
+Texas,46,Female,never married or single
+Texas,5,Male,never married or single
+Texas,37,Female,married or spouse present
+Texas,4,Female,never married or single
+Texas,14,Male,never married or single
+Texas,45,Female,married or spouse present
+Texas,44,Male,divorced
+Texas,39,Male,married or spouse present
+Texas,23,Male,married or spouse present
+Texas,12,Female,never married or single
+Texas,20,Female,never married or single
+Texas,12,Male,never married or single
+Texas,54,Male,married or spouse present
+Texas,52,Female,widowed
+Texas,70,Male,widowed
+District of Columbia,27,Female,never married or single
+District of Columbia,16,Male,never married or single
+Colorado,30,Female,never married or single
+Colorado,48,Male,divorced
+Colorado,46,Male,married or spouse present
+Colorado,35,Male,married or spouse absent
+Connecticut,56,Female,never married or single
+Connecticut,52,Male,divorced
+Connecticut,16,Male,never married or single
+Connecticut,32,Female,married or spouse present
+Iowa,47,Male,married or spouse present
+Iowa,61,Female,divorced
+Iowa,6,Female,never married or single
+Iowa,10,Female,never married or single
+Iowa,48,Male,married or spouse present
+Kentucky,29,Male,married or spouse present
+Kentucky,30,Female,married or spouse present
+Kentucky,66,Female,married or spouse present
+Kentucky,37,Male,married or spouse absent
+Kentucky,60,Male,widowed
+Kentucky,57,Male,married or spouse present
+Maine,39,Male,never married or single
+Massachusetts,82,Female,widowed
+Massachusetts,18,Female,never married or single
+Massachusetts,24,Female,never married or single
+Massachusetts,48,Female,married or spouse present
+Massachusetts,36,Male,married or spouse present
+Massachusetts,15,Male,never married or single
+Massachusetts,39,Female,married or spouse present
+Massachusetts,31,Female,married or spouse present
+Massachusetts,23,Male,never married or single
+Massachusetts,75,Female,married or spouse present
+Massachusetts,39,Female,married or spouse present
+Massachusetts,8,Female,never married or single
+Montana,29,Male,married or spouse present
+Nevada,6,Male,never married or single
+Nevada,5,Female,never married or single
+Nevada,11,Female,never married or single
+Nevada,28,Male,never married or single
+New Mexico,70,Male,married or spouse present
+New Mexico,46,Male,divorced
+New Mexico,12,Female,never married or single
+Oregon,9,Female,never married or single
+Oregon,2,Female,never married or single
+Oregon,61,Male,married or spouse present
+Oregon,31,Male,never married or single
+Oregon,7,Female,never married or single
+Oregon,10,Male,never married or single
+Utah,36,Male,married or spouse present
+Utah,29,Female,never married or single
+Arizona,9,Female,never married or single
+Arizona,53,Female,married or spouse absent
+Arizona,60,Female,widowed
+Arizona,67,Female,widowed
+Arizona,27,Male,married or spouse present
+Arizona,10,Male,never married or single
+Arizona,48,Male,married or spouse present
+Delaware,8,Female,never married or single
+Delaware,85,Female,widowed
+Georgia,57,Female,married or spouse present
+Georgia,39,Male,never married or single
+Georgia,52,Male,married or spouse present
+Georgia,38,Female,married or spouse present
+Georgia,13,Male,never married or single
+Georgia,40,Male,married or spouse absent
+Georgia,10,Female,never married or single
+Georgia,37,Female,married or spouse present
+Georgia,53,Female,divorced
+Georgia,40,Male,married or spouse present
+Georgia,4,Male,never married or single
+Georgia,27,Male,never married or single
+Georgia,28,Female,married or spouse absent
+Georgia,30,Male,never married or single
+Georgia,45,Female,divorced
+Georgia,59,Female,widowed
+Georgia,67,Male,married or spouse present
+Georgia,5,Male,never married or single
+Michigan,13,Male,never married or single
+Michigan,15,Female,never married or single
+Michigan,16,Female,never married or single
+Michigan,1,Female,never married or single
+Michigan,6,Male,never married or single
+Michigan,35,Male,married or spouse present
+Michigan,71,Male,married or spouse present
+Michigan,48,Male,married or spouse present
+Michigan,18,Male,never married or single
+Michigan,46,Male,married or spouse present
+Michigan,40,Male,never married or single
+Michigan,2,Female,never married or single
+Michigan,44,Male,married or spouse present
+Michigan,31,Female,married or spouse present
+Minnesota,35,Female,married or spouse present
+Minnesota,26,Female,married or spouse present
+Minnesota,46,Male,never married or single
+Minnesota,54,Male,married or spouse present
+Minnesota,2,Male,never married or single
+Minnesota,37,Female,never married or single
+Minnesota,42,Female,never married or single
+Minnesota,69,Female,widowed
+Minnesota,81,Female,widowed
+Minnesota,16,Male,never married or single
+New Hampshire,10,Female,never married or single
+New Hampshire,10,Male,never married or single
+New Hampshire,57,Male,married or spouse present
+North Carolina,18,Male,never married or single
+North Carolina,24,Male,never married or single
+North Carolina,30,Male,never married or single
+North Carolina,8,Female,never married or single
+North Carolina,25,Male,married or spouse present
+North Carolina,4,Male,never married or single
+North Carolina,35,Male,married or spouse present
+North Carolina,60,Female,married or spouse present
+South Carolina,5,Female,never married or single
+South Carolina,53,Male,married or spouse present
+South Carolina,40,Male,divorced
+South Carolina,4,Female,never married or single
+South Carolina,78,Male,married or spouse present
+South Carolina,60,Male,married or spouse present
+South Carolina,52,Male,married or spouse present
+South Carolina,42,Female,married or spouse present
+South Carolina,7,Male,never married or single
+South Carolina,26,Female,married or spouse present
+Tennessee,34,Female,married or spouse present
+Tennessee,73,Male,married or spouse present
+Tennessee,27,Male,never married or single
+Tennessee,40,Male,married or spouse present
+Tennessee,22,Female,married or spouse present
+Tennessee,26,Male,separated
+Tennessee,18,Female,never married or single
+Washington,39,Female,never married or single
+Washington,49,Male,never married or single
+Washington,27,Male,married or spouse present
+Washington,23,Female,never married or single
+Washington,30,Male,married or spouse present
+Washington,39,Male,never married or single
+Washington,64,Male,widowed
+Washington,71,Male,married or spouse present
+Washington,2,Female,never married or single
+Washington,4,Male,never married or single
+Washington,18,Male,never married or single
+West Virginia,87,Male,widowed
+Wisconsin,31,Male,married or spouse present
+Wisconsin,63,Male,divorced
+Wisconsin,78,Male,never married or single
+Wisconsin,29,Female,married or spouse present
+Wisconsin,10,Male,never married or single
+Wisconsin,30,Male,never married or single
+Wisconsin,61,Male,married or spouse present
+Wisconsin,40,Male,divorced
+Wisconsin,21,Male,never married or single
+Wisconsin,9,Female,never married or single
+Arkansas,6,Female,never married or single
+Hawaii,49,Female,married or spouse present
+Hawaii,54,Female,married or spouse present
+Idaho,60,Male,married or spouse present
+Indiana,5,Female,never married or single
+Indiana,85,Male,widowed
+Indiana,35,Male,never married or single
+Indiana,29,Male,married or spouse present
+Indiana,33,Male,divorced
+Indiana,73,Female,never married or single
+Indiana,20,Female,never married or single
+Indiana,76,Female,widowed
+Indiana,37,Male,married or spouse present
+Indiana,57,Female,married or spouse absent
+Indiana,29,Female,married or spouse present
+Indiana,26,Female,married or spouse present
+Indiana,8,Male,never married or single
+Indiana,40,Female,divorced
+Indiana,9,Male,never married or single
+Indiana,7,Male,never married or single
+Indiana,70,Female,widowed
+Louisiana,37,Female,married or spouse present
+Louisiana,71,Male,widowed
+Louisiana,49,Male,married or spouse present
+Louisiana,44,Male,married or spouse absent
+Louisiana,31,Male,married or spouse present
+Louisiana,74,Male,married or spouse present
+Louisiana,10,Male,never married or single
+Louisiana,71,Male,never married or single
+Louisiana,54,Male,married or spouse present
+Louisiana,4,Male,never married or single
+Louisiana,54,Male,divorced
+Louisiana,93,Female,widowed
+Mississippi,32,Female,never married or single
+Mississippi,46,Female,married or spouse present
+Mississippi,45,Female,married or spouse present
+Mississippi,3,Male,never married or single
+Mississippi,31,Male,never married or single
+Missouri,70,Male,married or spouse present
+Missouri,41,Female,never married or single
+Missouri,3,Male,never married or single
+Missouri,44,Female,divorced
+Missouri,81,Female,widowed
+Missouri,12,Male,never married or single
+Missouri,81,Male,married or spouse present
+Missouri,17,Female,never married or single
+Missouri,30,Male,married or spouse present
+Missouri,10,Male,never married or single
+Pennsylvania,5,Female,never married or single
+Pennsylvania,42,Male,married or spouse present
+Pennsylvania,3,Male,never married or single
+Pennsylvania,1,Male,never married or single
+Pennsylvania,29,Female,married or spouse present
+Pennsylvania,61,Female,never married or single
+Pennsylvania,36,Male,married or spouse absent
+Pennsylvania,25,Female,never married or single
+Pennsylvania,41,Male,married or spouse present
+Pennsylvania,9,Female,never married or single
+Pennsylvania,10,Female,never married or single
+Pennsylvania,13,Male,never married or single
+Pennsylvania,3,Male,never married or single
+Pennsylvania,15,Male,never married or single
+Pennsylvania,32,Female,never married or single
+Pennsylvania,68,Male,widowed
+Pennsylvania,32,Female,married or spouse present
+Pennsylvania,32,Female,never married or single
+Pennsylvania,24,Male,never married or single
+Pennsylvania,18,Male,never married or single
+Pennsylvania,41,Female,married or spouse present
+Pennsylvania,6,Female,never married or single
+Pennsylvania,38,Male,married or spouse present
+Pennsylvania,43,Male,married or spouse present
+Pennsylvania,76,Male,married or spouse present
+Pennsylvania,24,Male,never married or single
+Virginia,36,Male,married or spouse present
+Virginia,5,Male,never married or single
+Virginia,68,Female,divorced
+Virginia,12,Male,never married or single
+Virginia,60,Male,widowed
+Virginia,60,Male,married or spouse absent
+Virginia,47,Male,married or spouse present

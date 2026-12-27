@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 9 of 90 lessons are finished, at least one in each school. 81 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 19 of 90 lessons are finished, at least two in each school. 71 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -38,7 +38,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | m4 | Discrete mathematics | 2 | m2, m3 | planned |
 | m5 | Vectors and matrices: moving space | 1 | m3 | planned |
 | m6 | Eigenvectors: the directions that survive | 2 | m5 | ready |
-| m7 | Singular value decomposition | 3 | m6 | planned |
+| m7 | Singular value decomposition | 3 | m6 | ready |
 | m8 | Calculus of one variable | 1 | m3 | planned |
 | m9 | Calculus of many variables | 2 | m5, m8 | planned |
 | m10 | Differential equations and mathematical models | 3 | m6, m8 | planned |
@@ -56,9 +56,9 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s5 | Sampling and estimation | 2 | s4 | planned |
 | s6 | Maximum likelihood | 3 | s3, m9 | planned |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | planned |
-| s8 | Regression, one family | 3 | s6, m5 | planned |
+| s8 | Regression, one family | 3 | s6, m5 | ready |
 | s9 | Bias, variance and regularization | 3 | s8, m11 | planned |
-| s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | planned |
+| s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | ready |
 | s11 | Missing data and survival | 4 | s8 | ready |
 | s12 | Data in time and space | 4 | s8 | planned |
 
@@ -75,7 +75,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r7 | Causal graphs: when controlling makes things worse | 3 | r4, s8 | ready |
 | r8 | Matching and propensity scores | 4 | r6, r7 | planned |
 | r9 | Accidents that work like experiments | 4 | r7 | planned |
-| r10 | Before, after and elsewhere | 4 | r6, s8 | planned |
+| r10 | Before, after and elsewhere | 4 | r6, s8 | ready |
 | r11 | Robust, reproducible, ethical | 3 | r7 | planned |
 | r12 | Writing, review and funding | 2 | r2 | planned |
 
@@ -88,7 +88,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c3 | SQL and reshaping data | 1 | c1 | ready |
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | planned |
 | c5 | Building with objects and functions | 3 | c4 | planned |
-| c6 | Numbers inside a machine | 3 | c4, m5 | planned |
+| c6 | Numbers inside a machine | 3 | c4, m5 | ready |
 | c7 | Showing data honestly | 1 | s1 | planned |
 | c8 | The scientist’s workbench | 1 | c1 | planned |
 | c9 | Code you can trust | 2 | c8 | planned |
@@ -102,7 +102,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d2 | Cleaning and exploring | 1 | d1 | planned |
 | d3 | Features and leaks | 2 | d2 | planned |
 | d4 | Learning from examples | 3 | d3, s9 | planned |
-| d5 | Trees, forests and boosting | 3 | d4 | planned |
+| d5 | Trees, forests and boosting | 3 | d4 | ready |
 | d6 | Support vector machines | 4 | d4, m11 | planned |
 | d7 | Finding groups and strangers | 3 | d2, m5 | ready |
 | d8 | Fewer dimensions | 3 | m6, s9 | planned |
@@ -118,7 +118,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | a1 | Reasoning machines | 2 | c4, m1 | planned |
 | a2 | How a network learns | 3 | m9, d4 | planned |
 | a3 | How machines see | 3 | a2 | planned |
-| a4 | Turning language into numbers | 3 | a2, m5 | planned |
+| a4 | Turning language into numbers | 3 | a2, m5 | ready |
 | a5 | Attention: how a word decides where to look | 3 | a4, m5 | ready |
 | a6 | Building a language model | 4 | a5, m12 | planned |
 | a7 | Making models fit | 4 | a6, m7 | planned |
@@ -136,7 +136,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | e4 | Pipelines | 3 | e3, c9 | planned |
 | e5 | One job, a thousand machines | 4 | e2 | planned |
 | e6 | Data that never stops | 4 | e5 | planned |
-| e7 | Data people can rely on | 3 | e4 | planned |
+| e7 | Data people can rely on | 3 | e4 | ready |
 | e8 | Services, containers, cloud | 3 | c9 | planned |
 | e9 | Designing for failure | 4 | e8, e5 | planned |
 | e10 | Models in production | 4 | e9, d12 | planned |
@@ -145,7 +145,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| p1 | Climate, environment and energy | 3 | s12, r7 | planned |
+| p1 | Climate, environment and energy | 3 | s12, r7 | ready |
 | p2 | Health and disease | 3 | r7, s11 | ready |
 | p3 | Bioinformatics | 4 | d8, s7 | planned |
 | p4 | Economics, policy, finance and business | 3 | r10 | planned |
@@ -159,6 +159,6 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | t1 | Starting from the ground | 1 |  | planned |
 | t2 | Doubt as a tool | 1 |  | planned |
 | t3 | How we fool ourselves | 1 | t2 | ready |
-| t4 | How knowledge changes | 2 | t2 | planned |
+| t4 | How knowledge changes | 2 | t2 | ready |
 | t5 | Having ideas worth testing | 2 | t1 | planned |
 | t6 | Explaining, leading, answering for it | 2 | t4 | planned |
