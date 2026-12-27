@@ -240,15 +240,15 @@
   "out": "16 possible worlds, the rule is broken in 12\nturn 1: never enough\nturn 2: ['A and 7']\n"
  },
  "m2_1": {
-  "sha": "7a40ee607071fb1dbb902f6246f56c4f32358bd41c79a51edbb833642cb3156c",
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
   "out": "prime for n = 0 to 39, then n = 40 gives 1681 = 41 x 41\npoints: [1, 2, 3, 4, 5, 6, 7, 8]\npieces: [1, 2, 4, 8, 16, 31, 57, 99]  doubling would give 32 at n = 6\n"
  },
  "m2_2": {
-  "sha": "7a40ee607071fb1dbb902f6246f56c4f32358bd41c79a51edbb833642cb3156c",
-  "out": "  0 + 1 =   1 = 1 x 1\n  1 + 3 =   4 = 2 x 2\n  4 + 5 =   9 = 3 x 3\n  9 + 7 =  16 = 4 x 4\n 16 + 9 =  25 = 5 x 5\n\n(k + 1)^2 - (k^2 + 2k + 1) = 0\n"
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
+  "out": "  0 + 1 =   1 = 1 x 1\n  1 + 3 =   4 = 2 x 2\n  4 + 5 =   9 = 3 x 3\n  9 + 7 =  16 = 4 x 4\n 16 + 9 =  25 = 5 x 5\n\nold square plus next angle: [1, 2, 1]\n(k + 1) times (k + 1)     : [1, 2, 1]\n"
  },
  "m2_3": {
-  "sha": "7a40ee607071fb1dbb902f6246f56c4f32358bd41c79a51edbb833642cb3156c",
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
   "out": "2 + 1 = 3   new prime: 3\n2 x 3 + 1 = 7   new prime: 7\n2 x 3 x 7 + 1 = 43   new prime: 43\n2 x 3 x 7 x 43 + 1 = 1,807   new prime: 13\n2 x 3 x 7 x 43 x 13 + 1 = 23,479   new prime: 53\n2 x 3 x 7 x 43 x 13 x 53 + 1 = 1,244,335   new prime: 5\n2 x 3 x 7 x 43 x 13 x 53 x 5 + 1 = 6,221,671   new prime: 6221671\n\nThe result itself need not be prime: 30031 = 59 x 509\n"
  },
  "m3_1": {
