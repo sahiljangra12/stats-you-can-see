@@ -6,7 +6,7 @@ FILM=json.loads((pathlib.Path(__file__).parent/"data/films.json").read_text())
 def player(e):
     """The film of a lesson with captions, transcript and an honest line about how it was made. films.json is written by the film workshop."""
     f=FILM.get(e["slug"])
-    if not f: return '<div class="wrap"><p class="note">There is no film for this lesson yet.</p></div>'
+    if not f: return '<div class="wrap"><p class="note" style="margin-bottom:34px">There is no film for this lesson yet.</p></div>'
     mm=lambda t:f"{int(t)//60}:{int(t)%60:02d}"; a="{up}assets/"; n=f"academy-{e['slug']}"; u="https://learn.sahillab.com/"
     ld=json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":f["t"],"description":e["q"],"thumbnailUrl":f"{u}assets/img/{n}.jpg","contentUrl":f"{u}assets/video/{n}.mp4","uploadDate":f["date"],"duration":f"PT{int(f['s'])//60}M{int(f['s'])%60}S","inLanguage":"en"},ensure_ascii=False)
     tr="".join(f'<li><button type="button" data-at="{c[0]}"><time>{mm(c[0])}</time><span>{html.escape(c[1],quote=False)}</span></button></li>' for c in f["c"])
@@ -56,7 +56,7 @@ def build(B):
 <section class="lv" id="check"><header><h2 class="lvt">Check yourself</h2><p class="t2">Four questions. They come back in <a href="{{up}}academy/journey/">My Journey</a> after a few days, because remembering is part of understanding.</p></header><div data-quiz="{e["id"]}"><noscript>The questions need JavaScript.</noscript></div></section>
 <section class="lv" id="sources"><header><h2 class="lvt">Read further</h2></header><h3>Papers</h3>{pl}<h3 style="margin-top:34px">Books</h3><ul class="lst">{"".join(f"<li><span>{bref(n)}</span></li>" for n in e["books"])}</ul><p class="small t2" style="margin-top:12px">The explanations, examples and drawings here are our own. Books are named so that you can go deeper. We do not claim to follow a particular chapter.</p>{side}
 <p class="note rv"><b>Checked so far.</b> All code was run, and all worked numbers were calculated again by the tests of this site. A second person has not reviewed this lesson yet. <a href="https://github.com/sahiljangra12/stats-you-can-see/issues/new">Report a mistake</a>.</p></section></div></div></article>'''
-        page(f'episodes/{e["slug"]}/index.html',e["t"],e["q"]+" A lesson in three levels: understand, master, discover.",body,"learn",("lesson.js","sim.js","run.js","../../sl/js/notes.js"),kt=True,cm=True,find=(e["t"],e["q"],"Academy lesson"," ".join(e["topics"])))
+        page(f'episodes/{e["slug"]}/index.html',e["t"],e["q"]+" A lesson in three levels: understand, master, discover.",body,"learn",("lesson.js","sim.js","run.js")+(("../../sl/js/notes.js",) if (R/"notes"/e["slug"]/"index.html").exists() else ()),kt=True,cm=True,find=(e["t"],e["q"],"Academy lesson"," ".join(e["topics"])))
     # ---------------------------------------- pathways
     pw=""
     for w in CU.PATHWAYS:

@@ -34,7 +34,7 @@ with P() as p:
     g.fill("#q","zzzzqq"); g.wait_for_timeout(80); t("Nothing found" in g.inner_text("#ql"),"nothing found")
     g.keyboard.press("Escape"); g.keyboard.press("Escape"); g.wait_for_timeout(200)
     # menu
-    for i in range(5):
+    for i in range(4):
         x=g.locator(".gb button").nth(i); x.click(); t(g.locator(".gp:visible").count()==1,"menu opens one"); t(g.evaluate("[...document.querySelectorAll('.gp:not([hidden])')].every(e=>{const r=e.getBoundingClientRect();return r.left>=0&&r.right<=innerWidth})"),"menu inside")
     g.keyboard.press("Escape"); t(g.locator(".gp:visible").count()==0,"menu closes")
     # lesson

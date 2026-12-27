@@ -53,7 +53,7 @@ async def flows(b):
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film
     for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("regression","s8")):
-        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4)
+        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4); await g.wait_for_load_state("networkidle"); ok(s+" offers notes only if there are some",(await g.locator(".nt-bar").count()==1)==(R/"notes"/s/"index.html").exists())
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
         await g.locator("[data-fin]").first.click(); ok(s+" level","Level finished" in await T("[data-fin]") and await g.locator(".lrail i.ok").count()==1); await g.reload(); await g.wait_for_selector(".q0"); ok(s+" level kept","Level finished" in await T("[data-fin]"))
@@ -108,7 +108,7 @@ async def old(b):
     g=await b.new_page(viewport=dict(width=1280,height=900)); er=[]; watch(g,er); P=[""]+[f"episodes/{i}/index.html" for i in range(1,30)]+["learn/python/","learn/r/","learn/excel/","learn/python/advanced/","curriculum/","playground/","playground/regression/","research/","coding/","coding/playground/","resources/","my-learning/","about/","data/index.html"]
     await g.goto(U); await g.evaluate("localStorage.setItem('sycs:done:5',JSON.stringify(['watch','understand']))")
     for p in P:
-        await g.goto(U+p); await g.wait_for_timeout(150); ok("old page "+p,await g.locator("h1").count()>=1 and await g.locator(".nav .gb>button",has_text="Academy").count()==1)
+        await g.goto(U+p); await g.wait_for_timeout(150); ok("old page "+p,await g.locator("h1").count()>=1 and await g.locator(".top a.acad[href$='academy/']").count()==1)
         for v in await g.evaluate("[...document.querySelectorAll('video')].flatMap(v=>[v.src,v.poster,...[...v.querySelectorAll('source,track')].map(s=>s.src)]).filter(Boolean)"): r=await g.request.head(v); ok("film file "+v[-30:],r.status==200)
     ok("old progress kept",await g.evaluate("localStorage.getItem('sycs:done:5')")=='["watch","understand"]')
     for w in (1081,1120,1166,1240,1331,1366): await g.set_viewport_size(dict(width=w,height=800)); await g.goto(U+"episodes/3/index.html"); r=await g.evaluate("(()=>{const a=document.querySelector('.brand').getBoundingClientRect(),n=document.querySelector('.nav').getBoundingClientRect();return [n.left-a.right,document.documentElement.scrollWidth-innerWidth]})()"); ok(f"menu fits {w}",r[0]>=8 and r[1]<=0,r)
