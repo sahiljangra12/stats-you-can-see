@@ -11,7 +11,7 @@ WIDE="document.documentElement.scrollWidth-document.documentElement.clientWidth"
 with P() as p:
     b=getattr(p,K).launch(); E=[]
     for w,h in ((390,844),(1280,850)):
-        c=b.new_context(viewport=dict(width=w,height=h),has_touch=w<800); g=c.new_page(); g.on("pageerror",lambda e:E.append(g.url[-40:]+" "+str(e)[:200]))
+        c=b.new_context(viewport=dict(width=w,height=h),has_touch=w<800); g=c.new_page(); g.on("pageerror",lambda e:E.append(g.url[-40:]+" "+str(e)[:200]) if "ResizeObserver loop" not in str(e) else None)   # WebKit reports a size change that it handles one picture later. It is a notice, nothing stops
         for u in ("","curriculum/","playground/","mistakes/","research/datasets/","my-learning/","my-learning/paths/","coding/","learn/python/","learn/excel/","about/","academy/","academy/atlas/","academy/pathways/","academy/journey/"):
             g.goto(B+u); g.wait_for_timeout(500); t(g.locator("h1").count()>=1 and g.evaluate(WIDE)<=0,f"{w} {u or 'home'} opens and fits")
         for n in range(1,30):
