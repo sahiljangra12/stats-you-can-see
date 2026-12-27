@@ -1,0 +1,97 @@
+"""Card pictures of the nine lessons of December 2026. Each is drawn from the data or the calculation of its lesson."""
+import csv,math,random
+from pathlib import Path
+D=Path(__file__).resolve().parents[2]/"data/academy"
+B,R,G,W,S,K="#5aa2ff","#ff7a66","#ffb84a","#f2f2f5","#6d6e78","#4a4b55"
+def rows(n): return list(csv.DictReader(open(D/n)))
+def line(P,c,w=3,o=1): return f'<path d="M'+"L".join(f"{x:.1f} {y:.1f}" for x,y in P)+f'" fill="none" stroke="{c}" stroke-width="{w}" stroke-opacity="{o}" stroke-linecap="round" stroke-linejoin="round"/>'
+def dot(x,y,r,c,o=1): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{c}" fill-opacity="{o}"/>'
+def text(x,y,t,c="#c9c9cf",s=13,a="middle"): return f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{a}" font-size="{s}" fill="{c}" font-family="Datawise,sans-serif">{t}</text>'
+def svd():
+    """The picture of the lesson, put together again from 2 and 20 layers."""
+    A=[[float(v) for v in l] for l in csv.reader(open(D/"picture.csv"))]; n,m=len(A),len(A[0]); f=3; h,w=n//f,m//f
+    M=[[sum(A[i*f+a][j*f+b] for a in range(f) for b in range(f))/f/f for j in range(w)] for i in range(h)]; now=[[0]*w for _ in M]; o=[]; c=178/w; y0=125-h*c/2; k=0
+    for p,stop in enumerate((2,20)):
+        while k<stop:
+            v=[1+((j*7+k*3)%5)/9 for j in range(w)]
+            for _ in range(60):
+                u=[sum(a*b for a,b in zip(r,v)) for r in M]; z=math.sqrt(sum(x*x for x in u)) or 1; u=[x/z for x in u]; v=[sum(M[i][j]*u[i] for i in range(h)) for j in range(w)]
+                s=math.sqrt(sum(x*x for x in v)) or 1; q=v; v=[x/s for x in v]
+            for i in range(h):
+                for j in range(w): t=u[i]*q[j]; M[i][j]-=t; now[i][j]+=t
+            k+=1
+        L={}; x0=16+p*190
+        for i in range(h):
+            j=0
+            while j<w:
+                g=max(0,min(9,int(now[i][j]/25.6))); e=j
+                while e<w and max(0,min(9,int(now[i][e]/25.6)))==g: e+=1
+                L.setdefault(g,[]).append(f"M{x0+j*c:.1f} {y0+i*c:.1f}h{(e-j)*c+.15:.1f}v{c+.15:.1f}h-{(e-j)*c+.15:.1f}z"); j=e
+        o+=[f'<path shape-rendering="crispEdges" fill="#{int(22+g*24):02x}{int(22+g*24):02x}{int(25+g*24):02x}" d="{"".join(d)}"/>' for g,d in sorted(L.items())]; o.append(text(x0+89,y0+h*c+24,("2 layers","20 layers")[p]))
+    return o
+def walk():
+    """A random walk that visits a hill in proportion to its height."""
+    r=random.Random(11); f=lambda x:math.exp(-(x+1.1)**2/.7)+.62*math.exp(-(x-1.5)**2/.32); x=0; H=[0]*44; T=[]
+    for k in range(9000):
+        y=x+r.gauss(0,1.1)
+        if r.random()<f(y)/f(x): x=y
+        if -3.3<x<3.3: H[int((x+3.3)/.15)]+=1
+        if k<26: T.append((200+x*52,222-k*.0-0))
+    m=max(H); o=[f'<rect x="{200-3.3*52+i*7.8:.1f}" y="{212-v/m*165:.1f}" width="6.4" height="{v/m*165:.1f}" rx="1.5" fill="{B}" fill-opacity=".75"/>' for i,v in enumerate(H) if v]
+    return o+[line([(200+(-3.3+q*.06)*52,212-f(-3.3+q*.06)*165) for q in range(111)],G,3.2),f'<path d="M28 212H372" stroke="{S}" stroke-width="1.5"/>']
+def did():
+    d=rows("donors.csv"); o=[]; Y=lambda v:225-v*250; X=lambda q:52+(q-1)*59; A={}
+    for z in d: A.setdefault(z["state"],[]).append((int(z["quarter"]),float(z["signed_up"])))
+    o.append(f'<path d="M{X(3.5):.0f} 24V226" stroke="{S}" stroke-width="1.5" stroke-dasharray="5 6"/>')
+    for s,P in A.items():
+        if s!="California": o.append(line([(X(q),Y(v)) for q,v in P],W,1.2,.24))
+    P=[(X(q),Y(v)) for q,v in A["California"]]; return o+[line(P,R,4)]+[dot(x,y,4.6,R) for x,y in P]
+def digits():
+    """0.1 + 0.2 and 0.3 as the machine keeps them: 52 binary places after the leading 1."""
+    import struct; o=[]
+    for k,v in enumerate((.1+.2,.3)):
+        b=format(struct.unpack(">Q",struct.pack(">d",v))[0],"064b")[12:]; c=format(struct.unpack(">Q",struct.pack(">d",(.3,.1+.2)[k]))[0],"064b")[12:]; y0=56+k*96; o.append(text(24,y0-12,("0.1 + 0.2","0.3")[k],W,14,"start"))
+        for j,q in enumerate(b): x=24+(j%26)*13.6; y=y0+(j//26)*22; col=R if q!=c[j] else B; o.append(f'<rect x="{x:.1f}" y="{y}" width="11" height="17" rx="3" fill="{col if q=="1" else "none"}" stroke="{col if q!=c[j] else K}" stroke-width="{2 if q!=c[j] else 1.2}"/>')
+    return o
+def forest():
+    """Many weak trees, each with one split of its own, and their vote."""
+    r=random.Random(8); o=[]; P=[]
+    for _ in range(150): x,y=r.uniform(-1,1),r.uniform(-1,1); P.append((x,y,(x*x+y*y<.5)!=(r.random()<.06)))
+    for x,y,s in P: o.append(dot(200+x*168,125+y*100,3.4,G if s else B,.9))
+    for _ in range(26):
+        t=[p for p in r.sample(P,50)]; a=r.randrange(2); best=None
+        for c in [i/10-.9 for i in range(19)]:
+            L=[p[2] for p in t if p[a]<c]; Q=[p[2] for p in t if p[a]>=c]; g=sum(len(z)*(sum(z)/len(z))*(1-sum(z)/len(z)) for z in (L,Q) if z)
+            if best is None or g<best[0]: best=(g,c)
+        c=best[1]+r.uniform(-.03,.03); o.append(f'<path d="{f"M{200+c*168:.1f} 20V230" if a==0 else f"M28 {125+c*100:.1f}H372"}" stroke="{W}" stroke-width="1.2" stroke-opacity=".32"/>')
+    return o
+# Directions from the arrows of the lesson, pressed flat; labels moved apart so that they can be read.
+WORDS=[('mother', 324, 118, 'family'), ('uncle', 320, 152, 'family'), ('bread', 158, 30, 'food'), ('wine', 150, 50, 'food'), ('butter', 183, 68, 'food'), ('red', 128, 134, 'colour'), ('green', 120, 108, 'colour'), ('ship', 145, 218, 'sea'), ('whale', 152, 206, 'sea')]
+def words():
+    C=dict(zip(sorted({w[3] for w in WORDS}),(G,B,R,W,"#7ad1a8")))
+    return [f'<path d="M200 125L{x} {y}" stroke="{C[g]}" stroke-width="1.6" stroke-opacity=".45"/>'+dot(x,y,3.6,C[g])+text(x+(7 if x>=200 else -7),y+4.5,w,C[g],13,"start" if x>=200 else "end") for w,x,y,g in WORDS]
+def people():
+    """500 people of the census. Gold: the only one with this state, age, sex and status."""
+    from collections import Counter
+    P=[tuple(z.values()) for z in rows("census.csv")]; n=Counter(P)
+    return [f'<path stroke="{c}" stroke-width="7.2" stroke-linecap="round" d="'+"".join(f"M{28+(i%25)*14.35:.1f} {26+(i//25)*10.4:.1f}h0" for i,p in enumerate(P) if (n[p]==1)==u)+'"/>' for u,c in ((True,G),(False,K))]
+def warm():
+    """As in the lesson: pushes and temperature against their first 30 years, a sea of 8, and the feedback that fits best."""
+    d=rows("climate.csv"); X=lambda i:26+i*2.5; Y=lambda v:176-v*112; obs=[float(z["temperature"]) for z in d]; o=[line([(X(i),Y(v)) for i,v in enumerate(obs)],W,1.6,.6)]
+    def run(p,l):
+        T,P=0,[]; m=sum(p[:30])/30
+        for v in p: T+=(v-m-l*T)/8; P.append(T)
+        m=sum(P[:30])/30; return [v-m for v in P]
+    for keys,c in ((("volcanoes","sun"),B),(("human","volcanoes","sun"),R)):
+        p=[sum(float(z[k]) for k in keys) for z in d]; best=min((run(p,.3+q*.05) for q in range(75)),key=lambda P:sum((a-b)**2 for a,b in zip(P,obs))); o.append(line([(X(i),Y(v)) for i,v in enumerate(best)],c,3.2))
+    return o
+def orbit():
+    """An ellipse that turns a little with every trip, much too much here so that one can see it."""
+    o=[]; a,e=100,.5
+    for k in range(7):
+        t0=k*.2-2.5; P=[]
+        for q in range(73): t=q/72*2*math.pi; r=a*(1-e*e)/(1+e*math.cos(t)); P.append((200+r*math.cos(t+t0)*1.0,88+r*math.sin(t+t0)*.88))
+        o.append(line(P,G if k==6 else B,3 if k==6 else 1.5,1 if k==6 else .3+k*.08))
+        if k==6: o.append(dot(*P[14],6,W))
+    return o+[dot(200,88,11,G)]
+COVERS=dict(m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

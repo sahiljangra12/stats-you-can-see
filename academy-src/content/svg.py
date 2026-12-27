@@ -1,5 +1,6 @@
 """Drawings made by code: causal graphs and the map of the curriculum."""
 from curriculum import EPISODES,SCHOOLS
+from covers import COVERS
 SHORT=dict(m="Mathematics",s="Statistics",r="Research",c="Computing",d="Data science",a="AI",e="Data engineering",p="Applied research",t="The scientific mind")
 def _n(x,y,t,cls=""): 
     w=max(46,len(t)*9.2+26); return f'<g class="nd {cls}"><rect x="{x-w/2:.1f}" y="{y-19}" width="{w:.1f}" height="38" rx="19"/><text x="{x}" y="{y+5}" text-anchor="middle">{t}</text></g>'
@@ -84,9 +85,11 @@ def cover(i):
             for q in range(17):
                 z=-1+q/8; y=f(z); y=(50 if r.random()<1/(1+math.exp(-4*z)) else 200) if k==1 else y+r.gauss(0,11 if k==0 else math.sqrt(max(4,205-y))*1.1); o.append(f'<circle cx="{x0+52+z*48:.1f}" cy="{min(208,y):.1f}" r="3" fill="#f2f2f5" fill-opacity=".6"/>')
             o.append(f'<path d="M'+"L".join(f"{x0+52+z*48:.1f} {f(z):.1f}" for z in (-1+q/20 for q in range(41)))+f'" fill="none" stroke="{col}" stroke-width="3.4" stroke-linecap="round"/>')
-    else:
+    elif i in COVERS: o=COVERS[i]()
+    elif i=="a5":
         w="Maya bathed the dog because it was muddy".split(); P=[(.7,1.7),(-.9,.9),(-1.2,-.5),(1.9,.15),(-1.4,.2),(.35,-.3),(-.8,-1.1),(.8,-1.5)]; e=[math.exp((1.6*a-.3*b)*.55) for a,b in P]; T=sum(e); x=lambda j:34+j*47.5
         for j,v in enumerate(e):
             if j!=5: o.append(f'<path d="M{x(5):.1f} 176Q{(x(5)+x(j))/2:.1f} {176-abs(j-5)*52:.1f} {x(j):.1f} 176" fill="none" stroke="#5aa2ff" stroke-width="{1+v/T*16:.1f}" stroke-opacity="{.3+v/T:.2f}"/>')
         for j,t in enumerate(w): o.append(f'<circle cx="{x(j):.1f}" cy="180" r="5" fill="{"#ffb84a" if j==5 else "#f2f2f5"}"/><text x="{x(j):.1f}" y="206" text-anchor="middle" font-size="12.5" fill="#c9c9cf" font-family="Datawise,sans-serif">{t}</text>')
+    else: raise SystemExit(f"no card picture for {i}: add one to covers.py")
     return f'<svg viewBox="0 0 400 250" aria-hidden="true">{"".join(o)}</svg>'
