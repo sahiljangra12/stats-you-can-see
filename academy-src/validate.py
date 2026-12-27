@@ -110,6 +110,8 @@ def film(e,page):
 for e in CU.EPISODES:
     if e["status"]=="lesson":
         q=R/f'academy/episodes/{e["slug"]}'; ok(e["id"]+" page exists",(q/"index.html").exists()); nb=json.loads((R/f'academy/notebooks/{e["slug"]}.ipynb').read_text()); fits("notebook",nb,e["slug"]); film(e,(q/"index.html").read_text())
+import svg as SV
+CV=[SV.cover(e["id"]) for e in CU.EPISODES if e["status"]=="lesson"]; ok("every lesson card has its own picture",len(set(CV))==len(CV))
 C=json.loads((R/"academy/data/coverage.json").read_text()); ok("counts are counted",(C["ready"],C["concepts"],C["books"],C["datasets"],C["papers"],C["topics"])==(sum(e["status"]=="lesson" for e in CU.EPISODES),len(list((R/"academy/concepts").glob("*/index.html"))),len(B),len(DS.D),len(PA.P),len(want)))
 # --- security of the automation and of the pages
 OKH={"learn.sahillab.com","studio.sahillab.com","github.com","www.instagram.com","schema.org"}

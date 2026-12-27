@@ -1,5 +1,9 @@
 # Changelog
 
+## 27 December 2026, branch `academy-covers`
+
+**Fixed**: on the Academy home page the cards of the nine new lessons all showed the drawing of the lesson on attention. Each now has its own, drawn from the data or the calculation of its lesson. A missing drawing stops the build, and a test checks that no two cards look the same.
+
 ## 27 December 2026, branch `academy-next-nine`
 
 **Added**: nine more Academy lessons, a second one for each school: singular value decomposition, Bayesian modelling and Monte Carlo, before and after, numbers inside a machine, trees and forests, language as numbers, data people can rely on, climate, how knowledge changes. Each has three levels, three pieces of code with real output, an experiment, four questions, notes, a practice sheet, a notebook and a film. Twelve concept pages, 21 papers, six described datasets with new files in `data/academy/`.
