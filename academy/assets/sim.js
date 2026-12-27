@@ -1,4 +1,4 @@
-/* The Academy experiments. One frame, three experiments here and six in sims-b.js. Everything is calculated here, and the same settings always give the same result. */
+/* The Academy experiments. One frame, three experiments here and the others in sims-b.js. Everything is calculated here, and the same settings always give the same result. */
 import {$,$$,el,ic,toast,copy} from "../../sl/js/app.js";import {Viz,fmt,pct} from "../../sl/js/viz.js";import {rng} from "../../sl/js/stats.js";import {mark} from "./store.js";import {MORE} from "./sims-b.js";
 /* ---------- calculations, exported for the tests */
 export const eig=(a,b,c,d)=>{const t=a+d,D=a*d-b*c,q=t*t/4-D;if(q<-1e-12)return {real:false,det:D};const r=Math.sqrt(Math.max(0,q)),L=[t/2+r,t/2-r],v=l=>{const p=Math.hypot(b,l-a),s=Math.hypot(l-d,c);return p>s?[b/p,(l-a)/p]:s>1e-9?[(l-d)/s,c/s]:null;};return {real:true,det:D,L,V:L.map(v),same:!v(L[0])};};

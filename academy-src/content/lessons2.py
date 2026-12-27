@@ -1,4 +1,4 @@
-"""Six more lessons, one for each school that had none. Same form as lessons.py: formulas between $ signs, [[...]] blocks filled in by build.py."""
+"""More lessons. Same form as lessons.py: formulas between $ signs, [[...]] blocks filled in by build.py."""
 L={}
 L["s11"]=dict(
 lead="Some patients are still well when the study ends. Some move away. You know only that their story lasted at least so long. Throw them out and you lie, call them finished and you lie as well. There is a third way, and it needs nothing but multiplication.",
@@ -403,4 +403,91 @@ film=("Yes, yes, yes","6 to 7 minutes",[
 ("4:00","4,870 envelopes fall and divide into two piles. In the left one, a corner glows.","Here it is. Sixteen points."),
 ("4:50","The same corner of the right pile. It is dark.","Here it should be."),
 ("6:00","The card with the three numbers. A hand turns it round. On the back: larger than the one before.","Do not ask whether you are right. Ask how you would find out that you are not."),
+]),quiz="")
+
+L["s8"]=dict(
+lead="A price can be any amount. A yes or no is one of two things. A count is never negative and never a half. It looks as if each needs its own method, and many books give them three chapters. Inside, all three are the same straight line. Only the last step is different.",
+data=["diamonds.csv","orings.csv","fish.csv"],
+understand=r'''
+<h2>Three questions about tomorrow</h2>
+<p>Amina sells cold juice from a cart. The forecast gives her the temperature, and she has three questions. How much money will come in? Will she sell out, yes or no? How many customers will stop?</p>
+<p>She has a notebook. At 20 degrees 20 customers came, at 30 degrees 80. So she draws a line: six more for each degree. What happens at 15 degrees? The line says <b>minus ten</b> customers.</p>
+<p>The question about selling out fares no better. If she sold out on 35% of the days with 20 degrees and on 85% of those with 30, a straight line promises 110% at 35 degrees.</p>
+<h2>Keep the line, bend the answer</h2>
+<p>The idea of the line is good: warmer is more, and each degree counts the same. The mistake is only in what we let the line say directly. So let it run inside, where nobody sees it, and send its result through a bend that allows only possible answers.</p>
+<ul><li><b>How much:</b> no bend. The line itself is the answer.</li><li><b>Yes or no:</b> a bend shaped like an S. It comes close to 0% and 100% and never crosses them.</li><li><b>How many:</b> a bend that rises faster and faster and never falls below zero.</li></ul>
+<p>With the third bend, the same step always <b>multiplies</b>. From 20 to 30 degrees the customers went from 20 to 80, so ten degrees mean four times as many and five degrees mean twice as many. At 15 degrees the bent line expects 10 customers. That is a quiet day, but a possible one.</p>
+[[sim:glm]]
+<h2>When is a line good?</h2>
+<p>For each day, take what happened minus what the line expected. That is the <b>leftover</b>. A good line has leftovers that cancel: too high as often and as far as too low. And they must cancel for a second time when each is weighed by how warm the day was, otherwise the line is tilted. These two balances find the best line for all three questions. In the experiment you can do it by hand.</p>
+<h2>Three things people get wrong</h2>
+[[mis:My data are not on a straight line, so I cannot use regression.||The line only has to be straight on the inside. The bend comes afterwards.
+The slope of a yes-or-no model says by how many points the chance rises.||It says by what factor the odds change. In points, the same step is large in the middle and tiny near 0% and 100%.
+The bend makes forecasts safe outside the data.||It only rules out the impossible. At 40 degrees Amina’s bent line expects 320 customers. That is possible, and may still be nonsense.]]''',
+master=r'''
+<h2>Three parts</h2>
+<p>A <b>generalized linear model</b> has a line, a bend and a wobble.</p>
+[[eq:g(\mu_i)=\eta_i=\beta_0+\beta_1x_{i1}+\dots+\beta_px_{ip},\qquad \operatorname{Var}(y_i)=\phi\,V(\mu_i)||A function g of the average is a straight line. And the average decides how far single answers scatter around it.]]
+[[sym:\mu_i||the average answer that the model expects for row i
+\eta_i||the value of the line for row i. It may be any number
+g||the link: it leads from the average to the line. The bend leads back
+V(\mu)||how the scatter depends on the average
+\phi||a factor for the size of the scatter. It is 1 for a yes or no, and for counts that follow the Poisson distribution]]
+[[table:Three members of the family, each with its natural link||Answer|Link g(μ)|Bend back|Scatter V(μ)|One step more in x||How much|μ|η|1|adds β||Yes or no|ln(μ / (1 − μ))|1 / (1 + e<sup>−η</sup>)|μ(1 − μ)|multiplies the odds by e<sup>β</sup>||How many|ln μ|e<sup>η</sup>|μ|multiplies the average by e<sup>β</sup>]]
+<h2>Odds, in one row of numbers</h2>
+<p>The <b>odds</b> are the chance of a yes divided by the chance of a no. Let each step double them, so $\beta=\ln 2\approx0.69$. Odds of 1 to 4, 1 to 2, 1 to 1, 2 to 1 and 4 to 1 are chances of 20%, 33%, 50%, 67% and 80%. The factor is always 2. The gain in points is 13, 17, 17 and 13. That is the S. With more than two possible answers, the same idea becomes the softmax, which you find under “Look up”.</p>
+<h2>Counts need to know how long you looked</h2>
+<p>A crossing had 12 accidents in 3 years, another one 10 in 5 years. The numbers are close, the dangers are not: 4 a year against 2. So model the average as time $T_i$ multiplied by a rate:</p>
+[[eq:\ln\mu_i=\ln T_i+\beta_0+\beta_1x_i||The logarithm of what you watched goes in with a fixed weight of 1. It is not estimated. This part is called the offset.]]
+<p>With $x=0$ for the first crossing and $x=1$ for the second, $\beta_0=\ln4\approx1.39$ and $\beta_1=\ln(2/4)\approx-0.69$. Turned back: half the rate.</p>
+<h2>Why one recipe fits all three</h2>
+<p>Choose the line that makes the data most likely. For one row, the part of the log-likelihood that depends on the line is</p>
+[[eq:\ell_i=\begin{cases}-\tfrac12(y_i-\eta_i)^2&\text{how much}\\ y_i\eta_i-\ln(1+e^{\eta_i})&\text{yes or no}\\ y_i\eta_i-e^{\eta_i}&\text{how many}\end{cases}||Three formulas that look different, for scatter of size 1.]]
+<p>Now ask how $\ell_i$ changes when the line goes up a little. The three derivatives are $y_i-\eta_i,$ then $y_i-\tfrac{1}{1+e^{-\eta_i}}$ and $y_i-e^{\eta_i}$. Look at them again. It is three times the same: <b>what happened minus what was expected</b>. At the top the sum has to be zero, for the constant and for every column:</p>
+[[eq:\sum_i (y_i-\mu_i)=0,\qquad \sum_i (y_i-\mu_i)\,x_{ij}=0||The leftovers cancel, also when each is weighed by its x.]]
+<p>The second derivative of $\ell_i$ is $-V(\mu_i)$, and $V$ is never negative. So the hill has no second top on which one could get stuck. We climb it with Newton’s method, where $W$ is the diagonal matrix of the values $V(\mu_i)$:</p>
+[[eq:\boldsymbol\beta_{\text{new}}=\boldsymbol\beta+(X^\top WX)^{-1}X^\top(\mathbf{y}-\boldsymbol\mu)||Take the leftovers, find the step that would cancel them, go there, look again.]]
+<p>If there is no bend, the first step already arrives, and the second only confirms it. That is ordinary least squares.</p>
+[[code:s8_1||One function for a price, a yes or no and a count]]
+<p>For the diamonds we took the logarithm of the price first, because prices also multiply. Twice the weight goes with about 3.2 times the price. Each additional degree Fahrenheit multiplied the odds of damaged rings by 0.79. And each 1,000 metres further down, only 39% of the fish were left for the same area.</p>
+<h2>A line that says 175%</h2>
+<p>Before the space shuttle Challenger was lost in January 1986, there had been 23 flights with a record of the rubber rings that seal the rockets. On seven of them, rings showed damage. On the day of the accident it was colder than at any start before, about 31 °F, which is just below freezing.</p>
+[[code:s8_2||Straight and bent, inside the data and far outside]]
+<p>The straight line promises a chance of 175% in the cold and of minus 12% in the warmth. The bent line stays possible. But look at the interval for 31 °F. It begins at 48%. No flight had started below 53 °F, so the model cannot be sure of its 99.96%. It can say something else: nothing in these data suggested that the cold was safe.</p>
+<h2>What you must believe</h2>
+<ul><li><b>The line is straight on the scale of the link.</b> Plot the leftovers against every x. A pattern means no.</li><li><b>The rows do not depend on each other.</b></li><li><b>The scatter follows the average as stated.</b> With counts this fails all the time. Compare</li></ul>
+[[eq:\hat\phi=\frac{1}{n-k}\sum_i\frac{(y_i-\hat\mu_i)^2}{V(\hat\mu_i)}||The scatter that is there, divided by the scatter the model promised. n rows, k estimated numbers.]]
+<p>Near 1 all is well. Far above 1 the counts are <b>overdispersed</b>: the averages may still be fine, but the intervals are far too narrow. You will see an extreme case in the next level.</p>
+<h2>Exercises</h2>
+[[ex:For Amina the odds of selling out double with each degree. At 24 degrees the chance is 20%. What is it at 26 and at 27 degrees?||20% are odds of 1 to 4. Two degrees more: times 4, so 1 to 1, which is 50%. At 27 degrees 2 to 1, which is 67%.]]
+[[ex:One hospital had 30 falls in 10,000 patient days, another 24 falls in 6,000. Which one looks safer, and what is β₁ for the second one?||The first one: 3 falls for each 1,000 days against 4. The factor is 4/3 = 1.33, so β₁ = ln 1.33 = 0.29. The raw counts would have told you the opposite.]]
+[[ex:Two diamonds cost 100 and 400. Average the logarithms and turn back. Then average the prices. Why are the results different, and which one does a shop need for its budget?||Turning back the average of the logarithms gives 200, the average price is 250. A line for the logarithm of the price describes a typical price. A model with a logarithm as its link describes the average price. For a budget you need the average, because it can be multiplied by the number of diamonds.]]''',
+discover=r'''
+<h2>The question</h2>
+<p>Scientists pulled nets over the sea floor of the north-east Atlantic, 97 times between 1977 and 1989 and 50 times between 2000 and 2002. In between, commercial fishing had moved into deeper water. The authors of the study write that it reached down to about 1,600 metres. Did the number of fish fall only where the boats fish, or also below?</p>
+<h2>Decide before you calculate</h2>
+<ol><li><b>What is counted, and for how much?</b> All fish in a net, whatever the species. The nets swept very different areas, so the logarithm of the area is the offset.</li><li><b>Compare what?</b> The two periods at the same depth, in three zones: down to 1,600 metres, from there to 2,500, and below. The limits come from the study itself.</li><li><b>How sure?</b> Calculate two intervals. One trusts that the scatter is that of a Poisson count. The other uses the scatter that is really there.</li></ol>
+[[code:s8_3||Three zones, two kinds of certainty]]
+<h2>Read the result carefully</h2>
+<p>In the zone of the boats there were 44% fewer fish after 2000. In the zone below, which according to the study no commercial net reached, there were 57% fewer. In both, the careful interval stays below 1, in the first zone only just.</p>
+<p>Now the deepest zone. The trusting interval runs from 1.02 to 1.17. It says that there are more fish than before, and that luck is excluded. The careful one runs from 0.73 to 1.64, so anything between a quarter fewer and two thirds more is possible. The honest answer is: we do not know.</p>
+<p>The column “wobble” explains it. The counts scatter 26 to 213 times as much as a Poisson count would. Many fish live in groups, and a net catches a whole group or none of it. Species, season and place also differ, and the model does not know them. Whoever ignores that gets an interval for all trawls that is about 14 times too narrow, and discoveries that are none.</p>
+<h2>What the numbers do not say</h2>
+<p>That fishing was the cause. The study argues for it: the decline was larger in species that live at least partly at the depths that are fished, and changes in the food supply did not seem to explain it. A fish that spends part of its life further up can be missing further down. But nobody tossed a coin here, and the two periods may differ in more than the fishing.</p>
+<h2>Try to break it</h2>
+<ul><li>One net from the later period held 1,230 fish, more than any other. Remove it and run the first zone again. The factor falls from 0.56 to 0.43. One net out of 51 did that.</li><li>Another member of the family, the <b>negative binomial</b> model, gives large catches less weight. In the deepest zone it finds a factor of 0.86 instead of 1.09. The direction changes, and both intervals contain 1. So this zone tells us little, either way.</li></ul>
+<h2>Limits</h2>
+<ul><li>We took the zones from an article that used the same trawls. So this repeats its calculation in a simpler way. It is no independent confirmation.</li><li>The article speaks of trawls from 1997 to 2002, our file of 2000 to 2002. We do not know the reason.</li><li>The file does not contain the species, the season or the ship.</li><li>Nets from one voyage may resemble each other. Then even the careful interval is too narrow.</li></ul>
+<h2>Your own investigation</h2>
+<ol><li>Count something for two weeks: birds at a window, buses that are late, messages before breakfast. Write down how long you looked each time. How far is the wobble from 1?</li><li>Find an article that compares numbers of cases between cities, schools or years. What should the offset be, and is it there?</li><li>Read the paper on the shuttle. It uses the same 23 flights. Which of its conclusions would you have dared to write down the evening before the start?</li></ol>''',
+papers=["nelder1972","wedderburn1974","verhoef2007","dalal1989","bailey2009"],
+film=("Minus ten customers","6 to 7 minutes",[
+("0:00","A juice cart on an empty square, early in the morning. A notebook with two entries. A ruler joins them and runs on, over the edge of the page.","At fifteen degrees, minus ten people will want orange juice."),
+("0:45","Three cards beside the glasses: how much, yes or no, how many. The same straight line runs through all three.","Three questions. Three chapters in many books. One line."),
+("1:45","The line stays straight. A sheet of glass slides over it and bends its picture: once not at all, once into an S, once into a rising curve.","Do not bend the thought. Bend the answer."),
+("2:50","Points above and below the curve. Each hangs on a thread. The threads pull until the curve lies still.","What happened, minus what was expected. When these cancel, you are done. Three times the same."),
+("3:50","A cold morning, white breath, a thermometer. On a sheet of paper 23 small points, the coldest far to the right of the mercury.","Nobody had ever started in such cold. The line had an answer. It should have had a question."),
+("4:50","The dark sea floor. A net comes up almost empty. The next one is full.","Fish do not come one by one. Whoever counts them as if they did is certain far too early."),
+("5:50","Three zones of depth. In the upper two the lights grow fewer. In the deepest one the band around the number is wide.","Fewer here. Fewer there, where no boat went. And down here, we do not know."),
+("6:30","The square again, 15 degrees. Ten customers.","Ten. Not many. But people."),
 ]),quiz="")

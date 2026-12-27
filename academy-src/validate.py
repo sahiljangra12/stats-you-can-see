@@ -46,15 +46,29 @@ F|={"bulbs":np.mean([2,3,5,6,8,9])==5.5 and np.isclose(np.prod([9/10,8/9,7/8,6/7
 "height of the tree":r(9/np.log10(200))==3.91 and np.ceil(lg(1e9)/lg(200))==4 and np.ceil(lg(2e11)/lg(200))==5 and 1e9/200==5e6,"tree exercise":r(np.log10(5e6)/2)==3.35 and 1e6/50==20000,"thirty-one years":int(1e9/(365.25*86400))==31,
 "polio risks":[r(1e5*a/b,1) for a,b in ((33,200745),(115,201229))]==[16.4,57.1] and r(1e5*(115/201229-33/200745),1)==40.7 and r(16.4/57.1)==.29 and round(1/(115/201229-33/200745))==2456,"polio error":r(sq(1/33-1/200745+1/115-1/201229),1)==.2,"health exercise":r(1/(.02-.015),0)==200 and r(.015/.02)==.75,"polio, 1,000 children":1000*115/201229<1,
 "false alarms":[r(1-.95**k) for k in (10,20,24)]==[.40,.64,.71],"five times":r(16.4/3.2,0)==5}
+# the lesson on regression: worked numbers, and the results that its text gives for changes the reader can make
+import pandas as pd,statsmodels.api as sm
+od=lambda q:q/(1-q); ch=lambda o:o/(1+o); fi=pd.read_csv(R/"data/episode-28/fish.csv"); ri=pd.read_csv(R/"data/episode-26/orings.csv")
+def late(d,nb=False,cov="nonrobust"):
+    X=sm.add_constant(np.column_stack([d.depth_m/1000,d.years=="2000-2002"]).astype(float)); f=sm.NegativeBinomial(d.fish,X,offset=np.log(d.area_m2)).fit(disp=0) if nb else sm.GLM(d.fish,X,family=sm.families.Poisson(),offset=np.log(d.area_m2)).fit(cov_type=cov); return float(np.exp(f.params.iloc[2])),np.exp(np.asarray(f.conf_int())[2])
+z1,z2,z3=fi[fi.depth_m<1600],fi[(fi.depth_m>=1600)&(fi.depth_m<2500)],fi[fi.depth_m>=2500]; w=lambda c:float(np.diff(c[1])[0]); nb=late(z3,True)
+F|={"juice, straight":20+6*(15-20)==-10 and (80-20)/10==6 and 35+(85-35)/10*(35-20)==110,"juice, bent":np.isclose(20*4**-.5,10) and 20*4**2==320,"odds in steps of two":[round(100*ch(o)) for o in (.25,.5,1,2,4)]==[20,33,50,67,80] and np.diff([20,33,50,67,80]).tolist()==[13,17,17,13] and r(lg(2))==.69,"crossings":12/3==4 and 10/5==2 and r(lg(4))==1.39 and r(lg(.5))==-.69,
+"regression exercise 1":np.isclose(ch(od(.2)*4),.5) and r(ch(od(.2)*8))==.67,"regression exercise 2":30/10==3 and 24/6==4 and r(4/3)==1.33 and r(lg(4/3))==.29,"regression exercise 3":np.isclose(np.exp(np.mean(lg([100,400]))),200) and np.mean([100,400])==250,
+"shuttle flights":len(ri)==23 and ri.damage.sum()==7 and ri.temp_f.min()==53 and (31-32)*5/9<0,"trawls":(fi.years=="1977-1989").sum()==97 and len(fi)==147 and (fi.years=="2000-2002").sum()==50 and (fi.depth_m.min(),fi.depth_m.max())==(804,4865) and 25<fi.area_m2.max()/fi.area_m2.min()<30,
+"fish in three zones":[r(late(z)[0]) for z in (z1,z2,z3)]==[.56,.43,1.09] and len(z1)==51,"fourteen times too narrow":round(w(late(fi,cov="HC1"))/w(late(fi)))==14,"one net":z1.fish.max()==fi.fish.max()==1230 and z1[z1.fish==1230].years.tolist()==["2000-2002"] and r(late(z1[z1.fish<1230])[0])==.43,"negative binomial":r(nb[0])==.86 and nb[1][0]<1<nb[1][1],
+"quiz of regression":r(np.exp(-.94))==.39 and sq(100)==10}
 for k,v in F.items(): ok("number: "+k,bool(v))
 O=json.loads((S/"data/outputs.json").read_text())
 T={"m6_2":["164 of 218","0.963"],"r7_2":["981 births, 114","-269 g","-406 to  -131","-175 g"],"r7_3":["896 g"],"a5_3":["1024","1.12","6.97","0.0053"],"r7_1":["alone 1.00   holding Z constant 0.50","holding Z constant -0.25"],
 "s11_1":["12 unfinished","0 unfinished","   23        6         1       0.448","    8       12         4       0.381"],"s11_2":["12.1 weeks","39.9 weeks"],"s11_3":["expected 19.3","relapses with 6-MP: 9","p = 0.000042","6-MP: 4.6"],"c3_1":["Europe         30   77.6"],"c3_2":["70.7            69.4","2348260634"],"c3_3":["1704 rows -> 142","Zimbabwe   Africa      -5.0","Swaziland  Africa      -1.8","Zambia     Africa       0.3","2002                   25","1992                   24","1997                   23"],
 "d7_1":["Adelie     24  127    0","Chinstrap  63    5    0","Gentoo      0    0  123"],"d7_2":["     2       0.53    0.37","     3       0.45    0.27"],"d7_3":["1 of 342 penguins, by luck we would expect 0.3","25.6  bill 58.0 x 17.8 mm, flipper 181 mm"],"e2_2":["SCAN diamonds","COVERING INDEX"],"e2_3":["+ 23%","+ 90%","on average 10,788.0","on average      4.6","on average    197.6"],
-"p2_2":["71% fewer","62% fewer","2,456 children","0.29 (0.20 to 0.42)","risk ratio 1.60"],"p2_3":["by symptoms: 5%","by the test: 70%"],"t3_1":["same data        : 24",": 5% of studies",": 36% of studies"],"t3_2":["10 or more + man                    16.4      1.3","gap 3.2 points. 39 groups"],"t3_3":["found : 11.0 points","again    : 2.6 points"]}
+"p2_2":["71% fewer","62% fewer","2,456 children","0.29 (0.20 to 0.42)","risk ratio 1.60"],"p2_3":["by symptoms: 5%","by the test: 70%"],"t3_1":["same data        : 24",": 5% of studies",": 36% of studies"],"t3_2":["10 or more + man                    16.4      1.3","gap 3.2 points. 39 groups"],"t3_3":["found : 11.0 points","again    : 2.6 points"],"s8_1":["1.162   e^slope  3.20","e^slope  0.79","e^slope  0.39"],"s8_2":["7 flights with damage, at 53","16 flights without","175%       99.96%        48%","-12%"],"s8_3":["0.56      213","0.43       74","1.09       26   1.02 to 1.17     0.73 to 1.64","0.32 to 0.98","0.29 to 0.65"]}
 for k,L in T.items(): [ok(f"text quotes the output of {k}: {t}",t in O[k]["out"]) for t in L]
 for g in CU.WRITTEN:
     ks=[k for k in O if k.startswith(g+"_")]; ok(g+" three pieces of code",len(ks)==3); h=hashlib.sha256("".join((S/f"content/code/{k}.py").read_text() for k in ks).encode()).hexdigest(); ok(g+" output belongs to the code",all(O[k]["sha"]==h for k in ks))
+RUN=(R/"academy/assets/run.js").read_text()
+for d in DS.D:
+    if d["here"] and any(f'"{d["here"].split("/")[1]}"' in p.read_text() for p in (S/"content/code").glob("*.py")): ok("the browser finds the data of "+d["s"],f'"{d["here"].split("/")[1]}":"{d["here"]}"' in RUN)
 # --- pages
 PG=sorted((R/"academy").rglob("*.html")); txt={p:p.read_text(encoding="utf-8") for p in PG}; idc={}
 def ids_of(p):

@@ -15,4 +15,4 @@ A lesson or concept is published only if none of these is true. They block witho
 
 90 points or more are needed. A machine can only fill part of this table. No score is given until a second person has read the piece.
 
-State on 26 December 2026: three lessons. All automatic checks pass. **No review by a second person yet**, and the pages say so.
+State on 27 December 2026: ten lessons. All automatic checks pass. **No review by a second person yet**, and the pages say so.
