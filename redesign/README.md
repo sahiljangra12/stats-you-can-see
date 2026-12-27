@@ -82,3 +82,4 @@ Going back to the old design: `git checkout 0760586 -- .` and commit.
 - `sl/js/universe.js` draws the first screen of the front page and of the Academy with WebGL. The numbers beside each shape are counted from the points or calculated. Without WebGL a flat drawing appears, with reduced motion nothing moves, and a button stops the show.
 - Lessons, films, data, addresses and saved progress did not change: `python3 redesign/protect.py` and `python3 academy-src/preserve.py`.
 - Logo (26 Dec 2026): a D drawn as a bell curve. `redesign/logo.py` writes the still and the moving version, the icons and the share picture. The light on the Sahil Lab star is in `sl.css`; that logo file is not changed. Both stand still when the device asks for less movement.
+- Pictures of the "Everything" sheet (26 Dec 2026): `sl/js/apps.js`, one drawing for each page, loaded when the sheet is opened. Python and Data AI Studio are their original logos, About is the Datawise sign.
