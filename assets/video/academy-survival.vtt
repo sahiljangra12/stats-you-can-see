@@ -1,0 +1,169 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:03.290
+How long does a light bulb last?
+
+2
+00:00:03.740 --> 00:00:06.437
+Hang up ten of them, switch them on, and
+wait.
+
+3
+00:00:13.408 --> 00:00:18.512
+After two months, the first one goes out.
+Then three. Five. Six. Eight. Nine.
+
+4
+00:00:18.862 --> 00:00:22.967
+It is December. Six bulbs have failed, and
+four are still shining.
+
+5
+00:00:23.317 --> 00:00:26.444
+You have to write a report. How long does
+a bulb last?
+
+6
+00:00:26.794 --> 00:00:31.015
+Take the average of the six that failed,
+and you get five and a half months.
+
+7
+00:00:31.365 --> 00:00:34.376
+But look at what you left out.
+The best four. You left them
+
+8
+00:00:34.396 --> 00:00:35.932
+out because they were good.
+
+9
+00:00:36.282 --> 00:00:40.886
+Or pretend that they ended today. That is
+a lie as well. They will go on.
+
+10
+00:00:42.242 --> 00:00:46.890
+At least twelve months. That is not
+nothing. This bulb survived January, and
+
+11
+00:00:46.910 --> 00:00:49.395
+February, and every month of the year.
+
+12
+00:00:50.145 --> 00:00:54.811
+So change the question. Do not ask how
+long. Ask: of those still shining, how
+
+13
+00:00:54.831 --> 00:00:56.685
+many get through this month?
+
+14
+00:00:57.035 --> 00:01:00.279
+Month two: nine of ten. Month three: eight
+of nine.
+
+15
+00:01:00.629 --> 00:01:04.685
+Then multiply. Step by step, the shares
+become a staircase.
+
+16
+00:01:05.035 --> 00:01:08.492
+It reaches one half at month eight. Not
+five and a half.
+
+17
+00:01:09.825 --> 00:01:14.555
+This is the Kaplan–Meier curve. For each
+event, take the share that got past it,
+
+18
+00:01:14.575 --> 00:01:16.032
+and multiply them all.
+
+19
+00:01:16.382 --> 00:01:20.240
+Somebody who leaves early still helps with
+every step until then.
+
+20
+00:01:22.200 --> 00:01:26.343
+Around 1960, doctors tested a drug against
+leukemia.
+
+21
+00:01:26.693 --> 00:01:32.006
+42 patients, whose illness had gone back.
+Half of them got the drug, the other half
+
+22
+00:01:32.026 --> 00:01:34.938
+a placebo. How many weeks until it
+returns?
+
+23
+00:01:35.288 --> 00:01:40.749
+On the placebo, every single story had an
+ending. On the drug, 12 of 21 did not.
+
+24
+00:01:40.769 --> 00:01:43.386
+They were still well when last seen.
+
+25
+00:01:43.736 --> 00:01:48.280
+The best news in this study stood in the
+column that is easiest to throw away.
+
+26
+00:01:49.617 --> 00:01:54.145
+Leave those twelve out, and the drug gives
+twelve weeks. Count them properly, and
+
+27
+00:01:54.165 --> 00:01:55.719
+these are the two curves.
+
+28
+00:01:56.169 --> 00:02:00.888
+Without the drug, half had relapsed by
+week 8. With it, by week 23.
+
+29
+00:02:01.338 --> 00:02:06.615
+If the drug did nothing, we would expect
+19 relapses in its group. There were 9.
+
+30
+00:02:07.065 --> 00:02:10.789
+Luck alone would do that about four times
+in a hundred thousand.
+
+31
+00:02:12.158 --> 00:02:15.777
+One warning. This only works if leaving is
+not a message.
+
+32
+00:02:16.127 --> 00:02:20.275
+If patients disappear because they feel
+worse, the curve is too kind.
+
+33
+00:02:21.617 --> 00:02:24.777
+Customers who have not left.
+Projects that have not
+
+34
+00:02:24.797 --> 00:02:27.441
+finished. Lives that are still
+going on.
+
+35
+00:02:27.791 --> 00:02:31.015
+What has not ended yet also has something
+to say.

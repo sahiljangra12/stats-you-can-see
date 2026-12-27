@@ -1,0 +1,18 @@
+# The films of the Academy
+
+One film for each finished lesson, two to three minutes, 1920 by 1080, 24 pictures a second.
+
+| File | What it does |
+|---|---|
+| `scripts.py` | the words of all films, sentence by sentence |
+| `voice.py` | reads them with the computer voice Kokoro (Apache 2.0) |
+| `three.py` | the 3D scenes, in Blender (`pip install bpy`) |
+| `tex.py` | the formulas, with KaTeX |
+| `kit.py` | drawing, timing from the voice, end card, encoding |
+| `films.py` | the pictures of every film |
+| `samp.py`, `fine.py`, `music.py` | nine different scores, played with recorded instruments from VSCO 2 Community Edition (CC0). `samp.py` and `fine.py` measure the pitch of every recording first |
+| `go.py`, `export.py` | render, join, add the sound, write captions, poster and `../data/films.json` |
+
+The programs expect to run in a working folder of their own, outside the site, together with the voice model, the instrument recordings and the fonts. These are not kept here because of their size. Paths at the top of the files may have to be changed.
+
+Rules: every number comes from the lesson. 3D scenes are drawings and are called so. The voice is a computer voice and is called so. A film is shown on the page only if its file is the recorded one (`validate.py` checks the checksum, the length, the captions and the transcript).

@@ -1,0 +1,999 @@
+{
+ "eigenvectors": {
+  "t": "The arrow that would not turn",
+  "s": 154.54,
+  "date": "2026-12-26",
+  "sha": "79b0e0db7808b0d83c787ad0bddb258bd8da3e8ba31fedfc9ea938b00ddd9ecd",
+  "src": [
+   "The bikes are a made-up example. Countries: Our World in Data, 2022 (164 countries with income, energy and CO₂).",
+   "Shares of variation: principal component analysis of the logarithms, standardised. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "Push on the world, and almost everything in it turns."
+   ],
+   [
+    5.25,
+    "Almost."
+   ],
+   [
+    13.28,
+    "A city has two bike stations. One at the park, one at the railway."
+   ],
+   [
+    17.79,
+    "On Monday morning, all 90 bikes stand at the park."
+   ],
+   [
+    21.43,
+    "Every day, one in five of the park’s bikes ends up at the railway. And one in ten of the railway’s bikes ends up at the park."
+   ],
+   [
+    29.33,
+    "Nobody plans where they go. So where will they be next month?"
+   ],
+   [
+    34.2,
+    "After one day, 72 are left at the park. Then 59. Then 51."
+   ],
+   [
+    39.78,
+    "The numbers move less and less. They come to rest: 30 at the park, 60 at the railway."
+   ],
+   [
+    46.5,
+    "Now start again, with every bike at the railway instead."
+   ],
+   [
+    50.22,
+    "Another beginning. The same ending."
+   ],
+   [
+    53.4,
+    "So the ending was never in the bikes. It was in the rule."
+   ],
+   [
+    58.12,
+    "Draw the bikes as an arrow. How many at the park: to the right. How many at the railway: up."
+   ],
+   [
+    63.8,
+    "One day passes, and the rule moves the arrow. It turns."
+   ],
+   [
+    67.66,
+    "Again. And again. Each time, it turns a little less."
+   ],
+   [
+    71.3,
+    "Until it lies on one line, and stays there."
+   ],
+   [
+    74.21,
+    "On this line, the rule changes nothing. 30 and 60 today. 30 and 60 tomorrow."
+   ],
+   [
+    81.53,
+    "A direction that a matrix leaves alone is called an eigenvector."
+   ],
+   [
+    86.1,
+    "Read it like this. A, the rule, does to the arrow v what a plain number would do."
+   ],
+   [
+    91.22,
+    "That number is the eigenvalue. Here it is 1, because no bike is ever lost."
+   ],
+   [
+    96.67,
+    "There is a second quiet direction. Its number is 0.7."
+   ],
+   [
+    101.17,
+    "Every day, that part shrinks by 30 percent. This is how fast the city forgets Monday."
+   ],
+   [
+    108.16,
+    "The same idea finds the shape hidden in data."
+   ],
+   [
+    111.56,
+    "Here are 164 countries. Income. Energy. Carbon dioxide. Three measurements for each."
+   ],
+   [
+    119.55,
+    "Turn the cloud, and it is almost a line."
+   ],
+   [
+    122.46,
+    "That line is an eigenvector too. It holds 96 percent of all the variation."
+   ],
+   [
+    128.59,
+    "Three numbers for every country. Nearly one fact."
+   ],
+   [
+    133.12,
+    "So when something large and complicated moves, do not try to follow every arrow."
+   ],
+   [
+    138.42,
+    "Look for the ones that do not turn."
+   ]
+  ]
+ },
+ "sql": {
+  "t": "Four hundred euros",
+  "s": 148.5,
+  "date": "2026-12-26",
+  "sha": "29625d79af00e6a762c7164bd0063dd3e99f3c5915fba8ac4cfa09ffad0d532a",
+  "src": [
+   "The shop is a made-up example. Countries: Gapminder, 142 countries, every fifth year from 1952 to 2007.",
+   "China and Mongolia: people in 2007. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.3,
+    "A small shop, at closing time. Three things were sold, for a hundred euros each."
+   ],
+   [
+    7.28,
+    "And the report says four hundred."
+   ],
+   [
+    16.41,
+    "Here are the three orders. Maya, Omar and Lin."
+   ],
+   [
+    20.09,
+    "And here are the payments. Maya paid in two parts, so there are four."
+   ],
+   [
+    24.54,
+    "The boss wants both in one list. The computer joins them by name."
+   ],
+   [
+    29.27,
+    "Every order meets every payment with the same name. Maya’s order meets two, so it stands in the list twice. And so does its hundred euros."
+   ],
+   [
+    38.51,
+    "The computer made no mistake. It answered a different question."
+   ],
+   [
+    42.76,
+    "A join does not look things up. It pairs."
+   ],
+   [
+    46.74,
+    "Count how often each name appears on the left, and how often on the right. Multiply. Then add."
+   ],
+   [
+    53.49,
+    "Two orders and three payments make six lines, not three."
+   ],
+   [
+    57.44,
+    "And a name without a partner simply vanishes, without a message."
+   ],
+   [
+    61.63,
+    "So one row can be lost and another doubled, and the number of lines still looks right."
+   ],
+   [
+    67.87,
+    "You talk to a database in a strange way. You do not say how to search. You describe the answer."
+   ],
+   [
+    74.15,
+    "From this table. Where the year is 2007. Grouped by continent. Show me the average."
+   ],
+   [
+    80.48,
+    "A thousand rows or a hundred million, the question stays the same."
+   ],
+   [
+    85.99,
+    "But what is one row? Here, it is a country."
+   ],
+   [
+    89.04,
+    "So China counts as much as Mongolia. In Asia, the average of the countries is 70.7 years."
+   ],
+   [
+    96.38,
+    "Weight them by their people, and it is 69.4. Two true answers, to two different questions."
+   ],
+   [
+    104.07,
+    "142 countries, from 1952 to 2007. Compare the two ends, and 140 of them went up."
+   ],
+   [
+    113.23,
+    "Now ask for every step on the way. In the five years before 2002, 25 countries fell."
+   ],
+   [
+    120.31,
+    "The ends looked almost perfect. The way did not."
+   ],
+   [
+    124.78,
+    "Back in the shop, the repair is short. Add up the payments first, one row for each order. Then join."
+   ],
+   [
+    131.39,
+    "Before you add anything up, ask what one row is."
+   ]
+  ]
+ },
+ "attention": {
+  "t": "What does “it” mean?",
+  "s": 138.79,
+  "date": "2026-12-26",
+  "sha": "eea89cf18eca30cb23d046c883a063299c1f1caab03770ac37f9d9f7ea242170",
+  "src": [
+   "The arrows are chosen by hand for this film. In a real model they have hundreds of numbers and are learned.",
+   "Attention: Vaswani et al., 2017. On what the shares explain: Jain and Wallace, 2019; Wiegreffe and Pinter, 2019. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Maya bathed the dog, because it was muddy."
+   ],
+   [
+    4.2,
+    "You did not stop to think. But you just solved a puzzle."
+   ],
+   [
+    7.87,
+    "What was muddy? Not the bath. Not Maya. The dog."
+   ],
+   [
+    17.78,
+    "The word “it” means nothing by itself. It has to borrow its meaning from another word."
+   ],
+   [
+    23.48,
+    "But from which one? And how would a machine find out?"
+   ],
+   [
+    26.87,
+    "For years, machines read like a person with a very small notepad. One word after another, everything squeezed into one note."
+   ],
+   [
+    35.36,
+    "By the end of a long sentence, the beginning was gone."
+   ],
+   [
+    39.91,
+    "Attention works like a library. You come with a question."
+   ],
+   [
+    43.62,
+    "Every book has a label on its back. You compare your question with all of them at once."
+   ],
+   [
+    48.98,
+    "Then you take something from every book. A lot where the label fits, and almost nothing where it does not."
+   ],
+   [
+    56.2,
+    "In the machine, the question is an arrow. So is every label."
+   ],
+   [
+    60.24,
+    "The better two arrows agree, the higher the score."
+   ],
+   [
+    63.43,
+    "Now turn the scores into shares that add up to one. Dog gets 42 percent. Muddy, 21."
+   ],
+   [
+    70.43,
+    "Then mix the words in exactly these shares. The word “it” has become mostly dog."
+   ],
+   [
+    76.99,
+    "Here is the whole idea in one line. Compare every question with every label. Divide. Turn into shares. Mix."
+   ],
+   [
+    85.09,
+    "Why divide? The more numbers there are in each arrow, the larger the scores become."
+   ],
+   [
+    90.48,
+    "With a thousand numbers, one word would take everything, and the machine would stop learning. The square root turns the volume down."
+   ],
+   [
+    99.66,
+    "One of these is called a head. A model runs many side by side, layer after layer."
+   ],
+   [
+    105.42,
+    "That is the engine inside the systems that people now talk to."
+   ],
+   [
+    109.88,
+    "But be careful. The shares show where one head took its numbers from. They do not explain why the machine gave its answer."
+   ],
+   [
+    118.28,
+    "Every word asks every other word. Again, and again."
+   ],
+   [
+    121.95,
+    "That is all it is. And that is a great deal."
+   ]
+  ]
+ },
+ "clustering": {
+  "t": "Five kinds of people",
+  "s": 140.33,
+  "date": "2026-12-26",
+  "sha": "e0f6e4ca3e269ec2ce86caf2d6fff5f5f9fab7f676af20c334f4e3a72c521f05",
+  "src": [
+   "The customers and the noise are simulated. Penguins: Gorman, Williams and Fraser, PLoS ONE, 2014; Horst, Hill and Gorman. 342 birds.",
+   "Silhouettes: 0.53 for two groups, 0.45 for three; noise with the same spread, 0.37 for two. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Five kinds of people shop here. The dreamer, the saver, the hunter, the skipper and the guest."
+   ],
+   [
+    7.32,
+    "The computer found them. So it must be true."
+   ],
+   [
+    16.91,
+    "This is how it finds them. Every dot is a customer. Drop some flags, anywhere."
+   ],
+   [
+    22.61,
+    "Every dot goes to the nearest flag. Every flag moves to the middle of its dots."
+   ],
+   [
+    28.1,
+    "Again. And again, until nothing moves any more."
+   ],
+   [
+    31.59,
+    "This is called k-means, and it is very good at its job."
+   ],
+   [
+    36.37,
+    "Now watch. This is pure noise. There is nothing in it at all."
+   ],
+   [
+    40.59,
+    "Ask for five groups, and you get five groups. Neat, tidy, and meaningless."
+   ],
+   [
+    46.08,
+    "It never says: there are no groups here. Nobody asked."
+   ],
+   [
+    50.7,
+    "So let us try it on something real. 342 penguins, from three islands in Antarctica."
+   ],
+   [
+    57.96,
+    "We know that there are three species. The computer does not."
+   ],
+   [
+    62.91,
+    "First try. It sorts them almost only by weight. Grams are large numbers, so grams win."
+   ],
+   [
+    69.47,
+    "Put all measurements on the same scale, and start again."
+   ],
+   [
+    73.1,
+    "Now it finds all 123 gentoo penguins, without a single mistake. The other two species stay a little mixed."
+   ],
+   [
+    81.64,
+    "The birds did not change. The units did."
+   ],
+   [
+    85.66,
+    "Are the groups any good? Ask every point: how near are your own people, and how near is the next village?"
+   ],
+   [
+    92.2,
+    "For the penguins, two groups score highest. Not three."
+   ],
+   [
+    96.27,
+    "And here is the trap. Even pure noise reaches 0.37. Without that comparison, somebody would have published it."
+   ],
+   [
+    105.7,
+    "The same idea finds strangers. One bird has a bill of 58 millimeters. A typing error, or a remarkable animal?"
+   ],
+   [
+    114.27,
+    "The table cannot say. Somebody has to look."
+   ],
+   [
+    118.45,
+    "So when you meet the five kinds of people, ask one question."
+   ],
+   [
+    122.44,
+    "What would the computer have found, if there had been nothing to find?"
+   ]
+  ]
+ },
+ "survival": {
+  "t": "At least twelve months",
+  "s": 165.25,
+  "date": "2026-12-26",
+  "sha": "9d8e284b92a9cacbc290913039f29b3c307fe12116eb69fc663bf82bb989c8c6",
+  "src": [
+   "Trial of 6-mercaptopurine: Freireich et al., Blood, 1963; Gehan, Biometrika, 1965. 42 patients, data from the R package MASS.",
+   "Expected relapses and probability: log-rank test. The light bulbs are a made-up example. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.3,
+    "How long does a light bulb last?"
+   ],
+   [
+    3.74,
+    "Hang up ten of them, switch them on, and wait."
+   ],
+   [
+    13.41,
+    "After two months, the first one goes out. Then three. Five. Six. Eight. Nine."
+   ],
+   [
+    18.86,
+    "It is December. Six bulbs have failed, and four are still shining."
+   ],
+   [
+    23.32,
+    "You have to write a report. How long does a bulb last?"
+   ],
+   [
+    26.79,
+    "Take the average of the six that failed, and you get five and a half months."
+   ],
+   [
+    31.37,
+    "But look at what you left out. The best four. You left them out because they were good."
+   ],
+   [
+    36.28,
+    "Or pretend that they ended today. That is a lie as well. They will go on."
+   ],
+   [
+    42.24,
+    "At least twelve months. That is not nothing. This bulb survived January, and February, and every month of the year."
+   ],
+   [
+    50.14,
+    "So change the question. Do not ask how long. Ask: of those still shining, how many get through this month?"
+   ],
+   [
+    57.03,
+    "Month two: nine of ten. Month three: eight of nine."
+   ],
+   [
+    60.63,
+    "Then multiply. Step by step, the shares become a staircase."
+   ],
+   [
+    65.04,
+    "It reaches one half at month eight. Not five and a half."
+   ],
+   [
+    69.83,
+    "This is the Kaplan–Meier curve. For each event, take the share that got past it, and multiply them all."
+   ],
+   [
+    76.38,
+    "Somebody who leaves early still helps with every step until then."
+   ],
+   [
+    82.2,
+    "Around 1960, doctors tested a drug against leukemia."
+   ],
+   [
+    86.69,
+    "42 patients, whose illness had gone back. Half of them got the drug, the other half a placebo. How many weeks until it returns?"
+   ],
+   [
+    95.29,
+    "On the placebo, every single story had an ending. On the drug, 12 of 21 did not. They were still well when last seen."
+   ],
+   [
+    103.74,
+    "The best news in this study stood in the column that is easiest to throw away."
+   ],
+   [
+    109.62,
+    "Leave those twelve out, and the drug gives twelve weeks. Count them properly, and these are the two curves."
+   ],
+   [
+    116.17,
+    "Without the drug, half had relapsed by week 8. With it, by week 23."
+   ],
+   [
+    121.34,
+    "If the drug did nothing, we would expect 19 relapses in its group. There were 9."
+   ],
+   [
+    127.06,
+    "Luck alone would do that about four times in a hundred thousand."
+   ],
+   [
+    132.16,
+    "One warning. This only works if leaving is not a message."
+   ],
+   [
+    136.13,
+    "If patients disappear because they feel worse, the curve is too kind."
+   ],
+   [
+    141.62,
+    "Customers who have not left. Projects that have not finished. Lives that are still going on."
+   ],
+   [
+    147.79,
+    "What has not ended yet also has something to say."
+   ]
+  ]
+ },
+ "causal-graphs": {
+  "t": "The third thing",
+  "s": 150.5,
+  "date": "2026-12-26",
+  "sha": "1154a75c6830b23da48aff95ddc0f0225edfe17e8774928a42757153ebf00a56",
+  "src": [
+   "The helicopter numbers are invented. Birth weight paradox: Hernández-Díaz, Schisterman and Hernán, American Journal of Epidemiology, 2006.",
+   "The cloud of babies is a simulation of two unrelated causes. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "A rescue helicopter stands on the roof of a hospital."
+   ],
+   [
+    5.05,
+    "Of every hundred patients it brings, 24 die. Of those who come by road, 7."
+   ],
+   [
+    11.04,
+    "Should the helicopter be grounded?"
+   ],
+   [
+    19.87,
+    "These are invented numbers, so that we can see all of them. 500 people by air, 1,000 by road."
+   ],
+   [
+    27.04,
+    "Now ask one more question. How badly were they hurt?"
+   ],
+   [
+    30.68,
+    "Among the severe cases, 30 percent die by air, and 40 percent by road."
+   ],
+   [
+    36.24,
+    "Among the mild ones, 2 percent by air, and 3 by road."
+   ],
+   [
+    40.24,
+    "The helicopter is better in both groups. And it looks worse in total."
+   ],
+   [
+    44.75,
+    "Nobody asked who was sent the helicopter. It flies to the worst accidents."
+   ],
+   [
+    49.88,
+    "Compare like with like, and it does not cost lives. It saves four in every hundred."
+   ],
+   [
+    56.45,
+    "So the lesson seems clear. Always hold the third thing constant."
+   ],
+   [
+    60.75,
+    "And then the same trick failed. For decades."
+   ],
+   [
+    63.85,
+    "Babies of mothers who smoke are lighter, and they die more often."
+   ],
+   [
+    68.07,
+    "But look only at the lightest babies, and those of smokers survive more often. Does smoking protect them?"
+   ],
+   [
+    76.16,
+    "No. Ask why a baby is so light. Smoking is one reason. A serious birth defect is another, and far more dangerous."
+   ],
+   [
+    84.48,
+    "If you already know one reason, the other becomes less likely."
+   ],
+   [
+    88.45,
+    "By looking only at light babies, we tied together two things that had nothing to do with each other."
+   ],
+   [
+    95.24,
+    "Three dots are enough to explain all of this."
+   ],
+   [
+    98.46,
+    "In the fork, the third thing causes both. Hold it constant."
+   ],
+   [
+    102.8,
+    "In the pipe, it lies on the way. Hold it constant, and you hide the effect you are looking for."
+   ],
+   [
+    109.17,
+    "In the collider, both things cause it. Hold it constant, and you create a link that never existed."
+   ],
+   [
+    116.45,
+    "And here is the hard part. All three drawings can fit the very same table."
+   ],
+   [
+    121.45,
+    "The data cannot tell you which one you are in. You have to know something about the world."
+   ],
+   [
+    127.62,
+    "So before you calculate, take a pen, and draw what causes what."
+   ],
+   [
+    131.88,
+    "The data did not change. Your story did."
+   ],
+   [
+    134.97,
+    "Draw first."
+   ]
+  ]
+ },
+ "database": {
+  "t": "Almost nothing",
+  "s": 130.38,
+  "date": "2026-12-26",
+  "sha": "b51343673016fcbf516ebf52f3fd10c9661990dbd082eafa78443427699a5b97",
+  "src": [
+   "Tree: 200 entries on each page. Table: 100 rows on each page. B-tree: Bayer and McCreight, Acta Informatica, 1972.",
+   "Diamonds: 53,940 rows from ggplot2, measured in SQLite as pages of the file. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "One of these drawers is yours. There are a billion of them."
+   ],
+   [
+    4.97,
+    "At one second for each, you will be done in 31 years."
+   ],
+   [
+    9.02,
+    "A database finds it in a blink. How?"
+   ],
+   [
+    18.45,
+    "You already know the trick. Look for the word “penguin” in a dictionary."
+   ],
+   [
+    22.63,
+    "You do not start on page one. You open it in the middle, see the letter M, and half of the book is gone."
+   ],
+   [
+    29.13,
+    "It works for one reason only. The words are in order."
+   ],
+   [
+    33.7,
+    "A database keeps such a list for you. It is called an index, and it is stored in pages."
+   ],
+   [
+    39.8,
+    "The first page points to 200 others. Each of those, to 200 more."
+   ],
+   [
+    45.15,
+    "After four pages, you can reach more than a billion entries."
+   ],
+   [
+    49.43,
+    "Reading the whole list would take five million pages."
+   ],
+   [
+    53.07,
+    "And if the list grows two hundred times? One page more."
+   ],
+   [
+    57.83,
+    "When a page is full, it splits in two, and the page above gets one more pointer."
+   ],
+   [
+    63.27,
+    "So the tree stays flat, and every entry is equally near."
+   ],
+   [
+    68.08,
+    "But nothing is free. Ask for one row, and the index wins by a million to one."
+   ],
+   [
+    73.51,
+    "Ask for a large part of the table, and you jump back and forth for every single row. Then it is faster to read everything."
+   ],
+   [
+    81.66,
+    "With a hundred rows on a page, the line lies at about one percent."
+   ],
+   [
+    86.28,
+    "And every index takes space. In a table of 54,000 diamonds, five of them add 90 percent."
+   ],
+   [
+    94.45,
+    "You can ask a database what it plans to do. Scan means: read everything. Search means: use the tree."
+   ],
+   [
+    101.41,
+    "Hide the column inside a calculation, and the tree is useless. A list sorted by weight cannot be searched by weight times a hundred."
+   ],
+   [
+    111.12,
+    "The secret was never speed."
+   ],
+   [
+    113.55,
+    "The fastest work is the work you do not do."
+   ]
+  ]
+ },
+ "health": {
+  "t": "The coin",
+  "s": 158.75,
+  "date": "2026-12-26",
+  "sha": "0a9665bab9f771f20101198dea15c4a15f4773f0f70efc96ffc5c5dd1b8431a2",
+  "src": [
+   "Polio vaccine trial of 1954: T. Francis Jr., 1955. 33 of 200,745 vaccinated, 115 of 201,229 with placebo, 121 of 338,778 not inoculated.",
+   "The coin stands for the coded vials that decided by chance. The screening example is invented. 3D scenes are drawings.",
+   "Not medical advice. Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "The summer of 1952. The swimming pools are closed."
+   ],
+   [
+    5.41,
+    "Parents are afraid of water, of crowds, of a stiff neck in the morning. The illness is polio."
+   ],
+   [
+    11.76,
+    "Two years later there is a vaccine. And a question that is harder than it sounds."
+   ],
+   [
+    16.88,
+    "Compared with whom?"
+   ],
+   [
+    25.45,
+    "Offer a vaccine to everybody. Some families say yes, and some say no. Then compare them."
+   ],
+   [
+    31.83,
+    "But they were never alike. The families who said yes were better off, on average."
+   ],
+   [
+    37.03,
+    "And polio had a strange habit. It hit children from better-off homes harder."
+   ],
+   [
+    42.13,
+    "Where hygiene was poor, babies often met the virus early, while their mothers’ protection still helped them."
+   ],
+   [
+    49.62,
+    "So in part of the country, chance decided, like a coin. Vaccine, or salt water."
+   ],
+   [
+    55.31,
+    "Nobody knew which. Not the child, not the parents, not the doctor."
+   ],
+   [
+    59.81,
+    "A coin knows nothing about gardens or money. That is why it is fair."
+   ],
+   [
+    65.41,
+    "With the vaccine: 16 cases in every hundred thousand children. With salt water: 57."
+   ],
+   [
+    72.43,
+    "And the families who said no? 36."
+   ],
+   [
+    75.64,
+    "Salt water did not make anyone ill. Look at who took it. This gap is the difference between two kinds of families."
+   ],
+   [
+    84.08,
+    "71 percent fewer cases. That is one way to say it."
+   ],
+   [
+    88.62,
+    "41 fewer, in a hundred thousand. That is another."
+   ],
+   [
+    92.86,
+    "Or this: 2,456 children vaccinated, for every case prevented."
+   ],
+   [
+    99.96,
+    "All three are true. Be careful with anyone who shows you only the first."
+   ],
+   [
+    105.62,
+    "Now a trap that still catches people today. Imagine an illness that ends at 70, whatever we do."
+   ],
+   [
+    112.71,
+    "With symptoms, it is found at 67. Nobody lives five more years."
+   ],
+   [
+    118.14,
+    "With a test, it is found at 60. Now everybody does."
+   ],
+   [
+    122.38,
+    "Five-year survival rose from zero to a hundred percent. And not one day of life was gained."
+   ],
+   [
+    128.73,
+    "So do not ask how long people live after a diagnosis. Ask how many die, with and without the test."
+   ],
+   [
+    136.66,
+    "An injection, a test, a diet, an app. Somebody will tell you that it works."
+   ],
+   [
+    141.66,
+    "Ask: compared with whom? And who tossed the coin?"
+   ]
+  ]
+ },
+ "fool-ourselves": {
+  "t": "Yes, yes, yes",
+  "s": 152.75,
+  "date": "2026-12-26",
+  "sha": "e6ce6843ef689f15b4c86c4dbae77ae94372a5aa336a934110f849c9069a0208",
+  "src": [
+   "The game: Wason, 1960. False alarms: 400 simulated studies of pure noise, 24 ways to analyse each.",
+   "Applications: Bertrand and Mullainathan, American Economic Review, 2004. 4,870 CVs, data from OpenIntro. 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.3,
+    "I have a rule for three numbers. 2, 4, 6 fit my rule."
+   ],
+   [
+    5.8,
+    "Find it. You may ask about any three numbers you like."
+   ],
+   [
+    15.82,
+    "8, 10, 12? Yes."
+   ],
+   [
+    18.4,
+    "20, 22, 24? Yes."
+   ],
+   [
+    21.71,
+    "100, 102, 104? Yes."
+   ],
+   [
+    25.87,
+    "Now you are sure. Even numbers, going up by two."
+   ],
+   [
+    29.55,
+    "No."
+   ],
+   [
+    30.82,
+    "The rule was only this: each number is larger than the one before."
+   ],
+   [
+    35.55,
+    "Three times yes, and nothing learned. Every question was chosen because it would fit."
+   ],
+   [
+    41.29,
+    "1, 2, 3 would have told you. But it felt like asking for a no."
+   ],
+   [
+    46.58,
+    "There is mathematics for this. How likely is the answer if your idea is right? And how likely if it is wrong?"
+   ],
+   [
+    53.67,
+    "If both are the same, the answer is worth nothing. However good it feels."
+   ],
+   [
+    59.41,
+    "The same thing happens with data, only more politely."
+   ],
+   [
+    63.02,
+    "The first analysis shows nothing. Perhaps two strange values are in the way. Perhaps it only works for women. Perhaps the other question was better."
+   ],
+   [
+    72.72,
+    "Every turn has a good reason. And in the end, you remember only one path."
+   ],
+   [
+    78.87,
+    "In our lab, we studied nothing at all. Random numbers, four hundred times."
+   ],
+   [
+    84.04,
+    "With one plan, fixed in advance, 5 percent of the studies raised a false alarm."
+   ],
+   [
+    89.82,
+    "With 24 reasonable ways to look, 36 percent did."
+   ],
+   [
+    95.08,
+    "Here is a real experiment. 4,870 invented job applications."
+   ],
+   [
+    101.93,
+    "Those with names that sounded white were called back more often, by 3.2 points. That was the question from the start."
+   ],
+   [
+    111.03,
+    "Now let us go hunting. In one half of the data, we search for the group with the largest gap."
+   ],
+   [
+    117.43,
+    "There it is. Experienced men. 16 points."
+   ],
+   [
+    121.31,
+    "And in the other half? 1.3."
+   ],
+   [
+    124.39,
+    "It was not special. It was lucky. And luck does not come along."
+   ],
+   [
+    129.62,
+    "So decide before you look. Search in one half, and confirm in the other."
+   ],
+   [
+    134.35,
+    "Do not ask whether you are right. Ask how you would find out that you are not."
+   ]
+  ]
+ }
+}
