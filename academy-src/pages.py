@@ -1,6 +1,7 @@
 """All Academy pages. B is build.py (data, frame, helpers)."""
 import html,json,pathlib,re
 WD="Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen Nineteen Twenty".split()
+STORE="https://sahillab.com/datawise-films/video/"  # the Academy films have their own repository, datawise-films, because GitHub Pages allows 1 GB for each site
 def words(s): return len(re.sub(r"<[^>]+>|\[\[|\]\]|\$[^$]*\$"," ",s).split())
 FILM=json.loads((pathlib.Path(__file__).parent/"data/films.json").read_text())
 def player(e):
@@ -8,9 +9,9 @@ def player(e):
     f=FILM.get(e["slug"])
     if not f: return '<div class="wrap"><p class="note" style="margin-bottom:34px">There is no film for this lesson yet.</p></div>'
     mm=lambda t:f"{int(t)//60}:{int(t)%60:02d}"; a="{up}assets/"; n=f"academy-{e['slug']}"; u="https://learn.sahillab.com/"
-    ld=json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":f["t"],"description":e["q"],"thumbnailUrl":f"{u}assets/img/{n}.jpg","contentUrl":f"{u}assets/video/{n}.mp4","uploadDate":f["date"],"duration":f"PT{int(f['s'])//60}M{int(f['s'])%60}S","inLanguage":"en"},ensure_ascii=False)
+    ld=json.dumps({"@context":"https://schema.org","@type":"VideoObject","name":f["t"],"description":e["q"],"thumbnailUrl":f"{u}assets/img/{n}.jpg","contentUrl":f"{STORE}{n}.mp4","uploadDate":f["date"],"duration":f"PT{int(f['s'])//60}M{int(f['s'])%60}S","inLanguage":"en"},ensure_ascii=False)
     tr="".join(f'<li><button type="button" data-at="{c[0]}"><time>{mm(c[0])}</time><span>{html.escape(c[1],quote=False)}</span></button></li>' for c in f["c"])
-    return f'''<section class="wrap afw" aria-label="Film"><div class="film" data-film="{e["id"]}"><button class="playbig" type="button" aria-label="Play the film: {html.escape(f["t"])}"></button><video controls playsinline preload="none" poster="{a}img/{n}.jpg"><source src="{a}video/{n}.mp4" type="video/mp4"><track kind="captions" src="{a}video/{n}.vtt" srclang="en" label="English"></video></div>
+    return f'''<section class="wrap afw" aria-label="Film"><div class="film" data-film="{e["id"]}"><button class="playbig" type="button" aria-label="Play the film: {html.escape(f["t"])}"></button><video controls playsinline preload="none" poster="{a}img/{n}.jpg"><source src="{STORE}{n}.mp4" type="video/mp4"><track kind="captions" src="{a}video/{n}.vtt" srclang="en" label="English"></video></div>
 <div class="afh"><h2>{f["t"]}</h2><p class="t2">Film, {mm(f["s"])} minutes. It gives the idea of this lesson. The lesson below goes deeper.</p></div>
 <details class="aft"><summary>Transcript</summary><p class="t2 small">Press a line to go to that place in the film.</p><ol>{tr}</ol></details>
 <details class="aft"><summary>Sources, and how the film was made</summary><ul>{"".join(f"<li>{html.escape(x,quote=False)}</li>" for x in f["src"])}<li>The words were written for this lesson and are read by a computer voice (Kokoro, Apache 2.0). The numbers come from the lesson. Nobody outside the lab has reviewed the film.</li></ul></details></section><script type="application/ld+json">{ld}</script>'''
