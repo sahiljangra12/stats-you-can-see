@@ -1,5 +1,13 @@
 # Changelog
 
+## 26 December 2026, branch `academy-films`
+
+**Added**: a film for each of the nine finished Academy lessons, with captions, a transcript that moves the film, sources and a note about how it was made. The programs that draw the films are in `academy-src/films/`.
+
+**Changed**: the storyboards on the lesson pages were replaced by the films. The page "What exists so far" counts the films from the files.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 26 December 2026, branch `leftovers`
 
 **Added**: six Academy lessons with experiments, notes, practice sheets, questions and notebooks (survival, SQL, clustering, databases, health, how we fool ourselves), six concept pages, 20 papers, six described datasets, one new data file. Saving a lesson for offline use, swiping between the steps of a lesson, comparing two saved experiments. Tests in the engines of Firefox and Safari on GitHub. SPSS syntax is now run in PSPP where PSPP understands it.

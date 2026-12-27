@@ -45,13 +45,19 @@ async def flows(b):
     await go("academy/lab/eigen/?sim=eigen&a=99&t=abc"); await g.wait_for_selector(".srd b"); ok("nonsense in a link is ignored","NaN" not in await T(".srd"))
     await go("academy/lab/eigen/"); await g.wait_for_selector(".srd b"); await g.locator("[data-c=t]").evaluate("e=>{e.value=63;e.dispatchEvent(new Event('input'))}"); ok("goal is noticed",await g.locator(".goals li.ok").count()==1)
     await g.locator("canvas").scroll_into_view_if_needed(); a=await g.evaluate("(()=>{const c=document.querySelector('.sim canvas'),r=c.getBoundingClientRect();return [r.x,r.y,r.width,r.height]})()"); s=min(a[2],a[3])/2/1.35*.94; import math; x=a[0]+a[2]/2+s*math.cos(math.radians(63)); y=a[1]+a[3]/2-s*math.sin(math.radians(63)); await g.mouse.move(x,y); await g.mouse.down(); await g.mouse.move(a[0]+a[2]/2-s,a[1]+a[3]/2,steps=6); await g.mouse.up(); ok("drag the arrow",abs(int(await g.locator("[data-c=t]").input_value())-180)<=2,await g.locator("[data-c=t]").input_value())
-    # lesson: levels, questions, storyboard
+    async def film(s):
+        """The film is really loaded, played, moved with the transcript and remembered."""
+        d=json.loads((R/"academy-src/data/films.json").read_text())[s]; V="document.querySelector('.film video')"
+        ok(s+" film waits for a press",await g.evaluate(V+".networkState")!=2 and await g.evaluate(V+".currentTime")==0); await g.locator(".playbig").click(); await g.wait_for_function(V+".currentTime>.4",timeout=20000); ok(s+" film length",abs(await g.evaluate(V+".duration")-d["s"])<.4); ok(s+" film size",await g.evaluate(V+".videoWidth")==1920)
+        ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
+        ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
+    # lesson: levels, questions, film
     for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3")):
         await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4)
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
         await g.locator("[data-fin]").first.click(); ok(s+" level","Level finished" in await T("[data-fin]") and await g.locator(".lrail i.ok").count()==1); await g.reload(); await g.wait_for_selector(".q0"); ok(s+" level kept","Level finished" in await T("[data-fin]"))
-        ok(s+" honest about the film","not made yet" in await T(".film0 summary")); await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
+        await film(s); await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
         await g.locator(".lrail a[href='#discover']").click(); await g.wait_for_timeout(1800); y=await g.evaluate("document.querySelector('#discover').getBoundingClientRect().top"); ok(s+" jump",60<y<220,y)
     # pathway and journey
     await go("academy/pathways/#phd"); ok("link opens a pathway",await g.locator("#phd[open]").count()==1); await g.locator("#phd [data-path]").click(); ok("pathway chosen","This is your" in await T("#phd [data-path]"))

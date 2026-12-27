@@ -1,0 +1,145 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:03.749
+Maya bathed the dog, because it was muddy.
+
+2
+00:00:04.199 --> 00:00:07.419
+You did not stop to think. But you just
+solved a puzzle.
+
+3
+00:00:07.869 --> 00:00:10.813
+What was muddy? Not the bath. Not Maya.
+The dog.
+
+4
+00:00:17.783 --> 00:00:21.302
+The word “it” means nothing by
+itself. It has to borrow its
+
+5
+00:00:21.322 --> 00:00:23.032
+meaning from another word.
+
+6
+00:00:23.482 --> 00:00:26.422
+But from which one? And how would a
+machine find out?
+
+7
+00:00:26.872 --> 00:00:31.985
+For years, machines read like a person
+with a very small notepad. One word after
+
+8
+00:00:32.005 --> 00:00:34.914
+another, everything squeezed into one
+note.
+
+9
+00:00:35.364 --> 00:00:38.574
+By the end of a long sentence, the
+beginning was gone.
+
+10
+00:00:39.908 --> 00:00:43.269
+Attention works like a library. You come
+with a question.
+
+11
+00:00:43.619 --> 00:00:46.538
+Every book has a label on its
+back. You compare your
+
+12
+00:00:46.558 --> 00:00:48.630
+question with all of them at
+once.
+
+13
+00:00:48.980 --> 00:00:53.254
+Then you take something from every book. A
+lot where the label fits, and almost
+
+14
+00:00:53.274 --> 00:00:54.837
+nothing where it does not.
+
+15
+00:00:56.200 --> 00:00:59.787
+In the machine, the question is an arrow.
+So is every label.
+
+16
+00:01:00.237 --> 00:01:02.979
+The better two arrows agree, the higher
+the score.
+
+17
+00:01:03.429 --> 00:01:09.979
+Now turn the scores into shares that add
+up to one. Dog gets 42 percent. Muddy, 21.
+
+18
+00:01:10.429 --> 00:01:14.047
+Then mix the words in exactly
+these shares. The word “it”
+
+19
+00:01:14.067 --> 00:01:15.621
+has become mostly dog.
+
+20
+00:01:16.992 --> 00:01:22.417
+Here is the whole idea in one line.
+Compare every question with every label.
+
+21
+00:01:22.437 --> 00:01:24.736
+Divide. Turn into shares. Mix.
+
+22
+00:01:25.086 --> 00:01:30.128
+Why divide? The more numbers there are in
+each arrow, the larger the scores become.
+
+23
+00:01:30.478 --> 00:01:35.039
+With a thousand numbers, one word would
+take everything, and the machine would
+
+24
+00:01:35.059 --> 00:01:38.321
+stop learning. The square root turns the
+volume down.
+
+25
+00:01:39.658 --> 00:01:44.973
+One of these is called a head. A model
+runs many side by side, layer after layer.
+
+26
+00:01:45.423 --> 00:01:49.427
+That is the engine inside the systems that
+people now talk to.
+
+27
+00:01:49.877 --> 00:01:54.467
+But be careful. The shares show where one
+head took its numbers from. They do not
+
+28
+00:01:54.487 --> 00:01:56.913
+explain why the machine gave its answer.
+
+29
+00:01:58.283 --> 00:02:01.602
+Every word asks every other word. Again,
+and again.
+
+30
+00:02:01.952 --> 00:02:04.550
+That is all it is. And that is a great
+deal.
