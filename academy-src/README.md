@@ -24,7 +24,7 @@ AXE=path/to/axe.min.js python3 academy-src/tests/site.py
 
 ## Adding a lesson
 1. Write it in `lessons.py` with three levels, a film plan and at least two papers. Put its code in `content/code/`, its four questions in `quiz.py`.
-2. Add its id to `WRITTEN` in `curriculum.py`, its code to `CODE` in `build.py` and, if it has one, its experiment to `SIM` and `academy/assets/sim.js`.
+2. Add its id to `WRITTEN` in `curriculum.py`, its code to `CODE` in `build.py` and, if it has one, its experiment to `SIM` and `academy/assets/sim.js`. New data files also belong in `FILES` of `academy/assets/run.js`.
 3. Add every number in the text to `F` or `T` in `validate.py`.
 4. If the lesson gets a film, see `films/README.md`. Without one the page says that there is none.
 5. Build, run all checks, look at it on a phone. Then ask a second person to read it.

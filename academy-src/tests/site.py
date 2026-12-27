@@ -27,7 +27,7 @@ async def axe(b):
 async def flows(b):
     c=await b.new_context(viewport=dict(width=1280,height=900),accept_downloads=True); g=await c.new_page(); er=[]; watch(g,er); go=lambda p:g.goto(U+p); T=lambda s:g.locator(s).first.inner_text()
     # experiments: every control at both ends, every shape and tick, reset, goals, link, keyboard, drag
-    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths"):
+    for k in ("eigen","dag","attention","survival","join","kmeans","btree","trial","paths","glm"):
         await go(f"academy/lab/{k}/"); await g.wait_for_selector(".srd b"); first=await T(".srd"); segs=await g.locator(".sim .seg button").count(); rng=g.locator(".sim input[type=range]"); cks=g.locator(".sim input[type=checkbox]")
         for s in range(max(1,segs)):
             if segs: await g.locator(".sim .seg button").nth(s).click()
@@ -52,16 +52,19 @@ async def flows(b):
         ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film
-    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3")):
-        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4)
+    for s,e in (("eigenvectors","m6"),("causal-graphs","r7"),("attention","a5"),("survival","s11"),("sql","c3"),("clustering","d7"),("database","e2"),("health","p2"),("fool-ourselves","t3"),("regression","s8")):
+        await go(f"academy/episodes/{s}/"); await g.wait_for_selector(".q0"); ok(s+" four questions",await g.locator(".q0").count()==4); await g.wait_for_load_state("networkidle"); ok(s+" offers notes only if there are some",(await g.locator(".nt-bar").count()==1)==(R/"notes"/s/"index.html").exists())
         Q=[q for q in json.loads((R/"academy/data/quiz.json").read_text()) if q["e"]==e]
         for i,q in enumerate(Q): j=q["a"] if i else (q["a"]+1)%3; await g.locator(".q0").nth(i).locator("button").nth(j).click(); ok(f"{s} answer {i}",("Right." if i else "Not quite.") in await g.locator(".q0").nth(i).inner_text())
         await g.locator("[data-fin]").first.click(); ok(s+" level","Level finished" in await T("[data-fin]") and await g.locator(".lrail i.ok").count()==1); await g.reload(); await g.wait_for_selector(".q0"); ok(s+" level kept","Level finished" in await T("[data-fin]"))
-        await film(s); await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
+        FM=json.loads((R/"academy-src/data/films.json").read_text())
+        if s in FM: await film(s)
+        else: ok(s+" says that there is no film","There is no film for this lesson yet" in await T("main") and await g.locator("video").count()==0)
+        await g.locator(".ex summary").first.click(); ok(s+" solution opens",await g.locator(".ex p").first.is_visible())
         await g.locator(".lrail a[href='#discover']").click(); await g.wait_for_timeout(1800); y=await g.evaluate("document.querySelector('#discover').getBoundingClientRect().top"); ok(s+" jump",60<y<220,y)
     # pathway and journey
     await go("academy/pathways/#phd"); ok("link opens a pathway",await g.locator("#phd[open]").count()==1); await g.locator("#phd [data-path]").click(); ok("pathway chosen","This is your" in await T("#phd [data-path]"))
-    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 27 goals",t),t[:600]); ok("one mistake per lesson is due","9 questions are due" in t,t[:700])
+    await go("academy/journey/"); await g.wait_for_selector(".jg"); t=await T("#jr"); ok("journey knows it","PhD preparation" in t and "3 of 4" in t and re.search(r"\d of 30 goals",t),t[:600]); ok("one mistake per lesson is due","10 questions are due" in t,t[:700])
     await g.locator("#rv").click(); 
     for i in range(await g.locator("#rb .q0").count()): await g.locator("#rb .q0").nth(i).locator("button").first.click()
     ok("review ends","Review finished" in await T("#rb")); await g.locator("#wf [name=t]").fill("<b>Test</b> & more"); await g.locator("#wf [name=u]").fill("https://example.org/a"); await g.locator("#wf [name=d]").fill("Line 1\nLine 2"); await g.locator("#wf button").click(); ok("portfolio entry is text, not code","<b>Test</b> & more" in await T("#jr") and await g.locator("#jr h3 b").count()==0)

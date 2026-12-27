@@ -1,9 +1,9 @@
 # Roadmap
 
-Now: architecture, 90 episodes planned, 3 lessons, 12 concepts, 3 experiments, 10 data sources, 12 papers, 49 books, atlas, journey, nightly job.
+Now: architecture, 90 episodes planned, 10 lessons, 18 concepts, 10 experiments, 18 data sources, 37 papers, 49 books, atlas, journey, nightly job.
 
-1. **15 more lessons**, two for each school. The nightly report names those that would help most learners.
-2. **Films** for new lessons. The nine finished lessons have theirs.
+1. **More lessons**, at least two for each school. Statistics has two. The nightly report names those that would help most learners.
+2. **Films** for new lessons. Nine lessons have theirs. The one on regression has a storyboard only.
 3. **Paper guides in full, first challenges, first laboratory** (climate: the data are described already).
 4. **Writing studio**, frontier.
 5. **Mentor** with fixed rules from the map of prerequisites and the answers of the learner. Data AI Studio only as an option.

@@ -77,6 +77,13 @@ def cover(i):
             for q in (-1,1):
                 s2=on and q==(1,-1,-1,1,-1)[l]; X2,Y2=x+66,y+q*d; o.append(f'<path d="M{x:.1f} {y:.1f}C{x+33:.1f} {y:.1f} {x+33:.1f} {Y2:.1f} {X2:.1f} {Y2:.1f}" fill="none" stroke="{"#ff7a66" if s2 else "#4a4b55"}" stroke-width="{3.6 if s2 else 1.4}"/>'); go(X2,Y2,l+1,d/2,s2)
         go(30,125,0,54,True)
+    elif i=="s8":
+        F=(("#5aa2ff",lambda z:125-62*z),("#ff7a66",lambda z:200-150/(1+math.exp(-4*z))),("#ffb84a",lambda z:205-26*math.exp(1.55*z)))
+        for k,(col,f) in enumerate(F):
+            x0=22+k*126; o.append(f'<path d="M{x0} 214H{x0+104}" stroke="#6d6e78" stroke-width="1.5"/>')
+            for q in range(17):
+                z=-1+q/8; y=f(z); y=(50 if r.random()<1/(1+math.exp(-4*z)) else 200) if k==1 else y+r.gauss(0,11 if k==0 else math.sqrt(max(4,205-y))*1.1); o.append(f'<circle cx="{x0+52+z*48:.1f}" cy="{min(208,y):.1f}" r="3" fill="#f2f2f5" fill-opacity=".6"/>')
+            o.append(f'<path d="M'+"L".join(f"{x0+52+z*48:.1f} {f(z):.1f}" for z in (-1+q/20 for q in range(41)))+f'" fill="none" stroke="{col}" stroke-width="3.4" stroke-linecap="round"/>')
     else:
         w="Maya bathed the dog because it was muddy".split(); P=[(.7,1.7),(-.9,.9),(-1.2,-.5),(1.9,.15),(-1.4,.2),(.35,-.3),(-.8,-1.1),(.8,-1.5)]; e=[math.exp((1.6*a-.3*b)*.55) for a,b in P]; T=sum(e); x=lambda j:34+j*47.5
         for j,v in enumerate(e):
