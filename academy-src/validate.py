@@ -72,10 +72,18 @@ for p,s in txt.items():
         u,_,f=u.partition("#"); u=urllib.parse.unquote(u.split("?")[0]); t=posixpath.normpath(posixpath.join(posixpath.dirname(rel),u)) if u else rel; q=R/t; q=q/"index.html" if q.is_dir() else q
         links+=1; ok(f"{rel} -> {u}#{f}",q.is_file())
         if f and q.is_file() and "academy" in q.as_posix(): ok(f"{rel} -> {t}#{f}",f in ids_of(q) or ("atlas" in t and f in E))
+def film(e,page):
+    """A film is claimed only where its files exist, are the recorded ones, and the captions, the transcript and the length agree."""
+    f=json.loads((S/"data/films.json").read_text()).get(e["slug"]); n="academy-"+e["slug"]; i=e["id"]
+    if not f: ok(i+" no film claimed","There is no film for this lesson yet" in page and "<video" not in page); return
+    m,v,p=R/f"assets/video/{n}.mp4",R/f"assets/video/{n}.vtt",R/f"assets/img/{n}.jpg"; ok(i+" film files",m.exists() and v.exists() and p.exists()); b=m.read_bytes(); ok(i+" film is the recorded one",hashlib.sha256(b).hexdigest()==f["sha"]); ok(i+" film size",2e6<len(b)<4e7,len(b)); ok(i+" film starts fast",0<b.find(b"moov")<b.find(b"mdat"))
+    k=b.find(b"mvhd"); ts,du=int.from_bytes(b[k+16:k+20],"big"),int.from_bytes(b[k+20:k+24],"big"); ok(i+" film length",abs(du/ts-f["s"])<.3,(du/ts,f["s"]))
+    s=v.read_text(); T=[sum(float(x)*60**(2-j) for j,x in enumerate(t.split(":"))) for t in re.findall(r"\d\d:\d\d:\d\d\.\d{3}",s)]; ok(i+" caption times",len(T)>20 and T==sorted(T) and T[-1]<=f["s"]); L=[x for x in s.splitlines()[1:] if x and "-->" not in x and not x.isdigit()]; ok(i+" caption lines are short",max(map(len,L))<=46,max(map(len,L)))
+    w=lambda x:re.sub(r"\W+"," ",x).split(); ok(i+" captions are the transcript",w(" ".join(L))==w(" ".join(c[1] for c in f["c"]))); ok(i+" player and transcript",page.count("data-at=")==len(f["c"]) and f'{n}.mp4"' in page and f'{n}.vtt"' in page and "computer voice" in page and "Nobody outside the lab has reviewed" in page)
 (S/"reports").mkdir(exist_ok=True); (S/"reports/external_links.json").write_text(json.dumps(sorted(ext),indent=0))
 for e in CU.EPISODES:
     if e["status"]=="lesson":
-        q=R/f'academy/episodes/{e["slug"]}'; ok(e["id"]+" page exists",(q/"index.html").exists()); nb=json.loads((R/f'academy/notebooks/{e["slug"]}.ipynb').read_text()); fits("notebook",nb,e["slug"]); ok(e["id"]+" no film claimed","is not made yet" in (q/"index.html").read_text())
+        q=R/f'academy/episodes/{e["slug"]}'; ok(e["id"]+" page exists",(q/"index.html").exists()); nb=json.loads((R/f'academy/notebooks/{e["slug"]}.ipynb').read_text()); fits("notebook",nb,e["slug"]); film(e,(q/"index.html").read_text())
 C=json.loads((R/"academy/data/coverage.json").read_text()); ok("counts are counted",(C["ready"],C["concepts"],C["books"],C["datasets"],C["papers"],C["topics"])==(sum(e["status"]=="lesson" for e in CU.EPISODES),len(list((R/"academy/concepts").glob("*/index.html"))),len(B),len(DS.D),len(PA.P),len(want)))
 # --- security of the automation and of the pages
 OKH={"sahiljangra12.github.io","github.com","www.instagram.com","schema.org"}

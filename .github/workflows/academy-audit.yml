@@ -44,7 +44,7 @@ jobs:
         run: |
           playwright install --with-deps chromium
           npm install --silent --prefix /tmp/axe axe-core@4.10.3
-          (cd .. && python -m http.server 8123 >/dev/null 2>&1 &)
+          (python plus-src/tests/serve.py 8123 .. >/dev/null 2>&1 &)
           sleep 2
           AXE=/tmp/axe/node_modules/axe-core/axe.min.js python academy-src/tests/site.py || echo "FAILED=1" >> "$GITHUB_ENV"
       - if: env.FAILED == '1'

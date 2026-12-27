@@ -1,0 +1,151 @@
+WEBVTT
+
+1
+00:00:01.300 --> 00:00:05.217
+A small shop, at closing time.
+Three things were sold, for a
+
+2
+00:00:05.237 --> 00:00:06.634
+hundred euros each.
+
+3
+00:00:07.284 --> 00:00:09.139
+And the report says four hundred.
+
+4
+00:00:16.408 --> 00:00:19.588
+Here are the three orders. Maya, Omar and
+Lin.
+
+5
+00:00:20.088 --> 00:00:24.045
+And here are the payments. Maya paid in
+two parts, so there are four.
+
+6
+00:00:24.545 --> 00:00:28.768
+The boss wants both in one list. The
+computer joins them by name.
+
+7
+00:00:29.268 --> 00:00:34.331
+Every order meets every payment with the
+same name. Maya’s order meets two, so it
+
+8
+00:00:34.351 --> 00:00:38.014
+stands in the list twice. And so does its
+hundred euros.
+
+9
+00:00:38.514 --> 00:00:42.256
+The computer made no mistake. It answered
+a different question.
+
+10
+00:00:42.756 --> 00:00:45.411
+A join does not look things up. It pairs.
+
+11
+00:00:46.742 --> 00:00:51.692
+Count how often each name appears on the
+left, and how often on the right.
+
+12
+00:00:51.712 --> 00:00:53.139
+Multiply. Then add.
+
+13
+00:00:53.489 --> 00:00:57.095
+Two orders and three payments make six
+lines, not three.
+
+14
+00:00:57.445 --> 00:01:01.277
+And a name without a partner simply
+vanishes, without a message.
+
+15
+00:01:01.627 --> 00:01:04.458
+So one row can be lost and
+another doubled, and the
+
+16
+00:01:04.478 --> 00:01:06.529
+number of lines still looks
+right.
+
+17
+00:01:07.867 --> 00:01:11.228
+You talk to a database in a
+strange way. You do not say
+
+18
+00:01:11.248 --> 00:01:13.795
+how to search. You describe
+the answer.
+
+19
+00:01:14.145 --> 00:01:20.133
+From this table. Where the year is 2007.
+Grouped by continent. Show me the average.
+
+20
+00:01:20.483 --> 00:01:24.637
+A thousand rows or a hundred million, the
+question stays the same.
+
+21
+00:01:25.992 --> 00:01:28.694
+But what is one row? Here, it is a
+country.
+
+22
+00:01:29.044 --> 00:01:33.451
+So China counts as much as
+Mongolia. In Asia, the average
+
+23
+00:01:33.471 --> 00:01:36.029
+of the countries is 70.7
+years.
+
+24
+00:01:36.379 --> 00:01:40.041
+Weight them by their people,
+and it is 69.4. Two true
+
+25
+00:01:40.061 --> 00:01:42.713
+answers, to two different
+questions.
+
+26
+00:01:44.075 --> 00:01:52.784
+142 countries, from 1952 to 2007. Compare
+the two ends, and 140 of them went up.
+
+27
+00:01:53.234 --> 00:01:59.858
+Now ask for every step on the way. In the
+five years before 2002, 25 countries fell.
+
+28
+00:02:00.308 --> 00:02:03.444
+The ends looked almost perfect. The way
+did not.
+
+29
+00:02:04.783 --> 00:02:09.823
+Back in the shop, the repair is short. Add
+up the payments first, one row for each
+
+30
+00:02:09.843 --> 00:02:11.042
+order. Then join.
+
+31
+00:02:11.392 --> 00:02:14.246
+Before you add anything up, ask what one
+row is.
