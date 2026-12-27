@@ -18,6 +18,7 @@ Published in two steps on 26 December 2026: pull request 5 (branch `upgrade`) an
 | Reproduction of a paper | Bertrand and Mullainathan (2004), partial, 21 of 21 comparable values equal | `research/reproduce/` |
 | Data AI Studio | Datawise Lab with Learn, Practice, Research for all 29 lessons, two-way links, shared file | other repository |
 | Academy, second round | Six lessons (s11, c3, d7, e2, p2, t3), each with three levels, experiment, notes, practice, questions, notebook | `academy-src/content/lessons2.py`, `academy/assets/sims-b.js`, `notes-src/part4.py` |
+| Academy films | Nine films of 2 to 3 minutes, 1920 by 1080, with captions, transcript and sources. Pictures drawn by our own programs (Blender, Cairo), computer voice (Kokoro), music from recorded instruments (VSCO 2 Community Edition, CC0) | `academy-src/films/`, `assets/video/academy-*.mp4` |
 | Offline | A lesson is saved on request, without film and without Python. The tools show the space used and remove it again | `sl/js/offline.js`, `sw.js` |
 | Swipe | One finger, left or right, to the next step. Can be turned off. Never on charts, tables, sliders or from the edge | `sl/js/work.js` |
 | Comparing experiments | Two saved experiments side by side, with differences | `sl/js/notebook.js` |
@@ -26,7 +27,7 @@ Published in two steps on 26 December 2026: pull request 5 (branch `upgrade`) an
 
 ## Not built, or only in part
 
-- **81 of 90 Academy lessons** are still planned and are shown as planned. The films of the nine finished ones are written as storyboards, not made.
+- **81 of 90 Academy lessons** are still planned and are shown as planned. They have no films. The nine finished lessons have one each.
 - **Side columns in the lesson.** Notes, prerequisites and clarifications are in tabs and a menu instead of permanent columns, so that the lesson stays the main thing.
 - **Running code offline** is not possible: Python and R are loaded from the internet when they are used.
 - **SQL exercises** are in the Studio (code for each suitable lesson), not in Datawise.

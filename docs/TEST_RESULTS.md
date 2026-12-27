@@ -6,7 +6,7 @@
 |---|---|
 | Protection of the original | 549 identical, 30 on purpose, 0 problems |
 | Films, data, lesson texts | 341 of 341, 33 of 33 |
-| Content, links, automation | 8490 of 8490 |
+| Content, links, automation, films of the Academy (files, checksums, length, captions) | 8580 of 8580 |
 | Statistics engine against SciPy | 87 of 87 calculations correct |
 | Calculations of the Academy | 1440 of 1440 calculations correct |
 | Numbers in clarifications, mistakes, reproduction | 54 checked, 0 wrong |
@@ -16,11 +16,11 @@
 | New pages and lesson tools in the browser | 400 of 400 |
 | Notes and practice | 2015 of 2015 |
 | Offline lessons, swiping, comparing experiments | 84 of 84. The connection was really cut |
-| Main ways through the site in the engine of Firefox | 406 of 406, on GitHub |
-| The same in WebKit, the engine of Safari | 406 of 406, on GitHub |
+| Main ways through the site in the engine of Firefox | all passed, on GitHub |
+| The same in WebKit, the engine of Safari | all passed, on GitHub. The play button and the transcript of the Academy films were checked there, not the playing itself |
 | SPSS syntax in PSPP 2.0.0 | 16 of 29 files run without an error and show expected numbers. 13 use commands that PSPP does not have |
 | Playground, 23 tools | 435 of 435 |
-| Academy in the browser | 2217 of 2217 browser checks passed |
+| Academy in the browser | 2262 of 2262. All nine films were really played, moved with the transcript, and the place was kept |
 | Old pages, links, widths, axe | 27757 of 27757 checks passed |
 | Research Lab | 192 of 192 checks passed on 10 datasets |
 | Coding | 56 of 56 checks passed |
@@ -52,5 +52,7 @@
 11. A worked example was cut off on the smallest phones.
 
 ## Not tested
+
+The films of the Academy were checked by pictures from every scene, by measured loudness (about −15 LUFS) and by file. No person has listened to the computer voice and the music from beginning to end yet.
 
 Safari itself, real phones and tablets, screen readers, slow networks, SPSS itself, Stata, Microsoft Excel itself. No outside expert has reviewed the texts.

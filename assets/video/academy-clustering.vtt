@@ -1,0 +1,139 @@
+WEBVTT
+
+1
+00:00:01.200 --> 00:00:05.318
+Five kinds of people shop here. The
+dreamer, the saver, the hunter, the
+
+2
+00:00:05.338 --> 00:00:06.770
+skipper and the guest.
+
+3
+00:00:07.320 --> 00:00:09.945
+The computer found them. So it must be
+true.
+
+4
+00:00:16.908 --> 00:00:22.058
+This is how it finds them. Every dot is a
+customer. Drop some flags, anywhere.
+
+5
+00:00:22.608 --> 00:00:27.554
+Every dot goes to the nearest flag. Every
+flag moves to the middle of its dots.
+
+6
+00:00:28.104 --> 00:00:31.037
+Again. And again, until nothing moves any
+more.
+
+7
+00:00:31.587 --> 00:00:35.030
+This is called k-means, and it is very
+good at its job.
+
+8
+00:00:36.367 --> 00:00:39.939
+Now watch. This is pure noise. There is
+nothing in it at all.
+
+9
+00:00:40.589 --> 00:00:45.429
+Ask for five groups, and you get five
+groups. Neat, tidy, and meaningless.
+
+10
+00:00:46.079 --> 00:00:49.348
+It never says: there are no groups here.
+Nobody asked.
+
+11
+00:00:50.700 --> 00:00:55.629
+So let us try it on something
+real. 342 penguins, from three
+
+12
+00:00:55.649 --> 00:00:57.614
+islands in Antarctica.
+
+13
+00:00:57.964 --> 00:01:01.567
+We know that there are three species. The
+computer does not.
+
+14
+00:01:02.908 --> 00:01:06.540
+First try. It sorts them
+almost only by weight. Grams
+
+15
+00:01:06.560 --> 00:01:08.915
+are large numbers, so grams
+win.
+
+16
+00:01:09.465 --> 00:01:12.545
+Put all measurements on the same scale,
+and start again.
+
+17
+00:01:13.095 --> 00:01:18.827
+Now it finds all 123 gentoo penguins,
+without a single mistake. The other two
+
+18
+00:01:18.847 --> 00:01:21.088
+species stay a little mixed.
+
+19
+00:01:21.638 --> 00:01:24.293
+The birds did not change. The units did.
+
+20
+00:01:25.658 --> 00:01:30.355
+Are the groups any good? Ask every point:
+how near are your own people, and how near
+
+21
+00:01:30.375 --> 00:01:31.648
+is the next village?
+
+22
+00:01:32.198 --> 00:01:35.725
+For the penguins, two groups score
+highest. Not three.
+
+23
+00:01:36.275 --> 00:01:41.794
+And here is the trap. Even pure noise
+reaches 0.37. Without that comparison,
+
+24
+00:01:41.814 --> 00:01:44.369
+somebody would have published it.
+
+25
+00:01:45.700 --> 00:01:51.505
+The same idea finds strangers. One bird
+has a bill of 58 millimeters. A typing
+
+26
+00:01:51.525 --> 00:01:53.916
+error, or a remarkable animal?
+
+27
+00:01:54.266 --> 00:01:57.120
+The table cannot say. Somebody has to
+look.
+
+28
+00:01:58.450 --> 00:02:02.094
+So when you meet the five kinds of people,
+ask one question.
+
+29
+00:02:02.444 --> 00:02:06.079
+What would the computer have found, if
+there had been nothing to find?

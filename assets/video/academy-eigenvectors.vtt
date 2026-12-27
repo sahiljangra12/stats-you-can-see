@@ -1,0 +1,159 @@
+WEBVTT
+
+1
+00:00:01.400 --> 00:00:04.503
+Push on the world, and almost everything
+in it turns.
+
+2
+00:00:05.253 --> 00:00:06.140
+Almost.
+
+3
+00:00:13.283 --> 00:00:17.444
+A city has two bike stations. One at the
+park, one at the railway.
+
+4
+00:00:17.794 --> 00:00:21.077
+On Monday morning, all 90 bikes stand at
+the park.
+
+5
+00:00:21.427 --> 00:00:26.419
+Every day, one in five of the park’s bikes
+ends up at the railway. And one in ten of
+
+6
+00:00:26.439 --> 00:00:28.975
+the railway’s bikes ends up at the park.
+
+7
+00:00:29.325 --> 00:00:32.861
+Nobody plans where they go. So where will
+they be next month?
+
+8
+00:00:34.200 --> 00:00:39.431
+After one day, 72 are left at the park.
+Then 59. Then 51.
+
+9
+00:00:39.781 --> 00:00:43.442
+The numbers move less and
+less. They come to rest: 30 at
+
+10
+00:00:43.462 --> 00:00:45.452
+the park, 60 at the railway.
+
+11
+00:00:46.502 --> 00:00:49.871
+Now start again, with every bike at the
+railway instead.
+
+12
+00:00:50.221 --> 00:00:52.446
+Another beginning. The same ending.
+
+13
+00:00:53.396 --> 00:00:56.775
+So the ending was never in the bikes. It
+was in the rule.
+
+14
+00:00:58.117 --> 00:01:01.285
+Draw the bikes as an arrow.
+How many at the park: to the
+
+15
+00:01:01.305 --> 00:01:03.448
+right. How many at the
+railway: up.
+
+16
+00:01:03.798 --> 00:01:07.308
+One day passes, and the rule moves the
+arrow. It turns.
+
+17
+00:01:07.658 --> 00:01:10.954
+Again. And again. Each time, it turns a
+little less.
+
+18
+00:01:11.303 --> 00:01:13.860
+Until it lies on one line, and stays
+there.
+
+19
+00:01:14.210 --> 00:01:20.168
+On this line, the rule changes nothing. 30
+and 60 today. 30 and 60 tomorrow.
+
+20
+00:01:21.533 --> 00:01:25.753
+A direction that a matrix leaves alone is
+called an eigenvector.
+
+21
+00:01:26.103 --> 00:01:30.865
+Read it like this. A, the rule, does to
+the arrow v what a plain number would do.
+
+22
+00:01:31.215 --> 00:01:36.315
+That number is the eigenvalue. Here it is
+1, because no bike is ever lost.
+
+23
+00:01:36.665 --> 00:01:40.817
+There is a second quiet direction. Its
+number is 0.7.
+
+24
+00:01:41.167 --> 00:01:44.747
+Every day, that part shrinks
+by 30 percent. This is how
+
+25
+00:01:44.767 --> 00:01:46.816
+fast the city forgets Monday.
+
+26
+00:01:48.158 --> 00:01:51.155
+The same idea finds the shape hidden in
+data.
+
+27
+00:01:51.555 --> 00:01:55.662
+Here are 164 countries.
+Income. Energy. Carbon
+
+28
+00:01:55.682 --> 00:01:59.151
+dioxide. Three measurements
+for each.
+
+29
+00:01:59.551 --> 00:02:02.056
+Turn the cloud, and it is almost a line.
+
+30
+00:02:02.456 --> 00:02:08.192
+That line is an eigenvector too. It holds
+96 percent of all the variation.
+
+31
+00:02:08.592 --> 00:02:11.758
+Three numbers for every country. Nearly
+one fact.
+
+32
+00:02:13.117 --> 00:02:18.072
+So when something large and complicated
+moves, do not try to follow every arrow.
+
+33
+00:02:18.422 --> 00:02:20.291
+Look for the ones that do not turn.
