@@ -31,6 +31,9 @@ jobs:
         run: |
           python academy-src/preserve.py
           python redesign/protect.py
+      - name: The site stays below the size limit
+        working-directory: stats-you-can-see
+        run: python academy-src/size.py
       - name: Content, numbers, links, security of the automation
         working-directory: stats-you-can-see
         run: python academy-src/validate.py
