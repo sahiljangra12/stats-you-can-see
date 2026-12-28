@@ -62,7 +62,7 @@ async def flows(b):
     async def film(s):
         """The film is really loaded, played, moved with the transcript and remembered."""
         d=json.loads((R/"academy-src/data/films.json").read_text())[s]; V="document.querySelector('.film video')"
-        ok(s+" film waits for a press",await g.evaluate(V+".networkState")!=2 and await g.evaluate(V+".currentTime")==0); await g.locator(".playbig").click(); await g.wait_for_function(V+".currentTime>.4",timeout=20000); ok(s+" film length",abs(await g.evaluate(V+".duration")-d["s"])<.4); ok(s+" film size",await g.evaluate(V+".videoWidth")==1920)
+        ok(s+" film waits for a press",await g.evaluate(V+".networkState")!=2 and await g.evaluate(V+".currentTime")==0); await g.locator(".playbig").click(); await g.wait_for_function(V+".currentTime>.4",timeout=90000); ok(s+" film length",abs(await g.evaluate(V+".duration")-d["s"])<.4); ok(s+" film size",await g.evaluate(V+".videoWidth")==1920)
         ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film

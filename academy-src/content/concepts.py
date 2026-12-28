@@ -218,7 +218,7 @@ c("calibration","Calibration","t2","Being right as often as one says: of all “
  ["Weather forecasts","Medical risk scores","Training your own judgement"],"There are enough forecasts to count, and nobody chooses the easy ones only.","Someone who always says the average is calibrated too, and helps nobody.","That being calibrated means knowing a lot. It means knowing how much you know.",["c:likelihood-ratio","r:chi-square-test"],[48],"firstdigit"),
 c("baseline","Baseline","d1","The simplest rule that a model must beat before it is worth its trouble.",
  "Before you buy an expensive weather station, try this: tomorrow will be like today.",
- r"\text{skill}=1-\frac{\text{error of the model}}{\text{error of the simple rule}}","Which share of the simple rule’s error does the model remove?",[("error of the model","measured on data it has not seen"),("error of the simple rule","on the same data")],
+ r"\text{skill}=1-\frac{E_{\text{model}}}{E_{\text{rule}}}","Which share of the simple rule’s error does the model remove?",[(r"E_{\text{model}}","error of the model, on data it has not seen"),(r"E_{\text{rule}}","error of the simple rule, on the same data")],
  "A bakery: “as a week ago” is off by 13.7 loaves, the model by 10.0. The model removes 27% of the error.","round(1-10.0/13.7,2)==.27","rule, model = 13.7, 10.0\nprint(1 - model / rule)",
  ["Judging a forecast","Deciding whether to buy a model","Finding a leak: a result that is too good"],"Both are judged on the same new data, with the measure that matters.","A small error is not yet a good decision.","That a complicated model is better because it is complicated.",["r:cross-validation"],[35,36],"bakery"),
 ]
