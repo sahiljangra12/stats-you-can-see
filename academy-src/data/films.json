@@ -3786,5 +3786,336 @@
     "Proving that it is the best is mathematics."
    ]
   ]
+ },
+ "chance": {
+  "t": "Eight cups of tea",
+  "s": 119.88,
+  "date": "2026-12-28",
+  "sha": "e9ae9801b5f0f18738f67d9cb098eb231be6c24f2ad60fdf2daa92c716eeb0bb",
+  "src": [
+   "The tea: R. A. Fisher, The Design of Experiments, 1935. The thousand ideas and the many studies are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "England, about 1920. A lady refuses a cup of tea. The milk was poured in second."
+   ],
+   [
+    8.7,
+    "One can taste that, she says. Nobody quite believes her."
+   ],
+   [
+    19.24,
+    "Eight cups. Four with the milk first, four with the tea first. The order is drawn by lot. She must find the four."
+   ],
+   [
+    27.62,
+    "Somebody who only guesses has 70 ways to choose. One of them is right."
+   ],
+   [
+    35.66,
+    "This is the whole idea of a test. Suppose there is nothing. How often would chance do this well?"
+   ],
+   [
+    42.9,
+    "Once in 70. So one begins to doubt the nothing."
+   ],
+   [
+    49.21,
+    "But now test twenty ideas. All of them useless. One in twenty may pass, by custom."
+   ],
+   [
+    56.3,
+    "And so, in 64 of a hundred cases, at least one of them looks like a discovery."
+   ],
+   [
+    65.28,
+    "A thousand ideas. A hundred are true. Take everything above the bar. You find 123. And 47 of them are nothing."
+   ],
+   [
+    75.89,
+    "Raise the bar until no false one gets in. Now you have lost 92 true ones."
+   ],
+   [
+    84.24,
+    "So one must also ask: is my study large enough to see anything? With twenty people in each group, a small effect is noticed in 16 of a hundred studies."
+   ],
+   [
+    96.27,
+    "With 175, in 81."
+   ],
+   [
+    101.99,
+    "Chance is generous."
+   ],
+   [
+    103.79,
+    "Count how often you have asked it."
+   ]
+  ]
+ },
+ "envelope": {
+  "t": "The sealed envelope",
+  "s": 118.46,
+  "date": "2026-12-28",
+  "sha": "ece741c390eacbb7557b72a89bd84d2fb82c7acbf47b99f651b25b1b2797294f",
+  "src": [
+   "The trial: Medical Research Council, British Medical Journal, 30 October 1948. The other patients are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "London, 1947. There is a new medicine against tuberculosis. And there is far too little of it."
+   ],
+   [
+    9.47,
+    "Who should get it?"
+   ],
+   [
+    18.24,
+    "A good doctor would choose with care. He would spare the weakest a hard treatment."
+   ],
+   [
+    24.19,
+    "But then the treated were healthier from the start. Even a medicine that does nothing looks as if it helped."
+   ],
+   [
+    33.7,
+    "A coin has no reasons. It spreads everything evenly. Age, illness, courage. And also what nobody has thought of."
+   ],
+   [
+    45.12,
+    "So there are envelopes. Numbered, and closed. Only when a patient has been accepted, the next one is opened."
+   ],
+   [
+    53.17,
+    "Nobody can know the lot beforehand. And so nobody can choose who comes in."
+   ],
+   [
+    61.44,
+    "After six months. With the medicine, 4 of 55 have died. With bed rest alone, 14 of 52."
+   ],
+   [
+    70.44,
+    "If the medicine did nothing, only the envelopes would have done this. In fewer than one of a hundred ways to deal them, the result is so clear."
+   ],
+   [
+    82.83,
+    "A trial has three locks. The lot. The envelope. And the blindfold, for those who judge."
+   ],
+   [
+    89.99,
+    "Leave the last two open, and a treatment that does nothing succeeds in every fifth trial. Although the coin was fair."
+   ],
+   [
+    99.7,
+    "The coin does not know more than the doctor."
+   ],
+   [
+    102.45,
+    "That is why one can trust it."
+   ]
+  ]
+ },
+ "workbench": {
+  "t": "A stranger at your desk",
+  "s": 113.96,
+  "date": "2026-12-28",
+  "sha": "2359c43afa33dae736552c794d66486164d9cb377263d967a8b2d2811152d54f",
+  "src": [
+   "Programs run again: A. Trisovic and others, Scientific Data, 2022. That each package breaks something with 3% a year is an assumption.",
+   "The fingerprints are real ones, calculated as Git does.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Somebody finds your work interesting. She downloads your files. She presses start."
+   ],
+   [
+    7.77,
+    "And then?"
+   ],
+   [
+    16.45,
+    "More than nine thousand programs, published by researchers. Others tried to run them again."
+   ],
+   [
+    23.4,
+    "74 of a hundred stopped with an error."
+   ],
+   [
+    30.07,
+    "Hardly anyone had been careless. But a program stands on others. On twenty, on sixty. And each of them changes now and then."
+   ],
+   [
+    39.57,
+    "If each one breaks something only three times in a hundred years, sixty of them survive five years practically never."
+   ],
+   [
+    50.4,
+    "There are tools against this. The first one is a fingerprint. Forty signs, calculated from the content. Change one letter, and it is another one."
+   ],
+   [
+    63.48,
+    "Each version carries the fingerprint of the one before it. So the history becomes a chain."
+   ],
+   [
+    70.26,
+    "If somebody quietly changes the first link, no later one fits any more."
+   ],
+   [
+    78.58,
+    "And some differences make no noise. Six numbers. The same word, standard deviation. One library says 9.04, the other says 9.90."
+   ],
+   [
+    90.53,
+    "Both are right. They only mean something different."
+   ],
+   [
+    96.49,
+    "The stranger is often you."
+   ],
+   [
+    98.56,
+    "Two years later."
+   ]
+  ]
+ },
+ "examples": {
+  "t": "The thousand and first morning",
+  "s": 118.25,
+  "date": "2026-12-28",
+  "sha": "4f80ddcd1f576a7eda550d79b833d06fabc0ba4f433a68d38927209886d019bf",
+  "src": [
+   "The chicken: B. Russell, The Problems of Philosophy, 1912. The examples and the coins are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Every morning, a man comes and brings grain. On Mondays. In rain. In winter."
+   ],
+   [
+    7.63,
+    "The chicken counts. After a thousand mornings, it is quite sure."
+   ],
+   [
+    20.56,
+    "On the thousand and first morning, he does not bring grain."
+   ],
+   [
+    25.37,
+    "The philosopher Bertrand Russell told this story in 1912. The chicken had not made a mistake in counting."
+   ],
+   [
+    35.89,
+    "Machines learn from examples, too. The simplest way: look for the nearest cases, and do as they did."
+   ],
+   [
+    46.48,
+    "Ask only one neighbour, and the rule is right in every old case. It has learned them by heart. The exceptions, too."
+   ],
+   [
+    54.5,
+    "In new cases, it is right 72 times in a hundred."
+   ],
+   [
+    61.37,
+    "Ask fifteen, and the exceptions are outvoted. 81."
+   ],
+   [
+    66.36,
+    "Ask all of them, and it says the same everywhere. A coin."
+   ],
+   [
+    73.4,
+    "And beware of the best rule of many. Among a hundred thousand coins, one looks 80 percent right on fifty old cases."
+   ],
+   [
+    82.63,
+    "On five thousand cases, this luck is almost gone. That is why one can learn at all."
+   ],
+   [
+    91.45,
+    "All of this holds on one condition. That tomorrow comes from the same world as yesterday."
+   ],
+   [
+    100.16,
+    "Do not only count the mornings."
+   ],
+   [
+    102.4,
+    "Ask why the man comes."
+   ]
+  ]
+ },
+ "surprise": {
+  "t": "The printer’s drawers",
+  "s": 123.58,
+  "date": "2026-12-28",
+  "sha": "97447e9cc6d54c64f76f5b90745d6f228792c3af2a999563192cdd04bc0731f7",
+  "src": [
+   "Letters: 211,010 of them, counted in the lessons of this academy. Alphabet: the international Morse code of today; the first American one differed a little.",
+   "The story of the type cases was written down long afterwards.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Around 1838, Alfred Vail needs an alphabet for the telegraph. Dots and dashes. Which letter gets the shortest sign?"
+   ],
+   [
+    10.78,
+    "The story goes that he walked into a printer’s shop, and looked at the drawers."
+   ],
+   [
+    23.5,
+    "A printer knows how many pieces of each letter he needs. The e has the fullest drawer. So the e becomes a single dot."
+   ],
+   [
+    34.3,
+    "A hundred years later, Claude Shannon turns this into a measure. News is what you did not expect."
+   ],
+   [
+    41.72,
+    "A coin tells you one bit. One yes or no question. Something that happens once in eight times tells you three."
+   ],
+   [
+    51.88,
+    "The surprise on average is called entropy. For 26 letters, all alike, 4.7 bits. For the letters as they really are, 4.16."
+   ],
+   [
+    65.79,
+    "And if you expect the wrong thing? Somebody packs for the desert, and lives at the coast. Every day surprises him more than it should."
+   ],
+   [
+    74.67,
+    "2.3 bits a day, only because of his belief. This is the KL divergence."
+   ],
+   [
+    84.23,
+    "So how good was the look into the drawers? Dealt by lot, a letter would last 11.2 units of time. In the alphabet, 9.0. The best possible is 8.6."
+   ],
+   [
+    97.3,
+    "Only the o is expensive. Three dashes, for the fourth most frequent letter."
+   ],
+   [
+    105.41,
+    "What is frequent should be short."
+   ],
+   [
+    107.52,
+    "What is rare may take its time."
+   ]
+  ]
  }
 }

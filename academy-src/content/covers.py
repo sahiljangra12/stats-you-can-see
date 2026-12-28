@@ -192,4 +192,32 @@ def cutaxis():
 def corners():
     X=lambda x:44+x*25; Y=lambda y:224-y*17; P=[(0,12.2),(0,9),(4,3),(4.5,2.5),(12,0),(13.6,0),(13.6,12.2)]; o=[f'<path d="M'+"L".join(f"{X(a):.1f} {Y(b):.1f}" for a,b in P)+f'z" fill="{B}" fill-opacity=".2"/>',line([(X(a),Y(b)) for a,b in P[1:5]],B,4),line([(X(0),Y(5.5)),(X(8.25),Y(0))],G,3),line([(44,20),(44,224),(384,224)],K,2)]
     return o+[dot(X(a),Y(b),6,B) for a,b in P[1:5]]+[dot(X(4.5),Y(2.5),10,G)]
-COVERS=dict(s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def cups():
+    o=[]
+    for i in range(8):
+        x=62+i%4*92; y=78+i//4*92; m=i in(1,2,4,7); c=G if m else B
+        o+=[f'<path d="M{x-28} {y-14}h56c0 26-12 40-28 40s-28-14-28-40z" fill="{c}" fill-opacity=".85"/>',f'<path d="M{x+27} {y-8}c16-2 16 18 -2 18" fill="none" stroke="{c}" stroke-width="4"/>',f'<path d="M{x-34} {y+31}h68" stroke="{K}" stroke-width="4" stroke-linecap="round"/>']
+    return o+[text(200,236,"1 of 70",W,16)]
+def envelopes():
+    o=[]
+    for i in range(12):
+        x=44+i%6*54; y=44+i//6*52; c=G if i==4 else S; o+=[f'<rect x="{x}" y="{y}" width="44" height="32" rx="3" fill="{c}" fill-opacity="{.95 if i==4 else .55}"/>',f'<path d="M{x} {y+2}l22 17l22-17" fill="none" stroke="#17181c" stroke-width="2"/>']
+    for j,(n,m,c) in enumerate(((55,4,B),(52,14,B))): o+=[dot(42+j*172+i%14*11,172+i//14*13,4.2,R if i<m else c,1 if i<m else .55) for i in range(n)]
+    return o+[text(113,238,"4 of 55",W,14),text(285,238,"14 of 52",W,14)]
+def chain():
+    import hashlib; o=[]; h=""
+    for i in range(4):
+        h=hashlib.sha1(f"datawise {i} {h}".encode()).hexdigest(); x=28+i*92; bad=i>1; c=R if bad else B
+        o+=[f'<rect x="{x}" y="46" width="68" height="68" rx="8" fill="{c}" fill-opacity=".22" stroke="{c}" stroke-width="2.5"/>',text(x+34,144,h[:7],c,13)]+[line([(x+14,64+q*11),(x+14+(int(h[q],16)%8+3)*4,64+q*11)],c,3.4) for q in range(4)]
+        if i: o.append(line([(x-22,80),(x-4,80)],S,3))
+    return o+[f'<rect x="28" y="176" width="{344*p/100:.0f}" height="{h_}" rx="5" fill="{c}" fill-opacity="{a}"/>' for p,h_,c,a in((100,18,K,.6),(26,18,B,1))]+[text(200,222,"26 of 100 programs still run",W,14)]
+def wavemap():
+    import random; r=random.Random(4); o=[]; P=[(r.uniform(-1,1),r.uniform(-1,1)) for _ in range(150)]; f=lambda x:.45*math.sin(3*x); X=lambda x:200+x*180; Y=lambda y:125-y*108
+    w=[(X(-1+i/30),Y(f(-1+i/30))) for i in range(61)]; o.append(line(w,W,3))
+    for x,y in P: t=(y>f(x))!=(r.random()<.15); o.append(dot(X(x),Y(y),4.6,R if t else B,.95))
+    return o
+def drawers():
+    C=dict(zip("abcdefghijklmnopqrstuvwxyz",[17027,3238,5472,7836,27684,4574,3534,12133,13188,136,1666,8273,5170,14184,16743,3720,385,12668,15132,20645,5496,2010,5349,704,3868,175])); o=[]
+    for i,(c,n) in enumerate(sorted(C.items(),key=lambda t:-t[1])[:13]): x=24+i*27.6; h=n/27684*170; o+=[f'<rect x="{x:.1f}" y="{206-h:.1f}" width="20" height="{h:.1f}" rx="4" fill="{G if i==0 else B}" fill-opacity="{1 if i==0 else .8}"/>',text(x+10,228,c,W,15)]
+    return o
+COVERS=dict(s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
