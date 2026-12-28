@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 34 of 90 lessons are finished, at least two in each school. 56 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 39 of 90 lessons are finished, at least two in each school. 51 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -52,7 +52,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s1 | Looking before testing | 1 |  | ready |
 | s2 | Probability and Bayes’ theorem | 1 | m3 | ready |
 | s3 | Random variables and distributions | 2 | s2, m8 | ready |
-| s4 | Large numbers and the bell curve | 2 | s3 | planned |
+| s4 | Large numbers and the bell curve | 2 | s3 | ready |
 | s5 | Sampling and estimation | 2 | s4 | planned |
 | s6 | Maximum likelihood | 3 | s3, m9 | planned |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | planned |
@@ -67,7 +67,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | r1 | How science works, and which problems matter | 1 |  | ready |
-| r2 | From curiosity to a hypothesis | 1 | r1 | planned |
+| r2 | From curiosity to a hypothesis | 1 | r1 | ready |
 | r3 | Reviewing what is known | 3 | r2, s7 | planned |
 | r4 | Observational design and measurement | 2 | r2, s1 | planned |
 | r5 | Experiments | 2 | r4, s7 | planned |
@@ -99,7 +99,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | d1 | The whole path of a data project | 1 | s1, c1 | ready |
-| d2 | Cleaning and exploring | 1 | d1 | planned |
+| d2 | Cleaning and exploring | 1 | d1 | ready |
 | d3 | Features and leaks | 2 | d2 | planned |
 | d4 | Learning from examples | 3 | d3, s9 | planned |
 | d5 | Trees, forests and boosting | 3 | d4 | ready |
@@ -130,7 +130,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| e1 | Tables that do not contradict themselves | 2 | c3 | planned |
+| e1 | Tables that do not contradict themselves | 2 | c3 | ready |
 | e2 | Inside a database | 3 | e1, c4 | ready |
 | e3 | Warehouses, lakes and lakehouses | 3 | e1 | planned |
 | e4 | Pipelines | 3 | e3, c9 | planned |
@@ -160,5 +160,5 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | t2 | Doubt as a tool | 1 |  | ready |
 | t3 | How we fool ourselves | 1 | t2 | ready |
 | t4 | How knowledge changes | 2 | t2 | ready |
-| t5 | Having ideas worth testing | 2 | t1 | planned |
+| t5 | Having ideas worth testing | 2 | t1 | ready |
 | t6 | Explaining, leading, answering for it | 2 | t4 | planned |
