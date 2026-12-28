@@ -226,16 +226,16 @@ html body.sl{
 /* rows that lead somewhere */
 & :is(.clist,.tlist,.schools,.fl)>li>a,& .lst>li>a:only-child{position:relative;margin-inline:-12px;padding-inline:12px 54px!important;border-radius:14px;text-decoration:none!important;transition:background .18s;-webkit-tap-highlight-color:transparent}
 & .lst>li>a:only-child{flex:1;margin-block:-11px;padding-block:11px}
-& :is(.clist,.tlist,.schools,.fl)>li>a::after,& .lst>li>a:only-child::after,& details>summary::after,& .tc::after,& .rlist>li>a::after{content:"";position:absolute;right:10px;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--lk) 12%,transparent);transition:background-color .18s,translate .25s var(--ease)}
-& :is(.clist,.tlist,.schools,.fl)>li>a::before,& .lst>li>a:only-child::before,& details>summary::before,& .tc::before,& .rlist>li>a::before{content:"";position:absolute;right:17px;top:50%;translate:0 -50%;width:18px;height:18px;background:var(--lk);-webkit-mask:var(--g-go) center/contain no-repeat;mask:var(--g-go) center/contain no-repeat;z-index:1;transition:translate .25s var(--ease),rotate .25s var(--ease)}
+& :is(.clist,.tlist,.schools,.fl)>li>a::after,& .lst>li>a:only-child::after,& details:not(.nt details)>summary::after,& .tc::after,& .rlist>li>a::after{content:"";position:absolute;right:10px;top:50%;translate:0 -50%;width:32px;height:32px;border-radius:50%;background:color-mix(in srgb,var(--lk) 12%,transparent);transition:background-color .18s,translate .25s var(--ease)}
+& :is(.clist,.tlist,.schools,.fl)>li>a::before,& .lst>li>a:only-child::before,& details:not(.nt details)>summary::before,& .tc::before,& .rlist>li>a::before{content:"";position:absolute;right:17px;top:50%;translate:0 -50%;width:18px;height:18px;background:var(--lk);-webkit-mask:var(--g-go) center/contain no-repeat;mask:var(--g-go) center/contain no-repeat;z-index:1;transition:translate .25s var(--ease),rotate .25s var(--ease)}
 & li>a[download]::before{-webkit-mask-image:var(--g-save)!important;mask-image:var(--g-save)!important}
 & li>a:is([href^="http:"],[href^="https:"]):not([download])::before{-webkit-mask-image:var(--g-out);mask-image:var(--g-out)}
 & :is(.clist.sm,.tlist,.fl,.lst)>li>a{padding-right:46px!important;&::after{width:26px;height:26px}&::before{right:15px;width:16px;height:16px}}
-@media(hover:hover){& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover{background:color-mix(in srgb,var(--lk) 7%,transparent);text-decoration:none;color:var(--lk)}& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:not([download]):hover::before{translate:2px -50%}& details>summary:hover::after,& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover::after{background-color:color-mix(in srgb,var(--lk) 20%,transparent)}}
+@media(hover:hover){& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover{background:color-mix(in srgb,var(--lk) 7%,transparent);text-decoration:none;color:var(--lk)}& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:not([download]):hover::before{translate:2px -50%}& details:not(.nt details)>summary:hover::after,& :is(.clist,.tlist,.schools,.fl,.lst)>li>a:hover::after{background-color:color-mix(in srgb,var(--lk) 20%,transparent)}}
 & :is(.clist,.tlist,.schools,.fl,.lst)>li>a:active{background:color-mix(in srgb,var(--lk) 14%,transparent)}
 /* parts that open in place */
 & details:not(.nt details)>summary{position:relative;list-style:none;cursor:pointer;padding-right:54px!important;-webkit-tap-highlight-color:transparent;&::-webkit-details-marker{display:none}&::before{rotate:90deg}&:active::after{background-color:color-mix(in srgb,var(--lk) 26%,transparent)}}
-& details[open]>summary::before{rotate:-90deg}
+& details[open]:not(.nt details)>summary::before{rotate:-90deg}
 /* links inside words */
 & :is(p,dd,td,figcaption,li>span,.po li,.books li,.lst li,.nt-list li,.jr li,ol li)>a:not([class],[role=button],nav *){color:var(--lk);text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--lk) 45%,transparent);text-underline-offset:3px;&:hover{text-decoration-color:currentColor}}
 & .crumb a{text-decoration:none!important}
@@ -279,7 +279,7 @@ main :is(.rail,.side){background:var(--gl);border-color:transparent;box-shadow:v
 main .seg button:is([aria-pressed=true],[aria-selected=true]){box-shadow:inset 0 0 0 .5px rgba(255,255,255,.8),inset 0 -6px 8px -7px rgba(60,90,140,.3),0 0 0 .5px rgba(20,24,34,.08),0 3px 9px -3px rgba(20,24,34,.32)}
 [data-theme=dark] & main .seg button:is([aria-pressed=true],[aria-selected=true]){background:linear-gradient(180deg,#6b6e78,#4b4e57);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.16),inset 0 1px 1px -.5px rgba(255,255,255,.5),0 3px 9px -3px rgba(0,0,0,.7)}
 /* round arrows are drops */
-main :is(.clist,.tlist,.schools,.fl,.lst,.rlist)>li>a::after,main details>summary::after,main .tc::after{background-image:var(--drop);box-shadow:var(--drop-sh)}
+main :is(.clist,.tlist,.schools,.fl,.lst,.rlist)>li>a::after,main details:not(.nt details)>summary::after,main .tc::after{background-image:var(--drop);box-shadow:var(--drop-sh)}
 /* buttons on pictures */
 .uni .sx{border:0;border-radius:99px;background:linear-gradient(180deg,rgba(255,255,255,.17),rgba(255,255,255,.07));box-shadow:inset 0 0 0 .5px rgba(255,255,255,.32),inset 0 1.5px 1px -.5px rgba(255,255,255,.55),inset 0 -1.5px 1px -1px rgba(255,255,255,.3);backdrop-filter:blur(12px) saturate(1.6);-webkit-backdrop-filter:blur(12px) saturate(1.6);transition:color .25s,scale .25s var(--ease)}
 .uni .sx:active,.acl:active{scale:.97}
@@ -301,3 +301,51 @@ html[data-theme=dark] body.sl .tabbar,html body.sl .tabbar[data-over=dark]{:is(a
 @media(max-width:560px){html body.sl .nt-bar{gap:8px}html body.sl .nt-bar .seg button{font-size:.84rem;letter-spacing:-.02em}html body.sl .nt-bar>.btn{padding-inline:12px}}
 @media(min-width:800px) and (max-width:1080px){html body.sl .uni .fx-n{max-width:58vw}html body.sl .uni .ur{max-width:20ch}html body.sl .uni .ut .row{max-width:64vw}}
 @media screen and (max-width:1080px){html body.sl .nt-bar~* .lrail,html body.sl .nt-bar~.lrail,html body.sl .lg0>.lrail:first-child{margin-top:20px}}
+
+/* Sliding glass (27 December 2026): one drop of glass lies under the chosen part and slides to the next one, see glide() in app.js.
+   It can be pushed with a finger. Without the script, the chosen part keeps its own plate. */
+::view-transition-old(tabs){display:none}
+::view-transition-new(tabs){animation:none}
+@media screen{html body.sl{
+[data-glide=fit]{touch-action:pan-y}
+[data-glide]{isolation:isolate;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;--dr:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,255,255,.8));--dr-s:inset 0 0 0 .5px rgba(255,255,255,.7),inset 0 -8px 14px -9px rgba(50,84,140,.2),0 0 0 .5px rgba(20,24,34,.05),0 5px 18px -5px rgba(20,24,34,.24);--dr-c:rgba(255,255,255,.46);--dr-l:inset 0 0 0 .5px rgba(255,255,255,.8),inset 0 1px 5px rgba(255,255,255,.8),inset 0 0 18px 2px rgba(255,255,255,.55),inset 0 -10px 18px -10px rgba(50,84,140,.24),0 0 0 .5px rgba(20,24,34,.07),0 12px 34px -8px rgba(20,24,34,.3)}
+[data-theme=dark] & [data-glide],[data-glide][data-over=dark],.play.dark [data-glide],[data-theme=dark] [data-glide],.idee:not([data-lang=r]) [data-glide],&.hub .acn [data-glide]{--dr:linear-gradient(180deg,rgba(255,255,255,.23),rgba(255,255,255,.14));--dr-s:inset 0 0 0 .5px rgba(255,255,255,.12),inset 0 1px 4px rgba(255,255,255,.14),0 5px 18px -5px rgba(0,0,0,.5);--dr-c:rgba(255,255,255,.14);--dr-l:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 5px rgba(255,255,255,.26),inset 0 0 18px 2px rgba(255,255,255,.1),0 12px 34px -8px rgba(0,0,0,.65)}
+[data-glide]{position:relative}
+.tabbar[data-glide]{position:fixed}
+[data-glide]::before{content:"";position:absolute;z-index:0;left:0;top:0;width:var(--gw,0);height:var(--gh,0);translate:var(--gx,0) var(--gy,0);scale:var(--gs,1) var(--gt,1);opacity:var(--go,0);border-radius:99px;pointer-events:none;background:var(--dr-c) var(--dr);box-shadow:var(--dr-s);transition:opacity .3s,box-shadow .45s,background-color .45s}
+[data-glide][data-held]::before{background:var(--dr-c);box-shadow:var(--dr-l)}
+[data-glide]>:is(a,button){position:relative;z-index:1;-webkit-user-drag:none}
+[data-glide]>:is(a,button):is([aria-current],[aria-pressed],[aria-selected]):is([aria-current],[aria-pressed=true],[aria-selected=true]){background:none!important;box-shadow:none!important}
+:is(.play.dark,.idee:not([data-lang=r])) [data-glide]>button[aria-pressed=true]{color:#fff!important}
+.tabbar[data-glide]>:is(a,button)>*{transition:scale .45s var(--ease)}
+.tabbar[data-glide][data-held]>.near{>.ic{scale:1.12}>span{scale:1.02}}
+[data-glide][data-held]>:is(a,button):active{scale:1}
+[data-glide][data-held]>.near{color:var(--tx)}
+.tabbar[data-over=dark][data-held]>.near{color:#fff}
+/* sliders: the handle is a drop too. It turns clear while it is moved. */
+input[type=range]{touch-action:pan-y;
+&::-webkit-slider-thumb{width:38px;height:26px;border-radius:99px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.86));box-shadow:inset 0 0 0 .5px #fff,inset 0 -7px 9px -8px rgba(50,84,140,.5),0 0 0 .5px rgba(20,24,34,.14),0 4px 10px -3px rgba(20,24,34,.42);transition:scale .28s var(--ease),background-color .2s,box-shadow .2s}
+&::-moz-range-thumb{width:38px;height:26px;border-radius:99px;background:linear-gradient(180deg,#fff,rgba(255,255,255,.86));box-shadow:inset 0 0 0 .5px #fff,inset 0 -7px 9px -8px rgba(50,84,140,.5),0 0 0 .5px rgba(20,24,34,.14),0 4px 10px -3px rgba(20,24,34,.42)}
+&:active::-webkit-slider-thumb{scale:1.22 1.16;background:rgba(255,255,255,.34);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.95),inset 1.5px 2px 2px -1px #fff,inset -1.5px -2px 2px -1px #fff,inset 0 0 8px 1px rgba(255,255,255,.7),0 0 0 .5px rgba(20,24,34,.22),0 9px 20px -6px rgba(20,24,34,.5)}
+&:active::-moz-range-thumb{background:rgba(255,255,255,.34);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.95),inset 0 0 8px 1px rgba(255,255,255,.7),0 0 0 .5px rgba(20,24,34,.22),0 9px 20px -6px rgba(20,24,34,.5)}}
+}
+@media(min-width:800px) and (max-width:1080px){html body.sl .tabbar[data-glide]{--dr:linear-gradient(180deg,rgba(255,255,255,.23),rgba(255,255,255,.14));--dr-s:inset 0 0 0 .5px rgba(255,255,255,.12),inset 0 1px 4px rgba(255,255,255,.14),0 5px 18px -5px rgba(0,0,0,.5);--dr-c:rgba(255,255,255,.14);--dr-l:inset 0 0 0 .5px rgba(255,255,255,.2),inset 0 1px 5px rgba(255,255,255,.26),inset 0 0 18px 2px rgba(255,255,255,.1),0 12px 34px -8px rgba(0,0,0,.65)}html body.sl .tabbar[data-glide][data-held]>.near{color:#fff}}
+}
+@media screen{html body.sl{
+/* every part of the floating bar is as wide as its word, so the drop has room around it */
+@media(max-width:799px){.tabbar{display:flex;--gl-in:inset 0 0 0 .5px rgba(255,255,255,.5),inset 0 1px 6px rgba(255,255,255,.7);>:is(a,button){flex:1 1 auto;padding-inline:4px}}
+.tabbar[data-over=dark],[data-theme=dark] & .tabbar{--gl-in:inset 0 0 0 .5px rgba(255,255,255,.13),inset 0 1px 5px rgba(255,255,255,.12)}}
+/* the app and the profile, offered once on the first page: a slim strip of glass */
+.wel{position:fixed;z-index:45;right:24px;bottom:24px;display:flex;align-items:center;gap:4px;padding:5px;border-radius:99px;--tx:#f5f5f7;--t2:#b9b9c0;--ink:#f5f5f7;--on:#0b0b0d;color:#f5f5f7;background:rgba(34,36,43,.74);box-shadow:inset 0 0 0 .5px color-mix(in srgb,#fff 26%,transparent),0 0 0 .5px rgba(20,24,34,.08),0 18px 48px -16px rgba(0,0,0,.5);backdrop-filter:blur(28px) saturate(1.8);-webkit-backdrop-filter:blur(28px) saturate(1.8);animation:wel .8s var(--ease) both;transition:opacity .3s,translate .3s;&.off{opacity:0;translate:0 14px}
+button{border:0;color:inherit;min-height:44px;padding:0 15px;border-radius:99px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:620;font-size:.9rem;letter-spacing:-.01em;white-space:nowrap;background:color-mix(in srgb,var(--tx) 8%,transparent);transition:scale .25s var(--ease),background .2s;&:active{scale:.96}.ic{width:18px;height:18px;flex:none}}
+[data-w=app]{background:var(--ink);color:var(--on)}
+.w-x{width:44px;padding:0;background:none;color:var(--t2)}}
+@media(max-width:799px){.wel{left:14px;right:14px;max-width:480px;margin-inline:auto;bottom:calc(max(12px,env(safe-area-inset-bottom) - 6px) + 75px);[data-w]{flex:1 1 auto}.w-x{flex:none}}}
+@media(max-width:360px){.wel [data-w]{padding-inline:8px;font-size:.82rem;.ic{display:none}}.w-two .btn{padding-inline:8px;font-size:.84rem}.wel .w-x{width:36px}}
+.w-two{display:flex;gap:8px;margin-bottom:18px;.btn{flex:1 1 auto;white-space:nowrap;justify-content:center}}
+.w-h{display:flex;gap:16px;align-items:center;img{border-radius:14px;flex:none}h2,p{margin:0}p{margin-top:4px;line-height:1.35}}
+.w-s{list-style:none;margin:6px 0 0;padding:0;counter-reset:w;li{counter-increment:w;display:flex;gap:14px;align-items:baseline;padding:12px 0;margin:0;border-top:1px solid color-mix(in srgb,var(--tx) 10%,transparent)}li::before{content:counter(w);flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:650;font-size:.88rem;background:color-mix(in srgb,var(--tx) 10%,transparent)}}
+}}
+@keyframes wel{from{opacity:0;translate:0 26px;scale:.97}}
+@media(prefers-reduced-motion:reduce){html body.sl .wel{animation:none}}
+@media(prefers-reduced-transparency:reduce),(prefers-contrast:more){html body.sl .wel{background:#22242b;backdrop-filter:none;-webkit-backdrop-filter:none}}
