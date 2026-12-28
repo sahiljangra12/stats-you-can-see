@@ -123,4 +123,24 @@ def path():
     W_=[(60,215),(60,120),(130,120),(130,45),(235,45),(235,165),(165,165),(165,215),(330,215),(330,100)]
     return [line(W_,K,26),line(W_,B,4),f'<rect x="312" y="82" width="36" height="36" rx="9" fill="{G}"/>',dot(235,110,15,R),dot(235,117,4.5,"#101114")]
 def flash(): return [f'<rect x="{x-24}" y="{y}" width="48" height="7" rx="3.5" fill="{c}"/>' for x,y,c in ((70,40,S),(70,205,S),(150,205,B),(245,40,B),(340,205,B))]+[line([(70,203),(70,49)],G,5),line([(150,203),(245,49),(340,203)],G,5)]
-COVERS=dict(m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def machines():
+    import random; r=random.Random(3); o=[]; H=[0]*13
+    for _ in range(330): H[sum(r.random()<.5 for _ in range(12))]+=1
+    for i in range(8): o+=[dot(200+(j-i/2)*26,20+i*15,2.6,K) for j in range(i+1)]
+    for i,n in enumerate(H): o+=[dot(200+(i-6)*26,232-q*8.6,3.9,G if i in(5,6,7) else B) for q in range(round(n/6))]
+    return o
+def downhill():
+    o=[f'<ellipse cx="236" cy="142" rx="{34+i*27}" ry="{13+i*15}" fill="none" stroke="{B}" stroke-width="1.7" stroke-opacity="{.9-i*.11:.2f}" transform="rotate(-18 236 142)"/>' for i in range(7)]; W_=[(58,46),(104,120),(158,104),(190,143),(216,136),(236,142)]
+    return o+[line(W_,G,3.6)]+[dot(x,y,5,G) for x,y in W_[:-1]]+[dot(*W_[-1],9.5,R)]
+def doors():
+    o=[]
+    for x,n,c in ((62,100,R),(222,39,B)): o+=[f'<path d="M{x} 226V74a58 52 0 0 1 116 0V226" fill="none" stroke="{S}" stroke-width="3"/>']+[dot(x+13+i%10*10,216-i//10*10,3.3,c if i<n/10 else K) for i in range(100)]
+    return o+[text(120,46,"9.9%",R,20),text(280,46,"3.9%",B,20)]
+def digits1():
+    n=[68,37,29,19,24,16,9,9,7]; L_=[math.log10(1+1/d)*218 for d in range(1,10)]; X=lambda i:42+i*39.5; o=[f'<rect x="{X(i)-14}" y="{214-v*2.65:.1f}" width="28" height="{v*2.65:.1f}" rx="5" fill="{B}" fill-opacity="{1-.07*i:.2f}"/>'+text(X(i),236,str(i+1),S,15) for i,v in enumerate(n)]
+    return o+[line([(X(i),214-v*2.65) for i,v in enumerate(L_)],G,2)]+[dot(X(i),214-v*2.65,4.6,G) for i,v in enumerate(L_)]
+def loaves():
+    D=[96,88,92,99,118,146,78,101,90,97,98,113,139,82]; Q=[104,96,99,104,119,149,84]*2; o=[]
+    for i,(d,q) in enumerate(zip(D,Q)): x=24+i*25.6; s=min(d,q); o.append(f'<rect x="{x:.1f}" y="{228-s*1.35:.1f}" width="20" height="{s*1.35:.1f}" rx="4" fill="{B}"/>'); o.append(f'<rect x="{x:.1f}" y="{228-q*1.35:.1f}" width="20" height="{(q-d)*1.35:.1f}" rx="3" fill="{G}" fill-opacity=".9"/>') if q>d else None
+    return o
+COVERS=dict(s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

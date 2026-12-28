@@ -1,5 +1,13 @@
 # Changelog
 
+## 28 December 2026, branch `academy-batch-3`
+
+**Added**: five lessons of the Academy: random variables, calculus of many variables, how science works, doubt as a tool, the whole path of a data project. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 34 of 90 lessons are finished.
+
+**Fixed**: the page of an experiment without a concept page no longer shows the empty heading “Look up”.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 28 December 2026, branch `academy-batch-2`
 
 **Added**: the first lessons of five schools: calculus, looking before testing, probability and Bayes’ theorem, thinking in steps with Python, starting from the ground. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages.

@@ -17,7 +17,7 @@ def bloom(im,g=.55,lo=205):
     b=q*m; sat=np.minimum(b,cv2.GaussianBlur(q,(0,0),3)*3); o=cv2.GaussianBlur(sat,(0,0),3)*1.2+cv2.GaussianBlur(sat,(0,0),12)*2.2+cv2.GaussianBlur(sat,(0,0),40)*3.5; o=cv2.resize(o*g,(im.shape[1],im.shape[0]),interpolation=cv2.INTER_CUBIC); return cv2.add(im,np.clip(o,0,255).astype(np.uint8))
 def plate(n):
     if n not in _P:
-        p=cv2.imread(str(D/f"plates/{n}.png")); p=p if p is not None else cv2.resize(cv2.imread(str(D/f"plates/t_{n}.png")),(2112,1188)); _P[n]=p if n in("tub","penguins","pool") else bloom(p)
+        p=cv2.imread(str(D/f"plates/{n}.png")); p=p if p is not None else cv2.resize(cv2.imread(str(D/f"plates/t_{n}.png")),(2112,1188)); _P[n]=p if n in("tub","penguins","pool","fog_","bread") else bloom(p)
     return _P[n]
 def _ground():
     y,x=np.mgrid[0:H,0:W].astype(np.float32); r=((x-W*.5)/(W*.75))**2+((y-H*.42)/(H*.8))**2; g=np.clip(1-r*.55,0,1); rn=np.random.default_rng(1).normal(0,.55,(H,W))

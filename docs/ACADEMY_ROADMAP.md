@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 29 of 90 lessons are finished, at least two in each school. 61 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 34 of 90 lessons are finished, at least two in each school. 56 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -40,7 +40,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | m6 | Eigenvectors: the directions that survive | 2 | m5 | ready |
 | m7 | Singular value decomposition | 3 | m6 | ready |
 | m8 | Calculus of one variable | 1 | m3 | ready |
-| m9 | Calculus of many variables | 2 | m5, m8 | planned |
+| m9 | Calculus of many variables | 2 | m5, m8 | ready |
 | m10 | Differential equations and mathematical models | 3 | m6, m8 | planned |
 | m11 | Optimization | 3 | m9 | planned |
 | m12 | Information, entropy and KL divergence | 3 | s2, m8 | planned |
@@ -51,7 +51,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | s1 | Looking before testing | 1 |  | ready |
 | s2 | Probability and Bayes’ theorem | 1 | m3 | ready |
-| s3 | Random variables and distributions | 2 | s2, m8 | planned |
+| s3 | Random variables and distributions | 2 | s2, m8 | ready |
 | s4 | Large numbers and the bell curve | 2 | s3 | planned |
 | s5 | Sampling and estimation | 2 | s4 | planned |
 | s6 | Maximum likelihood | 3 | s3, m9 | planned |
@@ -66,7 +66,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| r1 | How science works, and which problems matter | 1 |  | planned |
+| r1 | How science works, and which problems matter | 1 |  | ready |
 | r2 | From curiosity to a hypothesis | 1 | r1 | planned |
 | r3 | Reviewing what is known | 3 | r2, s7 | planned |
 | r4 | Observational design and measurement | 2 | r2, s1 | planned |
@@ -98,7 +98,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| d1 | The whole path of a data project | 1 | s1, c1 | planned |
+| d1 | The whole path of a data project | 1 | s1, c1 | ready |
 | d2 | Cleaning and exploring | 1 | d1 | planned |
 | d3 | Features and leaks | 2 | d2 | planned |
 | d4 | Learning from examples | 3 | d3, s9 | planned |
@@ -157,7 +157,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | t1 | Starting from the ground | 1 |  | ready |
-| t2 | Doubt as a tool | 1 |  | planned |
+| t2 | Doubt as a tool | 1 |  | ready |
 | t3 | How we fool ourselves | 1 | t2 | ready |
 | t4 | How knowledge changes | 2 | t2 | ready |
 | t5 | Having ideas worth testing | 2 | t1 | planned |

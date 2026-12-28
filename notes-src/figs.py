@@ -314,3 +314,28 @@ def _(a):
 def _(a):
     g=lambda v:1/np.sqrt(1-v*v); t=1917/(.9952*299.792458)/2.197; w=[563*np.exp(-t),563*np.exp(-t/((g(.9952)+g(.989))/2)),412]; assert [round(v) for v in w]==[30,399,412]
     a.barh([2,1,0],w,.6,color=[MUT,B,C],alpha=.85); [a.text(v+6,y,f"{v:.0f}",va="center",weight="bold",color=INK) for v,y in zip(w,(2,1,0))]; a.set_yticks([2,1,0],["one time for all","slow clocks","counted"]); a.set_xlim(0,470); bare(a,"muons in an hour near the sea",None,True)
+@fig("shapes",h=2.3)
+def _(a):
+    from math import exp,factorial
+    k=np.arange(6); n=[109,65,22,3,1,0]; e=[200*exp(-.61)*.61**i/factorial(i) for i in k]; assert round(e[0],1)==108.7; a.bar(k,n,.66,color=B,alpha=.8); a.plot(k,e,color=C,lw=1.2,ls=":"); a.scatter(k,e,s=44,color=C,zorder=4,lw=0); [a.text(i+.12,v+5,str(v),color=INK,weight="bold",ha="left") for i,v in zip(k,n)]; a.set_ylim(0,122); a.set_xlim(-.5,5.5); bare(a,"deaths in one corps in one year","corps-years",True)
+@fig("downhill",h=2.4)
+def _(a):
+    H=np.array([[2.,1],[1,6]]); f=lambda p:.5*p@H@p; R_=np.linspace(.005,.345,300); V=[]
+    for r in R_:
+        p=np.array([2.,1])
+        for _ in range(50): p=p-r*H@p
+        V.append(max(f(p),1e-13))
+    b=2/np.linalg.eigvalsh(H)[1]; assert round(b,2)==.32; a.semilogy(R_,V,color=B,lw=2.5); a.axhline(9,color=MUT,lw=1.2,ls="--"); a.text(.005,22,"height at the start",color=MUT); a.axvline(b,color=C,lw=1.6); a.text(b-.004,1e3,"border 0.32",color=C,ha="right",weight="bold"); a.set_ylim(1e-13,1e6); a.set_yticks([1e-12,1e-6,1],["$10^{-12}$","$10^{-6}$","1"]); a.minorticks_off(); bare(a,"step size","height after 50 steps",True)
+@fig("science",h=2.6)
+def _(a):
+    Y=[1841,1842,1843,1844,1845,1846]; f=[237/3036,518/3287,274/3060,260/3157,241/3492,459/4010]; s=[86/2442,202/2659,164/2739,68/2956,66/3241,105/3754]
+    a.axvspan(1847.37,1848.5,color=GRID,alpha=.45,lw=0); a.text(1847.9,17.2,"washing",ha="center",color=INK)
+    a.plot(Y,np.array(f)*100,color=C,lw=2.4,marker="o",ms=5); a.plot(Y,np.array(s)*100,color=B,lw=2.4,marker="o",ms=5); a.plot([1846,1848],[f[-1]*100,45/3556*100],color=C,lw=1.6,ls=":"); a.plot([1846,1848],[s[-1]*100,1.33],color=B,lw=1.6,ls=":"); a.scatter([1848],[45/3556*100],s=40,color=C,zorder=5,lw=0); a.scatter([1848],[1.33],s=70,facecolors="none",edgecolors=B,lw=1.6,zorder=6)
+    a.text(1843.4,10.4,"first clinic",color=C,weight="bold"); a.text(1844.1,3.9,"second clinic",color=B,weight="bold"); a.set_ylim(0,18.5); a.set_xlim(1840.6,1848.6); a.set_xticks([1841,1843,1845,1848]); bare(a,None,"mothers who died, %",True)
+@fig("doubt",h=2.3)
+def _(a):
+    d=np.arange(1,10); n=[68,37,29,19,24,16,9,9,7]; e=218*np.log10(1+1/d); a.bar(d,n,.68,color=B,alpha=.8); a.plot(d,e,color=C,lw=1.2,ls=":"); a.scatter(d,e,s=40,color=C,zorder=4,lw=0); a.set_xticks(d); a.set_ylim(0,75); bare(a,"first digit","countries and areas",True)
+@fig("project",h=2.3)
+def _(a):
+    r=np.random.default_rng(5); day=np.arange(730); w=day%7; q=(100+np.array([0,-8,-5,0,15,45,-20])[w]+.02*day+r.normal(0,12,730)).round(); o=day<550; X=np.column_stack([w==k for k in range(7)]+[day]).astype(float); m=X@np.linalg.lstsq(X[o],q[o],rcond=None)[0]
+    x=np.arange(-15,36); y=[(4*np.minimum(m[~o]+k,q[~o])-(m[~o]+k)).mean() for k in x]; assert round(y[15],1)==331.5 and round(y[23],1)==334.2; a.plot(x,y,color=B,lw=2.5); a.scatter([0,8],[y[15],y[23]],s=46,color=[MUT,C],zorder=4,lw=0); a.text(-1,y[15]+1.2,"the forecast: 331.5",ha="right",color=MUT); a.text(9,y[23]+1.6,"eight more: 334.2",color=C,weight="bold"); a.set_ylim(306,340); a.set_xlim(-15,35); bare(a,"loaves beyond the forecast","earned per day",True)
