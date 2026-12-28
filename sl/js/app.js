@@ -74,3 +74,38 @@ $$("[data-shelf]").forEach(b=>{const t=b.firstElementChild,n=el(`<div class="sb0
 const dark=n=>{for(;n;n=n.parentElement){const m=getComputedStyle(n).backgroundColor.match(/[\d.]+/g);if(m&&(m.length<4||+m[3]>.6)){const k=getComputedStyle(n).backgroundColor.startsWith("color(")?255:1;return (m[0]*.299+m[1]*.587+m[2]*.114)*k<110;}}return false;};
 const bar=()=>{w=0;if(!mq.matches)return t.removeAttribute("data-over");const r=t.getBoundingClientRect(),y=r.top+r.height/2;let n=0;for(const x of [.12,.5,.88]){const e=document.elementsFromPoint(r.left+r.width*x,y).find(e=>!t.contains(e)&&!e.closest("dialog"));n+=dark(e||document.body)?1:-1;}t.toggleAttribute("data-over",n>0);if(n>0)t.dataset.over="dark";};
 const ask=()=>{w||(w=setTimeout(bar,90));};if(t){addEventListener("scroll",ask,{passive:true});addEventListener("resize",ask);addEventListener("load",ask);new MutationObserver(ask).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});ask();}}
+/* the drop of glass that slides under bars and switches. Both of its ends hang on springs, the front one is faster, so it stretches like a liquid. A finger can push it; where it is let go, that part is chosen. */
+{const G=new WeakMap(),SEL=".seg,.tabbar,.acn .wrap",LIM=(v,a,b)=>Math.min(b,Math.max(a,v));
+const glide=(box,key)=>{if(G.has(box))return;let L=0,R=0,vl=0,vr=0,Y=0,H=0,T=null,raf=0,last=0,held=false,shown=false,goal=null;
+const items=()=>[...box.children].filter(e=>e.matches("a:not(.acb),button")&&e.offsetWidth),
+now=()=>{const c=items().filter(e=>key?e.hasAttribute("aria-current"):e.getAttribute("aria-pressed")==="true"||e.getAttribute("aria-selected")==="true");return c.length===1?c[0]:null;},
+at=e=>({l:e.offsetLeft,r:e.offsetLeft+e.offsetWidth,y:e.offsetTop,h:e.offsetHeight}),
+put=()=>{const w=T?T.r-T.l:R-L,s=LIM(Math.abs(R-L-w)/Math.max(w,1),0,1),k=held?(key==="tabs"?1.1:1.03):1,S=box.style;S.setProperty("--gx",L.toFixed(2)+"px");S.setProperty("--gw",Math.max(8,R-L).toFixed(2)+"px");S.setProperty("--gy",Y.toFixed(2)+"px");S.setProperty("--gh",H.toFixed(2)+"px");S.setProperty("--gs",held&&key==="tabs"?"1.12":"1");S.setProperty("--gt",(k*(1-s*.2)).toFixed(3));S.setProperty("--go",shown?"1":"0");},
+step=t=>{let d=Math.min(.05,(t-last)/1000||.016);last=t;const right=T.l+T.r>L+R,a=held?900:430,b=held?520:215,kl=right?b:a,kr=right?a:b;for(;d>0;d-=.004){vl+=((T.l-L)*kl-vl*1.62*Math.sqrt(kl))*.004;vr+=((T.r-R)*kr-vr*1.62*Math.sqrt(kr))*.004;L+=vl*.004;R+=vr*.004;}Y+=(T.y-Y)*.28;H+=(T.h-H)*.28;
+if(!held&&Math.abs(T.l-L)+Math.abs(T.r-R)+Math.abs(T.y-Y)<.3&&Math.abs(vl)+Math.abs(vr)<4){L=T.l;R=T.r;Y=T.y;H=T.h;vl=vr=0;raf=0;put();return;}put();raf=requestAnimationFrame(step);},
+run=()=>{if(!raf){last=performance.now();raf=requestAnimationFrame(step);}},
+to=(e,jump)=>{if(!e){shown=false;put();return;}T=at(e);if(!shown||jump||calm()){cancelAnimationFrame(raf);raf=0;L=T.l;R=T.r;Y=T.y;H=T.h;vl=vr=0;shown=true;put();}else run();},
+home=j=>{goal=null;to(now(),j);};
+/* pushing it with a finger or the mouse */
+let id=null,x0=0,y0=0,drag=false,mute=0,hot=null;
+const near=x=>{let b=null,m=1e9;for(const e of items()){const q=Math.abs(e.offsetLeft+e.offsetWidth/2-x);if(q<m){m=q;b=e;}}return b;},
+X=e=>e.clientX-box.getBoundingClientRect().left-box.clientLeft+box.scrollLeft,
+mark=e=>{if(hot===e)return;hot?.classList.remove("near");hot=e;e?.classList.add("near");},
+hold=v=>{held=v;box.toggleAttribute("data-held",v);if(!v)mark(null);if(shown)put();},
+one=()=>{const a=items();return a.length>1&&a.every(e=>e.offsetTop===a[0].offsetTop)&&box.scrollWidth<=box.clientWidth+2;},
+follow=e=>{const x=X(e),b=near(x),a=items(),w=b.offsetWidth,lo=a[0].offsetLeft,hi=a.at(-1).offsetLeft+a.at(-1).offsetWidth,l=LIM(x-w/2,lo,hi-w);mark(b);T={l,r:l+w,y:b.offsetTop,h:b.offsetHeight};if(!shown){L=T.l;R=T.r;Y=T.y;H=T.h;shown=true;}if(calm()){L=T.l;R=T.r;put();}else run();};
+box.addEventListener("pointerdown",e=>{if(e.button||id!==null||!items().length)return;id=e.pointerId;x0=e.clientX;y0=e.clientY;drag=false;const b=e.target.closest("a,button");if(b&&b===now()&&one()){hold(true);mark(b);}});
+box.addEventListener("pointermove",e=>{if(e.pointerId!==id)return;if(!drag){if(Math.abs(e.clientX-x0)<7||!one())return;drag=true;try{box.setPointerCapture(id);}catch{}hold(true);}follow(e);});
+const end=(e,ok)=>{if(e.pointerId!==id)return;id=null;const b=hot,was=drag;drag=false;hold(false);if(!was)return void(shown&&run());mute=performance.now()+350;if(ok&&b&&Math.abs(e.clientY-y0)<90&&b!==now()){goal=b;to(b);b.click();}else home();};
+box.addEventListener("pointerup",e=>end(e,true));box.addEventListener("pointercancel",e=>end(e,false));
+box.addEventListener("dragstart",e=>e.preventDefault());
+box.addEventListener("click",e=>{if(e.isTrusted&&e.detail&&performance.now()<mute){e.preventDefault();e.stopImmediatePropagation();return;}const b=e.target.closest("a,button");if(!key||!b||e.metaKey||e.ctrlKey||e.shiftKey||e.button||!items().includes(b))return;goal=b;to(b);if(b.matches("button"))setTimeout(()=>{const d=D.querySelector("dialog[open]");d?d.addEventListener("close",()=>home(),{once:true}):home();},80);},true);
+/* the choice changed, the size changed, the page came back */
+new MutationObserver(m=>{if(goal&&key&&!m.some(x=>x.type==="attributes"))return;if(!drag)home();}).observe(box,{subtree:true,childList:true,attributes:true,attributeFilter:["aria-pressed","aria-selected","aria-current"]});
+const ro=new ResizeObserver(()=>{box.dataset.glide=box.scrollWidth>box.clientWidth+2?"":"fit";if(!drag&&!raf)to(goal||now(),true);});ro.observe(box);items().forEach(e=>ro.observe(e));
+if(key){addEventListener("pageshow",e=>{if(e.persisted)home(true);});addEventListener("pagehide",()=>{if(shown)try{sessionStorage.setItem("glide-"+key,JSON.stringify([L,R,box.clientWidth,Date.now()]));}catch{}});}
+G.set(box,1);box.dataset.glide="";home(true);
+/* the last page left the drop somewhere: go on from there, if nothing was painted yet */
+if(key&&shown&&!calm()&&!performance.getEntriesByType("paint").length)try{const s=JSON.parse(sessionStorage.getItem("glide-"+key));if(s&&Date.now()-s[3]<4000&&Math.abs(s[2]-box.clientWidth)<2){L=s[0];R=s[1];put();run();}}catch{}};
+const all=n=>{if(n.matches?.(SEL))start(n);n.querySelectorAll?.(SEL).forEach(start);},start=b=>glide(b,b.matches(".tabbar")?"tabs":b.closest(".acn")?"acn":"");
+all(D.body);new MutationObserver(m=>{for(const r of m)for(const n of r.addedNodes)if(n.nodeType===1)all(n);}).observe(D.body,{childList:true,subtree:true});}
