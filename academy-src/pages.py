@@ -139,5 +139,5 @@ def build(B):
         (ND/f'{e["slug"]}.ipynb').write_text(json.dumps(dict(nbformat=4,nbformat_minor=5,metadata=dict(kernelspec=dict(display_name="Python 3",language="python",name="python3"),language_info=dict(name="python")),cells=cs),ensure_ascii=False,indent=1),encoding="utf-8")
 def purl(p): return "https://doi.org/"+p["doi"] if p.get("doi") else "https://arxiv.org/abs/"+p["arxiv"]
 def paper(k,h=3):
-    p=PA.P[k]; kind=dict(journal="Journal article",conference="Conference paper, linked as preprint",preprint="Preprint, not peer reviewed")[p["kind"]]
+    p=PA.P[k]; kind=dict(journal="Journal article",conference="Conference paper, linked as preprint" if p.get("arxiv") else "Conference paper",preprint="Preprint, not peer reviewed")[p["kind"]]
     return f'<article class="pap" id="p-{k}"><h{h}><a href="{purl(p)}" rel="noopener">{esc(p["t"])}</a></h{h}><p class="small t2">{esc(p["a"])} {esc(p["v"])}, {p["y"]}. {kind}.</p><p><b>They say:</b> {p["say"]}</p><p><b>Read with this question:</b> {p["look"]}</p></article>'
