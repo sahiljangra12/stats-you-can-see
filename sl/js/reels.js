@@ -33,8 +33,14 @@ $("[data-g=up]").disabled=n===1;$("[data-g=down]").disabled=n>LAST;history.repla
 if(n>LAST){const s=st(),w=Object.keys(s.w).length,r=Object.values(s.q).filter(a=>a.ok).length;$("#rz-n").textContent=`${w} of 29 watched, ${r} ${r===1?"question":"questions"} right`;soundFace();return;}
 up(s=>{s.last=n;});const v=take(n,[n]);if(v.bad){v.bad=false;v.load();}if(v.currentTime>0&&v.readyState)v.currentTime=0;$(".re",at(n)).hidden=true;line(0);if(v.readyState<2)setTimeout(()=>{if(cur===n&&v.readyState<2&&!v.bad)busy(n,true);},400);play();near=setTimeout(around,1500);
 if("mediaSession" in navigator)try{navigator.mediaSession.metadata=new MediaMetadata({title:at(n).dataset.t,artist:"Datawise",album:"Reels",artwork:[{src:new URL(`reels/img/${n}.jpg`,root).href,sizes:"720x1280",type:"image/jpeg"}]});}catch(e){}};
-const go=(n,jump)=>{n=Math.max(1,Math.min(LAST+1,n));feed.scrollTo({top:at(n).offsetTop,behavior:jump||calm()?"instant":"smooth"});};
-const eye=new IntersectionObserver(E=>E.forEach(e=>{if(e.intersectionRatio>.6)enter(+e.target.dataset.n);}),{root:feed,threshold:[.61]});
+/* The place of the feed decides which film plays. Safari can move a snapping feed by itself while the page is still being built, or stop a scroll halfway. So for a moment after the start and after every jump the feed is put back to where it was sent, unless a finger has taken over. */
+let aim=0,guard=0,check=0,rest=0;const place=()=>feed.scrollTop/Math.max(1,feed.clientHeight),put=n=>feed.scrollTo({top:at(n).offsetTop,behavior:"instant"});
+const go=(n,jump)=>{n=Math.max(1,Math.min(LAST+1,n));const quick=jump||calm();aim=n;clearTimeout(check);if(quick){put(n);guard=performance.now()+700;}else{guard=0;feed.scrollTo({top:at(n).offsetTop,behavior:"smooth"});}check=setTimeout(home,quick?250:1600);};
+const home=()=>{if(aim&&Math.abs(place()-(aim-1))>.01)put(aim);see();};
+const see=()=>{const p=place(),n=Math.round(p)+1;if(aim&&n!==aim&&performance.now()<guard)return put(aim);if(n!==cur&&n>=1&&n<=LAST+1&&Math.abs(p-(n-1))<.39)enter(n);};
+const eye=new IntersectionObserver(see,{root:feed,threshold:[.61]});
+feed.addEventListener("scroll",()=>{clearTimeout(rest);rest=setTimeout(see,130);},{passive:true});
+["touchstart","pointerdown"].forEach(t=>feed.addEventListener(t,()=>{aim=0;clearTimeout(check);},{passive:true}));
 /* the size of the window changes: stay with the same film */
 let rs;new ResizeObserver(()=>{clearTimeout(rs);if(cur)rs=setTimeout(()=>{if(Math.abs(feed.scrollTop-at(cur).offsetTop)>2)go(cur,true);},60);}).observe(feed);
 /* ---- the question */
@@ -88,4 +94,4 @@ D.addEventListener("visibilitychange",()=>{const v=now();if(!v)return;if(D.hidde
 addEventListener("pagehide",()=>pool.forEach(v=>v.pause()));addEventListener("sl:change",e=>{if(e.detail==="marks"||e.detail==="reels")paint();});
 addEventListener("hashchange",()=>{const n=+location.hash.slice(1);if(n>=1&&n<=LAST&&n!==cur)go(n,true);});
 /* ---- begin: the reel in the address, or the one where you stopped, or the next one after it */
-{const h=+location.hash.slice(1),o=st();let n=h>=1&&h<=LAST?h:o.last||1;if(!h&&o.w[n]&&n<LAST)n++;paint();feed.scrollTo({top:at(n).offsetTop,behavior:"instant"});enter(n);X.forEach(x=>eye.observe(x));}
+{const h=+location.hash.slice(1),o=st();let n=h>=1&&h<=LAST?h:o.last||1;if(!h&&o.w[n]&&n<LAST)n++;paint();aim=n;guard=performance.now()+1500;put(n);enter(n);X.forEach(x=>eye.observe(x));[60,300,900,1500].forEach(t=>setTimeout(()=>{if(aim===n)home();},t));}
