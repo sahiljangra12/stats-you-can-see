@@ -88,7 +88,7 @@ dict(id="m3-1",e="m3",q='Which of these is a function?',o=['Person → their lan
 dict(id="m3-2",e="m3",q='Two customers have the same number in a list. The function customer → number is',o=['not one-to-one', 'not a function', 'onto'],a=0,w='Two inputs share an output, so one cannot find the way back.'),
 dict(id="m3-3",e="m3",q='How many functions are there from 4 things to 2 things?',o=['8', '16', '6'],a=1,w='Two choices for each of four things: 2⁴.'),
 dict(id="m3-4",e="m3",q='Why are there as many even numbers as whole numbers?',o=['Because both have no end', 'Because n → 2n pairs them off one to one', 'There are only half as many'],a=1,w='That both are endless is not enough. The pairing is the reason.'),
-dict(id="m4-1",e="m4",q='10 people, a chair person and a deputy are chosen. How many ways?',o=['45', '90', '100'],a=1,w='10 · 9. The two jobs differ, so order counts.'),
+dict(id="m4-1",e="m4",q='From 10 people a chair and a deputy are chosen. How many ways are there?',o=['45', '90', '100'],a=1,w='10 · 9. The two jobs differ, so order counts.'),
 dict(id="m4-2",e="m4",q='Three of 10 people go to the cinema. How many groups?',o=['720', '120', '30'],a=1,w='10 · 9 · 8 = 720, divided by the 6 orders of the same three.'),
 dict(id="m4-3",e="m4",q='Why are 23 people enough for a shared birthday, more likely than not?',o=['Because 23 people make 253 pairs', 'Because some days are more common', 'Because 23 is close to 365 / 16'],a=0,w='What can coincide are pairs, and their number grows much faster than that of the people.'),
 dict(id="m4-4",e="m4",q='In a graph the points have the degrees 3, 3, 2 and 2. How many lines are there?',o=['10', '5', '4'],a=1,w='The degrees add up to 10, and every line was counted at both ends.'),

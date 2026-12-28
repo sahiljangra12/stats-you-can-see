@@ -1,5 +1,10 @@
 # Changelog
 
+## 27 December 2026, branch `academy-small-fixes`
+
+**Fixed**: in the lesson on counting two formulas (the size of a union, the sum of the degrees) had lost their last sign. Two conference papers without a preprint were called "linked as preprint". Three unclear sentences reworded. A new check stops the build if a formula is cut in two.
+
+
 ## 27 December 2026, branch `academy-all-lessons`
 
 **Added**: five foundation lessons of the Academy: logic, proof, functions, counting, matrices. Each has three programs, an experiment, four questions, two papers, notes, a practice sheet, a card picture and its own film with its own music. The films are in `datawise-films`. 24 of 90 lessons are finished.

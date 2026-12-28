@@ -100,7 +100,7 @@ discover=r'''
 <ol><li><b>The idea.</b> Take any list of primes, multiply them all and add 1. Divide the result by any prime of the list and 1 is left over. So the result has a prime factor that is <b>not</b> on the list.</li><li><b>What does it promise?</b> A new prime each time. It does not promise that the result itself is prime.</li><li><b>What do you expect?</b> Will the new primes come in order?</li></ol>
 [[code:m2_3||Euclid’s machine for new primes]]
 <h2>Read the result carefully</h2>
-<p>The machine never stops delivering, but in a strange order: 2, 3, 7, 43, 13, 53, 5. The fifth number, 1,807, is not prime itself. It is 13 times 139. Many people remember the proof wrongly and believe that the product plus one is always prime. The smallest counterexample that begins with the primes in order is 30,031 = 59 · 509.</p>
+<p>The machine never stops delivering, but in a strange order: 2, 3, 7, 43, 13, 53, 5. The fourth result, 1,807, is not prime itself. It is 13 times 139. Many people remember the proof wrongly and believe that the product plus one is always prime. The smallest counterexample that begins with the primes in order is 30,031 = 59 · 509.</p>
 <p>The program shows seven steps. That there is <b>always</b> a next one, no program can show. That is what the two lines of the idea do.</p>
 <h2>Try to break it</h2>
 <ul><li>Start with [3] or with [5] instead of [2]. Does it still work? Why must it?</li><li>Multiply and <b>subtract</b> 1. For which lists does that also work, and for which does it fail?</li></ul>
@@ -164,7 +164,7 @@ discover=r'''
 <h2>Limits</h2>
 <ul><li>The program shows seven rows with seven signs. The argument is about endless ones, and only the argument reaches them.</li><li>Is there an infinity between that of the whole numbers and that of the line? With the usual rules this can be neither proved nor refuted.</li></ul>
 <h2>Your own investigation</h2>
-<ol><li>Find five functions in your day that have no formula. Which of them can be undone?</li><li>A web shop stores one address for each customer. Which life breaks this function?</li><li>In Hilbert’s hotel all of the infinitely many rooms are taken. A guest arrives. Where does he sleep, and where do infinitely many new guests sleep?</li></ol>''',
+<ol><li>Find five functions in your day that have no formula. Which of them can be undone?</li><li>A web shop stores one address for each customer. Which customer breaks this function?</li><li>In Hilbert’s hotel all of the infinitely many rooms are taken. A guest arrives. Where does he sleep, and where do infinitely many new guests sleep?</li></ol>''',
 papers=["cantor1874","cohen1963"],film=F("A list of everything"),quiz="")
 
 L["m4"]=dict(
@@ -196,11 +196,11 @@ master=r'''
 [[eq:P(\text{shared})=1-\frac{365}{365}\cdot\frac{364}{365}\cdot\frac{363}{365}\cdots\frac{365-n+1}{365}||One minus the chance that each new person finds a day that is still free.]]
 [[code:m4_2||Birthdays, and what is counted twice]]
 <h2>Overlaps</h2>
-[[eq:|A\cup B|=|A|+|B|-|A\cap B|||Add both, and subtract once what is in both.]]
+[[eq:\lvert A\cup B\rvert=\lvert A\rvert+\lvert B\rvert-\lvert A\cap B\rvert||Add both, and subtract once what is in both.]]
 <p>Of the numbers up to 1,000, 500 are divisible by 2 and 333 by 3. Together that would be 833. But 166 are divisible by both and were counted twice. It is 667.</p>
 <h2>Graphs</h2>
 <p>A graph is a set of points $V$ and a set of lines $E$ between them. The <b>degree</b> of a point is the number of lines that end there. Every line has two ends, so</p>
-[[eq:\sum_{v\in V}\deg(v)=2\,|E|||Add up all degrees and you have counted every line twice.]]
+[[eq:\sum_{v\in V}\deg(v)=2\,\lvert E\rvert||Add up all degrees and you have counted every line twice.]]
 <p>A small result that follows: at every party, the number of guests who have shaken an odd number of hands is even.</p>
 <h2>What you must believe</h2>
 <ul><li><b>Every case is counted once,</b> and none is forgotten. That is all, and it is the hard part.</li><li><b>If you want probabilities: all cases are equally likely.</b> Real birthdays are not spread evenly over the year. That makes a shared one even a little more likely.</li></ul>
