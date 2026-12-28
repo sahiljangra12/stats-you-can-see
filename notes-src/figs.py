@@ -291,3 +291,26 @@ def _(a):
     A=np.array([[1,.2,.3],[.5,.5,.5],[2,.1,.2]]); q=np.linalg.solve(A,[4.1,6,4.1]); M=A.copy(); M[2]=A[0]+A[1]+[0,0,.01]; c=np.arange(6); P=np.array([np.linalg.solve(M,M@q+[0,0,v/100]) for v in c])
     for j,(t,k) in enumerate((("flour",MUT),("sugar",B),("butter",C))): a.plot(c,P[:,j],color=k,lw=2.3,marker="o",ms=4.5); a.text(5.12,P[-1,j],f"{t} {P[-1,j]:.2f}".replace("-","−"),color=k,weight="bold",va="center")
     a.axhline(0,color=GRID,lw=1.2); a.set_xlim(-.1,6.1); bare(a,"cents too much on the third bill","price per kilo",True)
+@fig("calculus")
+def _(a):
+    s=np.array([0,1.89,2.88,3.78,4.64,5.47,6.29,7.10,7.92,8.75,9.58]); d=np.diff(s); v=10/d; lo,hi=10/(d+.01),10/(d-.01); x=np.arange(5,100,10); assert round(v.max(),2)==12.35
+    a.bar(x,v,8.6,color=[C if i==6 else B for i in range(10)],alpha=.8); a.vlines(x,lo,hi,color=INK,lw=1.8); [a.text(q,1.0,f"{w:.2f}",color="#ffffff",ha="center",fontsize=8,weight="bold") for q,w in zip(x,v)]; a.axhline(100/9.58,color=MUT,lw=1.3,ls="--"); a.text(3,100/9.58+.35,"whole race 10.44",color=MUT); a.set_xticks(range(0,101,10)); a.set_ylim(0,13.9); a.set_xlim(-1,101); bare(a,"metres","speed, m/s",True)
+@fig("looking")
+def _(a):
+    import csv; YY="#a86a00"; L=list(csv.DictReader(open(pathlib.Path(__file__).resolve().parents[1]/"data/python/gapminder.csv"))); Y=sorted({int(r["year"]) for r in L}); g=lambda c:[float(r["life_expectancy"]) for r in sorted(L,key=lambda r:int(r["year"])) if r["country"]==c]
+    M=[np.mean([float(r["life_expectancy"]) for r in L if int(r["year"])==y]) for y in Y]; a.plot(Y,M,color=INK,lw=2.8); a.text(2008,M[-1],"mean of 142",va="center",weight="bold",color=INK)
+    for c,k in(("Rwanda",C),("Cambodia",YY),("Zimbabwe",B)): a.plot(Y,g(c),color=k,lw=2); a.text(2008,g(c)[-1]+(1 if c=="Rwanda" else -.6 if c=="Zimbabwe" else 0),c,color=k,va="center",weight="bold")
+    a.set_xlim(1951,2019); a.set_xticks(range(1955,2006,10)); a.set_ylim(20,70); bare(a,None,"life expectancy, years",True)
+@fig("bayes")
+def _(a):
+    p=np.logspace(-4,-.02,200); q=p/(p+.05*(1-p)); a.semilogx(p*100,q*100,color=B,lw=2.5)
+    for v,t in((.001,"1 in 1,000"),(.01,"1 in 100"),(.1,"1 in 10")): w=v/(v+.05*(1-v))*100; a.scatter([v*100],[w],s=44,color=C,zorder=4,lw=0); a.text(v*82,w+5,f"{t}: {w:.0f}%",color=C,weight="bold",ha="right")
+    a.set_xticks([.01,.1,1,10,100],["0.01%","0.1%","1%","10%","100%"]); a.minorticks_off(); a.set_ylim(0,103); bare(a,"ill before the test","ill after a positive test, %",True)
+@fig("steps",h=2.15)
+def _(a):
+    n=np.logspace(0,6,200); a.loglog(n,n,color=C,lw=2.4); a.loglog(n,np.maximum(1,np.ceil(np.log2(n+1))),color=B,lw=2.4); a.text(1.6e4,5e4,"one after the other",color=C,ha="right",weight="bold"); a.text(1.3e6,20,"20",color=B,va="center",weight="bold"); a.text(6e4,4.4,"by halves",color=B,weight="bold",ha="center"); a.text(1.3e6,1e6,"1,000,000",color=C,va="center",weight="bold")
+    a.set_xlim(1,1.6e7); a.set_xticks([1,100,1e4,1e6],["1","100","10,000","1,000,000"]); a.set_yticks([1,100,1e4,1e6],["1","100","10,000","1,000,000"]); a.minorticks_off(); bare(a,"numbers in the row","questions at most",True)
+@fig("ground",h=1.65)
+def _(a):
+    g=lambda v:1/np.sqrt(1-v*v); t=1917/(.9952*299.792458)/2.197; w=[563*np.exp(-t),563*np.exp(-t/((g(.9952)+g(.989))/2)),412]; assert [round(v) for v in w]==[30,399,412]
+    a.barh([2,1,0],w,.6,color=[MUT,B,C],alpha=.85); [a.text(v+6,y,f"{v:.0f}",va="center",weight="bold",color=INK) for v,y in zip(w,(2,1,0))]; a.set_yticks([2,1,0],["one time for all","slow clocks","counted"]); a.set_xlim(0,470); bare(a,"muons in an hour near the sea",None,True)

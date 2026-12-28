@@ -183,7 +183,7 @@ understand=r'''
 <h2>Points and lines</h2>
 <p>Many questions become easier if you forget almost everything: draw a point for each thing, and a line where two have something to do with each other. Such a drawing is called a <b>graph</b>. Friends, streets, web pages and power lines all become the same kind of object.</p>
 <h2>Three things people get wrong</h2>
-[[mis:Three more letters make a password a little safer.||Each letter multiplies. Four more small letters make almost half a million times as many passwords.
+[[mis:Four more letters make a password a little safer.||Each letter multiplies. Four more small letters make almost half a million times as many passwords.
 A rare coincidence needs a special explanation.||Ask how many pairs could have coincided. Usually there were many.
 Adding counts the union.||Whatever belongs to both has been counted twice.]]''',
 master=r'''

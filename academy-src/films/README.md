@@ -4,13 +4,13 @@ One film for each finished lesson, two to three minutes, 1920 by 1080, 24 pictur
 
 | File | What it does |
 |---|---|
-| `scripts.py`, `scripts3.py` | the words of all films, sentence by sentence |
+| `scripts.py`, `scripts3.py`, `scripts4.py` | the words of all films, sentence by sentence |
 | `voice.py` | reads them with the computer voice Kokoro (Apache 2.0) |
-| `three.py`, `three2.py`, `three3.py` | the 3D scenes, in Blender (`pip install bpy`) |
+| `three.py`, `three2.py`, `three3.py`, `three4.py` | the 3D scenes, in Blender (`pip install bpy`) |
 | `tx.py` | pictures that are put on 3D things: the layers of a photograph, the Earth (land from Natural Earth, public domain), the corona of the Sun |
 | `tex.py` | the formulas, with KaTeX |
 | `kit.py` | drawing, timing from the voice, end card, encoding |
-| `films.py`, `films2.py`, `films3.py` | the pictures of the first nine, the second nine and the five foundation films |
+| `films.py`, `films2.py`, `films3.py`, `films4.py` | the pictures of the first nine, the second nine, the five foundation films and the first films of five schools |
 | `samp.py`, `fine.py`, `music.py` | a different score for each film, played with recorded instruments from VSCO 2 Community Edition (CC0). `samp.py` and `fine.py` measure the pitch of every recording first |
 | `go.py`, `export.py` | render, join, add the sound, write captions, poster and `../data/films.json` |
 

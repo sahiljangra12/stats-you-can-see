@@ -1,5 +1,13 @@
 # Changelog
 
+## 28 December 2026, branch `academy-batch-2`
+
+**Added**: the first lessons of five schools: calculus, looking before testing, probability and Bayes’ theorem, thinking in steps with Python, starting from the ground. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages.
+
+**Fixed**: in the lesson on counting a sentence said three letters where the answer spoke of four.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 27 December 2026, branch `academy-small-fixes`
 
 **Fixed**: in the lesson on counting two formulas (the size of a union, the sum of the degrees) had lost their last sign. Two conference papers without a preprint were called "linked as preprint". Three unclear sentences reworded. A new check stops the build if a formula is cut in two.

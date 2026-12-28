@@ -107,4 +107,20 @@ def bridges():
 def moved():
     f=lambda x,y:(200+(x*1.0+y*.7)*42,125-(x*.25+y*1.05)*42); o=[line([f(a,-5),f(a,5)],B,1.3,.5) for a in range(-6,7)]+[line([f(-7,a),f(7,a)],B,1.3,.5) for a in range(-5,6)]
     return o+[f'<path d="M'+"L".join(f"{x:.1f} {y:.1f}" for x,y in (f(0,0),f(1.6,0),f(1.6,1.6),f(0,1.6)))+f'z" fill="{B}" fill-opacity=".35"/>',line([f(0,0),f(1.6,0)],R,5),line([f(0,0),f(0,1.6)],G,5)]
-COVERS=dict(m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def zoom():
+    f=lambda x:210-150*(x/320)**2; g=lambda x,a:f(a)+(f(a+1)-f(a-1))/2*(x-a); X=range(0,325,8)
+    return [line([(40+x,f(x)) for x in X],B,4.5)]+[line([(40+x,f(170)+(f(b)-f(170))/(b-170)*(x-170)) for x in (60,320)],c,2.4,o) for b,c,o in ((300,S,.7),(235,S,.95))]+[line([(40+x,g(x,170)) for x in (60,320)],R,4),dot(340,f(300),6,S),dot(275,f(235),6,S),dot(210,f(170),9.5,G)]
+def quartet():
+    x=[10,8,13,9,11,14,6,4,12,7,5]; Y=[[8.04,6.95,7.58,8.81,8.33,9.96,7.24,4.26,10.84,4.82,5.68],[9.14,8.14,8.74,8.77,9.26,8.10,6.13,3.10,9.13,7.26,4.74],[7.46,6.77,12.74,7.11,7.81,8.84,6.08,5.39,8.15,6.42,5.73],[6.58,5.76,7.71,8.84,8.47,7.04,5.25,12.50,5.56,7.91,6.89]]; o=[]
+    for i,(y,c) in enumerate(zip(Y,(B,G,R,W))):
+        ox,oy=52+i%2*165,112+i//2*112; o.append(line([(ox,oy-(3+.5*3-2)*8),(ox+130,oy-(3+.5*20-2)*8)],K,2)); o+=[dot(ox+(u-3)*7.6,oy-(v-2)*8,4.2,c) for u,v in zip(x if i<3 else [8]*7+[19]+[8]*3,y)]
+    return o
+def seamap():
+    p=[[math.exp(-((x-5)**2+(y-2)**2)/6) for x in range(9)] for y in range(6)]
+    for _ in range(9): a,b=max(((x,y) for y in range(6) for x in range(9)),key=lambda q:p[q[1]][q[0]]); p[b][a]*=.3
+    return [f'<rect x="{25+x*39}" y="{9+y*39}" width="36" height="36" rx="7" fill="{B}" fill-opacity="{.08+.92*v**.6:.2f}"/>' for y,r in enumerate(p) for x,v in enumerate(r)]+[dot(43+5*39,27+2*39,5,G)]
+def path():
+    W_=[(60,215),(60,120),(130,120),(130,45),(235,45),(235,165),(165,165),(165,215),(330,215),(330,100)]
+    return [line(W_,K,26),line(W_,B,4),f'<rect x="312" y="82" width="36" height="36" rx="9" fill="{G}"/>',dot(235,110,15,R),dot(235,117,4.5,"#101114")]
+def flash(): return [f'<rect x="{x-24}" y="{y}" width="48" height="7" rx="3.5" fill="{c}"/>' for x,y,c in ((70,40,S),(70,205,S),(150,205,B),(245,40,B),(340,205,B))]+[line([(70,203),(70,49)],G,5),line([(150,203),(245,49),(340,203)],G,5)]
+COVERS=dict(m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
