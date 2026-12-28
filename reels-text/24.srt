@@ -1,0 +1,181 @@
+1
+00:00:00,450 --> 00:00:03,040
+This is how many people
+live on Earth.
+
+2
+00:00:02,960 --> 00:00:06,310
+9 points,
+from 1960 to 2000.
+
+3
+00:00:06,230 --> 00:00:08,390
+And this is
+a perfect curve.
+
+4
+00:00:08,310 --> 00:00:10,530
+It hits every point exactly.
+
+5
+00:00:10,450 --> 00:00:12,080
+Now ask it
+about the future.
+
+6
+00:00:12,810 --> 00:00:15,750
+It says: in 2014,
+nobody is left.
+
+7
+00:00:15,670 --> 00:00:16,000
+Zero people.
+
+8
+00:00:16,920 --> 00:00:18,230
+But you are still here.
+
+9
+00:00:18,150 --> 00:00:19,300
+So what went wrong?
+
+10
+00:00:20,080 --> 00:00:22,450
+A stiff line misses
+the points a little.
+
+11
+00:00:22,370 --> 00:00:25,260
+Make it more flexible,
+and it comes closer.
+
+12
+00:00:25,180 --> 00:00:28,090
+Make it very flexible,
+and it touches them all.
+
+13
+00:00:28,010 --> 00:00:30,940
+But now, it does not learn
+the story any more.
+
+14
+00:00:30,860 --> 00:00:33,620
+It learns every little
+wobble by heart.
+
+15
+00:00:33,540 --> 00:00:35,310
+This is called overfitting.
+
+16
+00:00:36,090 --> 00:00:38,400
+How can you find out,
+before it is too late?
+
+17
+00:00:38,320 --> 00:00:39,880
+Hide one point.
+
+18
+00:00:39,800 --> 00:00:41,930
+Let the curve learn
+from the others.
+
+19
+00:00:41,850 --> 00:00:44,290
+Then ask:
+where is the hidden point?
+
+20
+00:00:44,210 --> 00:00:45,630
+And measure the miss.
+
+21
+00:00:45,550 --> 00:00:47,680
+Do this again,
+for every point.
+
+22
+00:00:47,600 --> 00:00:49,350
+This is cross-validation.
+
+23
+00:00:50,130 --> 00:00:52,120
+Now look at both errors.
+
+24
+00:00:52,040 --> 00:00:55,370
+On points it has seen,
+the error only goes down.
+
+25
+00:00:55,290 --> 00:00:56,830
+On hidden points,
+it goes down,
+
+26
+00:00:56,750 --> 00:00:58,570
+and then up again.
+
+27
+00:00:58,490 --> 00:01:01,330
+The best curve is here,
+at the bottom of the valley.
+
+28
+00:01:02,110 --> 00:01:03,600
+And the real future?
+
+29
+00:01:03,520 --> 00:01:06,640
+For 2025,
+this simple curve says:
+
+30
+00:01:06,560 --> 00:01:08,920
+8.18 billion people.
+
+31
+00:01:08,840 --> 00:01:10,970
+The truth is 8.2.
+
+32
+00:01:10,890 --> 00:01:12,380
+And the perfect curve?
+
+33
+00:01:12,300 --> 00:01:14,770
+Minus 120 billion people.
+
+34
+00:01:15,600 --> 00:01:19,360
+So never trust a model
+because it is perfect on old data.
+
+35
+00:01:19,280 --> 00:01:22,470
+Ask: how good is it
+on data it has never seen?
+
+36
+00:01:23,300 --> 00:01:27,870
+Your turn. A weather app explains
+every single day of last year.
+
+37
+00:01:27,790 --> 00:01:28,960
+Perfectly.
+
+38
+00:01:28,880 --> 00:01:30,540
+Do you trust it
+for tomorrow?
+
+39
+00:01:30,460 --> 00:01:31,720
+What would you ask first?
+
+40
+00:01:32,700 --> 00:01:34,250
+Learn to think with data.

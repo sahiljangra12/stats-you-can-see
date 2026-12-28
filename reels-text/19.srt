@@ -1,0 +1,179 @@
+1
+00:00:00,400 --> 00:00:06,790
+In 1857, a hurricane took a ship,
+and more than 400 people with it.
+
+2
+00:00:06,710 --> 00:00:08,720
+It was also full of gold.
+
+3
+00:00:08,640 --> 00:00:11,980
+For 130 years,
+nobody could find it.
+
+4
+00:00:11,900 --> 00:00:14,370
+Then came a statistician,
+with a map.
+
+5
+00:00:15,150 --> 00:00:17,130
+He read the old reports.
+
+6
+00:00:17,050 --> 00:00:18,830
+Where did the captain say
+they were?
+
+7
+00:00:18,750 --> 00:00:20,420
+What did other ships see?
+
+8
+00:00:20,340 --> 00:00:23,360
+Then every square
+of the ocean got a chance.
+
+9
+00:00:23,280 --> 00:00:25,640
+This is what you believe
+before you search.
+
+10
+00:00:26,420 --> 00:00:29,990
+Now, send a robot
+to the best square: 20 percent.
+
+11
+00:00:29,910 --> 00:00:32,620
+It searches.
+And it finds nothing.
+
+12
+00:00:32,540 --> 00:00:34,190
+So the ship is not there?
+
+13
+00:00:34,110 --> 00:00:36,690
+Careful. It is dark down there.
+
+14
+00:00:36,610 --> 00:00:40,870
+Even if the ship is there, the robot
+sees it only 8 times out of 10.
+
+15
+00:00:41,700 --> 00:00:45,200
+So let us count.
+Imagine 100 oceans.
+
+16
+00:00:45,120 --> 00:00:47,910
+In 20 of them,
+the ship lies in this square.
+
+17
+00:00:47,830 --> 00:00:50,270
+In 16 of those,
+you would have seen it.
+
+18
+00:00:50,190 --> 00:00:53,020
+But you saw nothing.
+So take them away.
+
+19
+00:00:52,940 --> 00:00:56,330
+84 are left, and only 4
+have the ship here.
+
+20
+00:00:56,250 --> 00:00:58,390
+4 of 84: 5 percent.
+
+21
+00:00:59,170 --> 00:01:00,730
+So this square falls.
+
+22
+00:01:00,650 --> 00:01:02,440
+And all the others
+rise a little.
+
+23
+00:01:02,360 --> 00:01:03,750
+That is your new map.
+
+24
+00:01:03,670 --> 00:01:06,590
+And tomorrow, you start from it.
+
+25
+00:01:06,510 --> 00:01:08,920
+Search. Nothing. Update.
+Search again.
+
+26
+00:01:08,840 --> 00:01:10,680
+This is Bayesian updating.
+
+27
+00:01:11,510 --> 00:01:15,010
+And in 1988, more than
+two kilometres down,
+
+28
+00:01:14,930 --> 00:01:18,030
+a robot saw the ship.
+And the gold.
+
+29
+00:01:17,950 --> 00:01:20,270
+It did not lie
+in the best square.
+
+30
+00:01:20,190 --> 00:01:22,860
+It lay in a square
+with a low chance.
+
+31
+00:01:22,780 --> 00:01:24,500
+But nobody had written zero.
+
+32
+00:01:25,330 --> 00:01:27,480
+So do not hold on to a belief.
+
+33
+00:01:27,400 --> 00:01:29,280
+And do not throw it away.
+
+34
+00:01:29,200 --> 00:01:31,940
+Move it, a little, with every
+new piece of evidence.
+
+35
+00:01:32,770 --> 00:01:36,680
+Your turn. You think: 50 percent,
+my keys are in my bag.
+
+36
+00:01:36,600 --> 00:01:39,930
+You look. You would see them
+8 times out of 10.
+
+37
+00:01:39,850 --> 00:01:41,290
+But you see nothing.
+
+38
+00:01:41,210 --> 00:01:43,770
+How likely is it now,
+that they are in the bag?
+
+39
+00:01:44,750 --> 00:01:46,300
+Learn to think with data.

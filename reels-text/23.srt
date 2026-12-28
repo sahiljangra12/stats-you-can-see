@@ -1,0 +1,211 @@
+1
+00:00:00,450 --> 00:00:04,450
+High on a volcano in Hawaii,
+machines check the air.
+
+2
+00:00:04,370 --> 00:00:09,240
+Since 1958, they have measured
+one gas: carbon dioxide.
+
+3
+00:00:09,160 --> 00:00:11,730
+But the best secret
+is not in the line.
+
+4
+00:00:11,650 --> 00:00:13,660
+It is in what
+the line leaves over.
+
+5
+00:00:14,440 --> 00:00:16,590
+Here are more than
+800 months.
+
+6
+00:00:16,510 --> 00:00:18,640
+Put a line through them.
+
+7
+00:00:18,560 --> 00:00:20,340
+It explains 98 percent.
+
+8
+00:00:20,260 --> 00:00:21,280
+Perfect?
+
+9
+00:00:21,200 --> 00:00:22,690
+Many people stop here.
+
+10
+00:00:23,470 --> 00:00:23,930
+Don't.
+
+11
+00:00:23,850 --> 00:00:26,630
+Take every point,
+and subtract the line.
+
+12
+00:00:26,550 --> 00:00:29,110
+What is left over
+is called a residual.
+
+13
+00:00:29,030 --> 00:00:31,520
+What happened,
+minus what the line said.
+
+14
+00:00:32,300 --> 00:00:33,170
+Now look.
+
+15
+00:00:33,090 --> 00:00:34,840
+First, above zero.
+
+16
+00:00:34,760 --> 00:00:35,970
+Then below.
+
+17
+00:00:35,890 --> 00:00:37,340
+Then above again.
+
+18
+00:00:37,260 --> 00:00:38,860
+The leftovers have a shape.
+
+19
+00:00:38,780 --> 00:00:40,740
+So the line missed something.
+
+20
+00:00:40,660 --> 00:00:42,610
+The gas does not only rise.
+
+21
+00:00:42,530 --> 00:00:44,660
+It rises faster and faster.
+
+22
+00:00:45,440 --> 00:00:46,740
+So bend the line.
+
+23
+00:00:46,660 --> 00:00:47,940
+And subtract again.
+
+24
+00:00:47,860 --> 00:00:48,980
+Still a shape!
+
+25
+00:00:48,900 --> 00:00:49,820
+A wave.
+
+26
+00:00:49,740 --> 00:00:51,630
+Up and down,
+once every year.
+
+27
+00:00:51,550 --> 00:00:52,820
+Highest in May.
+
+28
+00:00:52,740 --> 00:00:54,160
+Lowest in autumn.
+
+29
+00:00:54,080 --> 00:00:54,950
+What is that?
+
+30
+00:00:55,730 --> 00:00:57,730
+It is the Earth, breathing.
+
+31
+00:00:57,650 --> 00:01:00,810
+In spring, billions of leaves
+open in the north.
+
+32
+00:01:00,730 --> 00:01:02,800
+They take the gas
+out of the air.
+
+33
+00:01:02,720 --> 00:01:04,720
+In autumn, the leaves fall.
+
+34
+00:01:04,640 --> 00:01:06,020
+And the gas comes back.
+
+35
+00:01:06,800 --> 00:01:08,550
+Subtract the wave, too.
+
+36
+00:01:08,470 --> 00:01:10,680
+Now, almost nothing is left.
+
+37
+00:01:10,600 --> 00:01:12,520
+The typical miss fell from 5,
+
+38
+00:01:12,440 --> 00:01:12,880
+to 2,
+
+39
+00:01:12,800 --> 00:01:13,940
+to less than 1.
+
+40
+00:01:14,770 --> 00:01:17,850
+So never ask only:
+how good is my model?
+
+41
+00:01:17,770 --> 00:01:19,650
+Ask: what did it leave over?
+
+42
+00:01:19,570 --> 00:01:21,650
+No shape means:
+you are done.
+
+43
+00:01:21,570 --> 00:01:24,520
+A shape means: there is
+still a secret inside.
+
+44
+00:01:25,350 --> 00:01:29,020
+Your turn. You expect to sleep
+8 hours every night.
+
+45
+00:01:28,940 --> 00:01:31,470
+From Monday to Sunday,
+the leftovers are:
+
+46
+00:01:31,390 --> 00:01:33,960
+0, 0, 0, 0, 0,
+
+47
+00:01:33,880 --> 00:01:36,020
+plus 2, plus 2.
+
+48
+00:01:35,940 --> 00:01:36,930
+What do they tell you?
+
+49
+00:01:37,910 --> 00:01:39,460
+Learn to think with data.

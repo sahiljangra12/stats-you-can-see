@@ -2,6 +2,9 @@
 
 Live since 25 December 2026. The design before it is commit `0760586`.
 
+## Reels (28 Dec 2026)
+`content/reels.py` has the texts, questions and answers and writes `reels/`. `sl/js/reels.js` and `sl/css/reels.css` are the feed. `reels-text/` has the spoken words, `reels/img/` the covers. The films are in the repository `datawise-reels`. Test with the real films: `redesign/tests/reels.py`; it also recalculates the numbers in the answers.
+
 ## What is where
 
 | Path | What it is |

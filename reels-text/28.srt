@@ -1,0 +1,162 @@
+1
+00:00:00,450 --> 00:00:02,850
+You lend bicycles
+in a big city.
+
+2
+00:00:02,770 --> 00:00:06,420
+How many will people need
+tomorrow, at 5 in the afternoon?
+
+3
+00:00:06,340 --> 00:00:08,770
+Too few,
+and people walk home.
+
+4
+00:00:08,690 --> 00:00:10,810
+Too many,
+and they only stand around.
+
+5
+00:00:11,590 --> 00:00:13,330
+The answer is a count.
+
+6
+00:00:13,250 --> 00:00:15,180
+0, 1, 2, 3.
+
+7
+00:00:15,100 --> 00:00:16,420
+Never two and a half.
+
+8
+00:00:16,340 --> 00:00:18,280
+And never less than zero.
+
+9
+00:00:18,200 --> 00:00:20,630
+But a straight line
+does not know that.
+
+10
+00:00:20,550 --> 00:00:24,970
+For a cold and rainy night,
+it says: minus 112 bicycles.
+
+11
+00:00:25,750 --> 00:00:27,130
+So we change one thing.
+
+12
+00:00:27,050 --> 00:00:29,410
+We do not add. We multiply.
+
+13
+00:00:29,330 --> 00:00:34,550
+At 5 in the afternoon,
+at 10 degrees: 274 bicycles.
+
+14
+00:00:34,470 --> 00:00:37,620
+10 degrees warmer:
+times 1.4.
+
+15
+00:00:37,540 --> 00:00:40,060
+Rain: times 0.6.
+
+16
+00:00:40,840 --> 00:00:42,940
+Now look
+what the rain does.
+
+17
+00:00:42,860 --> 00:00:47,260
+In the afternoon, it takes away
+152 bicycles.
+
+18
+00:00:47,180 --> 00:00:51,130
+At 4 in the morning, only 3.
+
+19
+00:00:51,050 --> 00:00:51,130
+That looks very different.
+
+20
+00:00:51,050 --> 00:00:53,780
+But it is the same rule:
+40 percent less.
+
+21
+00:00:54,560 --> 00:00:56,810
+This is called
+Poisson regression.
+
+22
+00:00:56,730 --> 00:00:59,100
+It is made for things
+that you can count.
+
+23
+00:00:59,020 --> 00:01:00,770
+Goals. Emails.
+
+24
+00:01:00,690 --> 00:01:02,370
+Customers. Accidents.
+
+25
+00:01:03,100 --> 00:01:04,950
+And now you know
+the whole family.
+
+26
+00:01:04,870 --> 00:01:06,840
+How much?
+The straight line.
+
+27
+00:01:06,760 --> 00:01:08,180
+Yes or no? The S.
+
+28
+00:01:08,100 --> 00:01:09,750
+How many? Multiply.
+
+29
+00:01:10,530 --> 00:01:13,160
+So when somebody says:
+100 fewer!
+
+30
+00:01:13,080 --> 00:01:14,640
+Ask: fewer than what?
+
+31
+00:01:15,470 --> 00:01:19,570
+Your turn. On a cool day,
+a shop sells 20 ice creams.
+
+32
+00:01:19,490 --> 00:01:22,410
+Every 10 degrees more
+doubles this number.
+
+33
+00:01:22,330 --> 00:01:24,060
+Rain cuts it in half.
+
+34
+00:01:23,980 --> 00:01:27,490
+Today, it is 20 degrees warmer.
+And it rains.
+
+35
+00:01:27,410 --> 00:01:28,750
+How many ice creams?
+
+36
+00:01:29,730 --> 00:01:31,280
+Learn to think with data.

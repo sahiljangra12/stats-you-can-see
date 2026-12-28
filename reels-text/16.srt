@@ -1,0 +1,212 @@
+1
+00:00:00,350 --> 00:00:02,090
+Two plants, in one pot.
+
+2
+00:00:02,010 --> 00:00:05,420
+The same soil. The same water.
+The same light.
+
+3
+00:00:05,340 --> 00:00:07,750
+Only one thing is different:
+their parents.
+
+4
+00:00:07,670 --> 00:00:09,070
+Which one grows taller?
+
+5
+00:00:09,850 --> 00:00:12,600
+This is an experiment
+by Charles Darwin.
+
+6
+00:00:12,520 --> 00:00:14,820
+Plant A comes from two parents.
+
+7
+00:00:14,740 --> 00:00:16,980
+Plant B comes from only one.
+
+8
+00:00:16,900 --> 00:00:19,760
+He grew 15 pairs,
+and he measured every plant.
+
+9
+00:00:20,540 --> 00:00:23,370
+On average,
+A is 51 centimetres tall.
+
+10
+00:00:23,290 --> 00:00:25,240
+And B is 45.
+
+11
+00:00:25,160 --> 00:00:28,010
+So A wins,
+by almost 7 centimetres.
+
+12
+00:00:27,930 --> 00:00:29,220
+Or is it only luck?
+
+13
+00:00:30,000 --> 00:00:33,250
+Because plants are different,
+even without a reason.
+
+14
+00:00:33,170 --> 00:00:36,680
+In this pair,
+A wins by 24 centimetres.
+
+15
+00:00:36,600 --> 00:00:39,530
+But in this one,
+B wins by 21.
+
+16
+00:00:39,450 --> 00:00:40,760
+This is the noise.
+
+17
+00:00:41,590 --> 00:00:45,440
+So the question is: how big
+is the gap, next to the noise?
+
+18
+00:00:45,360 --> 00:00:47,590
+The gap is 6.6.
+
+19
+00:00:47,510 --> 00:00:50,920
+And luck moves this average
+by about 3.1.
+
+20
+00:00:50,840 --> 00:00:53,070
+So the gap is 2 steps of luck.
+
+21
+00:00:52,990 --> 00:00:54,660
+This number is called t.
+
+22
+00:00:55,490 --> 00:00:56,600
+Is that a lot?
+
+23
+00:00:56,520 --> 00:01:00,120
+Let a coin decide, in every pair,
+which plant is A.
+
+24
+00:01:00,040 --> 00:01:02,040
+Now the parents do not matter.
+
+25
+00:01:01,960 --> 00:01:03,730
+Only luck is left.
+
+26
+00:01:03,650 --> 00:01:07,350
+And luck makes a gap this big
+in only 5 of 100 tries.
+
+27
+00:01:08,130 --> 00:01:10,710
+So luck is
+not a good explanation.
+
+28
+00:01:10,630 --> 00:01:11,960
+But it is close.
+
+29
+00:01:11,880 --> 00:01:13,960
+And Darwin did not stop here.
+
+30
+00:01:13,880 --> 00:01:15,820
+He tested
+many other kinds of plants.
+
+31
+00:01:16,650 --> 00:01:19,220
+Today, your phone
+does the same with you.
+
+32
+00:01:19,140 --> 00:01:21,230
+Half of the people see page A.
+
+33
+00:01:21,150 --> 00:01:22,930
+The other half see page B.
+
+34
+00:01:22,850 --> 00:01:24,650
+And a coin decides who.
+
+35
+00:01:24,570 --> 00:01:25,960
+This is an A/B test.
+
+36
+00:01:26,690 --> 00:01:31,590
+In 2012, a search engine tested
+a longer headline for its ads.
+
+37
+00:01:31,510 --> 00:01:33,210
+One small change.
+
+38
+00:01:33,130 --> 00:01:36,190
+It was worth more than
+100 million dollars a year.
+
+39
+00:01:36,970 --> 00:01:38,500
+So, three rules.
+
+40
+00:01:38,420 --> 00:01:39,960
+Change only one thing.
+
+41
+00:01:39,880 --> 00:01:41,480
+Let chance decide.
+
+42
+00:01:41,400 --> 00:01:43,200
+And compare the gap
+with the noise.
+
+43
+00:01:44,030 --> 00:01:48,580
+Your turn. In the evening,
+your posts get 120 likes.
+
+44
+00:01:48,500 --> 00:01:50,590
+In the morning, 100.
+
+45
+00:01:50,510 --> 00:01:53,050
+Luck moves this gap
+by about 20.
+
+46
+00:01:52,970 --> 00:01:54,040
+What is t?
+
+47
+00:01:53,960 --> 00:01:55,180
+And would you believe it?
+
+48
+00:01:56,160 --> 00:01:57,710
+Learn to think with data.

@@ -1,0 +1,227 @@
+1
+00:00:00,350 --> 00:00:03,670
+100 cookies.
+300 chocolate chips.
+
+2
+00:00:03,590 --> 00:00:03,670
+You take one,
+
+3
+00:00:03,590 --> 00:00:06,440
+and it has
+no chocolate at all.
+
+4
+00:00:06,360 --> 00:00:07,320
+Bad baker?
+
+5
+00:00:08,150 --> 00:00:10,620
+300 chips, 100 cookies.
+
+6
+00:00:10,540 --> 00:00:12,170
+That is 3 for each.
+
+7
+00:00:12,090 --> 00:00:14,280
+But 3 is only the average.
+
+8
+00:00:14,200 --> 00:00:16,270
+Nobody puts the chips in
+by hand.
+
+9
+00:00:16,950 --> 00:00:21,700
+The dough is mixed, and every
+chip can land in any cookie.
+
+10
+00:00:21,620 --> 00:00:24,170
+So for your cookie,
+every chip is one try.
+
+11
+00:00:24,090 --> 00:00:25,100
+300 tries.
+
+12
+00:00:25,020 --> 00:00:27,600
+And each time,
+the chance is 1 in 100.
+
+13
+00:00:28,330 --> 00:00:30,020
+This is called binomial.
+
+14
+00:00:29,940 --> 00:00:31,550
+A fixed number of tries.
+
+15
+00:00:31,470 --> 00:00:32,750
+Yes, or no.
+
+16
+00:00:32,670 --> 00:00:34,370
+And always the same chance.
+
+17
+00:00:35,100 --> 00:00:38,180
+What is the chance
+of no chip at all?
+
+18
+00:00:38,100 --> 00:00:40,900
+Every single chip must miss.
+
+19
+00:00:40,820 --> 00:00:42,340
+99 percent, 300 times.
+
+20
+00:00:42,260 --> 00:00:43,990
+That is 5 percent.
+
+21
+00:00:43,910 --> 00:00:46,450
+So 5 cookies out of 100
+are empty.
+
+22
+00:00:47,180 --> 00:00:48,470
+Now sort them.
+
+23
+00:00:48,390 --> 00:00:51,680
+Exactly 3 chips?
+Only 22 cookies.
+
+24
+00:00:51,600 --> 00:00:53,550
+Some have 6, or 7,
+or even more.
+
+25
+00:00:53,470 --> 00:00:54,480
+Chance is not even.
+
+26
+00:00:54,400 --> 00:00:57,840
+It makes gaps,
+and it makes crowds.
+
+27
+00:00:58,620 --> 00:01:00,390
+And there is a shortcut.
+
+28
+00:01:00,310 --> 00:01:02,910
+When there are many tries,
+and a tiny chance,
+
+29
+00:01:02,830 --> 00:01:04,700
+you need only one number.
+
+30
+00:01:04,620 --> 00:01:05,750
+The average.
+
+31
+00:01:05,670 --> 00:01:07,670
+This is
+the Poisson distribution.
+
+32
+00:01:08,450 --> 00:01:10,400
+Does nature do this, too?
+
+33
+00:01:10,320 --> 00:01:13,880
+In 1910, two physicists
+sat in the dark,
+
+34
+00:01:13,800 --> 00:01:18,540
+and counted tiny flashes
+from a radioactive metal.
+
+35
+00:01:18,460 --> 00:01:20,130
+2,600 times.
+
+36
+00:01:20,050 --> 00:01:21,820
+And this is what they counted.
+
+37
+00:01:22,700 --> 00:01:24,780
+Now put the Poisson on top.
+
+38
+00:01:24,700 --> 00:01:27,380
+Chocolate and atoms:
+the same law.
+
+39
+00:01:27,300 --> 00:01:28,430
+Rare hits, many tries,
+
+40
+00:01:28,350 --> 00:01:30,740
+and no hit knows
+about the others.
+
+41
+00:01:31,470 --> 00:01:33,450
+And if the shape does not fit?
+
+42
+00:01:33,370 --> 00:01:35,780
+Then the hits
+are not independent.
+
+43
+00:01:35,700 --> 00:01:37,240
+The chips stick together.
+
+44
+00:01:37,160 --> 00:01:39,720
+Or one earthquake
+brings the next one.
+
+45
+00:01:39,640 --> 00:01:41,520
+That is when
+you should look closer.
+
+46
+00:01:42,300 --> 00:01:44,320
+So the baker is not bad.
+
+47
+00:01:44,240 --> 00:01:47,660
+To have only 1 empty cookie
+in 100,
+
+48
+00:01:47,580 --> 00:01:50,470
+he needs not 300 chips,
+but 460.
+
+49
+00:01:51,250 --> 00:01:55,350
+Your turn. 100 cookies,
+but only 200 chips.
+
+50
+00:01:55,270 --> 00:01:57,450
+About how many cookies
+have no chocolate?
+
+51
+00:01:58,430 --> 00:01:59,980
+Learn to think with data.
