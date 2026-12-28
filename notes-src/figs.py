@@ -361,3 +361,34 @@ def _(a):
 @fig("once",h=2.1)
 def _(a):
     n=np.arange(0,61); a.plot(n,n,color=C,lw=2.6); a.plot(n[1:],np.ones(60),color=B,lw=2.6); a.text(41,47,"one big table",color=C,weight="bold",ha="right"); a.text(59,5,"a table of customers: always 1",color=B,weight="bold",ha="right"); a.set_xlim(0,61); a.set_ylim(0,62); bare(a,"orders of this customer","cells to be changed",True)
+@fig("sample",h=2.3)
+def _(a):
+    r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)
+    for x0,n,p in((0,1000,.61),(1,100000,q)):
+        k=np.sort(r.binomial(n,p,40)/n) if 0 else r.binomial(n,p,40)/n; g=1.96*np.sqrt(k*(1-k)/n)
+        for i in range(40): c=B if abs(k[i]-.61)<=g[i] else C; X=x0*45+i; a.plot([X,X],[100*(k[i]-g[i]),100*(k[i]+g[i])],color=c,lw=1.5); a.scatter([X],[100*k[i]],s=9,color=c,lw=0)
+    a.axhline(61,color=INK,lw=1.2,ls="--"); a.set_xticks([19.5,64.5],["1,000 drawn by lot","100,000 who answered"]); a.set_ylim(45,69); a.text(85.5,62,"the truth",ha="right",color=INK); bare(a,None,"in favour, %",True)
+@fig("watching",h=2.1)
+def _(a):
+    s,o=np.array([33,250,196,136,32]),np.array([55,293,190,71,13]); v=s/o/(s[0]/o[0]); se=np.sqrt(1/s+1/o+1/s[0]+1/o[0]); se[0]=0
+    for i in range(5): a.plot([i,i],[v[i]*np.exp(-1.96*se[i]),v[i]*np.exp(1.96*se[i])],color=B,lw=2.2,alpha=.5); a.scatter([i],[v[i]],s=42,color=B,zorder=3); a.text(i+.09,v[i]*1.03,f"{v[i]:.1f}",color=B,weight="bold")
+    a.axhline(1,color=INK,lw=1,ls="--"); a.set_yscale("log"); a.set_yticks([1,2,4,8],["1","2","4","8"]); a.minorticks_off(); a.set_ylim(.7,11); a.set_xticks(range(5),["1 to 4","5 to 14","15 to 24","25 to 49","50 or more"]); bare(a,"cigarettes a day","odds ratio",True)
+@fig("leaks",h=2.1)
+def _(a):
+    P=[10,30,100,300,1000,3000]; r=np.random.default_rng(1); A=[];M=[]
+    for p in P:
+        x=y=0
+        for _ in range(30):
+            X=r.normal(size=(60,p)); t=np.arange(60)%2; f=np.arange(60)//2%5; top=np.argsort(-abs(X[t==1].mean(0)-X[t==0].mean(0)))[:10]; Z=X[:,top]; g=lambda tr,te:((te-Z[tr&(t==1)].mean(0))**2).sum(1)<((te-Z[tr&(t==0)].mean(0))**2).sum(1)
+            x+=np.mean([v for k in range(5) for v in(g(f!=k,Z[f==k])==t[f==k])]); y+=np.mean(g(np.ones(60,bool),r.normal(size=(200,len(top))))==(np.arange(200)%2))
+        A.append(100*x/30); M.append(100*y/30)
+    a.plot(P,A,"-o",color=B,lw=2.4,ms=5); a.plot(P,M,"-o",color=C,lw=2.4,ms=5); a.set_xscale("log"); a.set_xticks(P,[f"{p:,}" for p in P]); a.minorticks_off(); a.set_ylim(40,100); a.text(3000,A[-1]-11,"in the test",color=B,ha="right",weight="bold"); a.text(3000,M[-1]+4,"on Monday",color=C,ha="right",weight="bold"); bare(a,"columns of noise to choose from","right, %",True)
+@fig("charts",h=2.1)
+def _(a):
+    for x0,s in((0,0),(4,48)):
+        for i,(v,c) in enumerate(((50,B),(54,C))): h=(v-s)/(54-s); a.bar(x0+i*1.1,h,.85,color=c,alpha=.85); a.text(x0+i*1.1,h+.03,str(v),ha="center",weight="bold",color=c)
+        a.plot([x0-.6,x0+1.7],[0,0],color=INK,lw=1); a.text(x0+.55,-.16,f"from {s}",ha="center",color=INK)
+    a.plot([8,8],[0,1],color=MUT,lw=1); [ (a.plot([7.92,8],[ (v-48)/8]*2,color=MUT,lw=1),a.text(7.85,(v-48)/8-.03,str(v),ha="right",color=MUT)) for v in(48,50,52,54,56)]; a.plot([8.5,9.6],[.25,.75],color=MUT,lw=1); a.scatter([8.5,9.6],[.25,.75],s=60,color=[B,C],zorder=3); a.text(9.05,-.16,"window 48 to 56",ha="center",color=INK); a.set_xlim(-.8,10.3); a.set_ylim(-.2,1.15); a.axis("off")
+@fig("optimum",h=2.3)
+def _(a):
+    x=np.linspace(0,14,400); y=np.maximum.reduce([(18-3*x)/2,(12-x)/3,7-x,0*x]); a.fill_between(x,y,11,color=B,alpha=.13,lw=0); a.plot(x,y,color=B,lw=2.4); a.plot([0,8.25],[5.5,0],color=C,lw=2); a.scatter([0,4,4.5,12],[9,3,2.5,0],s=26,color=B,zorder=3,clip_on=False); a.scatter([4.5],[2.5],s=75,color=C,zorder=4); a.text(4.85,2.75,"4.5 bread, 2.5 beans",color=C,weight="bold"); a.text(1,2.2,"cost 16.5",color=C); a.text(9,6.5,"covers all needs",color=B); a.set_xlim(0,14); a.set_ylim(0,11); bare(a,"bread","beans",True)
