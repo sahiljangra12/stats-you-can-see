@@ -1,0 +1,205 @@
+1
+00:00:00,350 --> 00:00:03,400
+You have the ball,
+27 metres from the goal.
+
+2
+00:00:03,320 --> 00:00:04,510
+Do you shoot?
+
+3
+00:00:04,430 --> 00:00:07,080
+Or do you pass to a friend,
+who is much closer?
+
+4
+00:00:07,910 --> 00:00:10,230
+Let us ask what a shot is worth.
+
+5
+00:00:10,150 --> 00:00:12,820
+These are 43,000 real shots,
+
+6
+00:00:12,740 --> 00:00:15,080
+from almost 2,000 matches.
+
+7
+00:00:15,000 --> 00:00:16,510
+1 in 10 was a goal.
+
+8
+00:00:17,190 --> 00:00:20,200
+From your place,
+it was only 2 in 100.
+
+9
+00:00:20,120 --> 00:00:22,650
+So your shot is worth
+two hundredths of a goal.
+
+10
+00:00:23,330 --> 00:00:26,600
+From your friend's place,
+it was 22 in 100.
+
+11
+00:00:26,520 --> 00:00:28,240
+But a pass can go wrong.
+
+12
+00:00:28,160 --> 00:00:30,280
+Say it arrives
+every second time.
+
+13
+00:00:30,960 --> 00:00:34,030
+Then half of the time,
+the pass is worth nothing.
+
+14
+00:00:33,950 --> 00:00:37,830
+And half of the time,
+it is worth 22 hundredths.
+
+15
+00:00:37,750 --> 00:00:38,670
+Together: 11.
+
+16
+00:00:38,590 --> 00:00:41,100
+That is five times more
+than your shot.
+
+17
+00:00:41,020 --> 00:00:42,080
+So, pass.
+
+18
+00:00:44,260 --> 00:00:46,250
+This is the expected value.
+
+19
+00:00:46,170 --> 00:00:47,610
+Take every result.
+
+20
+00:00:47,530 --> 00:00:49,540
+Multiply it by its chance.
+
+21
+00:00:49,460 --> 00:00:50,850
+And add everything up.
+
+22
+00:00:51,630 --> 00:00:54,350
+But no shot ever gives you
+a tenth of a goal.
+
+23
+00:00:54,270 --> 00:00:56,840
+It is a goal, or it is nothing.
+
+24
+00:00:56,760 --> 00:00:59,880
+The expected value
+is not what happens next.
+
+25
+00:00:59,800 --> 00:01:02,430
+It is your average,
+if you do it again and again.
+
+26
+00:01:03,210 --> 00:01:05,150
+Now add up a whole match.
+
+27
+00:01:05,070 --> 00:01:09,300
+World Cup 2018.
+Germany against South Korea.
+
+28
+00:01:09,220 --> 00:01:10,500
+Germany shoots 25 times.
+
+29
+00:01:10,420 --> 00:01:14,610
+Together, these shots
+are worth two and a half goals.
+
+30
+00:01:15,290 --> 00:01:18,020
+Germany scores zero. And loses.
+
+31
+00:01:17,940 --> 00:01:19,290
+How can that be?
+
+32
+00:01:19,210 --> 00:01:23,230
+With these shots, a zero happens
+about once in 15 matches.
+
+33
+00:01:23,150 --> 00:01:24,220
+This was the one.
+
+34
+00:01:25,050 --> 00:01:27,130
+So in one match, luck is big.
+
+35
+00:01:27,050 --> 00:01:28,900
+But look at a whole season.
+
+36
+00:01:28,820 --> 00:01:29,610
+98 teams.
+
+37
+00:01:29,530 --> 00:01:33,120
+Now, what the shots were worth,
+and the real goals,
+
+38
+00:01:33,040 --> 00:01:34,490
+stay close together.
+
+39
+00:01:35,270 --> 00:01:37,420
+It works without a ball, too.
+
+40
+00:01:37,340 --> 00:01:39,880
+Something that fails
+9 times out of 10
+
+41
+00:01:39,800 --> 00:01:41,900
+can still be your best move.
+
+42
+00:01:41,820 --> 00:01:44,220
+If you can win a lot,
+and lose only a little.
+
+43
+00:01:44,000 --> 00:01:45,850
+Your turn.
+
+44
+00:01:45,770 --> 00:01:48,750
+Shot A: 1 in 10, for 3 points.
+
+45
+00:01:48,670 --> 00:01:51,390
+Shot B: 1 in 2, for 1 point.
+
+46
+00:01:51,310 --> 00:01:52,540
+Which one is worth more?
+
+47
+00:01:53,520 --> 00:01:55,070
+Learn to think with data.

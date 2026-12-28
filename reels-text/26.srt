@@ -1,0 +1,193 @@
+1
+00:00:00,450 --> 00:00:01,720
+The ball rolls.
+
+2
+00:00:01,640 --> 00:00:02,260
+In?
+
+3
+00:00:02,180 --> 00:00:03,250
+Or not in?
+
+4
+00:00:03,170 --> 00:00:04,940
+There is nothing in between.
+
+5
+00:00:04,860 --> 00:00:08,630
+Here are almost 6,000 putts
+by professional golfers.
+
+6
+00:00:08,550 --> 00:00:10,620
+What is your chance,
+from where you stand?
+
+7
+00:00:11,400 --> 00:00:13,920
+Every putt is a yes, or a no.
+
+8
+00:00:13,840 --> 00:00:15,340
+1, or 0.
+
+9
+00:00:15,260 --> 00:00:17,220
+Put a straight line
+through them.
+
+10
+00:00:17,140 --> 00:00:20,550
+At 6 metres, the line says:
+minus 3 percent.
+
+11
+00:00:20,470 --> 00:00:22,960
+At 10 metres: minus 68.
+
+12
+00:00:22,880 --> 00:00:24,250
+That is impossible.
+
+13
+00:00:25,030 --> 00:00:27,290
+A chance can never
+go below zero.
+
+14
+00:00:27,210 --> 00:00:29,190
+And never above 100.
+
+15
+00:00:29,110 --> 00:00:31,470
+So we bend the line,
+into an S.
+
+16
+00:00:31,390 --> 00:00:33,620
+Near the hole:
+almost certain.
+
+17
+00:00:33,540 --> 00:00:35,870
+Far away: almost hopeless.
+
+18
+00:00:35,790 --> 00:00:37,650
+This is logistic regression.
+
+19
+00:00:38,430 --> 00:00:41,040
+The most exciting place
+is the middle.
+
+20
+00:00:40,960 --> 00:00:44,500
+At 2.7 metres,
+it is fifty-fifty.
+
+21
+00:00:44,420 --> 00:00:46,950
+Here, one step
+changes a lot.
+
+22
+00:00:46,870 --> 00:00:50,260
+But at 8 metres, one more step
+changes almost nothing.
+
+23
+00:00:51,040 --> 00:00:53,790
+And inside,
+there is one simple rule.
+
+24
+00:00:53,710 --> 00:00:57,630
+At 1 metre, 4 balls go in,
+for every one that misses.
+
+25
+00:00:57,550 --> 00:01:00,940
+One metre further, this number
+falls by more than half.
+
+26
+00:01:00,860 --> 00:01:01,840
+And again.
+
+27
+00:01:01,760 --> 00:01:02,500
+And again.
+
+28
+00:01:03,280 --> 00:01:06,100
+The same S works
+for every yes or no.
+
+29
+00:01:06,020 --> 00:01:07,100
+Will it rain?
+
+30
+00:01:07,020 --> 00:01:08,750
+Is this message spam?
+
+31
+00:01:08,670 --> 00:01:10,350
+Will the customer come back?
+
+32
+00:01:10,270 --> 00:01:11,980
+It does not say yes.
+
+33
+00:01:11,900 --> 00:01:13,410
+It does not say no.
+
+34
+00:01:13,330 --> 00:01:14,690
+It says how likely.
+
+35
+00:01:15,520 --> 00:01:18,200
+So when somebody gives you
+a yes, or a no,
+
+36
+00:01:18,120 --> 00:01:19,260
+ask: how sure?
+
+37
+00:01:19,180 --> 00:01:20,480
+51 percent?
+
+38
+00:01:20,400 --> 00:01:21,380
+Or 99?
+
+39
+00:01:22,210 --> 00:01:26,800
+Your turn. Without learning,
+your chance to pass is 10 percent.
+
+40
+00:01:26,720 --> 00:01:28,900
+With 10 hours, it is 90.
+
+41
+00:01:28,820 --> 00:01:30,540
+Which hour
+helps you more?
+
+42
+00:01:30,460 --> 00:01:31,350
+The 5th?
+
+43
+00:01:31,270 --> 00:01:32,360
+Or the 15th?
+
+44
+00:01:33,340 --> 00:01:34,890
+Learn to think with data.

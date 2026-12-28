@@ -1,0 +1,200 @@
+1
+00:00:00,350 --> 00:00:01,490
+Film night.
+
+2
+00:00:01,410 --> 00:00:03,750
+One film has 5 stars out of 5.
+
+3
+00:00:03,670 --> 00:00:05,870
+The other one has 4.5.
+
+4
+00:00:05,790 --> 00:00:07,180
+Which one do you take?
+
+5
+00:00:07,100 --> 00:00:09,450
+Wait. First, count the votes.
+
+6
+00:00:10,130 --> 00:00:13,200
+The 5 stars come from
+one single person.
+
+7
+00:00:13,180 --> 00:00:16,890
+The 4.5 comes
+from 311 people.
+
+8
+00:00:17,670 --> 00:00:19,500
+Here is real data.
+
+9
+00:00:19,420 --> 00:00:23,130
+9,000 films. 100,000 votes.
+
+10
+00:00:23,050 --> 00:00:26,700
+315 films have
+perfect 5 stars.
+
+11
+00:00:26,680 --> 00:00:29,350
+And 303 of them
+have only one vote.
+
+12
+00:00:30,080 --> 00:00:32,350
+So small means good? No.
+
+13
+00:00:32,270 --> 00:00:33,750
+Look at the bottom.
+
+14
+00:00:33,670 --> 00:00:36,080
+94 films have the worst mark.
+
+15
+00:00:35,000 --> 00:00:38,940
+And 86 of them, again,
+have only one vote.
+
+16
+00:00:39,670 --> 00:00:42,220
+The best and the worst,
+both are small.
+
+17
+00:00:42,140 --> 00:00:44,900
+A small group is not better,
+and not worse.
+
+18
+00:00:44,820 --> 00:00:46,020
+It just jumps more.
+
+19
+00:00:46,800 --> 00:00:49,810
+Now follow one film.
+Pulp Fiction.
+
+20
+00:00:49,730 --> 00:00:53,070
+The first 6 votes:
+5 stars, every time.
+
+21
+00:00:52,990 --> 00:00:55,450
+After 10 votes: 4.6.
+
+22
+00:00:55,370 --> 00:00:57,550
+After 100: 4.1.
+
+23
+00:00:57,470 --> 00:00:59,260
+And then, it hardly moves.
+
+24
+00:01:00,040 --> 00:01:03,680
+The more votes, the closer
+the average comes to the true one.
+
+25
+00:01:03,600 --> 00:01:05,900
+This is
+the law of large numbers.
+
+26
+00:01:06,680 --> 00:01:09,300
+But here, many people
+make a mistake.
+
+27
+00:01:09,220 --> 00:01:12,320
+After 6 perfect votes,
+do bad votes come,
+
+28
+00:01:12,240 --> 00:01:14,460
+to make it even? No.
+
+29
+00:01:14,440 --> 00:01:17,160
+The next person knows nothing
+about the first 6.
+
+30
+00:01:17,890 --> 00:01:20,270
+The 6 lucky votes
+never go away.
+
+31
+00:01:20,190 --> 00:01:21,940
+They just get lost
+in the crowd.
+
+32
+00:01:22,720 --> 00:01:24,250
+And it has a price.
+
+33
+00:01:24,170 --> 00:01:26,010
+To make the jumps half as big,
+
+34
+00:01:25,930 --> 00:01:28,080
+you need
+4 times as many people.
+
+35
+00:01:28,860 --> 00:01:30,170
+One more thing.
+
+36
+00:01:30,090 --> 00:01:32,950
+A big number does not repair
+a bad question.
+
+37
+00:01:32,870 --> 00:01:34,470
+If only the fans vote,
+
+38
+00:01:34,390 --> 00:01:36,260
+a million votes
+are still wrong.
+
+39
+00:01:37,040 --> 00:01:37,970
+Your turn.
+
+40
+00:01:37,890 --> 00:01:40,300
+Half of all people buy popcorn.
+
+41
+00:01:40,220 --> 00:01:42,890
+A small cinema
+has 10 guests a night.
+
+42
+00:01:42,810 --> 00:01:44,820
+A big one has 1,000.
+
+43
+00:01:44,740 --> 00:01:46,290
+Where are there more nights
+
+44
+00:01:46,210 --> 00:01:48,940
+on which 70 percent
+or more buy popcorn?
+
+45
+00:01:49,920 --> 00:01:51,470
+Learn to think with data.

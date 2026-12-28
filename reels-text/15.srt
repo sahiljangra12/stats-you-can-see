@@ -1,0 +1,191 @@
+1
+00:00:00,350 --> 00:00:04,380
+This octopus was world famous.
+His name was Paul.
+
+2
+00:00:04,300 --> 00:00:07,370
+Before a football match,
+he got 2 boxes with food.
+
+3
+00:00:07,350 --> 00:00:09,210
+One for each team.
+
+4
+00:00:09,130 --> 00:00:12,370
+In 2010, he picked
+the winner 8 times.
+
+5
+00:00:12,290 --> 00:00:13,410
+8 of 8.
+
+6
+00:00:13,330 --> 00:00:14,440
+Was he a prophet?
+
+7
+00:00:15,220 --> 00:00:17,540
+First, imagine a boring world.
+
+8
+00:00:17,460 --> 00:00:21,050
+Paul knows nothing.
+Every choice is like a coin.
+
+9
+00:00:20,970 --> 00:00:22,700
+This boring world has a name:
+
+10
+00:00:22,620 --> 00:00:24,240
+the null hypothesis.
+
+11
+00:00:25,020 --> 00:00:26,890
+How often does luck do this?
+
+12
+00:00:26,810 --> 00:00:31,230
+Take 256 octopuses,
+and let them all guess.
+
+13
+00:00:31,150 --> 00:00:33,950
+After the first match,
+half of them are out.
+
+14
+00:00:33,870 --> 00:00:35,850
+After the second, half again.
+
+15
+00:00:35,770 --> 00:00:38,520
+And after 8 matches,
+only 1 is left.
+
+16
+00:00:39,350 --> 00:00:41,750
+1 in 256.
+
+17
+00:00:41,730 --> 00:00:44,150
+That is 0.4 percent.
+
+18
+00:00:44,130 --> 00:00:45,910
+This is the p-value.
+
+19
+00:00:45,890 --> 00:00:47,480
+If nothing is going on:
+
+20
+00:00:47,460 --> 00:00:49,770
+how often does luck
+do this, or better?
+
+21
+00:00:50,550 --> 00:00:52,540
+And now, the famous mistake.
+
+22
+00:00:52,520 --> 00:00:56,760
+So, the chance that it was luck,
+is only 0.4 percent?
+
+23
+00:00:56,680 --> 00:00:57,300
+No!
+
+24
+00:00:58,130 --> 00:01:00,660
+The p-value starts
+in the world of luck.
+
+25
+00:01:00,580 --> 00:01:03,470
+It cannot tell you
+how likely this world is.
+
+26
+00:01:03,450 --> 00:01:05,350
+For that, you need more.
+
+27
+00:01:05,270 --> 00:01:08,400
+For example: octopuses
+do not watch football.
+
+28
+00:01:09,180 --> 00:01:13,050
+And Paul was not alone.
+Many animals had to guess.
+
+29
+00:01:12,970 --> 00:01:15,480
+If hundreds try,
+one of them gets 8 of 8,
+
+30
+00:01:15,400 --> 00:01:16,720
+just by luck.
+
+31
+00:01:16,640 --> 00:01:18,620
+And only this one
+becomes famous.
+
+32
+00:01:19,400 --> 00:01:22,830
+2 years earlier, Paul was right
+4 times out of 6.
+
+33
+00:01:22,750 --> 00:01:24,180
+That is almost a coin.
+
+34
+00:01:24,960 --> 00:01:27,540
+So, a small p-value
+is not a proof.
+
+35
+00:01:27,460 --> 00:01:28,980
+It is a knock on the door.
+
+36
+00:01:28,900 --> 00:01:30,950
+It says: look here.
+
+37
+00:01:30,870 --> 00:01:33,300
+And then, you test again,
+with new matches.
+
+38
+00:01:34,130 --> 00:01:35,250
+Your turn.
+
+39
+00:01:35,170 --> 00:01:39,470
+A friend guesses a coin 5 times,
+and is right 5 times.
+
+40
+00:01:39,390 --> 00:01:40,930
+What is the p-value?
+
+41
+00:01:40,850 --> 00:01:42,690
+And if 32 friends try it,
+
+42
+00:01:42,610 --> 00:01:44,740
+how many will do it,
+just by luck?
+
+43
+00:01:45,720 --> 00:01:47,270
+Learn to think with data.

@@ -1,0 +1,210 @@
+1
+00:00:00,450 --> 00:00:03,650
+India has 1.4 billion people.
+
+2
+00:00:03,570 --> 00:00:07,590
+In Paris, in 2024,
+it won 6 medals.
+
+3
+00:00:07,510 --> 00:00:10,320
+New Zealand has
+only 5 million people.
+
+4
+00:00:10,240 --> 00:00:11,640
+And it won 20.
+
+5
+00:00:11,560 --> 00:00:12,640
+How can that be?
+
+6
+00:00:13,420 --> 00:00:15,450
+Maybe it is
+the number of people.
+
+7
+00:00:15,370 --> 00:00:17,360
+Every point is a country.
+
+8
+00:00:17,280 --> 00:00:19,460
+More people, more medals.
+
+9
+00:00:19,380 --> 00:00:22,150
+But the points are
+far away from the line.
+
+10
+00:00:22,070 --> 00:00:25,090
+People alone explain
+only 23 percent.
+
+11
+00:00:25,820 --> 00:00:27,210
+Maybe it is money.
+
+12
+00:00:27,130 --> 00:00:28,640
+Turn the picture.
+
+13
+00:00:28,560 --> 00:00:30,750
+Richer countries
+win more medals.
+
+14
+00:00:30,670 --> 00:00:33,590
+But money alone explains
+only 18 percent.
+
+15
+00:00:34,370 --> 00:00:36,850
+So take both,
+at the same time.
+
+16
+00:00:36,770 --> 00:00:38,490
+People in one direction.
+
+17
+00:00:38,410 --> 00:00:39,650
+Money in the other.
+
+18
+00:00:39,570 --> 00:00:41,120
+And medals go up.
+
+19
+00:00:41,040 --> 00:00:43,060
+Now it is not a line any more.
+
+20
+00:00:42,980 --> 00:00:44,340
+It is a surface.
+
+21
+00:00:44,260 --> 00:00:46,090
+This is multiple regression.
+
+22
+00:00:46,920 --> 00:00:48,850
+And here is its superpower.
+
+23
+00:00:48,770 --> 00:00:51,960
+It can hold one thing still,
+and move the other.
+
+24
+00:00:51,880 --> 00:00:54,360
+Take two countries
+that are equally rich.
+
+25
+00:00:54,280 --> 00:00:56,390
+One has
+ten times more people.
+
+26
+00:00:56,310 --> 00:00:59,080
+It wins more than
+twice as many medals.
+
+27
+00:00:58,000 --> 00:01:01,250
+Now take
+the same number of people.
+
+28
+00:01:01,170 --> 00:01:03,370
+But one is ten times richer.
+
+29
+00:01:03,290 --> 00:01:05,190
+It wins three times as many.
+
+30
+00:01:05,970 --> 00:01:09,320
+Together, people and money
+explain almost half.
+
+31
+00:01:09,240 --> 00:01:11,140
+That is more than
+both of them alone.
+
+32
+00:01:11,920 --> 00:01:14,600
+So what does the formula
+say about India?
+
+33
+00:01:14,520 --> 00:01:17,880
+With its people and its money,
+about 12 medals.
+
+34
+00:01:17,800 --> 00:01:18,990
+It won 6.
+
+35
+00:01:18,910 --> 00:01:22,700
+And New Zealand? About 7.
+
+36
+00:01:21,290 --> 00:01:22,700
+It won 20.
+
+37
+00:01:22,620 --> 00:01:24,420
+The rest is something else.
+
+38
+00:01:24,340 --> 00:01:26,630
+And cricket was not
+even part of the games.
+
+39
+00:01:27,460 --> 00:01:30,440
+So before you compare
+two countries, two schools,
+
+40
+00:01:30,360 --> 00:01:33,060
+or two people, ask:
+what else is different?
+
+41
+00:01:32,980 --> 00:01:34,050
+And hold it still.
+
+42
+00:01:34,880 --> 00:01:37,630
+Your turn.
+A pizza needs 10 minutes,
+
+43
+00:01:37,550 --> 00:01:39,770
+plus 2 minutes
+for every kilometre,
+
+44
+00:01:39,690 --> 00:01:41,650
+plus 5 minutes if it rains.
+
+45
+00:01:41,570 --> 00:01:44,630
+You live 3 kilometres away.
+And it rains.
+
+46
+00:01:44,550 --> 00:01:45,790
+How long do you wait?
+
+47
+00:01:46,770 --> 00:01:48,320
+Learn to think with data.

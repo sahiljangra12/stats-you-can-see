@@ -1,0 +1,175 @@
+1
+00:00:00,450 --> 00:00:02,130
+What makes a sweet a winner?
+
+2
+00:00:02,050 --> 00:00:04,500
+People saw two sweets,
+and picked one.
+
+3
+00:00:04,420 --> 00:00:07,250
+269,000 times.
+
+4
+00:00:07,170 --> 00:00:08,850
+There are 11 clues.
+
+5
+00:00:08,770 --> 00:00:11,980
+Chocolate, nuts, sugar,
+price, and more.
+
+6
+00:00:11,900 --> 00:00:13,160
+Which ones really matter?
+
+7
+00:00:13,940 --> 00:00:16,380
+The normal way
+uses all 11.
+
+8
+00:00:16,300 --> 00:00:18,130
+Every clue gets a weight.
+
+9
+00:00:18,050 --> 00:00:20,680
+Even the ones
+that only help by luck.
+
+10
+00:00:20,600 --> 00:00:22,510
+That looks good
+on old data.
+
+11
+00:00:22,430 --> 00:00:23,860
+But not on new sweets.
+
+12
+00:00:24,640 --> 00:00:26,300
+So we change the rule.
+
+13
+00:00:26,220 --> 00:00:29,040
+From now on,
+every weight costs something.
+
+14
+00:00:28,960 --> 00:00:32,300
+A clue may only stay big,
+if it helps more than it costs.
+
+15
+00:00:33,030 --> 00:00:34,730
+There are two ways to pay.
+
+16
+00:00:34,650 --> 00:00:36,540
+The first one
+is called ridge.
+
+17
+00:00:36,460 --> 00:00:38,290
+The big weights get smaller.
+
+18
+00:00:38,210 --> 00:00:39,740
+But nobody has to leave.
+
+19
+00:00:40,420 --> 00:00:42,190
+The second one
+is called lasso.
+
+20
+00:00:42,110 --> 00:00:43,500
+It is stricter.
+
+21
+00:00:43,420 --> 00:00:45,330
+It takes the same
+from everyone.
+
+22
+00:00:45,250 --> 00:00:48,030
+And the weak ones
+fall to exactly zero.
+
+23
+00:00:47,950 --> 00:00:49,420
+Nougat: out.
+
+24
+00:00:49,340 --> 00:00:50,520
+Caramel: out.
+
+25
+00:00:50,440 --> 00:00:51,550
+Fruit: out.
+
+26
+00:00:51,470 --> 00:00:52,900
+5 are left.
+
+27
+00:00:52,820 --> 00:00:55,340
+Chocolate, nuts,
+crispy, and sugar.
+
+28
+00:00:55,260 --> 00:00:56,890
+And hard, but with a minus.
+
+29
+00:00:57,670 --> 00:00:59,330
+And on hidden sweets?
+
+30
+00:00:59,250 --> 00:01:03,810
+With all 11 clues,
+the typical miss is 11.9 points.
+
+31
+00:01:03,730 --> 00:01:06,690
+With only 5, it is 11.7.
+
+32
+00:01:06,610 --> 00:01:07,750
+Fewer clues.
+
+33
+00:01:07,670 --> 00:01:08,810
+And just as good.
+
+34
+00:01:09,640 --> 00:01:11,800
+So more is not always better.
+
+35
+00:01:11,720 --> 00:01:13,290
+Before you add
+one more thing,
+
+36
+00:01:13,210 --> 00:01:15,160
+ask: does it pay its price?
+
+37
+00:01:15,990 --> 00:01:19,090
+Your turn. You have
+100 apps on your phone.
+
+38
+00:01:19,010 --> 00:01:22,180
+From today, every app
+costs one dollar a month.
+
+39
+00:01:22,100 --> 00:01:23,310
+Which three would stay?
+
+40
+00:01:24,290 --> 00:01:25,840
+Learn to think with data.

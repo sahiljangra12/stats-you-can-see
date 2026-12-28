@@ -1,0 +1,214 @@
+1
+00:00:00,350 --> 00:00:03,480
+This flight should leave
+New York at 9 in the morning.
+
+2
+00:00:03,400 --> 00:00:06,510
+It leaves 21 hours
+and 41 minutes late.
+
+3
+00:00:07,140 --> 00:00:10,290
+In the data,
+it is just a number.
+
+4
+00:00:10,210 --> 00:00:12,030
+1,301 minutes.
+
+5
+00:00:11,950 --> 00:00:13,070
+Is it a mistake?
+
+6
+00:00:13,850 --> 00:00:17,490
+To judge one strange number,
+first look at all of them.
+
+7
+00:00:17,410 --> 00:00:19,600
+One year of flights
+from New York.
+
+8
+00:00:19,520 --> 00:00:21,380
+More than 300,000.
+
+9
+00:00:22,010 --> 00:00:24,130
+Most of them leave
+about on time.
+
+10
+00:00:24,050 --> 00:00:26,910
+But on the right,
+there is a long, thin tail.
+
+11
+00:00:26,830 --> 00:00:28,580
+This is called skew.
+
+12
+00:00:28,500 --> 00:00:31,490
+It takes its name from the tail:
+skewed to the right.
+
+13
+00:00:32,170 --> 00:00:34,120
+Why only on one side?
+
+14
+00:00:34,040 --> 00:00:36,380
+A plane can leave
+a few minutes early.
+
+15
+00:00:36,300 --> 00:00:38,670
+But there is no limit
+to how late it can be.
+
+16
+00:00:39,350 --> 00:00:41,320
+And the tail pulls the mean.
+
+17
+00:00:41,240 --> 00:00:43,820
+The mean says:
+13 minutes late.
+
+18
+00:00:43,740 --> 00:00:46,140
+But the flight in the middle
+left 2 minutes early.
+
+19
+00:00:46,870 --> 00:00:49,930
+So we need a ruler
+that the tail cannot pull.
+
+20
+00:00:49,850 --> 00:00:52,020
+Take the middle half
+of all flights.
+
+21
+00:00:51,940 --> 00:00:55,420
+It goes from 5 minutes early
+to 11 minutes late.
+
+22
+00:00:55,340 --> 00:00:56,720
+16 minutes wide.
+
+23
+00:00:57,300 --> 00:00:59,970
+Now go one and a half
+of these widths further.
+
+24
+00:00:59,890 --> 00:01:02,960
+Here we put a fence,
+at 35 minutes.
+
+25
+00:01:02,880 --> 00:01:05,170
+Every flight beyond it
+gets a flag.
+
+26
+00:01:05,090 --> 00:01:06,370
+We call it an outlier.
+
+27
+00:01:07,100 --> 00:01:09,440
+13 percent of all flights
+get a flag.
+
+28
+00:01:09,360 --> 00:01:11,520
+Are they all mistakes? No.
+
+29
+00:01:11,440 --> 00:01:13,530
+A flag says: look here.
+
+30
+00:01:13,450 --> 00:01:15,240
+It does not say: delete this.
+
+31
+00:01:15,920 --> 00:01:18,160
+So look, and ask what it is.
+
+32
+00:01:18,080 --> 00:01:22,010
+It can be a mistake:
+a person who is 17 metres tall.
+
+33
+00:01:21,930 --> 00:01:23,840
+It can be rare, but real.
+
+34
+00:01:23,760 --> 00:01:26,080
+Or it can be a sign
+that something happened.
+
+35
+00:01:26,760 --> 00:01:30,740
+Our flight left
+1,301 minutes late.
+
+36
+00:01:30,660 --> 00:01:33,800
+And it landed
+1,272 minutes late.
+
+37
+00:01:33,720 --> 00:01:36,670
+Two records, one story.
+
+38
+00:01:36,590 --> 00:01:38,310
+It is rare, but real.
+
+39
+00:01:38,990 --> 00:01:42,510
+On the 8th of March, more than
+half of all flights got a flag.
+
+40
+00:01:42,430 --> 00:01:44,110
+These are not mistakes.
+
+41
+00:01:44,030 --> 00:01:45,500
+This is a snowstorm.
+
+42
+00:01:46,180 --> 00:01:48,210
+Delete all the flagged flights,
+
+43
+00:01:48,130 --> 00:01:51,930
+and the mean delay falls from
+13 minutes to less than one.
+
+44
+00:01:51,850 --> 00:01:54,090
+A perfect year,
+that never happened.
+
+45
+00:01:54,870 --> 00:01:58,330
+Your turn. The middle half
+goes from 10 to 14.
+
+46
+00:01:58,250 --> 00:01:59,610
+Where is the upper fence?
+
+47
+00:02:00,590 --> 00:02:02,140
+Learn to think with data.

@@ -1,0 +1,234 @@
+1
+00:00:00,350 --> 00:00:03,180
+This river is
+one metre deep, on average.
+
+2
+00:00:03,100 --> 00:00:04,290
+Would you walk across?
+
+3
+00:00:04,720 --> 00:00:05,800
+Please don't.
+
+4
+00:00:05,720 --> 00:00:07,690
+In the middle,
+it is three metres deep.
+
+5
+00:00:08,420 --> 00:00:10,120
+Here is another river.
+
+6
+00:00:10,040 --> 00:00:12,550
+Its mean depth
+is also one metre.
+
+7
+00:00:12,470 --> 00:00:14,840
+But here it is about
+one metre everywhere.
+
+8
+00:00:15,320 --> 00:00:18,000
+Same mean,
+two very different rivers.
+
+9
+00:00:17,920 --> 00:00:20,090
+What the mean does not
+tell you is the spread.
+
+10
+00:00:20,870 --> 00:00:24,510
+So let us measure it.
+Five places.
+
+11
+00:00:24,430 --> 00:00:27,560
+40 centimetres. 80.
+3 metres. 60. And 20.
+
+12
+00:00:28,190 --> 00:00:31,160
+How far is each place
+from the mean of one metre?
+
+13
+00:00:31,080 --> 00:00:33,100
+Four places are too shallow.
+
+14
+00:00:33,020 --> 00:00:34,660
+One is
+two metres too deep.
+
+15
+00:00:35,240 --> 00:00:38,810
+Add these distances,
+and you get zero. Always.
+
+16
+00:00:38,730 --> 00:00:40,760
+Minus and plus
+cancel each other.
+
+17
+00:00:41,440 --> 00:00:42,830
+So we square them.
+
+18
+00:00:42,750 --> 00:00:45,720
+Really: draw a square
+on every distance.
+
+19
+00:00:45,640 --> 00:00:46,820
+Now nothing is negative,
+
+20
+00:00:46,740 --> 00:00:48,760
+and the far place
+counts most.
+
+21
+00:00:49,390 --> 00:00:51,250
+Share all this area equally,
+
+22
+00:00:51,170 --> 00:00:53,920
+and you get five squares
+of the same size.
+
+23
+00:00:53,840 --> 00:00:55,570
+That size
+is the variance.
+
+24
+00:00:56,250 --> 00:00:59,150
+But nobody measures
+a depth in square metres.
+
+25
+00:00:59,070 --> 00:01:01,230
+So take one side
+of that square.
+
+26
+00:01:01,150 --> 00:01:03,490
+One metre
+and two centimetres.
+
+27
+00:01:03,410 --> 00:01:05,460
+This is
+the standard deviation.
+
+28
+00:01:06,190 --> 00:01:09,290
+It says how far from
+the mean a place usually is.
+
+29
+00:01:09,210 --> 00:01:11,830
+In the first river:
+about one metre.
+
+30
+00:01:11,750 --> 00:01:13,860
+In the second:
+nine centimetres.
+
+31
+00:01:14,640 --> 00:01:16,230
+You may remember
+the formula.
+
+32
+00:01:16,150 --> 00:01:17,650
+Now you can read it.
+
+33
+00:01:17,570 --> 00:01:19,880
+Distance from the mean.
+
+34
+00:01:19,800 --> 00:01:19,880
+Squared.
+
+35
+00:01:19,800 --> 00:01:20,920
+Take the mean.
+
+36
+00:01:20,840 --> 00:01:22,150
+And then, the root.
+
+37
+00:01:23,030 --> 00:01:24,550
+Now something real.
+
+38
+00:01:24,470 --> 00:01:27,920
+More than 8,000 runners,
+one race of ten miles.
+
+39
+00:01:27,840 --> 00:01:29,030
+Watch them arrive.
+
+40
+00:01:30,210 --> 00:01:32,290
+The mean is 93 minutes.
+
+41
+00:01:32,210 --> 00:01:34,250
+The standard deviation is 16.
+
+42
+00:01:34,880 --> 00:01:39,140
+About 7 in 10 runners are
+within one standard deviation.
+
+43
+00:01:39,060 --> 00:01:41,290
+And ninety-five percent
+are within two.
+
+44
+00:01:42,070 --> 00:01:44,790
+So an average alone
+is half an answer.
+
+45
+00:01:44,710 --> 00:01:46,880
+Your food comes
+in thirty minutes.
+
+46
+00:01:46,800 --> 00:01:48,540
+Plus or minus three?
+
+47
+00:01:48,460 --> 00:01:50,330
+Or plus or minus twenty?
+
+48
+00:01:51,110 --> 00:01:54,680
+Your turn. Four numbers:
+3, 3, 7, 7.
+
+49
+00:01:54,600 --> 00:01:56,050
+The mean is five.
+
+50
+00:01:55,970 --> 00:01:57,770
+What is
+the standard deviation?
+
+51
+00:01:58,750 --> 00:02:00,300
+Learn to think with data.

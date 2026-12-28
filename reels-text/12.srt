@@ -1,0 +1,193 @@
+1
+00:00:00,350 --> 00:00:03,760
+37 degrees.
+Everybody knows this number.
+
+2
+00:00:03,680 --> 00:00:05,690
+Our normal
+body temperature.
+
+3
+00:00:05,610 --> 00:00:08,280
+It is more than
+150 years old.
+
+4
+00:00:08,200 --> 00:00:09,170
+But is it true?
+
+5
+00:00:09,950 --> 00:00:13,310
+In 1992,
+researchers measured again.
+
+6
+00:00:13,230 --> 00:00:15,990
+Here are
+130 healthy people.
+
+7
+00:00:15,910 --> 00:00:17,920
+One dot, one person.
+
+8
+00:00:17,840 --> 00:00:20,390
+The average is 36.8.
+
+9
+00:00:20,310 --> 00:00:22,150
+But maybe,
+that is only luck.
+
+10
+00:00:22,880 --> 00:00:25,410
+So, how much
+can luck move an average?
+
+11
+00:00:25,330 --> 00:00:27,110
+People are very different.
+
+12
+00:00:27,030 --> 00:00:29,770
+Their spread is
+0.41 degrees.
+
+13
+00:00:30,550 --> 00:00:32,400
+But an average is calm.
+
+14
+00:00:32,320 --> 00:00:35,740
+Divide the spread
+by the root of 130.
+
+15
+00:00:35,660 --> 00:00:39,430
+The average moves
+only by 0.04.
+
+16
+00:00:39,350 --> 00:00:41,060
+This is
+the standard error.
+
+17
+00:00:41,890 --> 00:00:45,120
+Now go 2 standard errors down,
+and 2 up.
+
+18
+00:00:45,100 --> 00:00:49,050
+From 36.7, to 36.9.
+
+19
+00:00:49,030 --> 00:00:52,540
+This is the 95 percent
+confidence interval.
+
+20
+00:00:52,460 --> 00:00:54,300
+And 37 is not in it.
+
+21
+00:00:55,130 --> 00:00:57,350
+But what does
+95 percent mean?
+
+22
+00:00:57,270 --> 00:00:58,560
+Think of a net.
+
+23
+00:00:58,480 --> 00:01:02,270
+100 teams measure, and each
+team throws its own net.
+
+24
+00:01:02,190 --> 00:01:03,000
+The truth does not move.
+
+25
+00:01:03,920 --> 00:01:04,760
+The nets do.
+
+26
+00:01:05,540 --> 00:01:07,420
+About 95 catch it.
+
+27
+00:01:07,340 --> 00:01:08,850
+About 5 miss.
+
+28
+00:01:08,830 --> 00:01:11,380
+And nobody tells you,
+if your net is one of them.
+
+29
+00:01:12,210 --> 00:01:13,620
+Two mistakes.
+
+30
+00:01:13,540 --> 00:01:17,530
+First: 95 percent of all people
+are in there. No.
+
+31
+00:01:17,510 --> 00:01:19,270
+It is a net for the average.
+
+32
+00:01:19,190 --> 00:01:20,220
+Not for people.
+
+33
+00:01:21,050 --> 00:01:24,300
+Second: a small net
+is a good net. No.
+
+34
+00:01:24,280 --> 00:01:26,230
+The net only knows luck.
+
+35
+00:01:26,150 --> 00:01:27,820
+If the thermometer is wrong,
+
+36
+00:01:27,740 --> 00:01:30,210
+a million measurements
+give you a tiny net,
+
+37
+00:01:30,130 --> 00:01:31,290
+in the wrong place.
+
+38
+00:01:32,120 --> 00:01:33,110
+Your turn.
+
+39
+00:01:33,030 --> 00:01:35,520
+Another team
+measures only 10 people.
+
+40
+00:01:35,500 --> 00:01:40,340
+Their net goes
+from 36.5, to 37.1.
+
+41
+00:01:40,260 --> 00:01:42,330
+37 is inside.
+
+42
+00:01:42,250 --> 00:01:44,670
+Does this prove
+that 37 is right?
+
+43
+00:01:45,650 --> 00:01:47,200
+Learn to think with data.
