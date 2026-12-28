@@ -94,4 +94,17 @@ def orbit():
         o.append(line(P,G if k==6 else B,3 if k==6 else 1.5,1 if k==6 else .3+k*.08))
         if k==6: o.append(dot(*P[14],6,W))
     return o+[dot(200,88,11,G)]
-COVERS=dict(m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def cards():
+    o=[]
+    for j,t in enumerate("AK47"): c=j in (0,3); x=26+j*90; o.append(f'<rect x="{x}" y="66" width="78" height="118" rx="12" fill="{G if c else K}" fill-opacity="{1 if c else .55}"/>'+text(x+39,142,t,"#101114" if c else W,48))
+    return o
+def angles(): return [dot(97+a*34,228-b*34-10,12.5,(B,G)[max(a,b)%2],.95) for a in range(7) for b in range(7) if max(a,b)<7 and b<6.5]
+def pairing():
+    f=[2,0,3,1]; return [f'<path d="M96 {43+i*54}C200 {43+i*54} 200 {43+v*54} 300 {43+v*54}" fill="none" stroke="{(B,R,G,W)[i]}" stroke-width="3.4"/>'+dot(88,43+i*54,14,(B,R,G,W)[i])+f'<rect x="300" y="{29+v*54}" width="28" height="28" rx="7" fill="{(B,R,G,W)[i]}"/>' for i,v in enumerate(f)]
+def bridges():
+    P=dict(n=(130,36),i=(130,125),s=(130,214),e=(320,125)); L=[("n","i",-34),("n","i",34),("s","i",-34),("s","i",34),("n","e",0),("s","e",0),("i","e",0)]
+    return [f'<path d="M{P[a][0]} {P[a][1]}Q{(P[a][0]+P[b][0])/2+q} {(P[a][1]+P[b][1])/2} {P[b][0]} {P[b][1]}" fill="none" stroke="{B}" stroke-width="4"/>' for a,b,q in L]+[dot(*P[k],17,G)+text(P[k][0],P[k][1]+6,t,"#101114",17) for k,t in dict(n=3,i=5,s=3,e=3).items()]
+def moved():
+    f=lambda x,y:(200+(x*1.0+y*.7)*42,125-(x*.25+y*1.05)*42); o=[line([f(a,-5),f(a,5)],B,1.3,.5) for a in range(-6,7)]+[line([f(-7,a),f(7,a)],B,1.3,.5) for a in range(-5,6)]
+    return o+[f'<path d="M'+"L".join(f"{x:.1f} {y:.1f}" for x,y in (f(0,0),f(1.6,0),f(1.6,1.6),f(0,1.6)))+f'z" fill="{B}" fill-opacity=".35"/>',line([f(0,0),f(1.6,0)],R,5),line([f(0,0),f(0,1.6)],G,5)]
+COVERS=dict(m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

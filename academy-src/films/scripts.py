@@ -173,3 +173,5 @@ F["theories"]=dict(t="The planet that was not there",s="How knowledge changes",L
 ("eclipse",["And the law said something else, that nobody had ever seen. Light must bend near the Sun.","In May 1919, during an eclipse, two expeditions went to look.|In May nineteen nineteen, during an eclipse, two expeditions went to look."]),
 ("scale",["If Newton was right, the stars should move by 0.87. If Einstein was right, by 1.75.|If Newton was right, the stars should move by zero point eight seven. If Einstein was right, by one point seven five.","In Brazil, the best telescope measured 1.98. On the island of Principe, 1.61.|In Brazil, the best telescope measured one point nine eight. On the island of Principe, one point six one.","It could have gone the other way. That is why it counted."]),
 ("close",["Looking for Vulcan was not a mistake.","The mistake would be a theory that nothing could ever prove wrong."])])
+
+from scripts3 import F3; F.update(F3)

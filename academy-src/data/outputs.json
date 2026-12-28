@@ -226,5 +226,65 @@
  "s8_3": {
   "sha": "059b617958979d2675cda58bfc23f5b343e803aba176e46ba3c2a2484df6eb6f",
   "out": "depth            trawls  factor   wobble   trusting         careful\n800-1600 m          51    0.56      213   0.54 to 0.58     0.32 to 0.98\n1600-2500 m         43    0.43       74   0.41 to 0.46     0.29 to 0.65\nbelow 2500 m        53    1.09       26   1.02 to 1.17     0.73 to 1.64\nall                147    0.58      120   0.57 to 0.60     0.40 to 0.83\n"
+ },
+ "m1_1": {
+  "sha": "2f2cad7346d96372dacc9c5a37bedcb5bb1bebf2897fdebfeb2d4fe0422afb02",
+  "out": "P      Q      if P then Q\nTrue   True   True\nTrue   False  False\nFalse  True   True\nFalse  False  True\n\nsame as 'if not Q then not P': True\nsame as 'if Q then P'        : False\n"
+ },
+ "m1_2": {
+  "sha": "2f2cad7346d96372dacc9c5a37bedcb5bb1bebf2897fdebfeb2d4fe0422afb02",
+  "out": "Given: if P then Q.\n  P, so Q          valid\n  not Q, so not P  valid\n  Q, so P          fails for P = False, Q = True\n  not P, so not Q  fails for P = False, Q = True\n\nFrom 'P' and 'not P' follows any Q: valid\n"
+ },
+ "m1_3": {
+  "sha": "2f2cad7346d96372dacc9c5a37bedcb5bb1bebf2897fdebfeb2d4fe0422afb02",
+  "out": "16 possible worlds, the rule is broken in 12\nturn 1: never enough\nturn 2: ['A and 7']\n"
+ },
+ "m2_1": {
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
+  "out": "prime for n = 0 to 39, then n = 40 gives 1681 = 41 x 41\npoints: [1, 2, 3, 4, 5, 6, 7, 8]\npieces: [1, 2, 4, 8, 16, 31, 57, 99]  doubling would give 32 at n = 6\n"
+ },
+ "m2_2": {
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
+  "out": "  0 + 1 =   1 = 1 x 1\n  1 + 3 =   4 = 2 x 2\n  4 + 5 =   9 = 3 x 3\n  9 + 7 =  16 = 4 x 4\n 16 + 9 =  25 = 5 x 5\n\nold square plus next angle: [1, 2, 1]\n(k + 1) times (k + 1)     : [1, 2, 1]\n"
+ },
+ "m2_3": {
+  "sha": "53fae4fea6791635cf135bb4393ac5e3d45e57996eac9e19f0601fb499b9c16e",
+  "out": "2 + 1 = 3   new prime: 3\n2 x 3 + 1 = 7   new prime: 7\n2 x 3 x 7 + 1 = 43   new prime: 43\n2 x 3 x 7 x 43 + 1 = 1,807   new prime: 13\n2 x 3 x 7 x 43 x 13 + 1 = 23,479   new prime: 53\n2 x 3 x 7 x 43 x 13 x 53 + 1 = 1,244,335   new prime: 5\n2 x 3 x 7 x 43 x 13 x 53 x 5 + 1 = 6,221,671   new prime: 6221671\n\nThe result itself need not be prime: 30031 = 59 x 509\n"
+ },
+ "m3_1": {
+  "sha": "b3f4791cb5f75cc6440ecf567efede1dc982a528d4a3b85142f3a4fa1511fc07",
+  "out": "country -> capital is a function:  True\ncountry -> language is a function: False\n\nseats: {'one_to_one': False, 'reaches_all': False}\ncapitals: {'one_to_one': True, 'reaches_all': True}\nturned around: {'New Delhi': 'India', 'Paris': 'France', 'Nairobi': 'Kenya'}\n"
+ },
+ "m3_2": {
+  "sha": "b3f4791cb5f75cc6440ecf567efede1dc982a528d4a3b85142f3a4fa1511fc07",
+  "out": "2 -> 3:   9 functions = 3^2, one-to-one 6, onto 0, both 0\n3 -> 2:   8 functions = 2^3, one-to-one 0, onto 6, both 0\n3 -> 3:  27 functions = 3^3, one-to-one 6, onto 6, both 6\n4 -> 3:  81 functions = 3^4, one-to-one 0, onto 36, both 0\n\nclasses: [[0, 3, 6, 9], [1, 4, 7], [2, 5, 8]]\n"
+ },
+ "m3_3": {
+  "sha": "b3f4791cb5f75cc6440ecf567efede1dc982a528d4a3b85142f3a4fa1511fc07",
+  "out": "the list begins: 1, 1/2, 2, 1/3, 3, 1/4, 2/3, 3/2, 4, 1/5, 5, 1/6\n3/7 has the number 29\n22/7 has the number 263\n\nchanged diagonal: 1010111  in the list? False\n"
+ },
+ "m4_1": {
+  "sha": "44f4c4783a89da79b149b93600635852d57029d999ece28e5edf90c528138455",
+  "out": "two letters, order counts, repeats allowed : 16 = 4^2\ntwo letters, order counts, no repeats      : 12 = 4 x 3\ntwo letters, order does not count          : 6 = 4 x 3 / 2\n\norders of a pack of 52 cards: 8.07e+67\nhands of 5 cards           : 2,598,960\npasswords, 8 small letters : 208,827,064,576\npasswords, 12 small letters: 95,428,956,661,682,176\n"
+ },
+ "m4_2": {
+  "sha": "44f4c4783a89da79b149b93600635852d57029d999ece28e5edf90c528138455",
+  "out": "  5 people     10 pairs     2.7%\n 10 people     45 pairs    11.7%\n 20 people    190 pairs    41.1%\n 22 people    231 pairs    47.6%\n 23 people    253 pairs    50.7%\n 30 people    435 pairs    70.6%\n 50 people   1225 pairs    97.0%\n\ndivisible by 2 or 3: 500 + 333 - 166 = 667  check: 667\n"
+ },
+ "m4_3": {
+  "sha": "44f4c4783a89da79b149b93600635852d57029d999ece28e5edf90c528138455",
+  "out": "bridges at each piece of land: {'north': 3, 'island': 5, 'south': 3, 'east': 3}\na walk over all seven: False\nwith one more, north to south: odd places 2, walk True\nwith one more, north to island: odd places 2, walk True\nwith one more, island to east: odd places 2, walk True\n"
+ },
+ "m5_1": {
+  "sha": "399fff7577e234af784bfc64557def3b8714dd5441de60cd7814c9d7ecc97e6f",
+  "out": "stretch    corners [[0, 0], [2, 0], [2, 1], [0, 1]]   area x +2.0\nturn left  corners [[0, 0], [0, 1], [-1, 1], [-1, 0]]   area x +1.0\nshear      corners [[0, 0], [1, 0], [2, 1], [1, 1]]   area x +1.0\nmirror     corners [[0, 0], [1, 0], [1, -1], [0, -1]]   area x -1.0\nflatten    corners [[0.0, 0.0], [1.0, 0.5], [3.0, 1.5], [2.0, 1.0]]   area x +0.0\n"
+ },
+ "m5_2": {
+  "sha": "399fff7577e234af784bfc64557def3b8714dd5441de60cd7814c9d7ecc97e6f",
+  "out": "first turn, then shear:\n [[ 1 -1]\n [ 1  0]]\nfirst shear, then turn:\n [[ 0 -1]\n [ 1  1]]\nsame as step by step: [2 3] [2 3]\n\nback again: [3. 1.]\ntwo arrows, one result: [2. 1.] [2. 1.]\nrank of 'flatten': 1\n"
+ },
+ "m5_3": {
+  "sha": "399fff7577e234af784bfc64557def3b8714dd5441de60cd7814c9d7ecc97e6f",
+  "out": "prices: [1.09 2.64 8.27]  check: [4.1 6.  4.1]\nthird bill wrong by 0 cents -> prices [1.09 2.64 8.27]\nthird bill wrong by 1 cents -> prices [0.97 1.76 9.27]\nthird bill wrong by 5 cents -> prices [ 0.47 -1.74 13.27]\ncondition number: 64.0 and 524\n"
  }
 }

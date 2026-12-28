@@ -1,5 +1,12 @@
 # Changelog
 
+## 27 December 2026, branch `academy-all-lessons`
+
+**Added**: five foundation lessons of the Academy: logic, proof, functions, counting, matrices. Each has three programs, an experiment, four questions, two papers, notes, a practice sheet, a card picture and its own film with its own music. The films are in `datawise-films`. 24 of 90 lessons are finished.
+
+**Added**: `academy-src/size.py` stops a change before the site grows above 900 MB. Browser tests use a local copy of the film store if there is one.
+
+
 ## 27 December 2026, branch `academy-covers`
 
 **Fixed**: on the Academy home page the cards of the nine new lessons all showed the drawing of the lesson on attention. Each now has its own, drawn from the data or the calculation of its lesson. A missing drawing stops the build, and a test checks that no two cards look the same.

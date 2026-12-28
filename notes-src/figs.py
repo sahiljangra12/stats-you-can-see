@@ -264,3 +264,30 @@ def svg(k,alt=""):
     for c,v in VAR.items(): s=s.replace(c,f"var({v})")
     s=re.sub(r'\bid="([^"]+)"',lambda m:f'id="n{k}-{m[1]}"',s); s=re.sub(r'(xlink:href="#|url\(#)',lambda m:m[1]+f"n{k}-",s); s=re.sub(r"'Inter'[^;\"]*","var(--fnt,inherit)",s)
     s=re.sub(r'(\d+\.\d\d)\d+',r'\1',s); s=re.sub(r"\n\s*"," ",s); s=re.sub(r'<svg[^>]*viewBox="([^"]+)"[^>]*>',lambda m:f'<svg viewBox="{m[1]}" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="{alt}">',s,count=1); return s.strip()
+@fig("logic",h=2.3)
+def _(a):
+    W=[w for w in it.product("47","47","AK","AK") if w[0]=="7" or w[3]=="A"]; assert len(W)==12; Q=[(i,j) for i in range(4) for j in range(i+1,4)]; n=lambda T:sum((0 in T and w[0]=="7") or (3 in T and w[3]=="A") for w in W); D=sorted((n(T)," and ".join("AK47"[i] for i in T)) for T in Q)
+    a.barh(range(6),[d[0] for d in D],.62,color=[C if d[0]==12 else B for d in D],alpha=.8); [a.text(d[0]+.15,i,str(d[0]),va="center",color=INK,weight="bold") for i,d in enumerate(D)]; a.set_yticks(range(6),[d[1] for d in D]); a.set_xlim(0,13); bare(a,"broken worlds noticed, of 12",None,True)
+@fig("proof")
+def _(a):
+    from math import comb; n=np.arange(1,8); p=[1+comb(int(k),2)+comb(int(k),4) for k in n]; assert p==[1,2,4,8,16,31,57]
+    a.plot(n,2.**(n-1),color=MUT,lw=1.6,ls="--"); a.plot(n,p,color=B,lw=2.2,marker="o",ms=6); [a.text(k+.10,v-3.2,str(v),color=C if k>5 else INK,weight="bold",va="center") for k,v in zip(n,p) if k>3]; a.text(6.25,42,"doubling",color=MUT,ha="right",va="bottom"); a.set_ylim(0,68); a.set_xlim(.8,7.5); bare(a,"points on the circle","pieces",True)
+@fig("functions",h=2.9)
+def _(a):
+    from math import gcd; no={}; i=0
+    for s in range(2,14):
+        for t in range(1,s):
+            if gcd(t,s-t)==1: i+=1; no[(t,s-t)]=i
+    assert no[(3,7)]==29
+    for t in range(1,6):
+        for b in range(1,9): r=gcd(t,b)>1; a.text(b,-t,f"{t}/{b}",color=GRID if r else INK,ha="center",va="center",fontsize=11); None if r else a.text(b+.24,-t+.26,str(no[(t,b)]),color=C,ha="left",va="center",fontsize=7.5,weight="bold")
+    for s in range(3,7): a.plot([s-1-.26,1+.26],[-1-.26,-(s-1)+.26],color=B,lw=1,alpha=.45,zorder=0)
+    a.set_xlim(.5,8.8); a.set_ylim(-5.5,-.4); a.axis("off")
+@fig("counting")
+def _(a):
+    n=np.arange(1,81); p=np.array([1-np.prod([(365-i)/365 for i in range(k)]) for k in n])*100; a.plot(n,p,color=B,lw=2.4); a.axhline(50,color=GRID,lw=1.2,ls="--"); a.scatter([23,57],[p[22],p[56]],s=46,color=C,zorder=4,lw=0); a.text(24.5,44,f"23 people: {p[22]:.1f}%",color=C,weight="bold"); a.text(57,89,f"57 people: {p[56]:.0f}%",color=C,weight="bold",ha="center"); a.set_ylim(0,104); a.set_xlim(0,81); bare(a,"people in the room","chance of a shared birthday, %",True)
+@fig("matrices")
+def _(a):
+    A=np.array([[1,.2,.3],[.5,.5,.5],[2,.1,.2]]); q=np.linalg.solve(A,[4.1,6,4.1]); M=A.copy(); M[2]=A[0]+A[1]+[0,0,.01]; c=np.arange(6); P=np.array([np.linalg.solve(M,M@q+[0,0,v/100]) for v in c])
+    for j,(t,k) in enumerate((("flour",MUT),("sugar",B),("butter",C))): a.plot(c,P[:,j],color=k,lw=2.3,marker="o",ms=4.5); a.text(5.12,P[-1,j],f"{t} {P[-1,j]:.2f}".replace("-","−"),color=k,weight="bold",va="center")
+    a.axhline(0,color=GRID,lw=1.2); a.set_xlim(-.1,6.1); bare(a,"cents too much on the third bill","price per kilo",True)
