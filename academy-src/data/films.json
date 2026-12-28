@@ -3079,5 +3079,370 @@
     "Begin with four in the morning."
    ]
   ]
+ },
+ "bell": {
+  "t": "The healthiest places",
+  "s": 109.88,
+  "date": "2026-12-28",
+  "sha": "41e28d6486f330d08c090a92790b65f9501597f15f94923350f21b4ab0a24b1e",
+  "src": [
+   "The counties are invented: 3,000 places of different size, all with the same risk, counted over ten years. Program of the lesson.",
+   "Coins and waiting times are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Where in the country are people healthiest? In small places like this one."
+   ],
+   [
+    7.21,
+    "And where do they fall ill most often? In small places like this one."
+   ],
+   [
+    18.49,
+    "Three thousand counties. Everybody everywhere has exactly the same risk. Only the sizes differ."
+   ],
+   [
+    25.81,
+    "The hundred lowest rates: tiny counties. The hundred highest: tiny counties as well."
+   ],
+   [
+    32.24,
+    "And the large ones? They stand in the middle."
+   ],
+   [
+    37.24,
+    "In a small place, one single case is enough to make the rate jump. A large one cannot jump."
+   ],
+   [
+    44.18,
+    "This picture is called a funnel. All of it is chance."
+   ],
+   [
+    49.99,
+    "Take a mean of four values, and it scatters half as much. For half of that, you need sixteen."
+   ],
+   [
+    56.43,
+    "This is the square root law. Twice as exact costs four times as much."
+   ],
+   [
+    63.7,
+    "But chance does not pay back. In a million throws, this coin fell 844 times too rarely on heads."
+   ],
+   [
+    71.82,
+    "It is just that among a million, nobody can see it any more."
+   ],
+   [
+    77.83,
+    "And the means always take the same shape. Waiting times are not a bell. But the means of a hundred waiting times are."
+   ],
+   [
+    85.93,
+    "That is why one can say how sure one is, without knowing everything."
+   ],
+   [
+    92.45,
+    "Before you look for the cause,"
+   ],
+   [
+    94.41,
+    "look at the size."
+   ]
+  ]
+ },
+ "hypothesis": {
+  "t": "The horse that could count",
+  "s": 102.79,
+  "date": "2026-12-28",
+  "sha": "951c3f4b0a1ab77f147905865823fe09239b91498909103e45dce7eb536ec3a1",
+  "src": [
+   "Tests with the horse Hans: Oskar Pfungst, Clever Hans, 1907, English 1911, as counted in his tables.",
+   "With blinders: 56 cases seen, 35 not seen; 11 undecided cases are left out.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Berlin, 1904. In a courtyard stands a horse named Hans."
+   ],
+   [
+    6.87,
+    "He can add. He can read. He taps the answers with his hoof. And nobody can find a trick."
+   ],
+   [
+    19.49,
+    "Can animals think? A wonderful question. And nobody can do anything with it."
+   ],
+   [
+    25.3,
+    "Oskar Pfungst asks a smaller one. Does Hans still know the answer, when nobody around him knows it?"
+   ],
+   [
+    34.33,
+    "The questioner knows the number. Hans is right in 41 of 42 cases."
+   ],
+   [
+    40.81,
+    "The questioner does not know it. Four of 49."
+   ],
+   [
+    46.91,
+    "And if Hans cannot see the questioner, almost all his knowledge is gone."
+   ],
+   [
+    52.33,
+    "So he does not count. He watches."
+   ],
+   [
+    57.12,
+    "While Hans taps, people count along. They grow tense. And at the right number, they relax. By a hair’s breadth. Nobody knew that they did it."
+   ],
+   [
+    68.08,
+    "Three explanations. As long as the questioner knows, all but guessing look the same. A thousand more tests would not have helped."
+   ],
+   [
+    77.14,
+    "It took a new situation. One in which the explanations disagree."
+   ],
+   [
+    84.49,
+    "Do not ask whether you are right."
+   ],
+   [
+    86.57,
+    "Ask what you would see if you were wrong."
+   ]
+  ]
+ },
+ "cleaning": {
+  "t": "The gene that became a date",
+  "s": 112.75,
+  "date": "2026-12-28",
+  "sha": "47e8a97a96bda007b6c8e574a66fe3aa7163853f7a231ecd7679905ff49a91e9",
+  "src": [
+   "Gene names: Ziemann, Eren and El-Osta, Genome Biology, 2016: 704 of 3,597 papers with gene lists. New names: HGNC, 2020.",
+   "Countries: the table countries_2022.csv of the lesson, 218 countries and areas.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "There is a gene called SEPT2. Type it into a spreadsheet."
+   ],
+   [
+    6.22,
+    "And it becomes the second of September."
+   ],
+   [
+    17.19,
+    "Nobody notices. The table is published. Others calculate with it."
+   ],
+   [
+    22.64,
+    "In 2016, three researchers let a program look. In about one in five papers with such lists, names had been changed."
+   ],
+   [
+    31.86,
+    "In the end, the spreadsheets did not change. The genes got new names."
+   ],
+   [
+    38.99,
+    "Berlin, berlin, and Berlin with a space. For a computer, three cities."
+   ],
+   [
+    44.45,
+    "Minus 99. It meant, not measured. For a computer, it is a number."
+   ],
+   [
+    50.28,
+    "And no error message appears."
+   ],
+   [
+    54.7,
+    "And then there are the holes. In our own table, the income is missing for 54 countries."
+   ],
+   [
+    61.1,
+    "Not by chance. It is the small ones. And some at war."
+   ],
+   [
+    67.86,
+    "So fill them with the mean? Then the cloud gets a flat line of points that do not exist."
+   ],
+   [
+    74.07,
+    "The connection fades, from 0.91 to 0.76. By tidiness alone."
+   ],
+   [
+    82.87,
+    "So, three rules. Never touch the original."
+   ],
+   [
+    86.82,
+    "Write down every change, and why."
+   ],
+   [
+    90.09,
+    "And leave open what you do not know."
+   ],
+   [
+    94.95,
+    "An honest hole"
+   ],
+   [
+    96.42,
+    "is better than an invented number."
+   ]
+  ]
+ },
+ "ideas": {
+  "t": "Two coasts",
+  "s": 123.83,
+  "date": "2026-12-28",
+  "sha": "c0a39d26e4d9835231097114bd690c67138c9b549c620462d9005fed2835664c",
+  "src": [
+   "Coasts: Natural Earth. The turn is fitted by the program of the lesson; Bullard and others found nearly the same in 1965.",
+   "The magnetic profile is simulated with noise. Vine and Matthews, Nature, 1963. The game with ideas uses invented numbers.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Two pieces. Everybody who has ever looked at a map has seen it."
+   ],
+   [
+    6.1,
+    "Most of them smiled, and turned the page."
+   ],
+   [
+    15.87,
+    "Alfred Wegener studied the weather. He did not turn the page. He asked whether they had once been one."
+   ],
+   [
+    22.85,
+    "But a flat map deceives. On the globe, a continent moves by turning around a pole."
+   ],
+   [
+    29.67,
+    "So turn it. And 4,400 kilometres of ocean become about a hundred."
+   ],
+   [
+    37.83,
+    "In 1912, he said it in public. Most experts laughed. He could not say what moves a continent. And what he proposed was wrong."
+   ],
+   [
+    47.39,
+    "An idea that explains what we know is not yet worth much. It must demand something that nobody has seen."
+   ],
+   [
+    56.45,
+    "So think it through. If the ocean grows in the middle, new rock is born there. It keeps the magnetism of its time."
+   ],
+   [
+    64.55,
+    "And the magnetism of the Earth turns round, now and then. So there must be stripes. The same on the left, and on the right."
+   ],
+   [
+    75.57,
+    "In 1963, Fred Vine and Drummond Matthews looked at the measurements. And there they were."
+   ],
+   [
+    82.83,
+    "From their width follows the speed. About as fast as a fingernail grows, or somewhat slower."
+   ],
+   [
+    91.41,
+    "Not every idea is a Wegener. Most of them are wrong. So have many."
+   ],
+   [
+    96.77,
+    "And judge them well. A good judge with ten ideas does better than a poor one with thirty."
+   ],
+   [
+    105.03,
+    "A good idea explains the past."
+   ],
+   [
+    107.45,
+    "A testable one sticks its neck out."
+   ]
+  ]
+ },
+ "once": {
+  "t": "Where does Ada live?",
+  "s": 99.25,
+  "date": "2026-12-28",
+  "sha": "61fc47b90e42ed696763278154c72b769eafa8b86a9d34864a745b50d2fb37aa",
+  "src": [
+   "The shop, its customers and its orders are invented. Method: E. F. Codd, Communications of the ACM, 1970.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Two letters for the same woman. Two addresses."
+   ],
+   [
+    5.29,
+    "Both come from the same list."
+   ],
+   [
+    14.93,
+    "A shop keeps its orders in one big table. In each row stands everything. Number, name, street, article."
+   ],
+   [
+    22.83,
+    "That is practical. Until Ada moves."
+   ],
+   [
+    27.95,
+    "Somebody corrects the street. In this row. In this one. And here, the telephone rings."
+   ],
+   [
+    35.12,
+    "Now ask the table where Ada lives. It gives two answers. And it does not blush."
+   ],
+   [
+    43.03,
+    "Emil cancels his only order. And with it, his address is gone."
+   ],
+   [
+    48.51,
+    "A new shelf has a price, but nobody has bought it yet. There is no row for it."
+   ],
+   [
+    56.08,
+    "So cut the table. One for the customers. One for the articles. One for the orders."
+   ],
+   [
+    62.54,
+    "Every fact stands in one place. Everywhere else, there is only a number that points to it."
+   ],
+   [
+    70.7,
+    "Ada moves again. One single cell is changed. And every order knows it."
+   ],
+   [
+    76.19,
+    "There is nothing left that one could forget."
+   ],
+   [
+    81.24,
+    "Write it down once."
+   ],
+   [
+    82.98,
+    "Then it cannot contradict itself."
+   ]
+  ]
  }
 }

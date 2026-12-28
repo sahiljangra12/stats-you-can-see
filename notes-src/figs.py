@@ -339,3 +339,25 @@ def _(a):
 def _(a):
     r=np.random.default_rng(5); day=np.arange(730); w=day%7; q=(100+np.array([0,-8,-5,0,15,45,-20])[w]+.02*day+r.normal(0,12,730)).round(); o=day<550; X=np.column_stack([w==k for k in range(7)]+[day]).astype(float); m=X@np.linalg.lstsq(X[o],q[o],rcond=None)[0]
     x=np.arange(-15,36); y=[(4*np.minimum(m[~o]+k,q[~o])-(m[~o]+k)).mean() for k in x]; assert round(y[15],1)==331.5 and round(y[23],1)==334.2; a.plot(x,y,color=B,lw=2.5); a.scatter([0,8],[y[15],y[23]],s=46,color=[MUT,C],zorder=4,lw=0); a.text(-1,y[15]+1.2,"the forecast: 331.5",ha="right",color=MUT); a.text(9,y[23]+1.6,"eight more: 334.2",color=C,weight="bold"); a.set_ylim(306,340); a.set_xlim(-15,35); bare(a,"loaves beyond the forecast","earned per day",True)
+@fig("bell",h=2.25)
+def _(a):
+    r=np.random.default_rng(3); n=np.exp(r.normal(np.log(25000),1.4,3000)).astype(int); c=r.poisson(n*1e-3); q=c/n*1e4; x=np.logspace(2.7,6.2,200); s=2*np.sqrt(10/ (x*1e-4)/10)*1.0
+    s=2*10/np.sqrt(x*1e-3); a.scatter(n,np.minimum(q,38),s=4,color=B,alpha=.35,lw=0); a.semilogx(x,10+s,color=C,lw=1.8); a.semilogx(x,np.where(10-s>0,10-s,np.nan),color=C,lw=1.8); a.axhline(10,color=INK,lw=1.1,ls="--"); a.set_xlim(500,1.6e6); a.set_ylim(-1,39); a.set_xticks([1e3,1e4,1e5,1e6],["1,000","10,000","100,000","1,000,000"]); a.minorticks_off(); a.text(1.3e6,12,"the truth: 10",ha="right",color=INK); bare(a,"people in the county","cases per 100,000 and year",True)
+@fig("hypothesis",h=2.4)
+def _(a):
+    D=[("numbers",41,42,4,49),("words",14,14,0,12),("adding",29,31,3,31),("seen / not seen",50,56,2,35)]
+    for i,(t,p,n,q,m) in enumerate(D):
+        for dx,k,z,c in((-.19,p,n,B),(.19,q,m,C)): v=100*k/z; a.bar(i+dx,max(v,.8),.35,color=c,alpha=.85); a.text(i+dx,v+2.5,f"{k}/{z}",ha="center",color=c,weight="bold")
+    a.set_xticks(range(4),[d[0] for d in D]); a.set_ylim(0,138); a.text(3.6,128,"knows, or is seen",color=B,ha="right",weight="bold"); a.text(3.6,115,"does not, or is hidden",color=C,ha="right",weight="bold"); a.set_xlim(-.6,3.65); bare(a,None,"right answers, %",True)
+@fig("cleaning",h=1.9)
+def _(a):
+    import csv; L=[(float(r["population"]),r["gdp_per_person"]) for r in csv.DictReader(open(pathlib.Path(__file__).resolve().parents[1]/"data/python/countries_2022.csv"))]; r=np.random.default_rng(1); W=[p for p,g in L if g],[p for p,g in L if not g]; assert [len(w) for w in W]==[164,54]
+    for y,w,c,t in((1,W[0],B,"income known: 164"),(0,W[1],C,"income missing: 54")): a.scatter(w,y+r.uniform(-.2,.2,len(w)),s=15,color=c,alpha=.55,lw=0); a.plot([np.median(w)]*2,[y-.3,y+.3],color=INK,lw=2.2); a.text(1.3e3,y+.30,t,color=c,weight="bold")
+    a.set_xscale("log"); a.set_xticks([1e4,1e6,1e8],["10,000","1 million","100 million"]); a.minorticks_off(); a.set_xlim(1.1e3,2.2e9); a.set_ylim(-.45,1.6); bare(a,"people in the country. The strokes mark the middle")
+@fig("ideas",h=2.1)
+def _(a):
+    T=[.78,.99,1.07,1.77,1.95,2.58,3.58]; f=lambda g:1 if sum(g>t for t in T)%2==0 else -1; r=np.random.default_rng(6); x=np.linspace(-38,38,305); p=np.array([f(abs(v)/11) for v in x]); m=p+r.normal(0,.9,305); k=np.ones(5)/5
+    a.plot(x[2:-2],np.convolve(m,k,"valid"),color=B,lw=1.2); a.step(x,p,color=C,lw=2,where="mid"); a.axvline(0,color=MUT,lw=1.2,ls="--"); a.text(.6,2.25,"ridge",color=MUT); a.set_ylim(-2.3,2.7); a.set_yticks([-1,1],["reversed","as today"]); bare(a,"km from the ridge",None,True); a.set_xlim(-38,38)
+@fig("once",h=2.1)
+def _(a):
+    n=np.arange(0,61); a.plot(n,n,color=C,lw=2.6); a.plot(n[1:],np.ones(60),color=B,lw=2.6); a.text(41,47,"one big table",color=C,weight="bold",ha="right"); a.text(59,5,"a table of customers: always 1",color=B,weight="bold",ha="right"); a.set_xlim(0,61); a.set_ylim(0,62); bare(a,"orders of this customer","cells to be changed",True)

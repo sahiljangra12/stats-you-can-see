@@ -406,5 +406,65 @@
  "d1_3": {
   "sha": "c16007cdb5668a39a4de139af9df5cde6017429aec812026e0ddc229a0e69540",
   "out": "                                        loaves off   earned per day\na week ago, baked as it is                   13.7           322.7\na week ago, with the right surplus           13.7           329.0\nthe model, baked as it is                    10.0           331.5\nthe model, with the right surplus            10.0           334.2\nknowing the future                            0.0           350.3\n\nthe best model, two hours too late: 305.2   (they bake the old mean)\na new shop next door takes 30%, nobody notices: 201.2   noticed after a week: 232.7\n"
+ },
+ "s4_1": {
+  "sha": "9399c60a8fbdff9547cd2ce577f1e0407f7baf8a2e82bc3dfccebc0d704eb39c",
+  "out": "dice     jumps by   predicted    in 1 of 20 cases further away than\n   1        1.712       1.708               2.50\n   4        0.857       0.854               1.75\n  16        0.425       0.427               0.81\n  64        0.213       0.213               0.42\n 256        0.107       0.107               0.21\n1024        0.053       0.053               0.10\n\ntosses    share of heads   heads too many\n       10       0.6000              1\n      100       0.4800             -2\n   10,000       0.4971            -29\n1,000,000       0.4992           -844\n"
+ },
+ "s4_2": {
+  "sha": "9399c60a8fbdff9547cd2ce577f1e0407f7baf8a2e82bc3dfccebc0d704eb39c",
+  "out": "share within two standard deviations (a bell: 95.4%), and how lopsided (a bell: 0)\nwaiting times      95.0%   1.90  | 95.8%   0.69  | 95.2%   0.21  | 95.7%   0.08\ntwo hills         100.0%  -0.00  | 96.0%  -0.03  | 95.5%   0.00  | 95.2%   0.06\none in a hundred   99.0%   9.95  | 90.2%   3.03  | 98.1%   1.00  | 96.7%   0.30\nno mean at all     99.0% -23.17  |100.0%  99.83  | 99.5% -31.72  | 99.6% -59.05\n\nmiddle half of the means of n values without a mean:\n  n =    1: -1.0 to +1.0\n  n =  100: -1.0 to +1.0\n  n = 1000: -1.0 to +1.1\n"
+ },
+ "s4_3": {
+  "sha": "9399c60a8fbdff9547cd2ce577f1e0407f7baf8a2e82bc3dfccebc0d704eb39c",
+  "out": "                           people (median)    rate\nthe 100 lowest rates               2,870      0.0 to   4.3\nthe 100 highest rates              3,581     16.1 to  55.3\nthe 100 largest                  478,096      8.7 to  11.4\nthe truth, everywhere:                        10.0\n\noutside of two standard errors: 4.5% of all counties. Expected by chance: about 5%\nstrangest county, in standard errors: 5.8\n"
+ },
+ "r2_1": {
+  "sha": "fefd541f48300f451758522c8e306cfc99a7c8f6a6420eb7329f3ad104090f9c",
+  "out": "                  questioner knows   does not know\nreading numbers     41 of 42 =  98%       4 of 49 =   8%\nreading words       14 of 14 = 100%       0 of 12 =   0%\nadding              29 of 31 =  94%       3 of 31 =  10%\nhorse sees the questioner:     50 of 56 = 89%\nhorse does not see him:         2 of 35 =  6%\n\n29 or more of 31 by guessing, one chance in ten each: 4e-27\n3 or more of 31 by guessing:                          61%\n"
+ },
+ "r2_2": {
+  "sha": "fefd541f48300f451758522c8e306cfc99a7c8f6a6420eb7329f3ad104090f9c",
+  "out": "the horse can count        fits    4e-54 times as well as the best\na secret sign, on purpose  fits        1 times as well as the best\nit reads the questioner    fits        1 times as well as the best\npure guessing              fits    1e-42 times as well as the best\n\nTwo ideas predict the same. No table can part them. A new test is needed:\nstrangers ask, who know no secret sign, and the owner is far away.\n"
+ },
+ "r2_3": {
+  "sha": "fefd541f48300f451758522c8e306cfc99a7c8f6a6420eb7329f3ad104090f9c",
+  "out": "trials   too many for guessing   found, if it knows a bit (30%)   if it knows a lot (90%)\n    3                  2                          22%                        97%\n    5                  3                          16%                        99%\n   10                  4                          35%                       100%\n   20                  5                          76%                       100%\n   40                  8                          94%                       100%\n   80                 14                         100%                       100%\n\ntwenty tasks, pure guessing: at least one 'talent' in 59% of the cases\n"
+ },
+ "d2_1": {
+  "sha": "eb8e22c3f13765116594dec61c7ae2ae209b7c489b347f4d3a408a888c96ba23",
+  "out": "  gene    site level\n SEPT2  Berlin   4.1\n 2-Sep  berlin   4,3\nMARCH1 Berlin    5.0\n 1-Mar  BERLIN   4.8\n  TP53   Paris   -99\n tp53    Paris   7.2\n  DEC1   paris    72\n BRCA1  Pariss   6.9\n\ndifferent sites, as the computer sees them: 7\nas people see them: 3 and one of them is a typing error\nnames that a program has turned into dates: ['2-Sep', '1-Mar']\nmean of the levels, taken as they are: 0.66\nimpossible or doubtful: [-99.0, 72.0]\n"
+ },
+ "d2_2": {
+  "sha": "eb8e22c3f13765116594dec61c7ae2ae209b7c489b347f4d3a408a888c96ba23",
+  "out": "row 1  gene   2-Sep    -> None    a date. Was it SEPT2? Ask\nrow 1  site   berlin   -> Berlin  one spelling for one place\nrow 2  site   Berlin   -> Berlin  one spelling for one place\nrow 3  gene   1-Mar    -> None    a date. Was it MARCH1, or MARC1? Ask\nrow 3  site   BERLIN   -> Berlin  one spelling for one place\nrow 5  gene   tp53     -> TP53    spaces and capitals\nrow 6  site   paris    -> Paris   one spelling for one place\nrow 7  site   Pariss   -> Paris   one spelling for one place\nrow 4  level  -99.0    -> nan     -99 was the code for: not measured\n\n   gene   site  level\n SEPT2 Berlin    4.1\n   NaN Berlin    4.3\nMARCH1 Berlin    5.0\n   NaN Berlin    4.8\n  TP53  Paris    NaN\n  TP53  Paris    7.2\n  DEC1  Paris   72.0\n BRCA1  Paris    6.9\n\nchanges: 9  still open: genes 2  levels 1\n72 stays, with a question mark. It may be 7.2, and it may be the news.  mean without it: 5.38\n"
+ },
+ "d2_3": {
+  "sha": "eb8e22c3f13765116594dec61c7ae2ae209b7c489b347f4d3a408a888c96ba23",
+  "out": "income missing in 54 of 218\npeople, median: with income   11,145,278   without      123,706\nthe largest without:  Sudan, Somalia, South Sudan, Papua New Guinea\n\n                         mean   spread   correlation with CO2\nthe truth                4.021   0.530       0.91\nrows with holes dropped  3.958   0.533       0.91\nfilled with the mean     3.958   0.436       0.76\nfilled with a line       4.009   0.509       0.93\nline and honest noise    4.022   0.516       0.91\n"
+ },
+ "t5_1": {
+  "sha": "903286fdd1ddd045ffb678a0116c5f99f57092cd8c2a8eda90d05beea03ed678",
+  "out": "today:  4397.0 km apart on average\nbest fit: turn by 60 degrees around the pole at 42 N, 30 W\nthen:   103 km apart on average, 406 at the worst place\n"
+ },
+ "t5_2": {
+  "sha": "903286fdd1ddd045ffb678a0116c5f99f57092cd8c2a8eda90d05beea03ed678",
+  "out": "left and right alike? correlation 0.61\nthe speed that fits best: 11.00 km per million years = 1.1 cm per year on each side\n5,000 km of ocean at 2.2 cm per year: 227 million years\n"
+ },
+ "t5_3": {
+  "sha": "903286fdd1ddd045ffb678a0116c5f99f57092cd8c2a8eda90d05beea03ed678",
+  "out": "ideas   worth of the chosen one: poor judge   good judge\n    1                            1.6          1.6\n    3                            2.5          3.0\n   10                            3.6          5.2\n   30                            4.6          8.1\n  100                            5.9         12.0\n\npairs of tools: within one field 780, within the other 780, between them 1600\n"
+ },
+ "e1_1": {
+  "sha": "ec8e842895bde22aa11d7b0ca2fa10b91430e36a68b2d602952f6665b0abc21b",
+  "out": " order_no customer        street  item  price\n        1      Ada Mill Street 4  lamp   30.0\n        2      Ada Mill Street 4 chair   45.0\n        3     Emil     Harbour 9  lamp   30.0\n        4      Ada Mill Street 4 table  120.0\n\nWhere does Ada live?\n        street\nMill Street 4\nGarden Lane 2\n\nWhere does Emil live? 0 answers\nWhat does a table cost?  120.0  A new shelf for 80, not yet sold: no row to put it in\n"
+ },
+ "e1_2": {
+  "sha": "ec8e842895bde22aa11d7b0ca2fa10b91430e36a68b2d602952f6665b0abc21b",
+  "out": "order -> customer\norder -> street\ncustomer -> street\nitem -> price\nprice -> item\norder + item -> number\norder + price -> number\norder + number -> item\norder + number -> price\ncustomer + item -> order\ncustomer + item -> number\ncustomer + price -> order\ncustomer + price -> number\nstreet + number -> customer\n\none row is found by: order + item\ncustomer decides street, and stands in 6 rows for 3 customers: 3 copies too many\n"
+ },
+ "e1_3": {
+  "sha": "ec8e842895bde22aa11d7b0ca2fa10b91430e36a68b2d602952f6665b0abc21b",
+  "out": "nothing is lost: True\nAda moves, one row changed. Streets in her orders: ['Garden Lane 2']\nan order from nobody      refused: FOREIGN KEY constraint failed\na second lamp             refused: UNIQUE constraint failed: item.name\nminus two chairs          refused: CHECK constraint failed: number > 0\ndelete Emil, keep orders  refused: FOREIGN KEY constraint failed\n"
  }
 }
