@@ -2313,5 +2313,392 @@
     "Ask how much it trembles."
    ]
   ]
+ },
+ "calculus": {
+  "t": "The fastest instant",
+  "s": 119.88,
+  "date": "2026-12-27",
+  "sha": "1ac660a8531543f21f18392d1c01d87d1360f413acca55b183e097bcf169ad21",
+  "src": [
+   "Times at every ten metres: IAAF, World Championships in Berlin, 2009, as published. Method: difference quotient and integral.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "Berlin, in the summer of 2009. A man runs 100 metres in 9.58 seconds."
+   ],
+   [
+    8.94,
+    "How fast was he, at his fastest instant?"
+   ],
+   [
+    18.45,
+    "A photo shows where he is. It does not show how fast he is."
+   ],
+   [
+    23.02,
+    "For that you need a second photo, a little later. Distance, divided by time."
+   ],
+   [
+    28.61,
+    "But that is an average. It is the speed between the photos, and not the speed in one of them."
+   ],
+   [
+    36.16,
+    "So take the second photo sooner. And sooner still."
+   ],
+   [
+    39.97,
+    "The distance shrinks. The time shrinks. But their quotient comes to rest, at one number."
+   ],
+   [
+    46.08,
+    "This number is called the derivative. It is the steepness of the curve, at a single point."
+   ],
+   [
+    53.83,
+    "You can also see it. Look at the curve through a magnifying glass. Closer. And closer."
+   ],
+   [
+    60.2,
+    "In the end, every smooth curve looks like a straight line."
+   ],
+   [
+    65.78,
+    "And the man in Berlin? His times are known, for every ten metres."
+   ],
+   [
+    70.56,
+    "Between 60 and 70 metres he ran 12.35 metres per second. That is more than 44 kilometres per hour."
+   ],
+   [
+    80.11,
+    "But the times are rounded to a hundredth of a second. And over so short a piece, that shakes the answer."
+   ],
+   [
+    88.62,
+    "It also works the other way. Take the speed at every moment, cut the time into strips, and add up all the areas."
+   ],
+   [
+    96.37,
+    "You get the whole way back. One hundred metres."
+   ],
+   [
+    101.53,
+    "Nobody can photograph a speed."
+   ],
+   [
+    103.85,
+    "But we can know where it is going."
+   ]
+  ]
+ },
+ "looking": {
+  "t": "Four pictures",
+  "s": 110.21,
+  "date": "2026-12-27",
+  "sha": "973157deb1e12437e0cfe1500b700eadfff54cd8f9e4a9b8daaae557890bd45a",
+  "src": [
+   "Four data sets: F. J. Anscombe, The American Statistician, 1973. Life expectancy: Gapminder, 142 countries, 1952 to 2007.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.2,
+    "Four sets of data. The same mean. The same spread. The same correlation. The same line."
+   ],
+   [
+    7.77,
+    "So they must be the same. Must they?"
+   ],
+   [
+    17.2,
+    "In 1973, Francis Anscombe did something simple. He drew them."
+   ],
+   [
+    23.06,
+    "The first is a cloud."
+   ],
+   [
+    25.42,
+    "The second is a curve. A line was the wrong question."
+   ],
+   [
+    29.64,
+    "The third is a perfect line, and one point that has gone astray."
+   ],
+   [
+    34.28,
+    "And in the fourth, a single point holds up everything."
+   ],
+   [
+    40.2,
+    "Move that one point, and the whole line moves with it."
+   ],
+   [
+    44.7,
+    "The report never told you. It said the same, four times."
+   ],
+   [
+    50.66,
+    "Here is something real. The life expectancy of 142 countries. The mean rises every five years, without a break."
+   ],
+   [
+    60.11,
+    "A report could end here."
+   ],
+   [
+    63.91,
+    "But look at the countries one by one."
+   ],
+   [
+    66.73,
+    "Cambodia. Rwanda. And southern Africa, when AIDS came."
+   ],
+   [
+    71.42,
+    "102 times, life became shorter. The mean has swallowed all of it."
+   ],
+   [
+    78.87,
+    "23.6 years. It looks like a typing error. A careful assistant might have deleted it."
+   ],
+   [
+    85.77,
+    "So never delete what is strange. First, ask where it comes from."
+   ],
+   [
+    93.34,
+    "Look first."
+   ],
+   [
+    94.7,
+    "Then calculate."
+   ]
+  ]
+ },
+ "bayes": {
+  "t": "Where it was not",
+  "s": 119.0,
+  "date": "2026-12-27",
+  "sha": "7afd102b9082137777c9b8ac2f6bec6830e01cbf8dad52ce268d133cec90d81b",
+  "src": [
+   "The search is simulated: 100 squares, 3,000 wrecks, a dive in the right square finds 7 of 10. Numbers from the program of the lesson.",
+   "The question with the test: Casscells and others, New England Journal of Medicine, 1978.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Somewhere below this water lies a ship. Nobody knows where."
+   ],
+   [
+    6.05,
+    "But that is not the same as knowing nothing."
+   ],
+   [
+    15.24,
+    "There was a last message. There was the wind, and a current."
+   ],
+   [
+    19.53,
+    "So divide the sea into squares, and write into each how likely it is that the ship lies there."
+   ],
+   [
+    28.07,
+    "You dive where the number is highest. And you find nothing."
+   ],
+   [
+    32.12,
+    "Was that for nothing? No. This square sinks. But not to zero, because in the dark one can miss a ship."
+   ],
+   [
+    39.29,
+    "And all the others rise a little. The map has learned from a failure."
+   ],
+   [
+    47.88,
+    "Dive again. And again. The best place keeps moving."
+   ],
+   [
+    51.87,
+    "After thirty dives, half of the wrecks are found. Row by row, it is only about a quarter."
+   ],
+   [
+    58.12,
+    "And whoever trusts the first map, and never changes it, finds almost nothing at all."
+   ],
+   [
+    65.53,
+    "This is Bayes’ theorem. What you believed before, times how well the new fact fits. That is what you should believe now."
+   ],
+   [
+    75.91,
+    "It answers another question, too. One person in a thousand is ill. The test is wrong for five percent of the healthy. And yours is positive."
+   ],
+   [
+    86.31,
+    "Imagine a thousand people. One of them is ill. But about fifty healthy people test positive as well."
+   ],
+   [
+    93.76,
+    "So you are one of fifty-one. That is two percent."
+   ],
+   [
+    100.34,
+    "A fact does not tell you what to believe."
+   ],
+   [
+    102.98,
+    "It tells you how far to move."
+   ]
+  ]
+ },
+ "steps": {
+  "t": "The robot that took me at my word",
+  "s": 105.67,
+  "date": "2026-12-27",
+  "sha": "a34468350d3dd28ca747e00656f6c5e18959d5b5ba0e67969d732b2c2a5467f4",
+  "src": [
+   "Mazes: drawn at random by the program of the lesson. Three building blocks are enough: Böhm and Jacopini, 1966.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "This robot knows three words. Forward. Left. And right."
+   ],
+   [
+    5.9,
+    "It does exactly what I say. Not what I mean."
+   ],
+   [
+    15.74,
+    "Forward, forward, right, forward. It stands where I wanted it."
+   ],
+   [
+    20.65,
+    "Now I make one tiny mistake. A small letter, instead of a large one. The robot stops. It does not guess."
+   ],
+   [
+    30.24,
+    "Forward, right. Four times. That is a square."
+   ],
+   [
+    34.43,
+    "One after the other. Only if. And again. Every program in the world can be built from these three."
+   ],
+   [
+    43.12,
+    "Find the biggest number. Remember the first one. Then look at each of the others. If it is bigger, remember that one instead."
+   ],
+   [
+    52.64,
+    "After every step, one sentence is true. This is the biggest so far. And that is how you know that it works."
+   ],
+   [
+    61.41,
+    "Now a maze. The rule is old. Put your right hand on the wall, and never take it off."
+   ],
+   [
+    67.97,
+    "The robot has no map. And still, it arrives."
+   ],
+   [
+    74.24,
+    "Now break through some of the walls. And suddenly, it walks in a circle. For ever."
+   ],
+   [
+    80.74,
+    "The rule was not wrong. It had a condition that nobody had written down."
+   ],
+   [
+    87.91,
+    "The robot did what I said."
+   ],
+   [
+    89.96,
+    "Now I know what I said."
+   ]
+  ]
+ },
+ "ground": {
+  "t": "The question nobody asked",
+  "s": 115.17,
+  "date": "2026-12-27",
+  "sha": "a3db2b21e5de8b60a90e7abb70de18c5e873835108c6263d5e6442608f64a8ce",
+  "src": [
+   "Scaling: Galileo, Two New Sciences, 1638. Clock made of light: after Einstein, Annalen der Physik, 1905.",
+   "Muons: Frisch and Smith, American Journal of Physics, 1963; counts as reported in summaries.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "In stories, giants look like us. Only larger."
+   ],
+   [
+    5.69,
+    "Nobody asks whether that is possible."
+   ],
+   [
+    15.41,
+    "Make somebody ten times as tall. And ten times as wide, and ten times as deep. That is a thousand times the weight."
+   ],
+   [
+    24.04,
+    "But a bone is only as strong as its cross-section. And that has grown a hundred times."
+   ],
+   [
+    30.17,
+    "So every piece of bone must carry ten times as much. Galileo knew it in 1638."
+   ],
+   [
+    38.12,
+    "Size does not matter. That was the assumption. Nobody had chosen it, and so nobody had tested it."
+   ],
+   [
+    45.44,
+    "There was another one, much deeper. That time passes equally fast for everyone."
+   ],
+   [
+    52.78,
+    "Take a clock made of light. A flash runs up to a mirror, and down again."
+   ],
+   [
+    58.18,
+    "Now let the clock fly past. The flash has to follow the mirror. Its way becomes a slope. And a slope is longer."
+   ],
+   [
+    66.56,
+    "But light is equally fast for everyone. So the tick must last longer. That is the whole argument."
+   ],
+   [
+    75.33,
+    "In 1963, two physicists tested it, with particles that live for two millionths of a second. On a mountain, they counted 563 in an hour."
+   ],
+   [
+    87.45,
+    "If time were the same for all, only about thirty would reach the sea."
+   ],
+   [
+    92.5,
+    "They counted about 412."
+   ],
+   [
+    97.33,
+    "What is so obvious to you"
+   ],
+   [
+    99.24,
+    "that you have never said it?"
+   ]
+  ]
  }
 }

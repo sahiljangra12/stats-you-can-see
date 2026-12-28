@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 24 of 90 lessons are finished, at least two in each school. 66 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 29 of 90 lessons are finished, at least two in each school. 61 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -32,14 +32,14 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| m1 | Logic: what follows from what | 1 |  | planned |
-| m2 | Proof: how to be certain | 1 | m1 | planned |
-| m3 | Sets, functions and relations | 1 | m1 | planned |
-| m4 | Discrete mathematics | 2 | m2, m3 | planned |
-| m5 | Vectors and matrices: moving space | 1 | m3 | planned |
+| m1 | Logic: what follows from what | 1 |  | ready |
+| m2 | Proof: how to be certain | 1 | m1 | ready |
+| m3 | Sets, functions and relations | 1 | m1 | ready |
+| m4 | Discrete mathematics | 2 | m2, m3 | ready |
+| m5 | Vectors and matrices: moving space | 1 | m3 | ready |
 | m6 | Eigenvectors: the directions that survive | 2 | m5 | ready |
 | m7 | Singular value decomposition | 3 | m6 | ready |
-| m8 | Calculus of one variable | 1 | m3 | planned |
+| m8 | Calculus of one variable | 1 | m3 | ready |
 | m9 | Calculus of many variables | 2 | m5, m8 | planned |
 | m10 | Differential equations and mathematical models | 3 | m6, m8 | planned |
 | m11 | Optimization | 3 | m9 | planned |
@@ -49,8 +49,8 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| s1 | Looking before testing | 1 |  | planned |
-| s2 | Probability and Bayes’ theorem | 1 | m3 | planned |
+| s1 | Looking before testing | 1 |  | ready |
+| s2 | Probability and Bayes’ theorem | 1 | m3 | ready |
 | s3 | Random variables and distributions | 2 | s2, m8 | planned |
 | s4 | Large numbers and the bell curve | 2 | s3 | planned |
 | s5 | Sampling and estimation | 2 | s4 | planned |
@@ -83,7 +83,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| c1 | Thinking in steps, with Python | 1 |  | planned |
+| c1 | Thinking in steps, with Python | 1 |  | ready |
 | c2 | One analysis, six tools | 2 | c1, s1 | planned |
 | c3 | SQL and reshaping data | 1 | c1 | ready |
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | planned |
@@ -156,7 +156,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| t1 | Starting from the ground | 1 |  | planned |
+| t1 | Starting from the ground | 1 |  | ready |
 | t2 | Doubt as a tool | 1 |  | planned |
 | t3 | How we fool ourselves | 1 | t2 | ready |
 | t4 | How knowledge changes | 2 | t2 | ready |

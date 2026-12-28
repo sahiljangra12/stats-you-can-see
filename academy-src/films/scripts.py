@@ -175,3 +175,4 @@ F["theories"]=dict(t="The planet that was not there",s="How knowledge changes",L
 ("close",["Looking for Vulcan was not a mistake.","The mistake would be a theory that nothing could ever prove wrong."])])
 
 from scripts3 import F3; F.update(F3)
+from scripts4 import F4; F.update(F4)
