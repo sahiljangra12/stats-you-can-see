@@ -346,5 +346,65 @@
  "t1_3": {
   "sha": "17245e1f665d9de4526cdf73d15674d94afd6e3d8570c48bd96e90f7c3469a31",
   "out": "the way down lasts 6.43 microseconds, that is 2.9 lifetimes\nif time is the same for all    :   30 should arrive\nif moving clocks run slow      :  423   (tick 10.2 times as long)\nthe same, slowed by the air    :  399   (tick 8.5 times as long)\ncounted                        :  412\n"
+ },
+ "s3_1": {
+  "sha": "dcad6da767b3375fb0a78080925bd52dbbca9035226bc58eb004a558c1b169a9",
+  "out": "expected value: 7.0   variance: 5.8333   standard deviation: 2.4152\n100,000 throws: mean 6.999  variance 5.798\nvariances add up if the dice do not know each other: 5.8333\none die counted twice: mean 7.0  variance 11.61  (four times one die)\n"
+ },
+ "s3_2": {
+  "sha": "dcad6da767b3375fb0a78080925bd52dbbca9035226bc58eb004a558c1b169a9",
+  "out": "machine                        mean  median  largest / median\nadd 40 small pushes           -0.00   -0.01       nan\nmultiply 40 small factors      1.00    0.54     226.1\ncount 40 rare chances          2.00    2.00       5.5\nwait for the first hit        20.10   13.95      16.6\n\nadding: within one standard deviation 68.2%  within two 95.5%\nmultiplying, after a logarithm: within one 68.2%  within two 95.5%\n"
+ },
+ "s3_3": {
+  "sha": "dcad6da767b3375fb0a78080925bd52dbbca9035226bc58eb004a558c1b169a9",
+  "out": "corps-years: 200  deaths: 122  mean: 0.61  variance: 0.611\n\ndeaths  seen  expected if nothing but chance is at work\n   0     109    108.7\n   1      65     66.3\n   2      22     20.2\n   3       3      4.1\n   4       1      0.6\n\nat least one corps-year with 4 or more, by chance alone: 51%\nwith two dangerous corps the variance would be about 0.90 instead of 0.61\n"
+ },
+ "m9_1": {
+  "sha": "c614fbf38c2d4c12117c6a27cc1597aa367ffc566d29c19a539e87748f8a1907",
+  "out": "height at (2, 1): 9.0   gradient: [5. 8.]   by the rules: 2x + y = 5  and 6y + x = 8\n\none small step of length 0.01 in different directions:\n   0 degrees:  +5.01 per unit    gradient . direction =  +5.00\n  45 degrees:  +9.22 per unit    gradient . direction =  +9.19\n  90 degrees:  +8.03 per unit    gradient . direction =  +8.00\n 135 degrees:  +2.14 per unit    gradient . direction =  +2.12\n 180 degrees:  -4.99 per unit    gradient . direction =  -5.00\n 225 degrees:  -9.17 per unit    gradient . direction =  -9.19\n 270 degrees:  -7.97 per unit    gradient . direction =  -8.00\n 315 degrees:  -2.11 per unit    gradient . direction =  -2.12\nsteepest upward: 58.0 degrees, slope 9.43\n"
+ },
+ "m9_2": {
+  "sha": "c614fbf38c2d4c12117c6a27cc1597aa367ffc566d29c19a539e87748f8a1907",
+  "out": "step size 0.01: after 50 steps the height is 0.449\nstep size 0.10: after 50 steps the height is 9.7e-09\nstep size 0.30: after 50 steps the height is 6.3e-06\nstep size 0.33: after 50 steps the height is 1.78e+03\n\na million directions, height at first: 999,408\nafter  1 steps: 8.36e+04\nafter  5 steps: 89.5\nafter 30 steps: 1.44e-14\n"
+ },
+ "m9_3": {
+  "sha": "c614fbf38c2d4c12117c6a27cc1597aa367ffc566d29c19a539e87748f8a1907",
+  "out": "income in dollars, rate 0.1      : error inf\nincome in dollars, rate 1e-9     : error 2016 after 10,000 steps\nlogarithm, centred and scaled    : error 50.0 after 100 steps\n\nten times the income goes with 16.59 more years.  Exact formula: 16.59\n"
+ },
+ "r1_1": {
+  "sha": "5cc9d38334414936457cb80ece0f5cf9d78580cbd43644727e4b5898c33f4c6f",
+  "out": "year   first clinic   second clinic\n1841         7.8%           3.5%\n1842        15.8%           7.6%\n1843         9.0%           6.0%\n1844         8.2%           2.3%\n1845         6.9%           2.0%\n1846        11.4%           2.8%\n\nall          9.9%           3.9%     births 20,042 and 17,791\nif the first had been like the second: 778 deaths instead of 1,989\n"
+ },
+ "r1_2": {
+  "sha": "5cc9d38334414936457cb80ece0f5cf9d78580cbd43644727e4b5898c33f4c6f",
+  "out": "Bad air over the city? Then both clinics suffer alike.\n  the first was worse in 6 of 6 years, 1.5 to 4.1 times\nToo many patients? Then full years are bad years, in every clinic.\n  the second had 3,754 births in 1846, more than the first in 5 of 6 years, and 2.8% died\nSomething on the hands of those who come from the dead? Then washing must help.\n  1846: 11.4%   1848: 1.3%   difference 10.2 points, 95% interval 9.1 to 11.2\n  second clinic, where nobody came from the dead: 2.8% and 1.3%\n"
+ },
+ "r1_3": {
+  "sha": "5cc9d38334414936457cb80ece0f5cf9d78580cbd43644727e4b5898c33f4c6f",
+  "out": "what a career of choices brings on average:\n  the first problem that comes along   0.46\n  the easiest                          1.14\n  the most important                   2.29\n  importance times chance              2.72\n  the same, after looking twice as long 2.99\n"
+ },
+ "t2_1": {
+  "sha": "9ac365fc7283718ec5569a906a85e7d1ba57076bd197313a20e1832baa6f67bf",
+  "out": "evidence that fits 20 times better if the claim is true:\n  my neighbour has a dog           before 40.0000%   after 93.0233%\n  a new drug works, first study    before 10.0000%   after 68.9655%\n  a stone floats in the air        before  0.0001%   after  0.0020%\n\nhow strong must it be, to reach 95%?\n  my neighbour has a dog                         28 times better\n  a new drug works, first study                 171 times better\n  a stone floats in the air              18,999,981 times better\n"
+ },
+ "t2_2": {
+  "sha": "9ac365fc7283718ec5569a906a85e7d1ba57076bd197313a20e1832baa6f67bf",
+  "out": "believe everything   false things believed:  700   true things missed:    0\nbelieve nothing      false things believed:    0   true things missed:  300\ncheck, then decide   false things believed:   80   true things missed:   28\nsaid 90%, was right in 60%\nsaid 60%, was right in 60%\nmean squared distance (Brier score): 0.285   always saying 60%: 0.24\n"
+ },
+ "t2_3": {
+  "sha": "9ac365fc7283718ec5569a906a85e7d1ba57076bd197313a20e1832baa6f67bf",
+  "out": "first digit           1     2     3     4     5     6     7     8     9\nlaw of Newcomb       66    38    27    21    17    15    13    11    10\npopulations          68    37    29    19    24    16     9     9     7   distance 5.6\ninvented             16    26    26    26    28    29    26    24    17   distance 97.5\n\n95 of 100 honest tables stay below 15.6\nhonest heights of people in cm: 218 0 0 0 0 0 0 0 0   distance 506.0\n"
+ },
+ "d1_1": {
+  "sha": "c16007cdb5668a39a4de139af9df5cde6017429aec812026e0ddc229a0e69540",
+  "out": "always the mean of the past : 18.7 loaves off\nthe same as yesterday       : 26.3\nthe same as a week ago      : 13.7\nweekday and trend, a model  : 10.0\n"
+ },
+ "d1_2": {
+  "sha": "c16007cdb5668a39a4de139af9df5cde6017429aec812026e0ddc229a0e69540",
+  "out": "spread around the model: 11.6 loaves\n\nbake more than the forecast by   earned per day   days sold out\n            -10                    316.7            77%\n              0                    331.5            47%\n              5                    334.1            31%\n              8                    334.2            22%\n             12                    332.9            15%\n             20                    327.9             5%\n             30                    319.0             1%\n\nrule: be sold out on 25% of the days, so bake 7.8 more\n"
+ },
+ "d1_3": {
+  "sha": "c16007cdb5668a39a4de139af9df5cde6017429aec812026e0ddc229a0e69540",
+  "out": "                                        loaves off   earned per day\na week ago, baked as it is                   13.7           322.7\na week ago, with the right surplus           13.7           329.0\nthe model, baked as it is                    10.0           331.5\nthe model, with the right surplus            10.0           334.2\nknowing the future                            0.0           350.3\n\nthe best model, two hours too late: 305.2   (they bake the old mean)\na new shop next door takes 30%, nobody notices: 201.2   noticed after a week: 232.7\n"
  }
 }

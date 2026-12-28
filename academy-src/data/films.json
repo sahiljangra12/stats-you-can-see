@@ -2700,5 +2700,384 @@
     "that you have never said it?"
    ]
   ]
+ },
+ "shapes": {
+  "t": "The shape of chance",
+  "s": 117.75,
+  "date": "2026-12-27",
+  "sha": "ed577754aff3b22c8fd7b4a7b2be46550db9c87b4dc9340fa02c4dce7a402f96",
+  "src": [
+   "Horse kicks: L. von Bortkiewicz, Das Gesetz der kleinen Zahlen, 1898. Falling balls and growing amounts are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.4,
+    "Nobody can say where this ball will land."
+   ],
+   [
+    4.53,
+    "But everybody can know what a thousand of them will look like."
+   ],
+   [
+    14.53,
+    "At every pin, the ball goes left or right. A small push, and then another one."
+   ],
+   [
+    20.31,
+    "To land far outside, it needs luck in the same direction, again and again. That is rare."
+   ],
+   [
+    26.94,
+    "So a hill grows in the middle. This is what adding looks like."
+   ],
+   [
+    33.58,
+    "Now change one thing. Each step does not add. It multiplies. Ten percent more, or ten percent less."
+   ],
+   [
+    41.28,
+    "Most stay small. And a few become enormous."
+   ],
+   [
+    44.95,
+    "Incomes look like this. And cities. The largest is not a mistake. It belongs to the shape."
+   ],
+   [
+    53.2,
+    "Take the logarithm, and multiplying turns into adding. And there is the bell again."
+   ],
+   [
+    59.4,
+    "It was there all the time."
+   ],
+   [
+    63.45,
+    "A third machine only counts. In the Prussian army, soldiers were killed by the kick of a horse. 122 in 200 corps-years."
+   ],
+   [
+    73.61,
+    "In 1898, Bortkiewicz compared the table with pure chance."
+   ],
+   [
+    78.72,
+    "The years without a death: 109. Expected: 108.7."
+   ],
+   [
+    86.99,
+    "And once, four men died in a single corps. Was it careless?"
+   ],
+   [
+    91.73,
+    "In a list this long, chance does that about every second time. There was nothing to explain."
+   ],
+   [
+    100.03,
+    "Nobody knows the next one."
+   ],
+   [
+    102.1,
+    "But chance has a shape."
+   ]
+  ]
+ },
+ "downhill": {
+  "t": "Down in the fog",
+  "s": 115.12,
+  "date": "2026-12-27",
+  "sha": "1288132570f55cb5f88578e9453dff5ec6c7a30c8e676f593202796ff6b01f5e",
+  "src": [
+   "The landscapes are drawn from formulas, and every way is calculated by gradient descent. A million directions: program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "You are on a mountain. The fog is so thick that you cannot see your own hands."
+   ],
+   [
+    6.96,
+    "How do you get down?"
+   ],
+   [
+    15.41,
+    "You feel with your foot. One step to the east. How much does it go up? Then back, and one step to the north."
+   ],
+   [
+    22.79,
+    "Two numbers. Put them side by side, and they are an arrow. It is called the gradient."
+   ],
+   [
+    28.82,
+    "And it points exactly where it goes up most steeply."
+   ],
+   [
+    34.12,
+    "So turn round. Take a step against the arrow. And feel again."
+   ],
+   [
+    38.68,
+    "And again. You have no map. You never see the valley. And still, you arrive."
+   ],
+   [
+    47.08,
+    "Only one thing is left to choose. How long is a step?"
+   ],
+   [
+    51.22,
+    "Too short, and you will walk for ever."
+   ],
+   [
+    54.22,
+    "Too long, and you jump across the valley, and land higher than before. And higher. And higher."
+   ],
+   [
+    62.62,
+    "And sometimes there are two valleys. He stops, because the ground is level. He believes that he has arrived."
+   ],
+   [
+    69.97,
+    "The deeper one lies behind the ridge. And nothing under his feet will tell him."
+   ],
+   [
+    77.12,
+    "What has this to do with machines? The height is the error. The directions are the settings."
+   ],
+   [
+    83.29,
+    "With two directions, there are two numbers in the arrow. With a million, there are a million. The recipe stays the same."
+   ],
+   [
+    91.23,
+    "That is how machines learn. They go downhill, in the fog."
+   ],
+   [
+    97.2,
+    "You do not need to see the valley."
+   ],
+   [
+    99.34,
+    "You need to feel the slope."
+   ]
+  ]
+ },
+ "science": {
+  "t": "Two doors",
+  "s": 110.92,
+  "date": "2026-12-27",
+  "sha": "f2ad39d16673db5640c9363119d776e02501f99bdfca171f03a945726c6ae87c",
+  "src": [
+   "Births and deaths 1841 to 1846: Semmelweis’ table, as reprinted by Sinclair, 1909. The year 1848: Loudon, 2013.",
+   "The months before the washing: Stang, Standl and Poole, European Journal of Epidemiology, 2022.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Vienna, 1846. One hospital. Two doors."
+   ],
+   [
+    6.36,
+    "Behind one of them, far more mothers die than behind the other. And nobody knows why."
+   ],
+   [
+    18.95,
+    "The day decides who comes to which door. It is almost like drawing lots."
+   ],
+   [
+    24.09,
+    "In six years, one mother in ten dies in the first clinic. In the second, it is one in 26."
+   ],
+   [
+    33.53,
+    "It is the air, people say. But the air is the same for both doors."
+   ],
+   [
+    38.66,
+    "It is too crowded. But the second clinic had full years, too. And they were not deadly."
+   ],
+   [
+    44.86,
+    "Ignaz Semmelweis asks every explanation the same question. If you were true, what would we have to see?"
+   ],
+   [
+    54.16,
+    "In the first clinic, the students come from examining the dead. In the second, the midwives do not."
+   ],
+   [
+    61.16,
+    "So perhaps it is something on their hands. Then washing must help."
+   ],
+   [
+    67.33,
+    "In May 1847, everybody has to wash. In 1848, the rate is no longer eleven percent. It is one point three."
+   ],
+   [
+    79.24,
+    "But be careful. In the months before, the rate had already fallen. Before and after is not enough."
+   ],
+   [
+    86.16,
+    "It is the second door that makes the case. And that the numbers stayed low."
+   ],
+   [
+    92.74,
+    "A good question"
+   ],
+   [
+    94.27,
+    "is one that the world can answer with no."
+   ]
+  ]
+ },
+ "doubt": {
+  "t": "The worn pages",
+  "s": 119.83,
+  "date": "2026-12-27",
+  "sha": "9e8d1998544eedccb5d66ac0cbf9fc7d317cbd37be0639399fa4b981fad6d2d7",
+  "src": [
+   "The law: S. Newcomb, American Journal of Mathematics, 1881. Populations 2022: the table countries_2022.csv of the lesson.",
+   "Invented numbers and heights are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Before there were calculators, there were books like this one. Page after page of logarithms."
+   ],
+   [
+    8.16,
+    "The first pages are dirty. The last ones are almost new."
+   ],
+   [
+    18.87,
+    "In 1881, the astronomer Simon Newcomb notices it. Others have seen it, too. He asks why."
+   ],
+   [
+    26.42,
+    "People look up numbers that begin with one, more often than numbers that begin with nine."
+   ],
+   [
+    33.83,
+    "So let us not believe him. Let us look. Here are the populations of 218 countries and areas."
+   ],
+   [
+    46.16,
+    "68 of them begin with a one. The law says 66."
+   ],
+   [
+    51.25,
+    "And only seven begin with a nine."
+   ],
+   [
+    55.95,
+    "Now somebody invents the numbers. He gives every digit its turn. That seems fair."
+   ],
+   [
+    62.13,
+    "And that is what gives him away."
+   ],
+   [
+    66.83,
+    "But now be careful. Here are the heights of 218 people, honestly measured. The alarm is louder than ever."
+   ],
+   [
+    75.18,
+    "Because nearly all of them begin with a one. One hundred and seventy. One hundred and sixty-five. Nobody has cheated."
+   ],
+   [
+    83.6,
+    "An alarm is a reason to look. It is not a verdict."
+   ],
+   [
+    89.62,
+    "Who believes everything is deceived. Who doubts everything learns nothing."
+   ],
+   [
+    94.96,
+    "Doubt is a dose. The stranger the claim, the stronger the evidence must be."
+   ],
+   [
+    102.58,
+    "Doubt the claim."
+   ],
+   [
+    104.02,
+    "And then, doubt yourself."
+   ]
+  ]
+ },
+ "project": {
+  "t": "Eight loaves more",
+  "s": 100.62,
+  "date": "2026-12-27",
+  "sha": "b37da660b28a966951d8ad389c17074ab5e496fa8899be768dea6f0334e69399",
+  "src": [
+   "The bakery is invented: 730 simulated days, the model learns from 550 and is judged on the 180 after them. Program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Four in the morning. In a moment, the baker must decide."
+   ],
+   [
+    6.01,
+    "How many loaves?"
+   ],
+   [
+    14.16,
+    "Two years of days. Saturdays are full, Sundays are quiet. A model can learn that."
+   ],
+   [
+    20.43,
+    "It is wrong by ten loaves a day. The simple rule, as many as a week ago, is wrong by almost fourteen."
+   ],
+   [
+    29.66,
+    "So bake what the model says? No."
+   ],
+   [
+    32.86,
+    "A loaf too many costs one. A loaf too few costs three, because a customer goes home without it."
+   ],
+   [
+    39.73,
+    "The two mistakes are not equally bad. So the best number is not the most accurate one."
+   ],
+   [
+    49.44,
+    "Bake eight more than the forecast. It is a worse forecast. And every day, it earns more."
+   ],
+   [
+    57.49,
+    "Now the same model is finished at six o’clock. But the dough was made at four."
+   ],
+   [
+    63.1,
+    "Everything that it was worth is gone."
+   ],
+   [
+    67.91,
+    "And then, a new shop opens next door. A third of the customers stay away."
+   ],
+   [
+    73.4,
+    "The model does not know it. It goes on baking for people who no longer come. Until somebody looks."
+   ],
+   [
+    82.7,
+    "Do not begin with the data."
+   ],
+   [
+    84.75,
+    "Begin with four in the morning."
+   ]
+  ]
  }
 }

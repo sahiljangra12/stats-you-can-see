@@ -176,3 +176,4 @@ F["theories"]=dict(t="The planet that was not there",s="How knowledge changes",L
 
 from scripts3 import F3; F.update(F3)
 from scripts4 import F4; F.update(F4)
+from scripts5 import F5; F.update(F5)
