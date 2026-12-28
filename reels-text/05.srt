@@ -1,0 +1,210 @@
+1
+00:00:00,350 --> 00:00:01,790
+You need a six to start.
+
+2
+00:00:01,710 --> 00:00:03,150
+You have four throws.
+
+3
+00:00:03,070 --> 00:00:04,100
+What is your chance?
+
+4
+00:00:05,280 --> 00:00:06,400
+Many people say:
+
+5
+00:00:06,320 --> 00:00:08,200
+1 in 6, four times.
+
+6
+00:00:08,120 --> 00:00:11,190
+That makes 4 in 6.
+67 percent.
+
+7
+00:00:11,820 --> 00:00:15,800
+But then 6 throws
+would be 100 percent.
+
+8
+00:00:15,720 --> 00:00:17,670
+And 7 throws, 117.
+
+9
+00:00:17,590 --> 00:00:18,860
+Something is wrong.
+
+10
+00:00:19,640 --> 00:00:21,490
+So start with one throw.
+
+11
+00:00:21,410 --> 00:00:25,320
+A die has six sides, and all
+of them are equally likely.
+
+12
+00:00:25,240 --> 00:00:26,790
+One of them is a six.
+
+13
+00:00:26,710 --> 00:00:30,640
+So the probability is 1 in 6.
+About 17 percent.
+
+14
+00:00:31,370 --> 00:00:34,470
+This number is not
+a promise for your next throws.
+
+15
+00:00:34,390 --> 00:00:36,370
+It is about the long run.
+
+16
+00:00:36,290 --> 00:00:39,170
+After 10 throws,
+anything can happen.
+
+17
+00:00:39,090 --> 00:00:43,670
+After 10,000, the share of sixes
+comes very close to 1 in 6.
+
+18
+00:00:44,400 --> 00:00:48,040
+And if the die is not perfect?
+
+19
+00:00:47,960 --> 00:00:49,550
+Then you have to count.
+
+20
+00:00:49,470 --> 00:00:54,960
+Rudolf Wolf, an astronomer,
+threw one die 20,000 times.
+
+21
+00:00:54,880 --> 00:00:59,090
+A perfect die gives
+about 3,300 sixes.
+
+22
+00:00:59,010 --> 00:00:59,870
+His gave 3,900.
+
+23
+00:01:00,650 --> 00:01:02,600
+Now back to your four throws.
+
+24
+00:01:02,520 --> 00:01:05,470
+Here is the trick.
+Turn the question round.
+
+25
+00:01:05,390 --> 00:01:07,700
+What is the chance
+of no six at all?
+
+26
+00:01:07,620 --> 00:01:09,990
+For one throw, it is 5 in 6.
+
+27
+00:01:10,620 --> 00:01:14,220
+For two throws,
+it is five sixths of five sixths.
+
+28
+00:01:14,140 --> 00:01:15,640
+A share of a share.
+
+29
+00:01:15,560 --> 00:01:17,560
+That is why we multiply.
+
+30
+00:01:17,480 --> 00:01:20,460
+We can do this
+because the die has no memory.
+
+31
+00:01:20,380 --> 00:01:22,020
+The throws are independent.
+
+32
+00:01:22,750 --> 00:01:29,390
+And these are all the games
+you can play with four throws.
+
+33
+00:01:29,310 --> 00:01:29,390
+1,296.
+
+34
+00:01:29,310 --> 00:01:32,610
+In 625 of them,
+there is no six.
+
+35
+00:01:33,190 --> 00:01:36,280
+In all the others,
+there is at least one.
+
+36
+00:01:36,200 --> 00:01:38,400
+So your chance is 52 percent.
+
+37
+00:01:38,320 --> 00:01:38,910
+Not 67.
+
+38
+00:01:39,690 --> 00:01:42,770
+And if you already threw
+three times, without a six?
+
+39
+00:01:42,690 --> 00:01:45,620
+Then the last throw
+is still 1 in 6.
+
+40
+00:01:45,540 --> 00:01:47,830
+The die does not know
+that you are waiting.
+
+41
+00:01:48,610 --> 00:01:50,270
+This is bigger than a game.
+
+42
+00:01:50,190 --> 00:01:53,550
+Take a small risk:
+1 in 100, every day.
+
+43
+00:01:53,470 --> 00:01:57,370
+After one month, the chance
+that it happened is 26 percent.
+
+44
+00:01:57,290 --> 00:01:59,170
+After one year, 97.
+
+45
+00:01:59,950 --> 00:02:03,300
+Your turn. You need a six,
+and you have six throws.
+
+46
+00:02:03,220 --> 00:02:04,760
+What is your chance
+of at least one?
+
+47
+00:02:05,740 --> 00:02:07,290
+Learn to think with data.

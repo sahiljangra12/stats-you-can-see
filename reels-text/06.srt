@@ -1,0 +1,209 @@
+1
+00:00:00,350 --> 00:00:02,310
+A boy watches
+the sheep at night.
+
+2
+00:00:02,230 --> 00:00:03,150
+He cries: wolf!
+
+3
+00:00:03,070 --> 00:00:04,190
+Do you run?
+
+4
+00:00:05,370 --> 00:00:08,340
+You cannot see the hill.
+You only hear the cry.
+
+5
+00:00:08,260 --> 00:00:11,120
+So how likely is it,
+that there really is a wolf?
+
+6
+00:00:11,850 --> 00:00:13,280
+Start before the cry.
+
+7
+00:00:13,200 --> 00:00:14,840
+Take 100 nights.
+
+8
+00:00:14,760 --> 00:00:16,770
+On 10 of them, a wolf comes.
+
+9
+00:00:16,690 --> 00:00:18,480
+On 90, there is no wolf.
+
+10
+00:00:19,110 --> 00:00:22,930
+When there is a wolf, the boy
+cries on 9 nights out of 10.
+
+11
+00:00:22,850 --> 00:00:26,840
+When there is no wolf, he is
+wrong on only 1 night in 10.
+
+12
+00:00:26,760 --> 00:00:28,570
+But that is also 9 nights.
+
+13
+00:00:29,300 --> 00:00:30,710
+Now you hear the cry.
+
+14
+00:00:30,630 --> 00:00:33,050
+So only the nights
+with a cry matter.
+
+15
+00:00:32,970 --> 00:00:34,170
+There are 18.
+
+16
+00:00:34,090 --> 00:00:36,170
+And in 9 of them,
+there is a wolf.
+
+17
+00:00:36,090 --> 00:00:38,290
+Not 90 percent. Fifty.
+
+18
+00:00:39,070 --> 00:00:40,670
+This is Bayes' rule.
+
+19
+00:00:40,590 --> 00:00:42,620
+Take what you believed before.
+
+20
+00:00:42,540 --> 00:00:46,080
+Multiply by how well
+a wolf explains the cry.
+
+21
+00:00:46,000 --> 00:00:48,050
+Then divide by all the cries.
+
+22
+00:00:48,780 --> 00:00:50,900
+And then, the dogs bark too.
+
+23
+00:00:50,820 --> 00:00:53,520
+On the nights with a wolf,
+they bark on 8.
+
+24
+00:00:53,440 --> 00:00:55,900
+On the nights without, only on 2.
+
+25
+00:00:55,820 --> 00:00:57,870
+Now it is 8 out of 10.
+
+26
+00:00:57,790 --> 00:01:00,380
+Every new clue starts
+where the last one ended.
+
+27
+00:01:01,160 --> 00:01:04,690
+But the boy in the old story
+cried for fun,
+
+28
+00:01:04,610 --> 00:01:07,540
+on every second quiet night.
+
+29
+00:01:07,460 --> 00:01:08,240
+It is the same cry.
+
+30
+00:01:08,160 --> 00:01:11,100
+But now, only 9 cries
+in 54 are true.
+
+31
+00:01:11,020 --> 00:01:12,320
+17 percent.
+
+32
+00:01:13,050 --> 00:01:16,140
+So a clue is not strong
+because it is loud.
+
+33
+00:01:16,060 --> 00:01:19,000
+It is strong when you almost
+never hear it without a wolf.
+
+34
+00:01:19,780 --> 00:01:22,080
+And this is not only a story.
+
+35
+00:01:22,000 --> 00:01:27,360
+In the United States, about 7 in 10
+tornado warnings are false alarms.
+
+36
+00:01:27,280 --> 00:01:29,010
+And researchers found:
+
+37
+00:01:28,930 --> 00:01:30,830
+where there are
+more false alarms,
+
+38
+00:01:30,750 --> 00:01:33,320
+a tornado kills
+and injures more people.
+
+39
+00:01:34,150 --> 00:01:35,860
+So, do you stay in bed? No.
+
+40
+00:01:35,780 --> 00:01:38,390
+17 percent is a lot,
+when it is a wolf.
+
+41
+00:01:38,310 --> 00:01:41,890
+The chance tells you
+what to believe.
+
+42
+00:01:41,810 --> 00:01:43,770
+What you can lose
+tells you what to do.
+
+43
+00:01:44,550 --> 00:01:47,100
+Your turn.
+The honest boy again.
+
+44
+00:01:47,020 --> 00:01:50,430
+But now, a wolf comes
+on 50 nights out of 100.
+
+45
+00:01:50,350 --> 00:01:51,440
+He cries.
+
+46
+00:01:51,360 --> 00:01:52,880
+What is the chance of a wolf?
+
+47
+00:01:53,860 --> 00:01:55,410
+Learn to think with data.

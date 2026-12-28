@@ -8,6 +8,16 @@
 
 **Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
 
+## 28 December 2026, branch `scroll-and-learn`
+
+**Added**: Reels (`reels/`), a feed for the 29 short vertical films, one for each lesson. Swipe, wheel or arrow keys go to the next film. Tap stops, two taps like, holding plays at double speed, the line at the bottom moves the film. Each reel has one question with an explanation, a way to the full lesson, its words as text, like, save to the notebook, share. A list of all covers with filters, settings for speed and for what happens at the end. Each reel has an address of its own for sharing. Reels is in the bar on phones and tablets, in the menu, in "Everything", on the front page, in search and in the shortcuts of the app.
+
+**Films**: in their own repository, `datawise-reels`, served from `https://sahillab.com/datawise-reels/video/`.
+
+**Changed**: on tablets the bar in the header has no "Home" any more, the logo leads there.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 28 December 2026, branch `academy-batch-5`
 
 **Added**: five lessons of the Academy: sampling and estimation, observational design and measurement, features and leaks, showing data honestly, optimization. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 44 of 90 lessons are finished.

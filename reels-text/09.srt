@@ -1,0 +1,258 @@
+1
+00:00:00,350 --> 00:00:02,290
+Who is the greatest
+of all time?
+
+2
+00:00:02,210 --> 00:00:03,210
+In football?
+
+3
+00:00:03,130 --> 00:00:05,590
+In basketball? In cricket?
+
+4
+00:00:05,510 --> 00:00:08,440
+You cannot compare goals
+with points, or with runs.
+
+5
+00:00:08,360 --> 00:00:09,320
+Or can you?
+
+6
+00:00:10,100 --> 00:00:12,900
+Start with one sport. Cricket.
+
+7
+00:00:12,820 --> 00:00:14,390
+These are the 597 men
+
+8
+00:00:14,310 --> 00:00:18,900
+who scored at least
+1,000 runs in test matches.
+
+9
+00:00:18,820 --> 00:00:20,820
+For each one,
+take his average.
+
+10
+00:00:21,500 --> 00:00:23,700
+And now, a shape appears.
+
+11
+00:00:23,620 --> 00:00:26,350
+Most of them are close
+to 36 runs.
+
+12
+00:00:26,270 --> 00:00:29,490
+Only a few are
+very low, or very high.
+
+13
+00:00:29,410 --> 00:00:31,630
+This is
+the normal distribution.
+
+14
+00:00:31,550 --> 00:00:32,610
+The bell curve.
+
+15
+00:00:33,390 --> 00:00:36,480
+It often appears when
+many small things add up.
+
+16
+00:00:36,400 --> 00:00:38,850
+Talent. Training. The coach.
+
+17
+00:00:38,770 --> 00:00:40,810
+A good day. A bad day.
+
+18
+00:00:40,730 --> 00:00:43,170
+Most of the time,
+they cancel each other out.
+
+19
+00:00:43,900 --> 00:00:47,060
+And you need only
+two numbers to draw it.
+
+20
+00:00:46,980 --> 00:00:48,100
+The mean, 36.
+
+21
+00:00:48,020 --> 00:00:50,030
+And the
+standard deviation, 10.
+
+22
+00:00:50,710 --> 00:00:54,840
+One step to each side, and you
+have about two thirds of all.
+
+23
+00:00:54,820 --> 00:00:57,400
+Two steps: 95 percent.
+
+24
+00:00:57,320 --> 00:00:59,360
+Three steps:
+almost everybody.
+
+25
+00:01:00,140 --> 00:01:03,210
+So do not count runs.
+Count steps.
+
+26
+00:01:03,130 --> 00:01:06,610
+A batsman with 56 runs
+is 20 above the mean.
+
+27
+00:01:06,530 --> 00:01:07,880
+That is 2 steps.
+
+28
+00:01:07,800 --> 00:01:09,220
+This is his z-score.
+
+29
+00:01:10,000 --> 00:01:12,740
+After 3 steps,
+there is nobody left.
+
+30
+00:01:12,660 --> 00:01:14,290
+Nobody, but one.
+
+31
+00:01:14,210 --> 00:01:16,560
+Don Bradman, from Australia.
+
+32
+00:01:16,480 --> 00:01:18,610
+99.9 runs.
+
+33
+00:01:18,590 --> 00:01:20,550
+More than 6 steps
+above the mean.
+
+34
+00:01:21,330 --> 00:01:25,090
+In a perfect bell, that happens
+once in 8 billion.
+
+35
+00:01:25,010 --> 00:01:26,700
+As if you search
+the whole Earth,
+
+36
+00:01:26,620 --> 00:01:28,040
+and find one person.
+
+37
+00:01:28,820 --> 00:01:30,210
+And here is the trick.
+
+38
+00:01:30,130 --> 00:01:31,960
+A z-score has no unit.
+
+39
+00:01:31,880 --> 00:01:34,320
+No runs, no goals, no points.
+
+40
+00:01:34,240 --> 00:01:35,310
+Only steps.
+
+41
+00:01:35,230 --> 00:01:36,810
+So now, you can compare.
+
+42
+00:01:37,540 --> 00:01:39,520
+A statistician did this, too.
+
+43
+00:01:39,500 --> 00:01:41,500
+His method is
+a little different.
+
+44
+00:01:41,480 --> 00:01:43,600
+Michael Jordan: 3.4.
+
+45
+00:01:43,580 --> 00:01:45,910
+Jack Nicklaus: 3.5.
+
+46
+00:01:45,890 --> 00:01:48,340
+Ty Cobb: 3.6.
+
+47
+00:01:48,320 --> 00:01:50,180
+Pelé: 3.7.
+
+48
+00:01:50,160 --> 00:01:52,100
+And Bradman: 4.4.
+
+49
+00:01:52,880 --> 00:01:55,450
+Is the discussion over? No.
+
+50
+00:01:55,430 --> 00:01:57,850
+A z-score tells you
+how far somebody stands
+
+51
+00:01:57,830 --> 00:01:59,240
+above the others.
+
+52
+00:01:59,160 --> 00:02:01,730
+It does not tell you
+how strong the others were.
+
+53
+00:02:02,510 --> 00:02:05,140
+Your turn.
+You have 80 points in a game.
+
+54
+00:02:05,060 --> 00:02:08,770
+The mean is 70,
+the standard deviation 5.
+
+55
+00:02:08,690 --> 00:02:11,140
+Your friend has 90
+in another game.
+
+56
+00:02:11,060 --> 00:02:14,090
+Mean 80,
+standard deviation 10.
+
+57
+00:02:14,010 --> 00:02:15,920
+Who stands higher
+above the others?
+
+58
+00:02:16,900 --> 00:02:18,450
+Learn to think with data.

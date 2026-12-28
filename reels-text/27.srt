@@ -1,0 +1,170 @@
+1
+00:00:00,450 --> 00:00:02,500
+Somebody has stolen your card.
+
+2
+00:00:02,420 --> 00:00:05,290
+And a machine
+must notice it.
+
+3
+00:00:05,210 --> 00:00:08,320
+In one day, there are
+140,000 payments.
+
+4
+00:00:08,240 --> 00:00:10,850
+Only 211 are stolen ones.
+
+5
+00:00:11,630 --> 00:00:15,410
+Here is the laziest machine
+in the world.
+
+6
+00:00:15,330 --> 00:00:16,240
+It always says: all fine.
+
+7
+00:00:16,160 --> 00:00:18,470
+How often is it right?
+
+8
+00:00:18,390 --> 00:00:20,040
+99.8 percent.
+
+9
+00:00:19,960 --> 00:00:21,890
+And how many thieves
+does it catch?
+
+10
+00:00:21,810 --> 00:00:22,550
+Zero.
+
+11
+00:00:23,330 --> 00:00:25,760
+So right, or wrong,
+is not enough.
+
+12
+00:00:25,680 --> 00:00:27,600
+We need four boxes.
+
+13
+00:00:27,520 --> 00:00:29,690
+A thief, and an alarm:
+a hit.
+
+14
+00:00:29,610 --> 00:00:32,010
+A thief, and no alarm:
+a miss.
+
+15
+00:00:31,930 --> 00:00:34,840
+No thief, but an alarm:
+a false alarm.
+
+16
+00:00:34,760 --> 00:00:36,740
+No thief, no alarm: peace.
+
+17
+00:00:37,520 --> 00:00:39,270
+Now a real machine.
+
+18
+00:00:39,190 --> 00:00:42,610
+How many thieves
+does it find?
+
+19
+00:00:42,530 --> 00:00:44,150
+120 of 211.
+
+20
+00:00:44,070 --> 00:00:45,830
+This is called recall.
+
+21
+00:00:45,750 --> 00:00:47,110
+57 percent.
+
+22
+00:00:47,840 --> 00:00:52,150
+And when it rings,
+how often is it right?
+
+23
+00:00:52,070 --> 00:00:54,410
+120 times of 164.
+
+24
+00:00:54,330 --> 00:00:56,250
+This is called precision.
+
+25
+00:00:56,170 --> 00:00:57,620
+73 percent.
+
+26
+00:00:58,400 --> 00:00:59,510
+Can we do better?
+
+27
+00:00:59,430 --> 00:01:02,150
+Make it more nervous.
+
+28
+00:01:02,070 --> 00:01:03,890
+Now it finds 173.
+
+29
+00:01:03,810 --> 00:01:07,380
+But it also stops
+1,400 honest people.
+
+30
+00:01:07,300 --> 00:01:08,830
+Make it very calm.
+
+31
+00:01:08,750 --> 00:01:10,930
+Only 2 false alarms.
+
+32
+00:01:10,850 --> 00:01:13,530
+But 139 thieves get away.
+
+33
+00:01:14,360 --> 00:01:16,210
+You never get both for free.
+
+34
+00:01:16,130 --> 00:01:19,370
+So somebody must decide:
+which mistake is worse?
+
+35
+00:01:20,200 --> 00:01:23,440
+Your turn.
+A dog barks 100 times.
+
+36
+00:01:23,360 --> 00:01:26,360
+10 times, there is really
+somebody at the door.
+
+37
+00:01:26,280 --> 00:01:28,640
+And 2 visitors came
+without a bark.
+
+38
+00:01:28,560 --> 00:01:29,930
+How good is this dog?
+
+39
+00:01:30,910 --> 00:01:32,460
+Learn to think with data.

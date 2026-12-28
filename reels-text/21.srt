@@ -1,0 +1,188 @@
+1
+00:00:00,450 --> 00:00:05,050
+In 1929, one straight line
+changed the universe.
+
+2
+00:00:04,970 --> 00:00:06,870
+Edwin Hubble
+looked at 24 galaxies.
+
+3
+00:00:06,790 --> 00:00:10,560
+For each one,
+he wrote down two numbers:
+
+4
+00:00:10,480 --> 00:00:12,000
+how far away it is,
+
+5
+00:00:11,920 --> 00:00:14,050
+and how fast
+it moves away from us.
+
+6
+00:00:14,830 --> 00:00:16,940
+Every point is a galaxy.
+
+7
+00:00:16,860 --> 00:00:18,000
+To the right: further away.
+
+8
+00:00:18,920 --> 00:00:19,950
+And up: faster.
+
+9
+00:00:19,870 --> 00:00:22,010
+A few even come closer to us.
+
+10
+00:00:21,930 --> 00:00:23,390
+But there is a pattern.
+
+11
+00:00:23,310 --> 00:00:24,860
+And now he needs a line.
+
+12
+00:00:25,640 --> 00:00:27,840
+But which line? Try one.
+
+13
+00:00:27,760 --> 00:00:30,050
+Every galaxy misses
+the line a little.
+
+14
+00:00:29,970 --> 00:00:32,160
+Make a square
+from every miss.
+
+15
+00:00:32,080 --> 00:00:34,190
+A bad line has big squares.
+
+16
+00:00:34,110 --> 00:00:35,760
+So move it, and turn it,
+
+17
+00:00:35,680 --> 00:00:39,200
+until all the squares together
+are as small as possible.
+
+18
+00:00:39,120 --> 00:00:40,880
+This is linear regression.
+
+19
+00:00:41,660 --> 00:00:46,020
+The most important number
+of a line is its slope.
+
+20
+00:00:45,940 --> 00:00:48,040
+One step to the right,
+and how far up?
+
+21
+00:00:47,960 --> 00:00:51,030
+Here: one million
+light years further away,
+
+22
+00:00:50,950 --> 00:00:53,810
+means 139 kilometres
+per second faster.
+
+23
+00:00:54,590 --> 00:00:56,030
+The further, the faster.
+
+24
+00:00:55,950 --> 00:00:58,150
+So everything is moving apart.
+
+25
+00:00:58,070 --> 00:00:59,670
+The universe is growing.
+
+26
+00:00:59,590 --> 00:01:01,590
+Now play the film backwards.
+
+27
+00:01:01,510 --> 00:01:03,800
+Long ago, everything
+was close together.
+
+28
+00:01:04,630 --> 00:01:07,500
+But a line is
+only as good as its data.
+
+29
+00:01:07,420 --> 00:01:09,800
+Hubble's distances
+were much too small.
+
+30
+00:01:09,720 --> 00:01:14,050
+So his line said: the universe
+is only 2 billion years old.
+
+31
+00:01:13,970 --> 00:01:16,210
+But the Earth is older than that!
+
+32
+00:01:16,130 --> 00:01:20,420
+Today, with better distances,
+the slope is about 21.
+
+33
+00:01:20,340 --> 00:01:23,270
+And the universe is
+almost 14 billion years old.
+
+34
+00:01:24,100 --> 00:01:27,050
+So ask three questions
+about every line.
+
+35
+00:01:26,970 --> 00:01:28,930
+What does one step more give me?
+
+36
+00:01:28,850 --> 00:01:30,730
+How far do the points miss it?
+
+37
+00:01:30,650 --> 00:01:32,080
+And how good is the data?
+
+38
+00:01:32,910 --> 00:01:36,190
+Your turn. A plant is
+5 centimetres tall,
+
+39
+00:01:36,110 --> 00:01:38,890
+and it grows
+2 centimetres every week.
+
+40
+00:01:38,810 --> 00:01:41,150
+How tall is it after 10 weeks?
+
+41
+00:01:41,070 --> 00:01:43,290
+And would you trust this line
+for 10 years?
+
+42
+00:01:44,270 --> 00:01:45,820
+Learn to think with data.
