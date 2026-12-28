@@ -286,5 +286,65 @@
  "m5_3": {
   "sha": "399fff7577e234af784bfc64557def3b8714dd5441de60cd7814c9d7ecc97e6f",
   "out": "prices: [1.09 2.64 8.27]  check: [4.1 6.  4.1]\nthird bill wrong by 0 cents -> prices [1.09 2.64 8.27]\nthird bill wrong by 1 cents -> prices [0.97 1.76 9.27]\nthird bill wrong by 5 cents -> prices [ 0.47 -1.74 13.27]\ncondition number: 64.0 and 524\n"
+ },
+ "m8_1": {
+  "sha": "a74a61aed0057e1cd8e37c1fbcfc1ab6be885ce443689f0fbe800c939e7e1405",
+  "out": "from 2 s to 3       s: 24.50000 metres per second\nfrom 2 s to 2.1     s: 20.09000 metres per second\nfrom 2 s to 2.01    s: 19.64900 metres per second\nfrom 2 s to 2.001   s: 19.60490 metres per second\nfrom 2 s to 2.0001  s: 19.60049 metres per second\n\nby the rule 9.8 * t: 19.6\n"
+ },
+ "m8_2": {
+  "sha": "a74a61aed0057e1cd8e37c1fbcfc1ab6be885ce443689f0fbe800c939e7e1405",
+  "out": "x^3    at x = 2: measured 12.000000   rule 12.000000\nsin x  at x = 2: measured -0.416147   rule -0.416147\ne^x    at x = 2: measured 7.389056   rule 7.389056\n\nspeed 9.8 t, added up from 0 to 3 s: 44.1  fallen(3) = 44.1\n\nToo small a step is also wrong:\nh = 1e-02: 19.649000\nh = 1e-06: 19.600005\nh = 1e-10: 19.600037\nh = 1e-14: 19.895197\n"
+ },
+ "m8_3": {
+  "sha": "a74a61aed0057e1cd8e37c1fbcfc1ab6be885ce443689f0fbe800c939e7e1405",
+  "out": "average speed over each 10 m: [ 5.29 10.1  11.11 11.63 12.05 12.2  12.35 12.2  12.05 12.05]\nwhole race: 10.44  fastest piece: 12.35 m/s = 44.4 km/h\nfrom 60 to  70 m: 12.23 to 12.47 m/s\nfrom 60 to  80 m: 12.21 to 12.33 m/s\nfrom 50 to 100 m: 12.14 to 12.19 m/s\nthe piece from 60 to 70 m is the fastest in 86% of the possible races\n"
+ },
+ "s1_1": {
+  "sha": "43c430dd0216cf720c33bf18412c0e5e5f081ac63ec0ff6b6471548be13b2271",
+  "out": "set    mean x  mean y  sd y  correlation  line\none      9.0    7.50   2.03      0.82      y = 3.0 + 0.50 x\ntwo      9.0    7.50   2.03      0.82      y = 3.0 + 0.50 x\nthree    9.0    7.50   2.03      0.82      y = 3.0 + 0.50 x\nfour     9.0    7.50   2.03      0.82      y = 3.0 + 0.50 x\n"
+ },
+ "s1_2": {
+  "sha": "43c430dd0216cf720c33bf18412c0e5e5f081ac63ec0ff6b6471548be13b2271",
+  "out": "one                                   two\n|                                     |                                  \n|                                     |                                  \n|                  o   o              |                                  \n|           o                         |           o o o  o o             \n|             o o    o                |         o            o           \n|    o    o                           |    o  o                          \n|  o                                  |                                  \n|o      o                             |  o                               \n|                                     |o                                 \n+----------------------------------   +----------------------------------\nthree                                 four\n|                    o                |                                 o\n|                                     |                                  \n|                                     |                                  \n|                      o              |         o                        \n|             o o  o                  |         o                        \n|       o o o                         |         o                        \n|o o o                                |         o                        \n|                                     |                                  \n|                                     |                                  \n+----------------------------------   +----------------------------------\n\nset three without its highest point: correlation 1.0\nset four without its far point: spread of x = 0.0\n"
+ },
+ "s1_3": {
+  "sha": "43c430dd0216cf720c33bf18412c0e5e5f081ac63ec0ff6b6471548be13b2271",
+  "out": "1704 rows, empty cells: 0  rows twice: 0\n\nmean life expectancy by year:\nyear\n1952    49.1\n1957    51.5\n1962    53.6\n1967    55.7\n1972    57.6\n1977    59.6\n1982    61.5\n1987    63.2\n1992    64.2\n1997    65.0\n2002    65.7\n2007    67.0\n\nsteps in all: 1562  downward: 102\nthe ten deepest:\n  Rwanda         1987 to 1992:  -20.4  (to 23.6 years)\n  Zimbabwe       1992 to 1997:  -13.6  (to 46.8 years)\n  Lesotho        1997 to 2002:  -11.0  (to 44.6 years)\n  Swaziland      1997 to 2002:  -10.4  (to 43.9 years)\n  Botswana       1992 to 1997:  -10.2  (to 52.6 years)\n  Cambodia       1972 to 1977:   -9.1  (to 31.2 years)\n  Namibia        1997 to 2002:   -7.4  (to 51.5 years)\n  South Africa   1997 to 2002:   -6.9  (to 53.4 years)\n  Zimbabwe       1997 to 2002:   -6.8  (to 40.0 years)\n  China          1957 to 1962:   -6.0  (to 44.5 years)\n\nlowest value of all: 23.599  mean of all rows: 59.5\n"
+ },
+ "s2_1": {
+  "sha": "ab3ff300884d0e0889badd50e237afcae24801d4f4fa5513c661ca7d0e944abf",
+  "out": "ill and positive    : 100\nhealthy and positive: 4995\nill, if positive    : 2.0%\nby the formula      : 2.0%\nbefore   0.01%   after one positive test   0.2%\nbefore   0.10%   after one positive test   2.0%\nbefore   1.00%   after one positive test  16.8%\nbefore  10.00%   after one positive test  69.0%\nbefore  50.00%   after one positive test  95.2%\n"
+ },
+ "s2_2": {
+  "sha": "ab3ff300884d0e0889badd50e237afcae24801d4f4fa5513c661ca7d0e944abf",
+  "out": "after positive test 1: 2.0%\nafter positive test 2: 28.6%\nafter positive test 3: 88.9%\nodds: 0.001 -> 0.02 -> 0.4 -> 8.01  and 8.01 to 1 is 88.9%\nsecond test errs again on 80% of its false alarms: 2.4%\n"
+ },
+ "s2_3": {
+  "sha": "ab3ff300884d0e0889badd50e237afcae24801d4f4fa5513c661ca7d0e944abf",
+  "out": "best square before the first dive: 4.3%\nthe same square after one empty dive: 1.3%\nrow by row                   found within 30 dives:  27%   within 100:  70%\nbest place, never learning   found within 30 dives:   4%   within 100:   4%\nbest place, learning         found within 30 dives:  51%   within 100:  87%\n"
+ },
+ "c1_1": {
+  "sha": "857daca120babc7199b6f9d39621703e864ba44f507660d13fa18d3181388d27",
+  "out": "FFRF         ends at (1, 2)\nFRFRFRFR     ends at (0, 0) (a square, back at the start)\nFFRf          does not know the word 'f'\n'FR' * 4     ends at (0, 0)\n"
+ },
+ "c1_2": {
+  "sha": "857daca120babc7199b6f9d39621703e864ba44f507660d13fa18d3181388d27",
+  "out": "biggest of 3, 9, 4: 9\nall below zero    : -2\nthe hasty version : 9 and 0\none by one, 777,777 needs 777,777 guesses. By halves: 17  at most: 20\n"
+ },
+ "c1_3": {
+  "sha": "857daca120babc7199b6f9d39621703e864ba44f507660d13fa18d3181388d27",
+  "out": "  0 walls broken as well: the middle is reached in 500 of 500 mazes\n  5 walls broken as well: the middle is reached in 454 of 500 mazes\n 20 walls broken as well: the middle is reached in 295 of 500 mazes\n 60 walls broken as well: the middle is reached in 85 of 500 mazes\n"
+ },
+ "t1_1": {
+  "sha": "17245e1f665d9de4526cdf73d15674d94afd6e3d8570c48bd96e90f7c3469a31",
+  "out": " 1 x as tall: weight x    1, bone area x   1, load on each piece of bone x 1\n 2 x as tall: weight x    8, bone area x   4, load on each piece of bone x 2\n 5 x as tall: weight x  125, bone area x  25, load on each piece of bone x 5\n10 x as tall: weight x 1000, bone area x 100, load on each piece of bone x 10\n\nto stand as easily as you, the giant needs legs 3.16 times thicker than those of an enlarged human\n"
+ },
+ "t1_2": {
+  "sha": "17245e1f665d9de4526cdf73d15674d94afd6e3d8570c48bd96e90f7c3469a31",
+  "out": "express train, 300 km/h    one second lasts 1.000000000000 s\nsatellite, 3.9 km/s        one second lasts 1.000000000085 s\nhalf the speed of light    one second lasts 1.154700538379 s\n90%                        one second lasts 2.294157338706 s\n99.5%                      one second lasts 10.012523486435 s\n\nsatellite, lost in one day: 7.3 millionths of a second\n"
+ },
+ "t1_3": {
+  "sha": "17245e1f665d9de4526cdf73d15674d94afd6e3d8570c48bd96e90f7c3469a31",
+  "out": "the way down lasts 6.43 microseconds, that is 2.9 lifetimes\nif time is the same for all    :   30 should arrive\nif moving clocks run slow      :  423   (tick 10.2 times as long)\nthe same, slowed by the air    :  399   (tick 8.5 times as long)\ncounted                        :  412\n"
  }
 }

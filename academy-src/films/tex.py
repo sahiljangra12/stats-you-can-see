@@ -17,6 +17,7 @@ T={"sqd":r"{%s\div\sqrt d}"%O,"l1":r"{%s\lambda=1}"%O,"l07":r"{%s\lambda=0.7}"%B
 "ppmi":r"\ln\frac{{%s\text{how often they meet}}}{{%s\text{how often by chance}}}"%(O,B),
 "contra":r"{%s P\Rightarrow Q}\;\;=\;\;{%s \text{not }Q\Rightarrow\text{not }P}"%(O,B),
 "conv":r"{%s P\Rightarrow Q}\;\;\ne\;\;{%s Q\Rightarrow P}"%(O,B),
+"deriv":r"{%s f'(x)}=\lim_{h\to 0}\frac{f(x+{%s h})-f(x)}{{%s h}}"%(O,B,B),
 "do":r"P\big(Y\mid do(X)\big)=\sum_z P(Y\mid X,\,z)\,P(z)"}
 V="/home/claude/stats-you-can-see/assets/vendor/katex/"
 with P() as p:
