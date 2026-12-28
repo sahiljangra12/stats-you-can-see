@@ -1,0 +1,89 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:07.605
+Around 1838, Alfred Vail needs an alphabet
+for the telegraph. Dots and dashes. Which
+
+2
+00:00:07.625 --> 00:00:09.927
+letter gets the shortest sign?
+
+3
+00:00:10.777 --> 00:00:15.051
+The story goes that he walked into a
+printer’s shop, and looked at the drawers.
+
+4
+00:00:23.500 --> 00:00:28.443
+A printer knows how many pieces of each
+letter he needs. The e has the fullest
+
+5
+00:00:28.463 --> 00:00:31.031
+drawer. So the e becomes a single dot.
+
+6
+00:00:34.300 --> 00:00:38.951
+A hundred years later, Claude Shannon
+turns this into a measure. News is what
+
+7
+00:00:38.971 --> 00:00:40.273
+you did not expect.
+
+8
+00:00:41.724 --> 00:00:46.697
+A coin tells you one bit. One yes or no
+question. Something that happens once in
+
+9
+00:00:46.717 --> 00:00:48.615
+eight times tells you three.
+
+10
+00:00:51.875 --> 00:00:58.852
+The surprise on average is called entropy.
+For 26 letters, all alike, 4.7 bits. For
+
+11
+00:00:58.872 --> 00:01:02.142
+the letters as they really are, 4.16.
+
+12
+00:01:05.792 --> 00:01:09.991
+And if you expect the wrong thing?
+Somebody packs for the desert, and lives
+
+13
+00:01:10.011 --> 00:01:13.423
+at the coast. Every day surprises him more
+than it should.
+
+14
+00:01:14.673 --> 00:01:20.591
+2.3 bits a day, only because of his
+belief. This is the KL divergence.
+
+15
+00:01:24.233 --> 00:01:30.709
+So how good was the look into the drawers?
+Dealt by lot, a letter would last 11.2
+
+16
+00:01:30.729 --> 00:01:35.851
+units of time. In the alphabet, 9.0. The
+best possible is 8.6.
+
+17
+00:01:37.301 --> 00:01:42.279
+Only the o is expensive. Three dashes, for
+the fourth most frequent letter.
+
+18
+00:01:45.408 --> 00:01:47.173
+What is frequent should be short.
+
+19
+00:01:47.523 --> 00:01:49.313
+What is rare may take its time.

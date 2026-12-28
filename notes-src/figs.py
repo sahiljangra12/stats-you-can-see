@@ -361,6 +361,37 @@ def _(a):
 @fig("once",h=2.1)
 def _(a):
     n=np.arange(0,61); a.plot(n,n,color=C,lw=2.6); a.plot(n[1:],np.ones(60),color=B,lw=2.6); a.text(41,47,"one big table",color=C,weight="bold",ha="right"); a.text(59,5,"a table of customers: always 1",color=B,weight="bold",ha="right"); a.set_xlim(0,61); a.set_ylim(0,62); bare(a,"orders of this customer","cells to be changed",True)
+@fig("chance",h=2.3)
+def _(a):
+    n=np.linspace(3,300,300)
+    for d,c,x in((.2,C,250),(.5,Y,62),(.8,B,12)): y=st.norm.cdf(d*np.sqrt(n/2)-1.96); a.plot(n,100*y,color=c,lw=2.4); a.text(*((76,64) if d==.5 else (x,100*np.interp(x,n,y)+4) if d<.5 else (29,66)),f"effect {d}" if d!=.8 else "",color=c,weight="bold",ha="left" if d==.5 else "right")
+    a.annotate("effect 0.8",(24,79),(9,107),color=B,weight="bold",va="bottom"); a.axhline(80,color=MUT,lw=1,ls="--"); a.set_xlim(0,300); a.set_ylim(0,120); a.set_yticks([0,20,40,60,80,100]); bare(a,"people in each group","power, %",True)
+@fig("envelope",h=2.2)
+def _(a):
+    r=R(3); D={}
+    for k in("coin","doc"):
+        v=[]
+        for _ in range(1000): i=r.normal(size=60); g=r.random(60)<.5 if k=="coin" else i+r.normal(0,.7,60)<0; v.append(i[g].mean()-i[~g].mean())
+        D[k]=v
+    b=np.linspace(-2.2,1,65); a.hist(D["coin"],b,color=B,alpha=.75); a.hist(D["doc"],b,color=C,alpha=.75); a.axvline(0,color=INK,lw=1.4); a.text(.62,60,"the coin",color=B,weight="bold",ha="center"); a.text(-1.95,60,"the doctor",color=C,weight="bold",ha="center"); bare(a,"treated group: less ill (left) or more ill (right) from the start")
+@fig("workbench",h=2.2)
+def _(a):
+    t=np.linspace(0,10,200)
+    for k,c,x in((5,B,6),(20,Y,2.2),(60,C,.0)): a.plot(t,100*.97**(k*t),color=c,lw=2.4); a.text(x+.15 if k<60 else .72,100*.97**(k*x)+3 if k<60 else 4,f"{k} packages" if k<60 else "",color=c,weight="bold"); k==60 and a.text(.12,3,"60",color=c,weight="bold")
+    a.set_xlim(0,10); a.set_ylim(0,103); bare(a,"years","still runs, %",True)
+@fig("examples",h=2.3)
+def _(a):
+    r=R(4); f=lambda x:.45*np.sin(3*x); K=[1,3,5,9,15,25,45,75,125,175]; Z=np.zeros((2,len(K))); m=16
+    for _ in range(m):
+        P=r.uniform(-1,1,(200,2)); t=P[:,1]>f(P[:,0]); y=np.where(r.random(200)<.15,~t,t); Q=r.uniform(-1,1,(600,2)); q=Q[:,1]>f(Q[:,0])
+        for j,(U,V) in enumerate(((P,y),(Q,q))):
+            o=np.argsort(((U[:,None]-P[None])**2).sum(2),1)
+            for i,k in enumerate(K): h=(y[o[:,:k]].mean(1)>.5)==V; Z[j,i]+=(h.mean() if j==0 else .15+.7*h.mean())/m
+    a.axhline(85,color=MUT,lw=1,ls="--"); a.text(170,86.5,"best possible",color=MUT,ha="right"); a.plot(K,100*Z[0],color=C,lw=2.4,marker="o",ms=4); a.plot(K,100*Z[1],color=B,lw=2.4,marker="o",ms=4); a.text(1.6,97,"old cases",color=C,weight="bold"); a.text(1.15,69,"new cases",color=B,weight="bold"); a.set_xscale("log"); a.set_xticks([1,5,15,45,125],["1","5","15","45","125"]); a.minorticks_off(); a.set_ylim(60,103); bare(a,"neighbours that are asked","right, %",True)
+@fig("surprise",h=2.4)
+def _(a):
+    n=dict(zip("abcdefghijklmnopqrstuvwxyz",[17027,3238,5472,7836,27684,4574,3534,12133,13188,136,1666,8273,5170,14184,16743,3720,385,12668,15132,20645,5496,2010,5349,704,3868,175])); M=dict(zip(n,".- -... -.-. -.. . ..-. --. .... .. .--- -.- .-.. -- -. --- .--. --.- .-. ... - ..- ...- .-- -..- -.-- --..".split())); L=sorted(n,key=lambda c:-n[c]); T=[sum(1 if x=="." else 3 for x in M[c])+len(M[c])+2 for c in L]; S=sum(n.values())
+    a.bar(range(26),[100*n[c]/S for c in L],.7,color=B,alpha=.75); a.scatter(range(26),T,s=26,color=C,zorder=3); a.set_xticks(range(26),L); a.text(10.6,4.4,"share of the letter, %",color=B,weight="bold"); a.text(3.8,14.6,"length of its sign",color=C,weight="bold"); a.set_ylim(0,19); bare(a,None,None,True); a.set_xlim(-.7,25.7)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

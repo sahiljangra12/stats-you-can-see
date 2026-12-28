@@ -1,5 +1,13 @@
 # Changelog
 
+## 28 December 2026, branch `academy-batch-6`
+
+**Added**: five lessons of the Academy: hypothesis tests, power and many tests, experiments, the scientist’s workbench, learning from examples, information, entropy and KL divergence. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 49 of 90 lessons are finished.
+
+**Corrected**: seven concept pages named books that do not belong to their subject (missing at random, square-root law, effective sample size, case-control study, data leakage, lie factor, duality). They now name fitting ones.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 28 December 2026, branch `academy-batch-5`
 
 **Added**: five lessons of the Academy: sampling and estimation, observational design and measurement, features and leaks, showing data honestly, optimization. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 44 of 90 lessons are finished.

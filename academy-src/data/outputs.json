@@ -526,5 +526,65 @@
  "m11_3": {
   "sha": "5551eed1bb499427e72c897bcad693ce282ad729e507db469e3c925515f8a823",
   "out": "prices of the needs: energy 0.00, protein 0.50, iron 1.50\nvalue of one bread: 2.0 of 2.0   value of one bean: 3.0 of 3.0\nso every plan that covers the needs costs at least 16.5. And we have one for 16.5\n\none more unit of     costs (measured with a small step)\nenergy                0.00\nprotein               0.50\niron                  1.50\n\n3,716 other honest price lists: none of them promises more than 16.38\n"
+ },
+ "s7_1": {
+  "sha": "4ed04788c968c22c9eb2ce2eab321018b64ff022e06f26dfa4148a4e8a6b5b59",
+  "out": "4 of 4 right:  1 of 70 ways =  1.4%\n3 of 4 right: 16 of 70 ways = 22.9%\n2 of 4 right: 36 of 70 ways = 51.4%\n1 of 4 right: 16 of 70 ways = 22.9%\n0 of 4 right:  1 of 70 ways =  1.4%\n\nthe new route is 4.25 minutes faster\ndealt anew 20,000 times, a difference this large appears in 0.88%\n"
+ },
+ "s7_2": {
+  "sha": "4ed04788c968c22c9eb2ce2eab321018b64ff022e06f26dfa4148a4e8a6b5b59",
+  "out": "twenty useless ideas: at least one looks useful in 64% of the cases\n\nrule                      found  false among them  true ones missed\neach below 0.05             123     47 =  38%             24\neach below 0.05 / 1000        8      0 =   0%             92\nBenjamini and Hochberg       33      1 =   3%             68\n"
+ },
+ "s7_3": {
+  "sha": "4ed04788c968c22c9eb2ce2eab321018b64ff022e06f26dfa4148a4e8a6b5b59",
+  "out": "people    a true effect   of all results below 0.05,   size of the effects found,\nper group   is noticed        so many are true           true size = 1\n    20            16%                    40%                       2.6\n    50            32%                    59%                       1.7\n   100            56%                    72%                       1.3\n   175            81%                    78%                       1.1\n   400            99%                    81%                       1.0\n"
+ },
+ "r5_1": {
+  "sha": "0dfbe970433d9a4eee1d3cca670ca96e7f1b46c25bb9c7b34d58f476ca3c5b6c",
+  "out": "the doctor decides\n   points better with the treatment   on average   7.87, usually within 1.85\n   difference in illness              on average  -1.31, usually within 0.14\n   difference in the hidden thing     on average  -0.00, usually within 0.19\nthe coin decides\n   points better with the treatment   on average  -0.01, usually within 2.04\n   difference in illness              on average   0.00, usually within 0.20\n   difference in the hidden thing     on average   0.00, usually within 0.19\n"
+ },
+ "r5_2": {
+  "sha": "0dfbe970433d9a4eee1d3cca670ca96e7f1b46c25bb9c7b34d58f476ca3c5b6c",
+  "out": "dead after six months: 7% with streptomycin, 27% with bed rest alone\n4 or fewer of the 18 in the first group: 0.64% of all envelopes\ndealt 50,000 times:                      0.71%\ndifference 20%, usual range 6% to 34%\n"
+ },
+ "r5_3": {
+  "sha": "0dfbe970433d9a4eee1d3cca670ca96e7f1b46c25bb9c7b34d58f476ca3c5b6c",
+  "out": "coin  envelope  blind   odds of recovery,     trials that\n                        no effect would be 1   report a success\nyes   yes       yes            0.99                   2.5%\nyes   no        yes            1.22                  10.6%\nyes   yes       no             1.17                   8.4%\nyes   no        no             1.40                  20.1%\n"
+ },
+ "c8_1": {
+  "sha": "4189111d598d66732545935b308314fc6cdd52383abbf7b43977dd31055b0aa5",
+  "out": "one letter changes everything:\n   3b18e512dba7 'hello world\\n'\n   58bd3da091ba 'hello World\\n'\n\nthe history:\n   e806efc raw data\n   ca9c505 remove a typing error\n   168665b add a person\none number changed in the oldest version:\n   41c5c5e raw data\n   7a152d5 remove a typing error\n   144bd3c add a person\n"
+ },
+ "c8_2": {
+  "sha": "4189111d598d66732545935b308314fc6cdd52383abbf7b43977dd31055b0aa5",
+  "out": "   3 network\n   2 disk\n   1 login\n\nwithout the first sort, equal lines are not neighbours:\n   1 network\n   1 network\n   1 network\n"
+ },
+ "c8_3": {
+  "sha": "4189111d598d66732545935b308314fc6cdd52383abbf7b43977dd31055b0aa5",
+  "out": "the same word, two libraries:\n   numpy  std = 9.0370\n   pandas std = 9.8995\nthe same numbers, added in another order:\n   fingerprints 38e8382a and 1819f651, rounded to 3 places 840cd004 and 840cd004\na simulation, run three times:\n   without a seed: all three the same? False\n   with seed 8:    all three the same? True\nchance that a program still runs, if each package breaks something with 3% a year:\n    5 packages: after 1 year  86%, after 5 years  47%\n   20 packages: after 1 year  54%, after 5 years   5%\n   60 packages: after 1 year  16%, after 5 years   0%\n"
+ },
+ "d4_1": {
+  "sha": "843a616ebf7d30320e2c880c9eb9233b2294fc53fa2e0b760d2870c23a7ef1ac",
+  "out": "How far off, on 200 flats that nobody has shown to the rule?\n   always say the mean        379\n   a straight formula         163\n   ask ten similar flats       87\nExpensive for its size? Always the more frequent answer: 58% right. Ten neighbours: 86%\n"
+ },
+ "d4_2": {
+  "sha": "843a616ebf7d30320e2c880c9eb9233b2294fc53fa2e0b760d2870c23a7ef1ac",
+  "out": "neighbours   right on yesterday's cases   right on new ones\n     1                     100%                     72%\n     5                      84%                     80%\n    15                      81%                     81%\n    45                      79%                     79%\n   125                      80%                     77%\n   199                      54%                     50%\nnobody can be right in more than 85% of the new cases\n"
+ },
+ "d4_3": {
+  "sha": "843a616ebf7d30320e2c880c9eb9233b2294fc53fa2e0b760d2870c23a7ef1ac",
+  "out": "rules tried    best on 50 old cases    on 500    on 5,000    the bound for 500\n          1                50%           49%        50%            56%\n         10                60%           53%        51%            58%\n      1,000                73%           57%        52%            60%\n    100,000                80%           60%        53%            62%\nthe border has moved by 0.0: 85% right\nthe border has moved by 0.5: 72% right\nthe border has moved by 1.0: 64% right\n"
+ },
+ "m12_1": {
+  "sha": "784b8d3a7ec79b005cde894d205ee3568080079b2802f0687c9b1254908d5aee",
+  "out": "surprise of an e: 2.93 bits, of a z: 10.24 bits\n26 letters, all equally frequent: 4.70 bits each. As they really are: 4.16 bits\nyes or no questions needed: 4.18 for each letter\ne: 100   t: 001   z: 0000110001\n"
+ },
+ "m12_2": {
+  "sha": "784b8d3a7ec79b005cde894d205ee3568080079b2802f0687c9b1254908d5aee",
+  "out": "true weather   believed    bits needed   bits used   wasted\ndesert         desert           0.56        0.56     0.00\ndesert         coast            0.56        2.00     1.44\ndesert         naive            0.56        2.00     1.44\ncoast          desert           1.86        4.14     2.28\ncoast          coast            1.86        1.86     0.00\ncoast          naive            1.86        2.00     0.14\n\nevidence from one day at the coast against 'desert': 2.28 bits on average\ndays until the odds are 1000 to 1: about 4.4, and against 'naive' 72\n"
+ },
+ "m12_3": {
+  "sha": "784b8d3a7ec79b005cde894d205ee3568080079b2802f0687c9b1254908d5aee",
+  "out": "signs dealt by lot      11.23 units for each letter\nas in the alphabet      9.04\ndealt as well as can be 8.61\nletters that cost the most: o ---, a .-, l .-..\n\nno other choice of letters for these 26 signs carries more than 0.501 bits for each unit of time\nthe alphabet carries 0.460: 92% of it\n"
  }
 }
