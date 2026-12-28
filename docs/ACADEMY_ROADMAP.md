@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 39 of 90 lessons are finished, at least two in each school. 51 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 44 of 90 lessons are finished, at least two in each school. 46 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -42,7 +42,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | m8 | Calculus of one variable | 1 | m3 | ready |
 | m9 | Calculus of many variables | 2 | m5, m8 | ready |
 | m10 | Differential equations and mathematical models | 3 | m6, m8 | planned |
-| m11 | Optimization | 3 | m9 | planned |
+| m11 | Optimization | 3 | m9 | ready |
 | m12 | Information, entropy and KL divergence | 3 | s2, m8 | planned |
 
 ### Statistics and Probability
@@ -53,7 +53,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s2 | Probability and Bayes’ theorem | 1 | m3 | ready |
 | s3 | Random variables and distributions | 2 | s2, m8 | ready |
 | s4 | Large numbers and the bell curve | 2 | s3 | ready |
-| s5 | Sampling and estimation | 2 | s4 | planned |
+| s5 | Sampling and estimation | 2 | s4 | ready |
 | s6 | Maximum likelihood | 3 | s3, m9 | planned |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | planned |
 | s8 | Regression, one family | 3 | s6, m5 | ready |
@@ -69,7 +69,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r1 | How science works, and which problems matter | 1 |  | ready |
 | r2 | From curiosity to a hypothesis | 1 | r1 | ready |
 | r3 | Reviewing what is known | 3 | r2, s7 | planned |
-| r4 | Observational design and measurement | 2 | r2, s1 | planned |
+| r4 | Observational design and measurement | 2 | r2, s1 | ready |
 | r5 | Experiments | 2 | r4, s7 | planned |
 | r6 | Potential outcomes | 3 | r5, s2 | planned |
 | r7 | Causal graphs: when controlling makes things worse | 3 | r4, s8 | ready |
@@ -89,7 +89,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | planned |
 | c5 | Building with objects and functions | 3 | c4 | planned |
 | c6 | Numbers inside a machine | 3 | c4, m5 | ready |
-| c7 | Showing data honestly | 1 | s1 | planned |
+| c7 | Showing data honestly | 1 | s1 | ready |
 | c8 | The scientist’s workbench | 1 | c1 | planned |
 | c9 | Code you can trust | 2 | c8 | planned |
 | c10 | Speed: C++, parallel work and measurement | 4 | c4, c6 | planned |
@@ -100,7 +100,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | d1 | The whole path of a data project | 1 | s1, c1 | ready |
 | d2 | Cleaning and exploring | 1 | d1 | ready |
-| d3 | Features and leaks | 2 | d2 | planned |
+| d3 | Features and leaks | 2 | d2 | ready |
 | d4 | Learning from examples | 3 | d3, s9 | planned |
 | d5 | Trees, forests and boosting | 3 | d4 | ready |
 | d6 | Support vector machines | 4 | d4, m11 | planned |

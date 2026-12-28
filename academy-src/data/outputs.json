@@ -466,5 +466,65 @@
  "e1_3": {
   "sha": "ec8e842895bde22aa11d7b0ca2fa10b91430e36a68b2d602952f6665b0abc21b",
   "out": "nothing is lost: True\nAda moves, one row changed. Streets in her orders: ['Garden Lane 2']\nan order from nobody      refused: FOREIGN KEY constraint failed\na second lamp             refused: UNIQUE constraint failed: item.name\nminus two chairs          refused: CHECK constraint failed: number > 0\ndelete Emil, keep orders  refused: FOREIGN KEY constraint failed\n"
+ },
+ "s5_1": {
+  "sha": "21507af5ac914d51c68ce8441e7d4b4afe8331c002475fb6f5fde7b8e47c5e86",
+  "out": "one poll: 61.6%, plus or minus 3.0%\nthe interval contains the truth in 94.7% of the polls\n\nasked     plus or minus\n   100         9.6%\n 1,000         3.0%\n 4,000         1.5%\n16,000         0.8%\n\npeople in the country    scatter of a poll of 1,000\n                5,000            1.38%\n              100,000            1.51%\n          100,000,000            1.56%\n"
+ },
+ "s5_2": {
+  "sha": "21507af5ac914d51c68ce8441e7d4b4afe8331c002475fb6f5fde7b8e47c5e86",
+  "out": "numbers on the first five: 85 87 98 142 216\n\nrule                         on average   typical error   impossible\nthe largest number seen            251             65            0%\ntwice the mean, minus one          301             77           20%\nlargest plus average gap           300             50            0%\n"
+ },
+ "s5_3": {
+  "sha": "21507af5ac914d51c68ce8441e7d4b4afe8331c002475fb6f5fde7b8e47c5e86",
+  "out": "poll: 42.9% for Roosevelt from 2,266,566 answers. Margin of error: 0.06%\nelection: 62.2%. The poll was wrong by 19.3%\n\nwould be enough: 16% of one side answer, and 34% of the other\nworth as much as 6.3 people drawn by lot\n    6 drawn by lot: closer to the truth than the poll in 57.9% of the cases\n  100 drawn by lot: closer to the truth than the poll in 100.0% of the cases\n 1000 drawn by lot: closer to the truth than the poll in 100.0% of the cases\n"
+ },
+ "r4_1": {
+  "sha": "547e9dabb469f3b8e00061feeed861e55083a0520fc3b965b0c665371ec770b0",
+  "out": "never smoked: 0.3% of the men with lung cancer, 4.2% of the others\nodds ratio 14.0, and with 95% confidence between 3.3 and 59\n\ncigarettes a day   odds, compared with 1 to 4\n1 to 4                 1.0  ########\n5 to 14                1.4  ###########\n15 to 24               1.7  ##############\n25 to 49               3.2  ##########################\n50 or more             4.1  #################################\n"
+ },
+ "r4_2": {
+  "sha": "547e9dabb469f3b8e00061feeed861e55083a0520fc3b965b0c665371ec770b0",
+  "out": "truth in the whole country: 5.1 times as frequent, 1,307 sick\n\nforwards,  1,000 people followed: 0.2 fall ill on average, and nobody at all in 78% of the studies\nbackwards, 1,000 people asked:    odds ratio 5.1, usually between 3.9 and 6.6\nto see 100 sick people, one must follow 382,556 people for a year\n"
+ },
+ "r4_3": {
+  "sha": "547e9dabb469f3b8e00061feeed861e55083a0520fc3b965b0c665371ec770b0",
+  "out": "salt measured           slope    predicted\nexactly                  2.03      2.00\none day, scatter 2       1.01      1.00\none day, scatter 4       0.41      0.40\nmean of eight days       1.39      1.33\n\ntwo days agree with each other: 0.20.  Repaired: 2.01\nerror in the pressure instead: 1.96\n"
+ },
+ "d3_1": {
+  "sha": "7631d2b0924afc918c224c8ccc73a818b3d339ffe7653266e66d30134ebe6651",
+  "out": "what the model is told                      explained\nthe hour, as a number from 0 to 23                4%\nthe hour, as a place on the clock                22%\nthe clock with finer hands                       64%\nthe same, separately for work and weekend        91%\n"
+ },
+ "d3_2": {
+  "sha": "7631d2b0924afc918c224c8ccc73a818b3d339ffe7653266e66d30134ebe6651",
+  "out": "values chosen with all patients, then tested: 90% right\nvalues chosen without the test patients:      48% right\nnew patients on Monday:                       50% right\n"
+ },
+ "d3_3": {
+  "sha": "7631d2b0924afc918c224c8ccc73a818b3d339ffe7653266e66d30134ebe6651",
+  "out": "pictures divided by lot: 100% right\npatients divided by lot: 51% right\n\nshare of right answers         model with the mark   model without\nsame hospitals                               95%             63%\nnew hospital, mark means nothing             50%             64%\n"
+ },
+ "c7_1": {
+  "sha": "1d65b184e4f6a79156b2b8f7dcc329c4ae5f1d4a9e8972cc0fe2d5b9965baa61",
+  "out": "in the data: 8% more\n\naxis begins at   second bar longer by   lie factor\n             0                    8%          1.0\n            25                   16%          2.0\n            40                   40%          5.0\n            48                  200%         25.0\n\nfrom 0:\n  2025 #####################################\n  2026 ########################################\n\nfrom 48:\n  2025 #############\n  2026 ########################################\n\ntwice the number, circle twice as wide: area 4 times as large, lie factor 3\nhonest: 1.41 times as wide\n"
+ },
+ "c7_2": {
+  "sha": "1d65b184e4f6a79156b2b8f7dcc329c4ae5f1d4a9e8972cc0fe2d5b9965baa61",
+  "out": "group           mean   error bar   each person, from 15 to 60\neven            30.0       2.5      |o     o         oooo  oo                      |\ntwo camps       30.0       2.5      |       oo             oo                      |\none outlier     30.0       2.5      |            oo                        o       |\nstill rising    30.0       2.5      |      o o o o  o  o  o   o   o                |\n\nmedians: 31.6 30.0 27.5 28.7\n"
+ },
+ "c7_3": {
+  "sha": "1d65b184e4f6a79156b2b8f7dcc329c4ae5f1d4a9e8972cc0fe2d5b9965baa61",
+  "out": "\nlife expectancy in years, median of the countries\nyear    Africa   Europe   difference    ratio\n1952        39       66           27      1.7\n1982        51       73           23      1.4\n2007        53       79           26      1.5\n\ngdp per person in dollars, median of the countries\nyear    Africa   Europe   difference    ratio\n1952       987    5,142        4,155      5.2\n1982     1,324   15,323       13,999     11.6\n2007     1,452   28,054       26,602     19.3\n"
+ },
+ "m11_1": {
+  "sha": "5551eed1bb499427e72c897bcad693ce282ad729e507db469e3c925515f8a823",
+  "out": "corner              bread  beans   allowed    cost\nenergy   protein      4.3    2.6       no     16.3\nenergy   iron         4.0    3.0      yes     17.0\nenergy   no bread     0.0    9.0      yes     27.0\nenergy   no beans     6.0    0.0       no     12.0\nprotein  iron         4.5    2.5      yes     16.5\nprotein  no bread     0.0    4.0       no     12.0\nprotein  no beans    12.0    0.0      yes     24.0\niron     no bread     0.0    7.0       no     21.0\niron     no beans     7.0    0.0       no     14.0\nno bread no beans     0.0    0.0       no      0.0\n\ncheapest: 16.5, with 4.5 bread and 2.5 beans\nbest of 182,701 allowed plans drawn by lot: 16.54\ncorners for 77 foods and 9 needs: up to 4.6e+11\n"
+ },
+ "m11_2": {
+  "sha": "5551eed1bb499427e72c897bcad693ce282ad729e507db469e3c925515f8a823",
+  "out": "\n1 direction      reached the deepest point   different ends\n  bowl                     100.0%                     1\n  ripples                   20.9%                     5\n\n2 directions      reached the deepest point   different ends\n  bowl                     100.0%                     1\n  ripples                    3.5%                    25\n\n5 directions      reached the deepest point   different ends\n  bowl                     100.0%                     1\n  ripples                    0.1%                   862\nbowl: below the line in 100% of the cases\nripples: below the line in 90% of the cases\n"
+ },
+ "m11_3": {
+  "sha": "5551eed1bb499427e72c897bcad693ce282ad729e507db469e3c925515f8a823",
+  "out": "prices of the needs: energy 0.00, protein 0.50, iron 1.50\nvalue of one bread: 2.0 of 2.0   value of one bean: 3.0 of 3.0\nso every plan that covers the needs costs at least 16.5. And we have one for 16.5\n\none more unit of     costs (measured with a small step)\nenergy                0.00\nprotein               0.50\niron                  1.50\n\n3,716 other honest price lists: none of them promises more than 16.38\n"
  }
 }

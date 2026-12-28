@@ -10,6 +10,12 @@
 
 **Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
 
+## 28 December 2026, branch `academy-batch-5`
+
+**Added**: five lessons of the Academy: sampling and estimation, observational design and measurement, features and leaks, showing data honestly, optimization. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 44 of 90 lessons are finished.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 28 December 2026, branch `academy-batch-4`
 
 **Added**: five lessons of the Academy: large numbers and the bell curve, from curiosity to a hypothesis, cleaning and exploring, having ideas worth testing, tables that do not contradict themselves. Each has three programs, an experiment, four questions, at least two papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 39 of 90 lessons are finished.

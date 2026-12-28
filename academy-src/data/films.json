@@ -3444,5 +3444,347 @@
     "Then it cannot contradict itself."
    ]
   ]
+ },
+ "sample": {
+  "t": "Two million answers",
+  "s": 102.62,
+  "date": "2026-12-28",
+  "sha": "72fcea64ff1913eb4a5a8396c4105f659a4c523389dba839e696e50f5bd76ca1",
+  "src": [
+   "Counts of the poll: The Literary Digest, 31 October and 14 November 1936. Share of the votes for the two leading men.",
+   "That the cards went to a perfect picture of the country is an assumption. The later polls are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "America, 1936. A magazine sends out ten million cards. Who will be president?"
+   ],
+   [
+    8.68,
+    "More than two million come back. Never before have so many people been asked."
+   ],
+   [
+    20.78,
+    "The result: Roosevelt loses. 43 percent."
+   ],
+   [
+    25.69,
+    "He got 62. A landslide."
+   ],
+   [
+    30.7,
+    "What went wrong? Suppose the cards went to a perfect picture of the country."
+   ],
+   [
+    36.1,
+    "One side was angry, and wrote back. 34 in a hundred. The other side, 16."
+   ],
+   [
+    42.53,
+    "That is all it takes. And exactly these numbers come back."
+   ],
+   [
+    49.38,
+    "Now draw a thousand people by lot. Each poll gets a fence around it, about three points wide."
+   ],
+   [
+    56.6,
+    "Of a hundred fences, about 95 contain the truth. This is what confidence means."
+   ],
+   [
+    64.78,
+    "And the size of the country? It hardly matters. A thousand people speak for a town, or for a hundred million."
+   ],
+   [
+    74.28,
+    "So how much were the two million answers worth?"
+   ],
+   [
+    78.16,
+    "As much as six. Six people, drawn by lot."
+   ],
+   [
+    84.45,
+    "One spoon is enough for any pot."
+   ],
+   [
+    86.85,
+    "If somebody has stirred it."
+   ]
+  ]
+ },
+ "watching": {
+  "t": "The question at the bedside",
+  "s": 111.29,
+  "date": "2026-12-28",
+  "sha": "3c59a914b65b9a558ef9996d294bcacf52f61aa3100361f3034ae884707d2fee",
+  "src": [
+   "Men in twenty London hospitals: R. Doll and A. B. Hill, British Medical Journal, 30 September 1950, tables IV and V.",
+   "The followed people and the trembling instrument are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "London, after the war. More and more men are dying of lung cancer. Nobody knows why."
+   ],
+   [
+    8.1,
+    "Some suspect the cars. Some suspect the tar on the new roads."
+   ],
+   [
+    19.2,
+    "One could follow healthy people, and wait. But the disease is rare. After a year, most studies would not have seen a single case."
+   ],
+   [
+    28.28,
+    "And you cannot order anyone to smoke for thirty years."
+   ],
+   [
+    33.87,
+    "So Richard Doll and Austin Bradford Hill turn the question round. They begin at the end. With the sick."
+   ],
+   [
+    41.35,
+    "And for each of them, they ask a second patient. Same sex, same age. Another illness."
+   ],
+   [
+    49.78,
+    "649 men with lung cancer. Two of them had never smoked."
+   ],
+   [
+    57.08,
+    "649 others. Twenty-seven."
+   ],
+   [
+    64.4,
+    "Two is a small number. But look at this. The more cigarettes, the higher the odds. Step by step."
+   ],
+   [
+    71.21,
+    "A mistake would have to imitate this staircase, too."
+   ],
+   [
+    76.83,
+    "Watching has a second enemy. Bad measurement. If the instrument trembles, the points smear to the side."
+   ],
+   [
+    84.26,
+    "And the line becomes flatter. The connection is still there. One only sees less of it."
+   ],
+   [
+    92.08,
+    "Not every question can be an experiment."
+   ],
+   [
+    94.93,
+    "But every question can be asked well."
+   ]
+  ]
+ },
+ "leaks": {
+  "t": "Perfect until Monday",
+  "s": 107.88,
+  "date": "2026-12-28",
+  "sha": "ad8a168077649f76f8ad04fcc31edede6d72970f8213e8c3907344b7d4c9c24d",
+  "src": [
+   "Marks of hospitals: after DeGrave, Janizek and Lee, Nature Machine Intelligence, 2021. The numbers here come from the invented worlds of the lesson.",
+   "Bicycles, patients and measurements are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A machine looks at lungs. And it is right, almost every time."
+   ],
+   [
+    6.41,
+    "Then it is sent to another hospital. And suddenly, it knows much less."
+   ],
+   [
+    17.99,
+    "What had it learned? Not the lung. The letters in the corner. The sick had come from one hospital, the healthy from another."
+   ],
+   [
+    26.07,
+    "As long as the mark fits, it is right in 95 of a hundred cases. When the mark means nothing, it is a coin."
+   ],
+   [
+    36.12,
+    "Here is a disease that has nothing to do with anything. Sixty patients. Five thousand measurements. All of it noise."
+   ],
+   [
+    44.17,
+    "Take the ten that fit best. Then test. 90 percent right."
+   ],
+   [
+    49.17,
+    "On Monday, new patients come. Fifty."
+   ],
+   [
+    54.78,
+    "Knowledge leaks in through three doors. Through the future. Through the test. And through twins, the same patient on both sides."
+   ],
+   [
+    65.16,
+    "There is a good way to help a machine. Say it so that it understands."
+   ],
+   [
+    69.91,
+    "For a machine, 23 and zero are far apart. Until you show it a clock."
+   ],
+   [
+    78.41,
+    "The same simple model, counting bicycles on a bridge. With the bare hour, it explains four percent. With a clock, and with weekends, 91."
+   ],
+   [
+    90.33,
+    "Ask of every number:"
+   ],
+   [
+    92.03,
+    "would I have known it in time?"
+   ]
+  ]
+ },
+ "charts": {
+  "t": "Fifty and fifty-four",
+  "s": 107.33,
+  "date": "2026-12-28",
+  "sha": "0f3ba72828c6ea58b86413f42e689ac963abd0eebc66802a76024315454bb877",
+  "src": [
+   "Order of the eye: Cleveland and McGill, Journal of the American Statistical Association, 1984. Four groups: invented, after Weissgerber and others, 2015.",
+   "Africa and Europe: Gapminder, 142 countries, 1952 to 2007, the country in the middle.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Two pillars in the sea. One of them seems three times as high as the other."
+   ],
+   [
+    7.29,
+    "Wait until the water goes down."
+   ],
+   [
+    16.7,
+    "50 last year. 54 this year. That is eight percent more."
+   ],
+   [
+    22.09,
+    "Now let the axis rise. 20. 40. 48. Every number is still right. And the second bar is three times as long."
+   ],
+   [
+    33.66,
+    "One can measure this. Divide the change in the picture by the change in the data. An honest chart gives one. This one gives 25."
+   ],
+   [
+    44.95,
+    "The eye is good with positions. It is poor with areas."
+   ],
+   [
+    49.7,
+    "Twice as much, drawn as a circle twice as wide. That is four times the ink."
+   ],
+   [
+    58.48,
+    "And a bar can hide. Here are four groups. The same bar, the same error."
+   ],
+   [
+    63.92,
+    "Now, the people behind them. Two camps. One outlier. A steady climb."
+   ],
+   [
+    71.33,
+    "Even honest charts must choose. In years of life, the gap between Africa and Europe has hardly changed since 1952."
+   ],
+   [
+    80.61,
+    "In production per person, it has grown from five times to nineteen. Say which gap you mean."
+   ],
+   [
+    88.95,
+    "The numbers can all be right."
+   ],
+   [
+    91.04,
+    "Look at where the water stands."
+   ]
+  ]
+ },
+ "optimum": {
+  "t": "The cheapest food in the world",
+  "s": 116.33,
+  "date": "2026-12-28",
+  "sha": "e18d19a14c52a648e2f0548b6c2731cf5ee192d372263a43057fa475f634d3f9",
+  "src": [
+   "Prices and results: G. J. Stigler, Journal of Farm Economics, 1945; G. B. Dantzig, Interfaces, 1990. In prices of 1939.",
+   "Bread, beans and their three needs are invented. The proof is calculated by the program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "What is the least that a person can live on? Not the least food. The least money."
+   ],
+   [
+    7.11,
+    "In 1945, an economist looks for the answer. 77 foods, nine needs."
+   ],
+   [
+    20.57,
+    "George Stigler tries, and compares, and thinks. And he finds a plan. 39 dollars and 93 cents, for a whole year."
+   ],
+   [
+    29.76,
+    "Is there a cheaper one? He cannot know."
+   ],
+   [
+    34.62,
+    "Take only two foods, bread and beans. Each need cuts something away. What remains has corners."
+   ],
+   [
+    41.96,
+    "Now push the line of equal cost down. The last thing it touches is a corner."
+   ],
+   [
+    49.62,
+    "In 1947, there is a method that walks from corner to corner. Nine clerks with calculating machines need 120 days."
+   ],
+   [
+    60.4,
+    "39 dollars, 69. Stigler had been off by 24 cents."
+   ],
+   [
+    68.2,
+    "But the clerks knew something that he could not know. That it does not get any cheaper."
+   ],
+   [
+    73.73,
+    "Because one can also push from below. Give each need a fair price, and you get a floor under all plans."
+   ],
+   [
+    81.09,
+    "When floor and plan meet, the search is over."
+   ],
+   [
+    86.78,
+    "It is not always like this. In a bowl, everyone who walks downhill arrives. Where there are ripples, most of them get stuck."
+   ],
+   [
+    97.12,
+    "Finding something good is work."
+   ],
+   [
+    99.36,
+    "Proving that it is the best is mathematics."
+   ]
+  ]
  }
 }
