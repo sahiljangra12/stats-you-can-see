@@ -660,16 +660,16 @@
   "out": "model               columns used    error of the weights    the four that matter\nleast squares              60                 11.98       [ 2.2 -1.9  2.7  1.5]\nprice on squares           60                  4.79       [ 1.8 -1.6  1.7  0.9]\nprice on sizes              9                  0.83       [ 2.3 -1.6  1.5  0.9]\n"
  },
  "r8_1": {
-  "sha": "ed52635482a54846feef4790fa77e8bddaa2e996ed36856050c1a67d95196efc",
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
   "out": "771 helped, 2229 not. As one sees it: -11.4\nagainst twins with the same score:         +4.2   (truth: +5)\nmean age   helped  47.6   all others  43.6   twins  48.7\nmean debt  helped  19.0   all others   6.7   twins  18.9\n"
  },
  "r8_2": {
-  "sha": "ed52635482a54846feef4790fa77e8bddaa2e996ed36856050c1a67d95196efc",
-  "out": "rare ones count more: +6.7   heaviest person counts for 155\n\ndebt         helped   not helped   difference\n 0 to  8           0         1687   nobody to compare with\n 8 to 14         318          269        +4.3\n14 to 25         217          267        +5.4\n25 to 99         242            0   nobody to compare with\n"
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
+  "out": "rare ones count more: +6.7   heaviest person counts for 155\n\ndebt         helped   not helped   difference\n 0 to  8           0         1687   nobody to compare with\n 8 to 14         297          290        +4.2\n14 to 25         238          246        +5.1\n25 to 99         242            0   nobody to compare with\n"
  },
  "r8_3": {
-  "sha": "ed52635482a54846feef4790fa77e8bddaa2e996ed36856050c1a67d95196efc",
-  "out": "what we use                    twins   closest only?   people   largest imbalance   effect\nall six columns                  1           no         185            0.32           +802\nall six columns                  1          yes         183            0.31           +715\nall six columns                  5           no         185            0.29           +909\nwithout the earnings before      1           no         185            0.22         +1,819\nwithout the earnings before      1          yes         185            0.22         +1,819\nwithout the earnings before      5           no         185            0.31           +631\nonly age and school              1           no         185            1.84         -1,630\nonly age and school              1          yes         185            1.84         -1,630\nonly age and school              5           no         185            1.84         -1,084\n"
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
+  "out": "what we use                    twins   closest only?   people   largest imbalance   effect\nall six columns                  1           no         185            0.31           +799\nall six columns                  1          yes         183            0.31           +712\nall six columns                  5           no         185            0.29           +904\nwithout the earnings before      1           no         185            0.11         +2,417\nwithout the earnings before      1          yes         185            0.11         +2,417\nwithout the earnings before      5           no         185            0.26           +805\nonly age and school              1           no         185            1.79           -460\nonly age and school              1          yes         185            1.79           -460\nonly age and school              5           no         185            1.84           -800\n"
  },
  "c4_1": {
   "sha": "b0d24ab5b348e379982e78e16dd0bfcc174e3dc5eb5f15023279336ec5f2d07b",

@@ -8,7 +8,7 @@
 <main id="main" tabindex="-1" style="outline:none"><nav class="acn noprint" aria-label="Academy"><div class="wrap"><a class="acb" href="../../../academy/">Academy</a><a href="../../../academy/" aria-current=true>Learn</a><a href="../../../academy/explore/">Explore</a><a href="../../../academy/build/">Build</a><a href="../../../academy/research/">Research</a><a href="../../../academy/journey/">My Journey</a></div></nav><article class="alesson"><header class="wrap lh"><p class="crumb"><a href="../../../academy/schools/research/">Scientific Research and Causal Inference</a>, episode 8</p><h1>Matching and propensity scores</h1><p class="lq">Can you build a fair comparison out of unfair data?</p><p class="lead">If nobody has drawn lots, one has to look for a stand-in: somebody who was just as likely to be treated, and was not.</p><p class="t2 small meta">Graduate. Helpful before: <a href="../../../academy/episodes/counterfactual/">Potential outcomes</a>, <a href="../../../academy/episodes/causal-graphs/">Causal graphs: when controlling makes things worse</a>.</p></header>
 <section class="wrap afw" aria-label="Film"><div class="film" data-film="r8"><button class="playbig" type="button" aria-label="Play the film: Looking for a twin"></button><video controls playsinline preload="none" poster="../../../assets/img/academy-twins.jpg"><source src="https://sahillab.com/datawise-films/video/academy-twins.mp4" type="video/mp4"><track kind="captions" src="../../../assets/video/academy-twins.vtt" srclang="en" label="English"></video></div>
 <div class="afh"><h2>Looking for a twin</h2><p class="t2">Film, 1:44 minutes. It gives the idea of this lesson. The lesson below goes deeper.</p></div>
-<details class="aft"><summary>Transcript</summary><p class="t2 small">Press a line to go to that place in the film.</p><ol><li><button type="button" data-at="1.8"><time>0:01</time><span>Hundreds of keys. For one of them, you are looking for the twin.</span></button></li><li><button type="button" data-at="13.29"><time>0:13</time><span>A town offers a counsellor to people in debt. A year later, those who had one are worse off. By 11 points.</span></button></li><li><button type="button" data-at="21.6"><time>0:21</time><span>So does it do harm?</span></button></li><li><button type="button" data-at="26.36"><time>0:26</time><span>Look at who went. Those with the largest debts. They would have been worse off anyway.</span></button></li><li><button type="button" data-at="34.87"><time>0:34</time><span>So look for a twin for each of them. Somebody just as old, with just as much debt, who did not go.</span></button></li><li><button type="button" data-at="42.76"><time>0:42</time><span>One number is enough for this. How likely was it that somebody like this would go?</span></button></li><li><button type="button" data-at="48.99"><time>0:48</time><span>Against the twins, the counsellor helps. By four points. The truth in this example is five.</span></button></li><li><button type="button" data-at="58.7"><time>0:58</time><span>But some have no twin. Above a certain debt, everybody went.</span></button></li><li><button type="button" data-at="63.74"><time>1:03</time><span>For them, no calculation helps. One has to say: we do not know.</span></button></li><li><button type="button" data-at="71.33"><time>1:11</time><span>And beware of a single answer. The same data, nine reasonable ways to choose twins.</span></button></li><li><button type="button" data-at="78.05"><time>1:18</time><span>From minus 1,600 dollars to plus 1,800.</span></button></li><li><button type="button" data-at="85.03"><time>1:25</time><span>A twin is alike in everything that was written down.</span></button></li><li><button type="button" data-at="88.54"><time>1:28</time><span>Ask what was not.</span></button></li></ol></details>
+<details class="aft"><summary>Transcript</summary><p class="t2 small">Press a line to go to that place in the film.</p><ol><li><button type="button" data-at="1.8"><time>0:01</time><span>Hundreds of keys. For one of them, you are looking for the twin.</span></button></li><li><button type="button" data-at="13.29"><time>0:13</time><span>A town offers a counsellor to people in debt. A year later, those who had one are worse off. By 11 points.</span></button></li><li><button type="button" data-at="21.6"><time>0:21</time><span>So does it do harm?</span></button></li><li><button type="button" data-at="26.36"><time>0:26</time><span>Look at who went. Those with the largest debts. They would have been worse off anyway.</span></button></li><li><button type="button" data-at="34.87"><time>0:34</time><span>So look for a twin for each of them. Somebody just as old, with just as much debt, who did not go.</span></button></li><li><button type="button" data-at="42.76"><time>0:42</time><span>One number is enough for this. How likely was it that somebody like this would go?</span></button></li><li><button type="button" data-at="48.99"><time>0:48</time><span>Against the twins, the counsellor helps. By four points. The truth in this example is five.</span></button></li><li><button type="button" data-at="58.7"><time>0:58</time><span>But some have no twin. Above a certain debt, everybody went.</span></button></li><li><button type="button" data-at="63.74"><time>1:03</time><span>For them, no calculation helps. One has to say: we do not know.</span></button></li><li><button type="button" data-at="71.33"><time>1:11</time><span>And beware of a single answer. The same data, nine reasonable ways to choose twins.</span></button></li><li><button type="button" data-at="78.05"><time>1:18</time><span>From minus 800 dollars to plus 2,400.</span></button></li><li><button type="button" data-at="84.99"><time>1:24</time><span>A twin is alike in everything that was written down.</span></button></li><li><button type="button" data-at="88.5"><time>1:28</time><span>Ask what was not.</span></button></li></ol></details>
 <details class="aft"><summary>Sources, and how the film was made</summary><ul><li>The counselling is simulated. The nine studies: National Supported Work, after LaLonde 1986, and Dehejia and Wahba 1999.</li><li>The 3D scenes are drawings.</li><li>Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice.</li><li>The words were written for this lesson and are read by a computer voice (Kokoro, Apache 2.0). The numbers come from the lesson. Nobody outside the lab has reviewed the film.</li></ul></details></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Looking for a twin", "description": "Can you build a fair comparison out of unfair data?", "thumbnailUrl": "https://learn.sahillab.com/assets/img/academy-twins.jpg", "contentUrl": "https://sahillab.com/datawise-films/video/academy-twins.mp4", "uploadDate": "2026-12-29", "duration": "PT1M44S", "inLanguage": "en"}</script><div class="wrap lg0"><nav class="lrail noprint" aria-label="Levels"><ol><li><a href="#understand"><i data-lv="understand"></i><span><b>Understand</b><small>about 5 min</small></span></a></li><li><a href="#master"><i data-lv="master"></i><span><b>Master</b><small>about 17 min</small></span></a></li><li><a href="#discover"><i data-lv="discover"></i><span><b>Discover</b><small>about 5 min</small></span></a></li></ol><p class="small"><a href="../../../academy/notebooks/twins.ipynb" download>Download the notebook</a></p></nav><div class="lb"><section class="lv" id="understand" aria-labelledby="understand-h"><header><p class="n">Level 1</p><h2 id="understand-h" class="lvt">Understand</h2><p class="t2">The idea, without formulas</p></header>
 <h2>Looking for a twin</h2>
 <p>A town offers a counsellor to people with debts. After a year, those who had one are worse off than those who had none. So does counselling do harm?</p>
@@ -57,8 +57,8 @@ w = np.where(helped, 1 / e, 1 / (1 - e))
 print(f&quot;rare ones count more: {np.average(result[helped], weights=w[helped]) - np.average(result[~helped], weights=w[~helped]):+.1f}   heaviest person counts for {w.max():.0f}&quot;)
 
 # But is there anybody to compare with at all? Now nobody with a debt below 8 gets help, and everybody above 25 does.
-sure = np.where(debt &lt; 8, False, np.where(debt &gt; 25, True, r.random(n) &lt; .5))
-y2 = 60 - .4 * (age - 45) - 1.2 * debt + 5 * sure + r.normal(0, 6, n)
+r2 = np.random.default_rng(5); sure = np.where(debt &lt; 8, False, np.where(debt &gt; 25, True, r2.random(n) &lt; .5))
+y2 = 60 - .4 * (age - 45) - 1.2 * debt + 5 * sure + r2.normal(0, 6, n)
 print(&quot;\ndebt         helped   not helped   difference&quot;)
 for lo, hi in ((0, 8), (8, 14), (14, 25), (25, 99)):
     g = (debt &gt;= lo) &amp; (debt &lt; hi); a, b = g &amp; sure, g &amp; ~sure
@@ -66,8 +66,8 @@ for lo, hi in ((0, 8), (8, 14), (14, 25), (25, 99)):
 
 debt         helped   not helped   difference
  0 to  8           0         1687   nobody to compare with
- 8 to 14         318          269        +4.3
-14 to 25         217          267        +5.4
+ 8 to 14         297          290        +4.2
+14 to 25         238          246        +5.1
 25 to 99         242            0   nobody to compare with</pre></div></div>
 <p>The answer is 6.7 here, and one person alone counts for 155. That is the weakness of this way: a few rare people decide everything. The second table shows the worse case. Below a debt of 8 nobody was helped, above 25 everybody. For these 1,929 people there is <b>no comparison</b>, whatever the program prints.</p>
 <h2>What you must believe</h2>
@@ -85,29 +85,28 @@ import pandas as pd
 d = pd.read_csv(&quot;jobs.csv&quot;); d = d[d.group != &quot;lot&quot;].reset_index(drop=True)
 t = (d.group == &quot;course&quot;).to_numpy(); y = d.earned_1978.to_numpy(float)
 all_ = [&quot;age&quot;, &quot;school&quot;, &quot;black&quot;, &quot;married&quot;, &quot;earned_1974&quot;, &quot;earned_1975&quot;]
-def gap(v, a, b): return (v[a].mean() - v[b].mean()) / v[t].std()
 def study(cols, k, limit):
     p = score(d[cols].to_numpy(float), t); L = np.log(p / (1 - p)); A, B = np.flatnonzero(t), np.flatnonzero(~t)
-    far = abs(L[A][:, None] - L[B][None]); near = np.argsort(far, 1, kind=&quot;stable&quot;)[:, :k]
-    ok = np.take_along_axis(far, near, 1).max(1) &lt;= limit * L.std()
-    worst = max(abs(gap(d[c].to_numpy(float), A[ok], B[near[ok]].ravel())) for c in all_)
-    return (y[A[ok]] - y[B[near[ok]]].mean(1)).mean(), ok.sum(), worst
+    far = abs(L[A][:, None] - L[B][None]); edge = np.sort(far, 1)[:, k - 1]; near = far &lt;= edge[:, None] + 1e-7      # those who are equally close all count
+    ok = edge &lt;= limit * L.std(); w = (near[ok] / near[ok].sum(1, keepdims=True)).mean(0)                               # how much each of the others counts
+    worst = max(abs(d[c].to_numpy(float)[A[ok]].mean() - w @ d[c].to_numpy(float)[B]) / d[c][t].std() for c in all_)
+    return y[A[ok]].mean() - w @ y[B], ok.sum(), worst
 print(&quot;what we use                    twins   closest only?   people   largest imbalance   effect&quot;)
 for name, cols in ((&quot;all six columns&quot;, all_), (&quot;without the earnings before&quot;, all_[:4]), (&quot;only age and school&quot;, all_[:2])):
     for k, limit in ((1, 9), (1, .05), (5, 9)):
         f, m, b = study(cols, k, limit); print(f&quot;{name:28s} {k:5d} {&#x27;yes&#x27; if limit &lt; 1 else &#x27;no&#x27;:&gt;12s} {m:11d} {b:15.2f} {f:+14,.0f}&quot;)</textarea><div class="ro"><p class="small"><span data-s role="status">Output from our own run. Press Run to calculate it again in your browser.</span></p><pre tabindex="0" data-o>what we use                    twins   closest only?   people   largest imbalance   effect
-all six columns                  1           no         185            0.32           +802
-all six columns                  1          yes         183            0.31           +715
-all six columns                  5           no         185            0.29           +909
-without the earnings before      1           no         185            0.22         +1,819
-without the earnings before      1          yes         185            0.22         +1,819
-without the earnings before      5           no         185            0.31           +631
-only age and school              1           no         185            1.84         -1,630
-only age and school              1          yes         185            1.84         -1,630
-only age and school              5           no         185            1.84         -1,084</pre></div></div>
+all six columns                  1           no         185            0.31           +799
+all six columns                  1          yes         183            0.31           +712
+all six columns                  5           no         185            0.29           +904
+without the earnings before      1           no         185            0.11         +2,417
+without the earnings before      1          yes         185            0.11         +2,417
+without the earnings before      5           no         185            0.26           +805
+only age and school              1           no         185            1.79           -460
+only age and school              1          yes         185            1.79           -460
+only age and school              5           no         185            1.84           -800</pre></div></div>
 <h2>Read the result carefully</h2>
-<p>The answers lie between <b>−1,630 and +1,819 dollars</b>. The one that hits the truth almost exactly has left out what the people earned before, which every textbook would forbid. It was right by accident.</p>
-<p>Would one notice without the lot? The column with the largest imbalance helps. With only age and schooling, one feature still differs by 1.84 standard deviations, so these three answers can be thrown away. But the other six all look acceptable, and they still lie between 631 and 1,819. This spread is the honest answer. Whoever reports only one of them has hidden the most important thing.</p>
+<p>The answers lie between <b>−800 and +2,417 dollars</b>. The truth is somewhere in the middle, and not one of the nine hits it. With few columns, many people also have exactly the same score. Then it even matters whom of them the program takes. Here all of them count, each a little.</p>
+<p>Would one notice without the lot? The column with the largest imbalance helps. With only age and schooling, one feature still differs by about 1.8 standard deviations, so these three answers can be thrown away. But the other six all look acceptable, and they still lie between 712 and 2,417. This spread is the honest answer. Whoever reports only one of them has hidden the most important thing.</p>
 <h2>Try to break it</h2>
 <ul><li>Take ten twins, or a limit of 0.01. Does the answer settle?</li><li>Match directly on the six columns, as in the earlier lesson, and not on the score. Is the balance better?</li></ul>
 <h2>Limits</h2>

@@ -4527,9 +4527,9 @@
  },
  "twins": {
   "t": "Looking for a twin",
-  "s": 104.08,
+  "s": 104.04,
   "date": "2026-12-29",
-  "sha": "2463eec02d04d055bf504e23cec179b60bd79aeccb824e41d30c411926994ff6",
+  "sha": "6fab35f73657c125ec154dff01281b6f46b42b22beee941683691872844c32c6",
   "src": [
    "The counselling is simulated. The nine studies: National Supported Work, after LaLonde 1986, and Dehejia and Wahba 1999.",
    "The 3D scenes are drawings.",
@@ -4578,14 +4578,14 @@
    ],
    [
     78.05,
-    "From minus 1,600 dollars to plus 1,800."
+    "From minus 800 dollars to plus 2,400."
    ],
    [
-    85.03,
+    84.99,
     "A twin is alike in everything that was written down."
    ],
    [
-    88.54,
+    88.5,
     "Ask what was not."
    ]
   ]

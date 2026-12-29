@@ -16,7 +16,7 @@ F10["twins"]=dict(t="Looking for a twin",s="Matching and propensity scores",L=[
 ("who",["Look at who went. Those with the largest debts. They would have been worse off anyway."]),
 ("match",["So look for a twin for each of them. Somebody just as old, with just as much debt, who did not go.","One number is enough for this. How likely was it that somebody like this would go?","Against the twins, the counsellor helps. By four points. The truth in this example is five."]),
 ("nobody",["But some have no twin. Above a certain debt, everybody went.","For them, no calculation helps. One has to say: we do not know."]),
-("nine",["And beware of a single answer. The same data, nine reasonable ways to choose twins.","From minus 1,600 dollars to plus 1,800.|From minus sixteen hundred dollars to plus eighteen hundred."]),
+("nine",["And beware of a single answer. The same data, nine reasonable ways to choose twins.","From minus 800 dollars to plus 2,400.|From minus eight hundred dollars to plus twenty-four hundred."]),
 ("close",["A twin is alike in everything that was written down.","Ask what was not."])])
 F10["growth"]=dict(t="Rice on a chessboard",s="Data structures, algorithms and cost",L=[
 ("cold",["One grain of rice on the first square. Two on the second. Then four."]),

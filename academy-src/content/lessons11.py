@@ -92,8 +92,8 @@ discover=r'''
 <ol><li><b>Which columns</b> go into the score?</li><li><b>How many twins</b> for each person: one, or five?</li><li><b>How close</b> must they be?</li><li><b>Guess:</b> how far apart will the nine answers lie?</li></ol>
 [[code:r8_3||One question, nine answers]]
 <h2>Read the result carefully</h2>
-<p>The answers lie between <b>−1,630 and +1,819 dollars</b>. The one that hits the truth almost exactly has left out what the people earned before, which every textbook would forbid. It was right by accident.</p>
-<p>Would one notice without the lot? The column with the largest imbalance helps. With only age and schooling, one feature still differs by 1.84 standard deviations, so these three answers can be thrown away. But the other six all look acceptable, and they still lie between 631 and 1,819. This spread is the honest answer. Whoever reports only one of them has hidden the most important thing.</p>
+<p>The answers lie between <b>−800 and +2,417 dollars</b>. The truth is somewhere in the middle, and not one of the nine hits it. With few columns, many people also have exactly the same score. Then it even matters whom of them the program takes. Here all of them count, each a little.</p>
+<p>Would one notice without the lot? The column with the largest imbalance helps. With only age and schooling, one feature still differs by about 1.8 standard deviations, so these three answers can be thrown away. But the other six all look acceptable, and they still lie between 712 and 2,417. This spread is the honest answer. Whoever reports only one of them has hidden the most important thing.</p>
 <h2>Try to break it</h2>
 <ul><li>Take ten twins, or a limit of 0.01. Does the answer settle?</li><li>Match directly on the six columns, as in the earlier lesson, and not on the score. Is the balance better?</li></ul>
 <h2>Limits</h2>

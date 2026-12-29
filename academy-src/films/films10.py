@@ -85,9 +85,9 @@ def _():
     n3=lesson("r8",3); NN=[]
     for nm,cols in(("a",n3["all_"]),("b",n3["all_"][:4]),("c",n3["all_"][:2])):
         for q,l in((1,9),(1,.05),(5,9)): NN.append(n3["study"](cols,q,l)[0])
-    assert round(min(NN))==-1630 and round(max(NN))==1819
+    assert round(min(NN))==-800 and round(max(NN))==2417
     def nine(k,t,c):
-        x=lambda v:960+v*.36; a=ramp(t,.3); k.line([(250,640),(1700,640)],MUT,3,a); [(k.line([(x(v),640),(x(v),658)],MUT,3,a),k.text(f"{v:+,}".replace("-","−") if v else "0",x(v),715,44,MUT,"m",a,"c")) for v in(-1500,-750,0,750,1500)]; k.text("dollars, in the opinion of nine studies",250,860,56,MUT,"i",a); st={}
+        x=lambda v:720+v*.38; a=ramp(t,.3); k.line([(250,640),(1700,640)],MUT,3,a); [(k.line([(x(v),640),(x(v),658)],MUT,3,a),k.text(f"{v:+,}".replace("-","−") if v else "0",x(v),715,44,MUT,"m",a,"c")) for v in(-1000,0,1000,2000)]; k.text("dollars, in the opinion of nine studies",250,860,56,MUT,"i",a); st={}
         for q,v in enumerate(NN): b=round(v/110); y=st.get(b,0); st[b]=y+1; t0=Q(c,0)+2.6+.35*q; u=ez((t-t0)/.5); k.bead(x(v),605-y*66-240*(1-u),27,OR if v>0 else RD,ramp(t,t0,.2))
         z=ramp(t,Q(c,1)+2.0); k.line([(x(1794),300),(x(1794),640)],GR,5,z,[14,10]); k.text("what the lot has shown",x(1794)-20,280,56,GR,"i",z,"r")
     return [S("cold",None,"keys",(1.0,1.07,0,0),(.0,.0),pre=1.8,post=1.8),S("title",T_("twins"),"keys",(1.07,1.11,0,0),(.0,.55),pre=5.2,post=0),S("harm",harm,gap=1.2,pre=1.0,post=2.2),S("who",who,pre=1.4,post=2.8),S("match",match,gap=1.6,pre=1.2,post=2.8),S("nobody",nobody,gap=1.4,pre=1.2,post=2.4),S("nine",nine,gap=1.2,pre=1.0,post=2.8),S("close",closing("A twin is alike in everything that was written down.","Ask what was not.",300),"keysb",(1.0,1.07,0,0),lambda t:.10+.45*ramp(t,.4,1.5),post=2.4)]
