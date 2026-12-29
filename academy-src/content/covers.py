@@ -251,4 +251,27 @@ def cogs():
             for d,k in((-.30,-1.1),(-.18,.55),(-.08,.95),(.08,.95),(.18,.55),(.30,-1.1)): a=ph+i*w+d*w; D.append(f"{x+(r+k*m)*math.cos(a):.1f} {y+(r+k*m)*math.sin(a):.1f}")
         return f'<path d="M{"L".join(D)}z" fill="{q}" fill-opacity=".9"/>'+f'<circle cx="{x}" cy="{y}" r="{r*.42:.1f}" fill="#17181c"/>'+f'<circle cx="{x}" cy="{y}" r="{r*.12:.1f}" fill="{q}"/>'
     return [cog(100,140,20,7.2,B),cog(100+72+43.2+1,140,12,7.2,G,math.pi/12),cog(100+72+43.2+1+43.2+57.6+1,140,16,7.2,R,math.pi/16),line([(330,34),(70,34)],G,4),line([(84,24),(68,34),(84,44)],G,4)]
-COVERS=dict(s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def archer():
+    import random; r=random.Random(4); o=[]
+    for x in(108,292): o+=[f'<circle cx="{x}" cy="122" r="{q}" fill="{c}" fill-opacity="{a}"/>' for q,c,a in((80,S,.35),(60,B,.45),(40,R,.6),(20,G,.9))]
+    o+=[dot(74+r.gauss(0,5),86+r.gauss(0,5),5,W) for _ in range(9)]; o+=[dot(292+46*math.cos(a)*q,122+46*math.sin(a)*q,5,W) for a,q in((.3,1.3),(1,.7),(1.7,1.2),(2.5,.9),(3.3,1.4),(4,.6),(4.7,1.25),(5.4,1),(6,.8))]
+    return o
+def pairs():
+    import random; r=random.Random(9); T=[(r.gauss(230,52),r.gauss(92,34)) for _ in range(15)]; C=[(r.gauss(170,66),r.gauss(150,42)) for _ in range(60)]; o=[]; u=set()
+    for a in T: j=min((i for i in range(60) if i not in u),key=lambda i:math.dist(a,C[i])); u.add(j); o.append(line([a,C[j]],"#3ecf8e",3))
+    return o+[dot(x,y,6.5,B,1 if i in u else .25) for i,(x,y) in enumerate(C)]+[dot(x,y,7,G) for x,y in T]
+def board8():
+    o=[]
+    for k in range(64):
+        i,j=k%8,k//8; x,y=92+i*27,17+j*27; q=min(1,k/40); o.append(f'<rect x="{x}" y="{y}" width="26" height="26" fill="{K if (i+j)%2 else S}" fill-opacity=".5"/>'); o.append(dot(x+13,y+13,1.4+11.6*q**.8,G,.35+.65*min(1,k/12+.3)))
+    return o
+def percent():
+    o=[]; f=lambda p:1/(1+math.exp(-(math.log(p/(1-p)))/2.5)); 
+    for i in range(10): p=(i+.5)/10; h=f(p)*180; o.append(f'<rect x="{62+i*28}" y="{212-h:.1f}" width="22" height="{h:.1f}" rx="4" fill="{B}" fill-opacity=".85"/>')
+    return o+[line([(59,212),(339,32)],G,4),line([(54,212),(346,212)],K,2.5)]
+def eight():
+    o=[f'<rect x="101" y="26" width="198" height="198" rx="12" fill="none" stroke="{S}" stroke-width="6"/>']
+    for i,c in enumerate("12345687"):
+        x,y=108+i%3*62,33+i//3*62; hot=c in"78"; o+=[f'<rect x="{x}" y="{y}" width="58" height="58" rx="7" fill="{R if hot else B}" fill-opacity="{1 if hot else .8}"/>',text(x+29,y+41,c,W,34)]
+    return o
+COVERS=dict(s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

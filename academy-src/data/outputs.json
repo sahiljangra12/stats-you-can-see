@@ -646,5 +646,65 @@
  "a2_3": {
   "sha": "91ea6decced8a2be2288320c7c2c8445361a92974d57d6b66d2a3aba98c35b35",
   "out": "bend      size of the weights    share of the blame that reaches the first of 20 layers\nsigmoid          1.00                    2.5e-13\ntanh             1.00                    1.9e-01\ntanh             2.00                    1.9e+01\nrelu             1.00                    1.0e-03\nrelu             1.41                    1.0e+00\nrelu             2.00                    1.0e+03\n"
+ },
+ "s9_1": {
+  "sha": "63b84510a9d9e81c1a7bd1e73c079c80a126d03ab0a8432ea2b641ebe5ede333",
+  "out": "differences that luck alone would make: 0.066, seen: 0.070. Keep 21% of each difference\n\nplayer              first 45   pulled in   rest of the season\nRoberto Clemente      0.400      0.294        0.346\nFrank Robinson        0.378      0.289        0.298\nRon Santo             0.244      0.261        0.269\nThurman Munson        0.178      0.247        0.316\nMax Alvis             0.156      0.242        0.200\n\nsum of the squared errors: 0.0857 as measured, 0.0268 pulled in, that is 3.2 times less\ncloser to the truth for 16 of 18 players\n"
+ },
+ "s9_2": {
+  "sha": "63b84510a9d9e81c1a7bd1e73c079c80a126d03ab0a8432ea2b641ebe5ede333",
+  "out": "price for large weights    bias squared    scatter    together\n           0                 0.000        0.110       0.110\n       0.001                 0.000        0.061       0.062\n        0.01                 0.002        0.048       0.050\n         0.1                 0.024        0.035       0.059\n           1                 0.111        0.022       0.133\n          10                 0.342        0.013       0.355\n         100                 0.498        0.010       0.508\n"
+ },
+ "s9_3": {
+  "sha": "63b84510a9d9e81c1a7bd1e73c079c80a126d03ab0a8432ea2b641ebe5ede333",
+  "out": "model               columns used    error of the weights    the four that matter\nleast squares              60                 11.98       [ 2.2 -1.9  2.7  1.5]\nprice on squares           60                  4.79       [ 1.8 -1.6  1.7  0.9]\nprice on sizes              9                  0.83       [ 2.3 -1.6  1.5  0.9]\n"
+ },
+ "r8_1": {
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
+  "out": "771 helped, 2229 not. As one sees it: -11.4\nagainst twins with the same score:         +4.2   (truth: +5)\nmean age   helped  47.6   all others  43.6   twins  48.7\nmean debt  helped  19.0   all others   6.7   twins  18.9\n"
+ },
+ "r8_2": {
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
+  "out": "rare ones count more: +6.7   heaviest person counts for 155\n\ndebt         helped   not helped   difference\n 0 to  8           0         1687   nobody to compare with\n 8 to 14         297          290        +4.2\n14 to 25         238          246        +5.1\n25 to 99         242            0   nobody to compare with\n"
+ },
+ "r8_3": {
+  "sha": "5987301bfc1de8ea0ac0b77ed19904948ee305d49ba0570c709c06c212a915e4",
+  "out": "what we use                    twins   closest only?   people   largest imbalance   effect\nall six columns                  1           no         185            0.31           +799\nall six columns                  1          yes         183            0.31           +712\nall six columns                  5           no         185            0.29           +904\nwithout the earnings before      1           no         185            0.11         +2,417\nwithout the earnings before      1          yes         185            0.11         +2,417\nwithout the earnings before      5           no         185            0.26           +805\nonly age and school              1           no         185            1.79           -460\nonly age and school              1          yes         185            1.79           -460\nonly age and school              5           no         185            1.84           -800\n"
+ },
+ "c4_1": {
+  "sha": "b0d24ab5b348e379982e78e16dd0bfcc174e3dc5eb5f15023279336ec5f2d07b",
+  "out": "names          one by one     halving\n    1,000          1,000          10\n1,000,000      1,000,000          20\n\na billion steps a second   n = 20         n = 60               n = 1,000,000\nn                        at once        at once              1 ms\nn log n                  at once        at once              20 ms\nn squared                at once        at once              17 minutes\n2 to the n               1 ms           37 years             never\nn factorial              77 years       2e+55 universe ages  never\n"
+ },
+ "c4_2": {
+  "sha": "b0d24ab5b348e379982e78e16dd0bfcc174e3dc5eb5f15023279336ec5f2d07b",
+  "out": "a heap on the table:   14,950.5 looks for one number\nsorted, halving:           14.1\ncalculated drawer:          1.5   the fullest drawer holds 6\n\nsorting 20,000 numbers: 260,845 comparisons. All with all would be 199,990,000. Right? True\n"
+ },
+ "c4_3": {
+  "sha": "b0d24ab5b348e379982e78e16dd0bfcc174e3dc5eb5f15023279336ec5f2d07b",
+  "out": "towns    try all: ways       remember: steps      length    nearest and repair\n   6                120                165           230.0           230.0   same as trying all: True\n   9             40,320              3,592           244.3           244.3   same as trying all: True\n  12         39,916,800             56,331           279.4           279.4   same as trying all: not tried\n\n25 towns: 6.2e+23 ways, or 2.1e+10 steps with a good memory\n"
+ },
+ "d10_1": {
+  "sha": "b7cff13a8e778013e626785cb8bd396a2de9c8899b948450912888dcd56de014",
+  "out": "said             the honest one: days   said   came      the loud one: days   said   came\n 0 to  20%                      1347     12%    13%                    2550     5%    19%\n20 to  40%                      1411     30%    28%                     579    29%    43%\n40 to  60%                      1125     49%    52%                     444    49%    52%\n60 to  80%                       794     69%    67%                     479    70%    62%\n80 to 100%                       323     86%    88%                     948    93%    74%\n\nright, if one only asks “more likely than not?”: 72.0% and 72.0%\nmean squared error of the percentages: 0.184 and 0.205   always saying 39%: 0.239\n"
+ },
+ "d10_2": {
+  "sha": "b7cff13a8e778013e626785cb8bd396a2de9c8899b948450912888dcd56de014",
+  "out": "divide the log odds by 2.59\nlater days, mean squared error: 0.206 before, 0.184 after\n\ncost a day: always an umbrella 1.00, never 1.98, by the loud one 0.98, repaired 0.90\n"
+ },
+ "d10_3": {
+  "sha": "b7cff13a8e778013e626785cb8bd396a2de9c8899b948450912888dcd56de014",
+  "out": "same width for all: price ± 2,272 dollars.   As a share: from 66% to 153% of the guess\n\nnew diamonds        how many    same width    as a share\nall                   2,988           90%           91%\nup to 0.5 carat       1,020          100%           93%\n0.5 to 1.2 carat      1,440           93%           91%\nabove 1.2 carat         528           60%           88%\n"
+ },
+ "a1_1": {
+  "sha": "9e47a709514fdf7b60f98934b0a1edbd37ee11ca2d5bd1c5cbb76a836cccc995",
+  "out": "positions that can be reached: 181,440 of 362,880, just one half\nhardest ones: 31 moves, ['867254301', '647850321']\ntwo tiles exchanged, 123456870: cannot be solved, however long you try\n"
+ },
+ "a1_2": {
+  "sha": "9e47a709514fdf7b60f98934b0a1edbd37ee11ca2d5bd1c5cbb76a836cccc995",
+  "out": "start        shortest    blind: looked at    A*: looked at    greedy: moves, looked at\n413726580         8                175               10                8        10   A* is the shortest: True\n035628147        20             41,221              129               38        57   A* is the shortest: True\n867254301        31            181,439            6,844               57        76   A* is the shortest: True\nthe guess never promises too much: True\n"
+ },
+ "a1_3": {
+  "sha": "9e47a709514fdf7b60f98934b0a1edbd37ee11ca2d5bd1c5cbb76a836cccc995",
+  "out": "is a bird, because it has feathers\nis a penguin, because it cannot fly and is a bird and swims\nlives in the south, because it is a penguin\n\nperfect play on both sides: a draw, after 5,478 positions\nX in a corner, O answers beside it: X wins\n"
  }
 }
