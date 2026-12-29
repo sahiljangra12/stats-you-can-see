@@ -21,10 +21,11 @@ export const GIVE=[[3,2,18,"energy"],[1,3,12,"protein"],[1,1,7,"iron"]];
 export const plan=(x,y,c1,c2)=>{const lack=GIVE.filter(g=>g[0]*x+g[1]*y<g[2]-1e-9).map(g=>g[3]),L=[...GIVE,[1,0,0],[0,1,0]],K=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++){const [a,b,e]=L[i],[c,d,f]=L[j],D=a*d-b*c;if(Math.abs(D)<1e-9)continue;const u=(e*d-b*f)/D,v=(a*f-e*c)/D;if(L.every(g=>g[0]*u+g[1]*v>=g[2]-1e-9))K.push([u+0,v+0,c1*u+c2*v]);}K.sort((p,q)=>p[2]-q[2]);return {cost:c1*x+c2*y,lack,K,best:K[0][2]};};
 /* ---------- experiments */
 const big=v=>Math.round(v).toLocaleString("en-US");
+const again=(s,p)=>{const f=()=>JSON.stringify(s.reads(p,s.calc(p))),b=f();for(let i=0;i<40;i++){p.seed=1+Math.floor(Math.random()*9999);if(f()!==b)break;}};   /* new chance numbers, until something in the readings has changed */
 export const MORE7={
 poll:{aria:"Forty polls of the same country, one below the other, each with its margin of error. A dashed line shows the truth",h:w=>w<560?370:420,seed:5,
  ctl:[["n","Answers in each poll",0,13,1,3,v=>big(ASK[v])],["a","Of those in favour, so many answer",5,100,1,50,v=>v+"%"],["b","Of those against, so many answer",5,100,1,50,v=>v+"%"]],btn:[["new","Ask again"]],
- press(p){p.seed=1+Math.floor(Math.random()*9999);},
+ press(p){again(this,p);},
  calc(p){return polls(ASK[p.n],p.a,p.b,p.seed);},
  reads(p,o){return [[pct(o.P[0].p,1),"in favour, says the first poll. The truth is 61%"],["± "+fmt(o.g*100,o.g<.01?2:1),"points, the margin of error"],[o.hits+" of 40","fences contain the truth"],[o.worth<1e7?big(Math.max(1,o.worth)):"very many","people drawn by lot would do as well"]];},
  why(p,o){const d=Math.abs(o.q-TRUE);if(d<.003)return "Both sides answer equally often. The polls scatter around the truth, and about 38 of 40 fences contain it.";if(o.hits===0)return "Very exact, and wrong. Every poll agrees with the others, and all of them miss the truth.";return d>.03&&o.g<d?"The middle of the polls has moved away from the truth. More answers only make the fences narrower, and not better.":"One side answers more often. With so few people the luck of the draw still hides it.";},
@@ -41,7 +42,7 @@ design:{aria:"The ratio that each of two designs finds, with its margin of error
   [["fwd","Forwards",o.F],["back","Backwards",o.B]].forEach(([k,t,s],i)=>{const Y=34+(h-82)*(i?.72:.28),a=p.d===k?1:.35,c=k==="fwd"?C.c:C.coral;z.seg(z.X(cl(s.lo)),Y,z.X(cl(s.hi)),Y,c,9,null,a*.55);z.dot(z.X(cl(s.r)),Y,p.d===k?10:7,c,a);z.text(t,na?16:l-14,na?Y-20:Y+5,p.d===k?C.tx:C.t2,na?"left":"right",14,p.d===k?700:500);});}},
 peek:{aria:"Above, each column of the table as a point, by how well it seems to separate sick from healthy. Below, the share of right answers in the test and on Monday, as bars",h:w=>w<560?350:390,seed:3,
  seg:{id:"s",l:"The ten best columns are chosen with",v:"all",o:[["all","all patients"],["train","training patients"]]},ctl:[["n","Patients",20,200,10,60,v=>String(v)],["c","Columns in the table",0,7,1,4,v=>big(COLS[v])]],ck:[["r","One column really has to do with it",0]],btn:[["new","Other patients"]],
- press(p){p.seed=1+Math.floor(Math.random()*9999);},
+ press(p){again(this,p);},
  calc(p){return peek(p.n,COLS[p.c],p.s==="all",p.r,p.seed);},
  reads(p,o){return [[pct(o.test,0),"right in the test"],[pct(o.monday,0),"right on Monday, with new patients"],[fmt((o.test-o.monday)*100,0)+" points","promised too much"],["10 of "+big(COLS[p.c]),"columns are used"]];},
  why(p,o){if(p.r)return p.s==="all"?"One column really helps. But the nine others were chosen with the test patients, and so the test still promises too much.":"One column really helps, and the test was not involved in the choice. What it promises, Monday keeps.";return p.s==="train"?"There is nothing to find here, and the test says so: a coin. That is a good result, because it is true.":"All columns are pure noise. The best ones fit these patients by accident, the test patients included.";},

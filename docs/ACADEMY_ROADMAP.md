@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 64 of 90 lessons are finished, at least two in each school. 26 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 69 of 90 lessons are finished, at least two in each school. 21 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -68,7 +68,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | r1 | How science works, and which problems matter | 1 |  | ready |
 | r2 | From curiosity to a hypothesis | 1 | r1 | ready |
-| r3 | Reviewing what is known | 3 | r2, s7 | planned |
+| r3 | Reviewing what is known | 3 | r2, s7 | ready |
 | r4 | Observational design and measurement | 2 | r2, s1 | ready |
 | r5 | Experiments | 2 | r4, s7 | ready |
 | r6 | Potential outcomes | 3 | r5, s2 | ready |
@@ -108,8 +108,8 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d8 | Fewer dimensions | 3 | m6, s9 | ready |
 | d9 | Choosing a model honestly | 3 | d4 | ready |
 | d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | ready |
-| d11 | Forecasts and recommendations | 3 | d9, s12 | planned |
-| d12 | When models meet the world | 4 | d10 | planned |
+| d11 | Forecasts and recommendations | 3 | d9, s12 | ready |
+| d12 | When models meet the world | 4 | d10 | ready |
 
 ### Artificial Intelligence and AI Research
 
@@ -117,10 +117,10 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | a1 | Reasoning machines | 2 | c4, m1 | ready |
 | a2 | How a network learns | 3 | m9, d4 | ready |
-| a3 | How machines see | 3 | a2 | planned |
+| a3 | How machines see | 3 | a2 | ready |
 | a4 | Turning language into numbers | 3 | a2, m5 | ready |
 | a5 | Attention: how a word decides where to look | 3 | a4, m5 | ready |
-| a6 | Building a language model | 4 | a5, m12 | planned |
+| a6 | Building a language model | 4 | a5, m12 | ready |
 | a7 | Making models fit | 4 | a6, m7 | planned |
 | a8 | Models that look things up and act | 4 | a6 | planned |
 | a9 | Learning by trying, creating from noise | 5 | a2, s10 | planned |

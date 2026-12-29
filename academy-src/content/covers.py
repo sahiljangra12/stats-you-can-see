@@ -302,4 +302,34 @@ def shades():
     for c,x,y,h in((B,120,196,70),(G,205,178,104),(R,275,190,52)):
         for _ in range(16): a,b,e=r.gauss(0,15),r.gauss(0,5),r.gauss(0,15); o+=[f'<ellipse cx="{x+a:.1f}" cy="{y+b:.1f}" rx="5" ry="2.2" fill="{c}" fill-opacity=".55"/>',line([(x+a,y+b),(x+a,y-h+e-10)],c,.7),dot(x+a,y-h+e-10,5.5,c)]
     return o
-COVERS=dict(m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def drawer():
+    import random; r=random.Random(4); o=[line([(200,18),(76,214),(324,214),(200,18)],S,3)]
+    for _ in range(150):
+        t=r.random()**.7; y=30+t*176; x=200+r.gauss(0,1)*t*50
+        if abs(x-200)>t*112: continue
+        o.append(dot(x,y,8-3.5*t,G,.95) if x>200-6+t*14 or t<.22 else f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{7-2.5*t:.1f}" fill="none" stroke="{B}" stroke-width="1.6" stroke-opacity=".75"/>')
+    return o+[line([(200,14),(200,222)],R,3.5)]
+def pane():
+    P=["...####...",".##...##..","......##..","....###...","......##..",".......##.",".##...##..","...####..."]; o=[]
+    for i,l in enumerate(P):
+        for j,c in enumerate(l): o.append(f'<rect x="{58+j*28.6:.1f}" y="{12+i*28}" width="26" height="25.5" rx="3" fill="{W if c=="#" else S}" fill-opacity="{.95 if c=="#" else .55}"/>')
+    return o+[f'<rect x="{57+4*28.6:.1f}" y="{10+2*28}" width="87" height="85" rx="5" fill="{G}" fill-opacity=".34" stroke="{G}" stroke-width="5"/>']
+def songs():
+    o=[]; H=[(3,5,9,6,4,14,8,5,44,11),(4,46,6,9,5,8,12,7,10,16),(5,4,8,7,12,6,9,41,8,18)]
+    for k,h in enumerate(H):
+        y=78+k*72; o.append(line([(46,y),(354,y)],S,2)); m=max(h)
+        o+=[f'<rect x="{52+j*30}" y="{y-v*1.35:.1f}" width="22" height="{v*1.35:.1f}" rx="3" fill="{R if v==m else B}" fill-opacity="{1 if v==m else .7}"/>' for j,v in enumerate(h)]
+    return o
+def towns():
+    o=[]
+    for k,(m,c) in enumerate(((.24,B),(.52,G))):
+        y=112+k*104; D=[math.exp(-((i/40-m)/.17)**2/2) for i in range(41)]
+        for i,v in enumerate(D): x=38+i*8; o.append(f'<rect x="{x}" y="{y-v*78:.1f}" width="6.4" height="{v*78:.1f}" rx="1.5" fill="{R if i>22 else c}" fill-opacity="{1 if i>22 else .75}"/>')
+        o.append(line([(34,y),(368,y)],S,2.5))
+    return o+[line([(220,8),(220,226)],W,4)]
+def nextup():
+    o=[]; T=[("t",1),("h",1),("e",1),("",1),("c",1),("a",1)]; f='font-family="ui-monospace,Menlo,monospace" font-weight="700"'
+    for i,(c,_) in enumerate(T): o.append(f'<text x="{34+i*32}" y="134" font-size="48" {f} fill="{W}">{c}</text>')
+    for k,(c,v,q) in enumerate((("t",1,R),("p",.55,B),("r",.36,B),("n",.2,B))): y=30+k*52; o+=[f'<rect x="272" y="{y}" width="{92*v:.0f}" height="30" rx="4" fill="{q}" fill-opacity="{1 if k==0 else .75}"/>',f'<text x="244" y="{y+25}" font-size="30" {f} fill="{q}">{c}</text>']
+    return o
+COVERS=dict(r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
