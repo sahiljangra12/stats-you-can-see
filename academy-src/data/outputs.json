@@ -826,5 +826,65 @@
  "a6_3": {
   "sha": "c4eb47d54db4c35242dd268a5f5d9eddaeef5eaf87edf6aa70d4956859e89a36",
   "out": "characters read    bits a character, in new pages\n          1,000                 3.98\n          4,000                 3.55\n         16,000                 3.05\n         64,000                 2.46\n        127,506                 2.01\n\nlooks back    of what it writes, stands word for word in the book (pieces of 20 characters)\n     2                0%    ...mak a dody a voff he wend two thed he of up own, i\n     4                0%    ...noin the said, 'that you found, escape, as itself,\n     7                9%    ...ce before, 'and yet it was your nose-- what matter\n    10               33%    .... 'oh, there were doors all round, if you please! \n    14               86%    ...r, they hurried back to the little door but, alas!\n"
+ },
+ "r11_1": {
+  "sha": "f5734022db0a6651ca17366b41a7223c7eb9b66f605947fc45c8b7e828633476",
+  "out": "compared with    ways to calculate    smallest effect    middle    largest    called certain\ndrawn by lot                    15              1,563     1,754      2,156         15 of 15\na survey                        15               -635       798      2,057          1 of 15\nworst: -635 dollars, compared with a survey, people: everybody, known: nothing\nbest: +2,156 dollars, compared with drawn by lot, people: 18 to 40, known: nothing\n"
+ },
+ "r11_2": {
+  "sha": "f5734022db0a6651ca17366b41a7223c7eb9b66f605947fc45c8b7e828633476",
+  "out": "the risk is so many times larger    the hidden cause would need\ndirty water, London 1854      8.40                    16.28\na weak finding                1.30                     1.92\nits lower limit               1.05                     1.28\nno effect                     1.00                     1.00\n\nhow large does nothing look, at most?     the trait makes illness ... times as frequent\nin the group ... times as often       2       4       8      16\n                              2    1.33    1.60    1.78    1.88\n                              4    1.60    2.29    2.91    3.37\n                              8    1.78    2.91    4.27    5.57\n                             16    1.88    3.37    5.57    8.26\n"
+ },
+ "r11_3": {
+  "sha": "f5734022db0a6651ca17366b41a7223c7eb9b66f605947fc45c8b7e828633476",
+  "out": "one starting number: 5% of the studies find something\nthe best of 5: 21%\nthe best of 20: 60%\nfor instance the starting number 4: t = 2.73. Whoever runs it again gets the same: True. With other numbers: 0.69\nsame data, same fingerprint: True   one value changed by a cent: False\n"
+ },
+ "a7_1": {
+  "sha": "7413d870537d8e529cfa21a15cbdc353cc9b1350185ec448db1814157c4083f0",
+  "out": "the finished model: 4,810 numbers. Right: 93%. If the writing slopes: 56%\n\n30 examples of slanted writing    numbers that change    right, slanted\nbegin again                         4,810                    69%\nchange everything                   4,810                    82%\na small addition, rank 1              202                    78%\na small addition, rank 2              404                    78%\na small addition, rank 4              808                    79%\na small addition, rank 8            1,616                    80%\n"
+ },
+ "a7_2": {
+  "sha": "7413d870537d8e529cfa21a15cbdc353cc9b1350185ec448db1814157c4083f0",
+  "out": "directions    of the change    right, slanted, with these only\n         0               0%                  63%\n         1              33%                  66%\n         2              53%                  71%\n         4              76%                  81%\n         8              90%                  82%\n        16              97%                  82%\n        64             100%                  82%\n\n                          right as before    right, slanted\nthe finished model                    93%                  56%\neverything changed                    88%                  82%\naddition of rank 8, on                84%                  80%\naddition of rank 8, off               93%                  56%\n"
+ },
+ "a7_3": {
+  "sha": "7413d870537d8e529cfa21a15cbdc353cc9b1350185ec448db1814157c4083f0",
+  "out": "bits    kilobytes    one scale for all    one scale for each column\n  32         18.9                93%                      93%\n   8          4.7                93%                      93%\n   4          2.4                93%                      93%\n   3          1.8                92%                      93%\n   2          1.2                37%                      75%\n\none column 30 times as large, 4 bits. Unrounded 93%, one scale 10%, one for each column 93%\na model with 70 billion numbers: 140 gigabytes with 16 bits, 35 with 4\n"
+ },
+ "a9_1": {
+  "sha": "55a90f30847ea6f6b8d7aa368aa98efe27aaf536d623fd32444bdaba09b90305",
+  "out": "who knew it all would win 741 of 1,000, who only guesses 501\n\ntries something else    wins    at the end at the best machine\nnever                    552                     13%\n1% of the time           639                     34%\n10% of the time          683                     57%\n50% of the time          610                     41%\noften, then less         696                     62%\n"
+ },
+ "a9_2": {
+  "sha": "55a90f30847ea6f6b8d7aa368aa98efe27aaf536d623fd32444bdaba09b90305",
+  "out": "counts on the best next step: first 10 games -305, last 100 games -40, best path 13 steps\n   ............\n   ............\n   oooooooooooo\n   S~~~~~~~~~~G\ncounts on its own mistakes: first 10 games -346, last 100 games -29, best path 17 steps\n   oooooooooooo\n   o..........o\n   o..........o\n   S~~~~~~~~~~G\n"
+ },
+ "a9_3": {
+  "sha": "55a90f30847ea6f6b8d7aa368aa98efe27aaf536d623fd32444bdaba09b90305",
+  "out": "                          distance to the spiral    to the nearest learned point    copies\nnoise                                  2.648                        2.648              0%\nexact memory                           0.007                        0.010             73%\na little blurred                       0.034                        0.040             14%\nvery blurred                           0.234                        0.238              1%\n"
+ },
+ "c10_1": {
+  "sha": "8034a278a199cd02f09ee56f3c4699dfed1c54efa87e8f8fe2183b198b024c0e",
+  "out": "a table of 256 x 256                 numbers    slow trips    of all\nrow by row                            65,536          8,192        12.5%\ncolumn by column                      65,536         65,536       100.0%\nin blocks of 8 x 8, by columns        65,536          8,192        12.5%\n\nif a slow trip takes 100 times as long: row by row 0.88 million steps, column by column 6.62 million\n"
+ },
+ "c10_2": {
+  "sha": "8034a278a199cd02f09ee56f3c4699dfed1c54efa87e8f8fe2183b198b024c0e",
+  "out": "clean        5,374 steps    1.4%\nsearch     372,317 steps   98.4%\nreport         851 steps    0.2%\ntogether   378,542\n\nmake “clean” twice as fast: 1.01 times as fast in all\nreplace the search by a dictionary: 53 times as fast\n"
+ },
+ "c10_3": {
+  "sha": "8034a278a199cd02f09ee56f3c4699dfed1c54efa87e8f8fe2183b198b024c0e",
+  "out": "hands      all can be shared    5% cannot    20% cannot    5% cannot, and they talk\n    1                   1.0          1.0           1.0                 1.0\n    2                   2.0          1.9           1.7                 1.9\n    4                   4.0          3.5           2.5                 3.4\n    8                   8.0          5.9           3.3                 5.5\n   16                  16.0          9.1           4.0                 7.2\n   64                  64.0         15.4           4.7                 5.2\n 1024                1024.0         19.6           5.0                 0.5\nmost for 5%: 20 times. Best number of hands if they talk: 22\n\n20,000 coins put in by two hands. In the till: 12,507. If only one at a time may reach in: 20,000\n"
+ },
+ "p6_1": {
+  "sha": "b0e9c44781221c54cb63f201e8bd0430de0a8f5977e5710839dcf956da79c98f",
+  "out": "questions    alpha    agrees with the truth    same answer on another day\n        2     0.43                     0.66                          0.44\n        5     0.67                     0.81                          0.67\n       10     0.80                     0.89                          0.80\n       20     0.89                     0.94                          0.89\n       40     0.94                     0.97                          0.94\n\nten questions about being polite: alpha 0.80, agrees with being content: 0.25\n"
+ },
+ "p6_2": {
+  "sha": "b0e9c44781221c54cb63f201e8bd0430de0a8f5977e5710839dcf956da79c98f",
+  "out": "list of the best 30       agrees with what the school adds    of the 30 truly best    small schools in the list\nmarks at the end                           0.41                            6                         3\ngain                                       0.72                           14                        13\ngiven the start                            0.72                           14                        13\nand careful with small ones                0.76                           15                         5\n\nsmall schools: 24% of all\nthe 30 with the largest gain: +0.44. The same 30 a year later: +0.32. All together: +0.02\n"
+ },
+ "p6_3": {
+  "sha": "b0e9c44781221c54cb63f201e8bd0430de0a8f5977e5710839dcf956da79c98f",
+  "out": "weight of the money    hours for tricks    result in the test    what they can do\n             0%                 0.0                  1.58                3.16\n            10%                 0.2                  2.04                3.14\n            30%                 1.5                  2.94                2.91\n            60%                 5.1                  3.82                2.20\n           100%                 8.5                  4.11                1.22\n\ntest and skill agree: before 0.89, after 0.58. Mean test -0.02 to +0.38, mean skill -0.01 to -0.24\n"
  }
 }

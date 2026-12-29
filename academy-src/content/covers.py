@@ -332,4 +332,26 @@ def nextup():
     for i,(c,_) in enumerate(T): o.append(f'<text x="{34+i*32}" y="134" font-size="48" {f} fill="{W}">{c}</text>')
     for k,(c,v,q) in enumerate((("t",1,R),("p",.55,B),("r",.36,B),("n",.2,B))): y=30+k*52; o+=[f'<rect x="272" y="{y}" width="{92*v:.0f}" height="30" rx="4" fill="{q}" fill-opacity="{1 if k==0 else .75}"/>',f'<text x="244" y="{y+25}" font-size="30" {f} fill="{q}">{c}</text>']
     return o
-COVERS=dict(r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def manyways():
+    import random; r=random.Random(6); o=[line([(40,150),(360,150)],S,2.5)]; V=sorted([r.gauss(48,7) for _ in range(15)]+[r.gauss(8,30) for _ in range(15)])
+    for i,v in enumerate(V): x=48+i*10.5; c=G if v>28 else (R if v<0 else B); o+=[line([(x,150-v*1.45-15),(x,150-v*1.45+15)],c,2),dot(x,150-v*1.45,4.8,c)]
+    return o
+def slip():
+    o=[f'<rect x="{70+(i%9)*22}" y="{34+(i//9)*22}" width="19" height="19" rx="2.5" fill="{S}" fill-opacity="{.35+.6*((i*37)%11)/11:.2f}"/>' for i in range(72)]
+    return o+[f'<rect x="292" y="{34+i*22}" width="19" height="19" rx="2.5" fill="{G}" fill-opacity="{.45+.5*((i*5)%7)/7:.2f}"/>' for i in range(8)]+[f'<rect x="{70+i*22}" y="219" width="19" height="13" rx="2.5" fill="{R}" fill-opacity="{.45+.5*((i*5)%7)/7:.2f}"/>' for i in range(9)]
+def spiral():
+    import random; r=random.Random(2); o=[]
+    for i in range(210):
+        t=1+8.6*(i/209)**.6; a=(1-i/209)**3; x=200+t*math.cos(t)*17+r.gauss(0,1)*70*a; y=122+t*math.sin(t)*10.4+r.gauss(0,1)*50*a; o.append(dot(max(12,min(388,x)),max(10,min(230,y)),4.2,G if a<.02 else B,1-.55*a))
+    return o
+def lanes():
+    o=[]
+    for i in range(6): y=34+i*31; o+=[f'<rect x="40" y="{y}" width="{70 if i==0 else 66}" height="21" rx="3" fill="{R if i==0 else S}" fill-opacity="{1 if i==0 else .4}"/>',f'<rect x="114" y="{y}" width="{150+((i*53)%5)*3}" height="21" rx="3" fill="{B}"/>',f'<rect x="{270+((i*53)%5)*3}" y="{y}" width="{18+i*6}" height="21" rx="3" fill="{G}"/>']
+    return o+[line([(346,22),(346,222)],W,3)]
+def marks():
+    import random; r=random.Random(9); o=[line([(150,18),(150,224)],S,2.5,),line([(40,140),(360,140)],S,2.5)]
+    for _ in range(120):
+        t=r.gauss(0,1); s=t+r.gauss(0,.75); x,y=200+t*62,122-s*42
+        if 34<x<366 and 14<y<228: bad=(x>150)!=(y<140); o.append(dot(x,y,6 if bad else 4.4,R if bad else B,1 if bad else .7))
+    return o
+COVERS=dict(r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

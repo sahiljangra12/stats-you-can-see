@@ -502,6 +502,35 @@ def _(a):
 @fig("nextword",h=2.4)
 def _(a):
     k=[0,1,2,3,5,7]; a.plot(k,[4.21,3.35,2.54,1.90,1.15,.65],color=B,lw=2.4,marker="o",ms=5); a.plot(k,[4.27,3.35,2.59,2.14,2.09,2.31],color=C,lw=2.4,marker="o",ms=5); a.text(7.12,.65,"in the book",color=B,weight="bold",va="center"); a.text(7.12,2.31,"new pages",color=C,weight="bold",va="center"); a.set_xlim(-.2,8.4); a.set_ylim(0,4.7); a.set_xticks(k); bare(a,"characters it looks back","bits a character",True)
+def _less(c,k):
+    """runs the programs 1 to k of a lesson, for a figure"""
+    import io,contextlib,os; o=os.getcwd(); ns={}; os.chdir(DATA)
+    try:
+        with contextlib.redirect_stdout(io.StringIO()): [exec(compile((DATA.parents[1]/f"academy-src/content/code/{c}_{q}.py").read_text(),c,"exec"),ns) for q in range(1,k+1)]
+    finally: os.chdir(o)
+    return ns
+@fig("robust",h=2.5)
+def _(a):
+    V=sorted((e,abs(e/t),g) for g,_,_,e,t in _less("r11",1)["R"]); a.axhline(0,color=MUT,lw=1.2,ls="--")
+    for i,(e,s,g) in enumerate(V): c=B if g=="drawn by lot" else C; a.plot([i,i],[e-1.96*s,e+1.96*s],color=c,lw=1.6,alpha=.55); a.scatter([i],[e],s=20,color=c,zorder=3)
+    a.set_xticks([]); a.set_yticks([-2000,0,2000,4000],["−2,000","0","2,000","4,000"]); a.text(29.4,-1700,"compared with a survey",color=C,weight="bold",ha="right"); a.text(0,3500,"compared with those not drawn by lot",color=B,weight="bold"); bare(a,"thirty ways, sorted by result","dollars a year",True)
+@fig("adapt",h=2.3)
+def _(a):
+    n=_less("a7",3); w=n["big"]; K=[2,3,4,5,6,8]; f=lambda c:[100*n["right"](n["X"],[n["rough"](w[0],b,c),w[1],n["rough"](w[2],b,c),w[3]]) for b in K]; a.plot(K,f(False),color=C,lw=2.4,marker="o",ms=5); a.plot(K,f(True),color=B,lw=2.4,marker="o",ms=5); a.text(2.35,40,"one scale for all",color=C,weight="bold"); a.text(3.2,78,"one for each column",color=B,weight="bold"); a.set_ylim(0,104); a.set_xticks(K); a.set_yticks([0,50,100]); bare(a,"bits for each number","right, %",True)
+@fig("trying",w=4.2,h=3.3)
+def _(a):
+    n=_less("a9",3); x=n["S"][0]*n["g"](500); P=[x]
+    for s,z in zip(n["S"],n["S"][1:]): x=x+(z/s-1)*(x-n["clean"](x,s,.05)); P.append(x)
+    for q,c,s in((0,MUT,5),(25,B,6),(59,C,8)): a.scatter(*P[q].T,s=s,color=c,lw=0,alpha=.35 if q==0 else .75)
+    a.set_xlim(-3.4,3.4); a.set_ylim(-2.7,2.7); a.set_aspect("equal"); a.axis("off")
+@fig("speed",h=2.4)
+def _(a):
+    h=np.arange(1,65); f=lambda s,t:1/(s+(1-s)/h+t*(h-1)); a.plot(h,f(0,0),color=MUT,lw=2); a.plot(h,f(.05,0),color=B,lw=2.6); a.plot(h,f(.05,.002),color=C,lw=2.6); a.set_ylim(0,24); a.set_xlim(1,64); a.text(25,21.5,"all can be shared",color=MUT,weight="bold"); a.text(63,16.6,"5% cannot",color=B,weight="bold",ha="right"); a.text(63,2.6,"and they talk",color=C,weight="bold",ha="right"); a.set_xticks([1,16,32,48,64]); bare(a,"hands","times as fast",True)
+@fig("people",h=2.5)
+def _(a):
+    n=_less("p6",2); z=np.linspace(30,400,200); a.scatter(n["size"],n["gain"],s=13,color=B,alpha=.7,lw=0); T=list(n["top"](n["gain"])); a.scatter(n["size"][T],n["gain"][T],s=17,color=C,lw=0)
+    for q in(-1,1): a.plot(z,q*1.96*np.sqrt(2/z),color=INK,lw=1.6)
+    a.axhline(0,color=MUT,lw=1,ls="--"); a.set_xlim(20,405); a.text(400,.62,"the 30 best of the list",color=C,weight="bold",ha="right"); bare(a,"pupils in the school","gain",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

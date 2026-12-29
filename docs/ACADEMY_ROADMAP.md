@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 69 of 90 lessons are finished, at least two in each school. 21 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 74 of 90 lessons are finished, at least two in each school. 16 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -76,7 +76,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r8 | Matching and propensity scores | 4 | r6, r7 | ready |
 | r9 | Accidents that work like experiments | 4 | r7 | ready |
 | r10 | Before, after and elsewhere | 4 | r6, s8 | ready |
-| r11 | Robust, reproducible, ethical | 3 | r7 | planned |
+| r11 | Robust, reproducible, ethical | 3 | r7 | ready |
 | r12 | Writing, review and funding | 2 | r2 | planned |
 
 ### Computer Science and Scientific Programming
@@ -92,7 +92,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c7 | Showing data honestly | 1 | s1 | ready |
 | c8 | The scientist’s workbench | 1 | c1 | ready |
 | c9 | Code you can trust | 2 | c8 | ready |
-| c10 | Speed: C++, parallel work and measurement | 4 | c4, c6 | planned |
+| c10 | Speed: C++, parallel work and measurement | 4 | c4, c6 | ready |
 
 ### Data Science and Machine Learning
 
@@ -121,9 +121,9 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | a4 | Turning language into numbers | 3 | a2, m5 | ready |
 | a5 | Attention: how a word decides where to look | 3 | a4, m5 | ready |
 | a6 | Building a language model | 4 | a5, m12 | ready |
-| a7 | Making models fit | 4 | a6, m7 | planned |
+| a7 | Making models fit | 4 | a6, m7 | ready |
 | a8 | Models that look things up and act | 4 | a6 | planned |
-| a9 | Learning by trying, creating from noise | 5 | a2, s10 | planned |
+| a9 | Learning by trying, creating from noise | 5 | a2, s10 | ready |
 | a10 | Can we trust it? Evaluation, interpretability, safety | 5 | a6, r11 | planned |
 
 ### Data Engineering and AI Systems
@@ -150,7 +150,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | p3 | Bioinformatics | 4 | d8, s7 | planned |
 | p4 | Economics, policy, finance and business | 3 | r10 | planned |
 | p5 | Maps, land and food | 3 | s12 | planned |
-| p6 | People and schools | 3 | r6 | planned |
+| p6 | People and schools | 3 | r6 | ready |
 
 ### The Scientific Mind
 
