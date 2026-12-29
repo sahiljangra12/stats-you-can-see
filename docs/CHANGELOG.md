@@ -4,6 +4,8 @@
 
 **Added**: five lessons of the Academy: reviewing studies and meta-analysis, how machines see, forecasts and recommendations, models in the world, building a language model. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Nine concepts and four data files (13 trials of the BCG vaccine, carbon dioxide on Mauna Loa by month, 1,797 handwritten digits, “Alice’s Adventures in Wonderland”). 69 of 90 lessons are finished.
 
+**Corrected**: in six older experiments the button for new chance numbers could, now and then, bring back the same readings. It now tries again until something changes.
+
 **Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
 
 ## 29 December 2026, branch `academy-batch-9`
