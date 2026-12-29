@@ -59,10 +59,19 @@ async def flows(b):
     await go("academy/lab/eigen/?sim=eigen&a=99&t=abc"); await g.wait_for_selector(".srd b"); ok("nonsense in a link is ignored","NaN" not in await T(".srd"))
     await go("academy/lab/eigen/"); await g.wait_for_selector(".srd b"); await g.locator("[data-c=t]").evaluate("e=>{e.value=63;e.dispatchEvent(new Event('input'))}"); ok("goal is noticed",await g.locator(".goals li.ok").count()==1)
     await g.locator("canvas").scroll_into_view_if_needed(); a=await g.evaluate("(()=>{const c=document.querySelector('.sim canvas'),r=c.getBoundingClientRect();return [r.x,r.y,r.width,r.height]})()"); s=min(a[2],a[3])/2/1.35*.94; import math; x=a[0]+a[2]/2+s*math.cos(math.radians(63)); y=a[1]+a[3]/2-s*math.sin(math.radians(63)); await g.mouse.move(x,y); await g.mouse.down(); await g.mouse.move(a[0]+a[2]/2-s,a[1]+a[3]/2,steps=6); await g.mouse.up(); ok("drag the arrow",abs(int(await g.locator("[data-c=t]").input_value())-180)<=2,await g.locator("[data-c=t]").input_value())
+    async def start(s,V):
+        """Press play. The films come from another server: one stalled download gets a second try and is named, two are an error."""
+        for k in (1,2):
+            await g.locator(".playbig").click()
+            try: await g.wait_for_function(V+".currentTime>.4",timeout=60000); return
+            except Exception:
+                print(f"NOTE {s}: film did not start, try {k}:",await g.evaluate("(()=>{const v="+V+";return [v.currentSrc,v.networkState,v.readyState,v.error&&v.error.message,v.buffered.length?v.buffered.end(0):0]})()"),flush=True)
+                if k==2: raise
+                await g.reload(); await g.wait_for_selector(".playbig"); await g.wait_for_load_state("networkidle")
     async def film(s):
         """The film is really loaded, played, moved with the transcript and remembered."""
         d=json.loads((R/"academy-src/data/films.json").read_text())[s]; V="document.querySelector('.film video')"
-        ok(s+" film waits for a press",await g.evaluate(V+".networkState")!=2 and await g.evaluate(V+".currentTime")==0); await g.locator(".playbig").click(); await g.wait_for_function(V+".currentTime>.4",timeout=90000); ok(s+" film length",abs(await g.evaluate(V+".duration")-d["s"])<.4); ok(s+" film size",await g.evaluate(V+".videoWidth")==1920)
+        ok(s+" film waits for a press",await g.evaluate(V+".networkState")!=2 and await g.evaluate(V+".currentTime")==0); await start(s,V); ok(s+" film length",abs(await g.evaluate(V+".duration")-d["s"])<.4); ok(s+" film size",await g.evaluate(V+".videoWidth")==1920)
         ok(s+" captions",await g.evaluate(V+".textTracks[0].kind")=="captions"); await g.locator(".aft summary").first.click(); n=len(d["c"])//2; await g.locator(".aft [data-at]").nth(n).click(); await g.wait_for_function(f"Math.abs({V}.currentTime-{d['c'][n][0]})<3&&!{V}.seeking"); await g.wait_for_timeout(700)
         ok(s+" transcript follows",await g.evaluate("[...document.querySelectorAll('.aft [data-at]')].findIndex(e=>e.hasAttribute('aria-current'))") in (n,n+1)); await g.evaluate(V+".pause()"); ok(s+" place is kept",abs(await g.evaluate("Object.values(JSON.parse(localStorage.getItem('dwa:films')))[0]")-d["c"][n][0])<5); await g.evaluate("localStorage.removeItem('dwa:films')"); await g.locator(".aft summary").first.click()
     # lesson: levels, questions, film
