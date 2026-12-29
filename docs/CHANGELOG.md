@@ -4,6 +4,8 @@
 
 **Added**: five lessons of the Academy: differential equations, data in time and space, natural experiments, support vector machines, fewer dimensions. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Six concepts and two data files (the Nile 1871 to 1970, 178 wines).
 
+**Checks**: the preservation check now accepts the version of `sl/js/curriculum.js` published on 29 December (a tick when an episode is completed), and only that one.
+
 **Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
 
 ## 29 December 2026, branch `academy-batch-8`
