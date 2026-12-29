@@ -474,6 +474,34 @@ def _(a):
     d=np.genfromtxt(DATA/"wines.csv",delimiter=",",skip_header=1); g,X=d[:,0],d[:,1:]; Z=(X-X.mean(0))/X.std(0); v,w=np.linalg.eigh(np.cov(Z.T)); w=w[:,::-1][:,:2]; w=w*np.sign(w[abs(w).argmax(0),[0,1]]); P=Z@w
     for k,c,t,q in((1,B,"kind 1",(3.6,3.3)),(2,G,"kind 2",(-1.6,-3.9)),(3,C,"kind 3",(-3.4,3.5))): a.scatter(*P[g==k].T,s=16,color=c,alpha=.85,lw=0); a.text(*q,t,color=c,weight="bold",ha="center")
     a.set_ylim(-4.4,4.2); bare(a,"first shadow, 36% of the spread","second, 19%",True)
+@fig("studies",h=2.7)
+def _(a):
+    import csv; D=[(float(q["latitude"]),*(float(q[k]) for k in("ill_vaccine","well_vaccine","ill_without","well_without"))) for q in csv.DictReader(open(DATA/"bcg.csv"))]
+    L=np.array([(l,(i/(i+w))/(j/(j+v)),1/i-1/(i+w)+1/j-1/(j+v)) for l,i,w,j,v in D]); a.set_yscale("log"); a.axhline(1,color=MUT,lw=1.2,ls="--"); a.scatter(L[:,0],L[:,1],s=14+9/L[:,2]**.75,color=B,alpha=.55,lw=0); y=np.log(L[:,1]); w=1/(L[:,2]+.14); X=np.c_[np.ones(13),L[:,0]]; b=np.linalg.solve((X*w[:,None]).T@X,(X*w[:,None]).T@y); q=np.array([12,56]); a.plot(q,np.exp(b[0]+b[1]*q),color=C,lw=2.6); a.set_yticks([.25,.5,1,1.5],["0.25","0.5","1","1.5"]); a.minorticks_off(); a.set_xlim(8,60); a.set_ylim(.16,2); a.text(59,1.06,"no effect",color=MUT,ha="right"); a.text(22,.185,"below: the vaccine protects",color=INK); bare(a,"degrees from the equator","risk with : without",True)
+@fig("window",w=5.4,h=2.5)
+def _(a):
+    d=np.genfromtxt(DATA/"digits.csv",delimiter=",",skip_header=1)[10,1:].reshape(8,8)/16; h=np.array([[(d[i:i+3,j+2]-d[i:i+3,j]).sum() for j in range(6)] for i in range(6)])
+    for i in range(8):
+        for j in range(8): a.add_patch(plt.Rectangle((j,7-i),.94,.94,color=str(1-.92*d[i,j]*.9-.04),lw=0))
+    for i in range(6):
+        for j in range(6): v=h[i,j]/abs(h).max(); a.add_patch(plt.Rectangle((11+j*8/6,8-(i+1)*8/6),1.27,1.27,color=C if v>0 else B,alpha=.06+.92*abs(v),lw=0))
+    a.add_patch(plt.Rectangle((1,4),2.95,2.95,fill=False,ec=Y,lw=2.6)); a.text(9.5,4,"→",ha="center",va="center",fontsize=18,color=INK); a.text(4,-.8,"the picture",ha="center"); a.text(15,-.8,"what the window answers",ha="center"); a.set_xlim(-.2,19.3); a.set_ylim(-1.3,8.2); a.set_aspect("equal"); a.axis("off")
+@fig("forecasts",h=2.4)
+def _(a):
+    y=np.genfromtxt(DATA/"co2.csv",delimiter=",",skip_header=1)[:,2]; n=len(y); H=[1,3,6,12,18,24,36,48,60]; ly=lambda s,h:y[s-1-(-h)%12]
+    def cu(s,h): m=np.arange(s-120,s); f=lambda t:np.column_stack([np.ones_like(t,float),(t-s)/12]+[g(2*np.pi*k*t/12) for k in(1,2) for g in(np.sin,np.cos)]); return (f(np.array([s+h-1]))@np.linalg.lstsq(f(m),y[m],rcond=None)[0])[0]
+    for f,c,t,p in((ly,B,"as last year",(43,6.6)),(lambda s,h:ly(s,h)+-(-h//12)*(y[s-12:s].mean()-y[s-24:s-12].mean()),C,"plus growth",(49,2.75)),(cu,INK,"line and wave",(60,.45))): a.plot(H,[np.mean([abs(f(s,h)-y[s+h-1]) for s in range(240,n-60,3)]) for h in H],color=c,lw=2.3,marker="o",ms=4); a.text(*p,t,color=c,weight="bold",ha="right")
+    a.set_xlim(0,62); a.set_ylim(0,8.2); a.set_xticks([1,12,24,36,48,60]); bare(a,"months ahead","mean miss",True)
+@fig("world",h=3.0)
+def _(a):
+    r=R(12); n=60000; b=np.linspace(0,1,41)
+    for k,(t,l) in enumerate((("town A",-1.6),("town B",-.4))):
+        z=r.random(n)+r.random(n)+r.random(n)-1.5; p=1/(1+np.exp(-(l+2.2*z))); bad=r.random(n)<p; g=np.histogram(p[~bad],b)[0]/n; w=np.histogram(p[bad],b)[0]/n; o=(1-k)*.105; x=b[:-1]; no=x>=.4-1e-9
+        a.bar(x,g,.0235,bottom=o,align="edge",color=[C if q else B for q in no]); a.bar(x,w,.0235,bottom=o+g,align="edge",color=[C if q else B for q in no],alpha=.25); a.plot([0,1],[o,o],color=INK,lw=1); a.text(.98,o+.07,t,weight="bold",ha="right")
+    a.plot([.4,.4],[0,.2],color=INK,lw=2,ls="--"); a.text(.415,.186,"refused",color=C,weight="bold"); a.set_yticks([]); a.set_xticks([0,.2,.4,.6,.8,1],["0%","20%","40%","60%","80%","100%"]); a.set_xlim(0,1); a.set_ylim(0,.2); a.text(.98,.150,"dark: would have paid",color=MUT,ha="right"); a.spines[["top","right","left"]].set_visible(False); a.set_xlabel("score: chance of not paying back")
+@fig("nextword",h=2.4)
+def _(a):
+    k=[0,1,2,3,5,7]; a.plot(k,[4.21,3.35,2.54,1.90,1.15,.65],color=B,lw=2.4,marker="o",ms=5); a.plot(k,[4.27,3.35,2.59,2.14,2.09,2.31],color=C,lw=2.4,marker="o",ms=5); a.text(7.12,.65,"in the book",color=B,weight="bold",va="center"); a.text(7.12,2.31,"new pages",color=C,weight="bold",va="center"); a.set_xlim(-.2,8.4); a.set_ylim(0,4.7); a.set_xticks(k); bare(a,"characters it looks back","bits a character",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

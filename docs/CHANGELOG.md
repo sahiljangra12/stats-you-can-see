@@ -1,5 +1,11 @@
 # Changelog
 
+## 29 December 2026, branch `academy-batch-10`
+
+**Added**: five lessons of the Academy: reviewing studies and meta-analysis, how machines see, forecasts and recommendations, models in the world, building a language model. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Nine concepts and four data files (13 trials of the BCG vaccine, carbon dioxide on Mauna Loa by month, 1,797 handwritten digits, “Alice’s Adventures in Wonderland”). 69 of 90 lessons are finished.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 29 December 2026, branch `academy-batch-9`
 
 **Added**: five lessons of the Academy: differential equations, data in time and space, natural experiments, support vector machines, fewer dimensions. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Six concepts and two data files (the Nile 1871 to 1970, 178 wines).
