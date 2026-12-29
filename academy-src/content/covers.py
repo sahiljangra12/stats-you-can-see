@@ -220,4 +220,35 @@ def drawers():
     C=dict(zip("abcdefghijklmnopqrstuvwxyz",[17027,3238,5472,7836,27684,4574,3534,12133,13188,136,1666,8273,5170,14184,16743,3720,385,12668,15132,20645,5496,2010,5349,704,3868,175])); o=[]
     for i,(c,n) in enumerate(sorted(C.items(),key=lambda t:-t[1])[:13]): x=24+i*27.6; h=n/27684*170; o+=[f'<rect x="{x:.1f}" y="{206-h:.1f}" width="20" height="{h:.1f}" rx="4" fill="{G if i==0 else B}" fill-opacity="{1 if i==0 else .8}"/>',text(x+10,228,c,W,15)]
     return o
-COVERS=dict(s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def lakehill():
+    from math import lgamma; c=lambda n,k:lgamma(n+1)-lgamma(k+1)-lgamma(n-k+1); f=lambda N:c(100,8)+c(N-100,72)-c(N,80); T=f(1000); X=lambda N:30+N/3000*340; o=[]
+    o.append(line([(X(N),160-118*math.exp(f(N)-T)) for N in range(180,3001,20)],B,5)); o.append(line([(X(1000),30),(X(1000),160)],G,3)); o.append(line([(30,160),(370,160)],K,2.5))
+    for i in range(20):
+        x,y=44+i%10*34,188+i//10*30; m=i in(4,13); q=R if m else S; o+=[f'<ellipse cx="{x}" cy="{y}" rx="10" ry="5" fill="{q}"/>',f'<path d="M{x+8} {y}l8-5v10z" fill="{q}"/>']
+    return o
+def tracks():
+    L=lambda s:[(200+s*22+0*t,236-t) for t in range(0,90,6)]; C=lambda s,d:[(200+s*22*(1-.35*u)+d*150*u*u,146-120*u) for u in[i/20 for i in range(21)]]; o=[]
+    for d,q,op in((-1,G,1),(1,K,.45)):
+        for s in(-1,1): o.append(f'<g opacity="{op}">'+line(C(s,d),q,5)+'</g>')
+    return o+[line(L(s),S,5) for s in(-1,1)]+[line([(166,232-i*17),(234,232-i*17)],K,5) for i in range(6)]+[text(200,40,"one train",W,17)]
+def mutgrid():
+    A=(5,6,18,65,30,30); o=[]; M=["100000","010000","001000","000100","000010","010010","000100","000001","000001","000001","001000","100000"]
+    for i,r in enumerate(M):
+        for j,v in enumerate(r): o.append(f'<rect x="{62+j*47}" y="{18+i*17.4:.1f}" width="42" height="13" rx="3" fill="{G if v=="1" else S}" fill-opacity="{1 if v=="1" else .28}"/>')
+    return o
+def climb():
+    import random; r=random.Random(7); n=400; V=[0]*(2*n); T=[r.random()<.5 for _ in V]; P=[]; o=[]
+    for k in range(1,181):
+        g=[r.random()<.5 for _ in V]
+        if sum(a==b for a,b in zip(g[:n],T))>n/2: V=[v+(1 if a else -1) for v,a in zip(V,g)]
+        if k%6==0: h=[(v>0)==t if v else .5 for v,t in zip(V,T)]; P.append((k,sum(h[:n])/n,sum(h[n:])/n))
+    X=lambda k:34+k/180*336; Y=lambda v:206-(v-.5)*560
+    return [line([(34,206),(370,206)],K,2.5),line([(X(k),Y(a)) for k,a,_ in P],R,5),line([(X(k),Y(b)) for k,_,b in P],B,5),text(250,38,"the list",R,16),text(270,236,"the truth",B,16)]
+def cogs():
+    def cog(x,y,z,m,q,ph=0):
+        r=z*m/2; D=[]; w=2*math.pi/z
+        for i in range(z):
+            for d,k in((-.30,-1.1),(-.18,.55),(-.08,.95),(.08,.95),(.18,.55),(.30,-1.1)): a=ph+i*w+d*w; D.append(f"{x+(r+k*m)*math.cos(a):.1f} {y+(r+k*m)*math.sin(a):.1f}")
+        return f'<path d="M{"L".join(D)}z" fill="{q}" fill-opacity=".9"/>'+f'<circle cx="{x}" cy="{y}" r="{r*.42:.1f}" fill="#17181c"/>'+f'<circle cx="{x}" cy="{y}" r="{r*.12:.1f}" fill="{q}"/>'
+    return [cog(100,140,20,7.2,B),cog(100+72+43.2+1,140,12,7.2,G,math.pi/12),cog(100+72+43.2+1+43.2+57.6+1,140,16,7.2,R,math.pi/16),line([(330,34),(70,34)],G,4),line([(84,24),(68,34),(84,44)],G,4)]
+COVERS=dict(s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

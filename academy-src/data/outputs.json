@@ -586,5 +586,65 @@
  "m12_3": {
   "sha": "784b8d3a7ec79b005cde894d205ee3568080079b2802f0687c9b1254908d5aee",
   "out": "signs dealt by lot      11.23 units for each letter\nas in the alphabet      9.04\ndealt as well as can be 8.61\nletters that cost the most: o ---, a .-, l .-..\n\nno other choice of letters for these 26 signs carries more than 0.501 bits for each unit of time\nthe alphabet carries 0.460: 92% of it\n"
+ },
+ "s6_1": {
+  "sha": "b942a12efc883168b6fdfb492ba5367f6db2924e1c6e442b6b9d91d75cc7b89b",
+  "out": "fish in the lake    chance to see just 8 marks\n       300                 0.0000\n       600                 0.0297\n     1,000                 0.1534\n     2,000                 0.0269\n     4,000                 0.0006\n\nthe least surprising lake has 1,000 fish\nlakes that explain it nearly as well: 579 to 2,081\n"
+ },
+ "s6_2": {
+  "sha": "b942a12efc883168b6fdfb492ba5367f6db2924e1c6e442b6b9d91d75cc7b89b",
+  "out": "flashes     mean of the hits     most likely place     (truth: 3)\n     5              2.26                  3.47\n    20             22.00                  2.98\n   100              1.29                  3.05\n  1000           -231.01                  2.97\n  5000            -41.50                  2.97\n\n300 times 50 flashes: the mean is off by more than 1 km in 53% of the cases, the most likely place in 0%\n"
+ },
+ "s6_3": {
+  "sha": "b942a12efc883168b6fdfb492ba5367f6db2924e1c6e442b6b9d91d75cc7b89b",
+  "out": "6-MP      9 relapses in 359 weeks: most likely rate 0.025 a week, 0.012 to 0.045\nplacebo  21 relapses in 182 weeks: most likely rate 0.115 a week, 0.073 to 0.172\n\ntwo rates explain the data exp(8.2) = 3,799 times better than a single one\nwith 6-MP, if one leaves out those still well: 0.083 instead of 0.025\n"
+ },
+ "r6_1": {
+  "sha": "96d708c840a0f9c8ecc36d7b60e5e981a23bfea405417c56e70d2a67fb1c2fbd",
+  "out": "true average effect: 2.00\n\nwho takes part        what one sees   =   effect on them   +   difference from the start\nthe four strongest           12.00               0.50                 11.50\nthe four weakest             -8.00               3.50                -11.50\ndrawn by lot, mean of all 70 ways   2.00               2.00                  0.00\n"
+ },
+ "r6_2": {
+  "sha": "96d708c840a0f9c8ecc36d7b60e5e981a23bfea405417c56e70d2a67fb1c2fbd",
+  "out": "all together:              9.03\namong the keen:            2.92\namong the others:          2.97\nmean of the two:           2.95   (truth: 3)\nthe rare ones count more:  2.95\nwith a hidden reason:      6.31   and nothing in the table warns you\n"
+ },
+ "r6_3": {
+  "sha": "96d708c840a0f9c8ecc36d7b60e5e981a23bfea405417c56e70d2a67fb1c2fbd",
+  "out": "          age  school  married  earned_1974  earned_1978\ngroup                                                   \ncourse  25.82   10.35     0.19      2095.56      6349.17\nlot     25.05   10.09     0.15      2107.01      4554.82\nsurvey  28.03   10.24     0.51      5619.21      6984.20\n\nas the lottery shows:    +1794 dollars in 1978\nagainst the survey:        -635\nwith a straight formula:  +1598\nagainst three twins:      +1440\n"
+ },
+ "c9_1": {
+  "sha": "11f4d997d5d4f4afdec1a3ce97b54182b556ec16afc391702a8c0b7ce45deaee",
+  "out": "middle of 3, 1, 2: 2\nfound against it after 1 tries: [69, 53]\nshrunk to: [0, 1]\nrepaired: (2000, None)\n"
+ },
+ "c9_2": {
+  "sha": "11f4d997d5d4f4afdec1a3ce97b54182b556ec16afc391702a8c0b7ce45deaee",
+  "out": "careless:   6.00   only the first page, and no look at the units\ncareful:   31.50   newton seconds, from all 12 days, with 4 questions\nthe last four days, read as newton seconds: 4.9 instead of 21.8\n"
+ },
+ "c9_3": {
+  "sha": "11f4d997d5d4f4afdec1a3ce97b54182b556ec16afc391702a8c0b7ce45deaee",
+  "out": "every line runs once         3 tests catch  7 of 12. Alive: < 6 -> <= 6, < 6 -> < 5, < 18 -> <= 18, >= 65 -> > 65, p = 12 -> p = 13\nand both sides of each rule  5 tests catch  8 of 12. Alive: < 6 -> <= 6, < 6 -> < 5, < 18 -> <= 18, >= 65 -> > 65\nand exactly on the borders   7 tests catch 12 of 12. Alive: none\n"
+ },
+ "d9_1": {
+  "sha": "1ef806d2645869da6f6e17043008abee82f300ffd133bdd5cc68cc802ef81f51",
+  "out": "degree   error on its own points   cross-validation   new points\n   1                0.267                0.285          0.320\n   2                0.255                0.294          0.333\n   3                0.150                0.165          0.174\n   4                0.145                0.167          0.189\n   5                0.132                0.152          0.213\n   6                0.132                0.157          0.205\n   7                0.131                0.172          0.226\n   8                0.124                0.197          0.328\n   9                0.124                0.217          0.279\n  10                0.123                0.261          0.231\nsmallest error in the cross-validation: degree 5. The simplest one that is hardly worse: degree 3\n"
+ },
+ "d9_2": {
+  "sha": "1ef806d2645869da6f6e17043008abee82f300ffd133bdd5cc68cc802ef81f51",
+  "out": "score of the best of 40 settings: 57% right\nthe same choice, judged from outside: 51% right (truth: a coin)\n\nbest of 25 attempts, 1.05 is possible: grid 0.07, drawn by lot 0.89\n"
+ },
+ "d9_3": {
+  "sha": "1ef806d2645869da6f6e17043008abee82f300ffd133bdd5cc68cc802ef81f51",
+  "out": "handed in    kept    public list    final result\n      10       7        53.2%          49.5%\n     100      43        55.7%          48.9%\n     300     152        58.9%          50.9%\n   1,000     523        66.3%          50.6%\n"
+ },
+ "a2_1": {
+  "sha": "91ea6decced8a2be2288320c7c2c8445361a92974d57d6b66d2a3aba98c35b35",
+  "out": "forwards:  sum 1.000, bent 0.762, error 0.580\nbackwards: 1.523 -> 0.640 -> w 0.960, b 0.640\ncheck by trying: w 0.960, b 0.640\nafter 20 steps the error is 0.00000\n"
+ },
+ "a2_2": {
+  "sha": "91ea6decced8a2be2288320c7c2c8445361a92974d57d6b66d2a3aba98c35b35",
+  "out": "a straight line:    62% right on new points (always say outside: 62%)\n 1 hidden cells:    53%\n 2 hidden cells:    75%\n 4 hidden cells:    96%\n16 hidden cells:    98%\n"
+ },
+ "a2_3": {
+  "sha": "91ea6decced8a2be2288320c7c2c8445361a92974d57d6b66d2a3aba98c35b35",
+  "out": "bend      size of the weights    share of the blame that reaches the first of 20 layers\nsigmoid          1.00                    2.5e-13\ntanh             1.00                    1.9e-01\ntanh             2.00                    1.9e+01\nrelu             1.00                    1.0e-03\nrelu             1.41                    1.0e+00\nrelu             2.00                    1.0e+03\n"
  }
 }

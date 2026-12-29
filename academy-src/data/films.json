@@ -4117,5 +4117,347 @@
     "What is rare may take its time."
    ]
   ]
+ },
+ "likelihood": {
+  "t": "How many fish are in the lake?",
+  "s": 114.5,
+  "date": "2026-12-28",
+  "sha": "4af91c1b17e157c8ee1a34a0897d705d9ca8023f8310f57ba197be8d79dbfb62",
+  "src": [
+   "The lake is an example. The flashes are simulated. Patients: Freireich and others 1963, and Gehan 1965. A lesson about a method, not advice about a treatment.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "How many fish are in this lake?"
+   ],
+   [
+    4.61,
+    "You cannot count them. But you have a net. And two days."
+   ],
+   [
+    15.42,
+    "On the first day you catch 100, and give each one a small mark. Then you let them go."
+   ],
+   [
+    22.85,
+    "A week later you catch 80. Eight of them carry your mark."
+   ],
+   [
+    29.62,
+    "Now turn the question round. In which lake would that be the least surprising?"
+   ],
+   [
+    34.92,
+    "With 300 fish, every third one would be marked. Far too many. With 4,000, you would hardly see a mark at all."
+   ],
+   [
+    46.24,
+    "Do this for every lake, and you get a hill. At the top stands one thousand."
+   ],
+   [
+    52.24,
+    "The width says how sure you may be. From about 580 to 2,080, the lakes explain the catch nearly as well."
+   ],
+   [
+    63.62,
+    "It also works where the mean fails. A lighthouse turns, and its flashes hit the shore at random places. Where does it stand?"
+   ],
+   [
+    72.26,
+    "Some of them land so far away that the mean never comes to rest. The likelihood finds the place."
+   ],
+   [
+    81.54,
+    "And it can use half a fact. Forty-two patients, 1963. Some were still well when they were last seen."
+   ],
+   [
+    89.53,
+    "Leave them out, and the drug looks three times worse than it was."
+   ],
+   [
+    96.03,
+    "You will never see all the fish."
+   ],
+   [
+    98.13,
+    "Ask which lake would not surprise you."
+   ]
+  ]
+ },
+ "counterfactual": {
+  "t": "The other track",
+  "s": 117.29,
+  "date": "2026-12-28",
+  "sha": "b3cba26de13c6d910733d308152b60ec2de120ced542c2371812d12ddd902207",
+  "src": [
+   "The eight people are an example. Programme: National Supported Work, after LaLonde 1986, and Dehejia and Wahba 1999. Earnings in the year 1978.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "The points stand to the left. The train goes left."
+   ],
+   [
+    5.83,
+    "Where would it be now, if they had stood to the right?"
+   ],
+   [
+    16.12,
+    "For every person there are two results. One with the course, and one without."
+   ],
+   [
+    21.79,
+    "One of them happens. The other one can never be seen. Not with better instruments, and not with more data."
+   ],
+   [
+    31.52,
+    "So one compares with others. But who comes to the course? Perhaps the keen ones. They would have done better anyway."
+   ],
+   [
+    39.18,
+    "One sees twelve. The course has brought half a point."
+   ],
+   [
+    46.66,
+    "Or the office sends those who are doing worst. The course helps each of them. And still they are behind."
+   ],
+   [
+    54.33,
+    "One sees minus eight. And everything was measured correctly."
+   ],
+   [
+    61.67,
+    "Now let a lot decide. There are 70 ways to draw four of eight. Sometimes one sees too much, sometimes too little."
+   ],
+   [
+    70.14,
+    "On average over all of them, exactly the truth. Two."
+   ],
+   [
+    77.82,
+    "The United States, in the 1970s. A job programme. Because there was a lot, one knows what it brought. About 1,800 dollars a year."
+   ],
+   [
+    88.81,
+    "Take people from a survey for comparison, and the same programme seems to have cost 635."
+   ],
+   [
+    98.66,
+    "There is only one train."
+   ],
+   [
+    100.53,
+    "So choose with care who stands in for the other."
+   ]
+  ]
+ },
+ "testing": {
+  "t": "A number without a unit",
+  "s": 119.71,
+  "date": "2026-12-28",
+  "sha": "e5e79264b949131aa28eb07ea5ee8e302939f855b1bc9d362c78c3973e401a51",
+  "src": [
+   "Mars Climate Orbiter: Mishap Investigation Board, Phase I Report, NASA, November 1999. The pictures of the craft and of Mars are free drawings.",
+   "The heights are drawn to scale, the bend of the planet is not.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "September 1999. After nine months, a spacecraft arrives at Mars."
+   ],
+   [
+    8.53,
+    "It disappears behind the planet. Nobody ever hears from it again."
+   ],
+   [
+    20.49,
+    "One program had calculated in pounds of force. The next one expected newtons. Nothing complained."
+   ],
+   [
+    28.45,
+    "A number without a unit always fits. It was only too small. By a factor of 4.45."
+   ],
+   [
+    38.33,
+    "The plan was to pass at 226 kilometres. Below 80, the craft could not survive."
+   ],
+   [
+    47.19,
+    "It came in at 57."
+   ],
+   [
+    52.58,
+    "How does one find such mistakes before? Not only with an example that works. Say what must always be true, and let the computer look for a case against it."
+   ],
+   [
+    64.47,
+    "It finds two numbers. And makes them smaller, until you see the mistake at a glance."
+   ],
+   [
+    73.46,
+    "And who tests the tests? Put in mistakes on purpose. Twelve small ones."
+   ],
+   [
+    79.31,
+    "Three tests run every line of the program. And they notice only seven."
+   ],
+   [
+    87.41,
+    "The ones that stay alive sit on the border. Is somebody of 18 a child? Is somebody of 65 old?"
+   ],
+   [
+    95.42,
+    "Stand exactly there, and you find all twelve."
+   ],
+   [
+    101.2,
+    "A wrong program does not look wrong."
+   ],
+   [
+    103.71,
+    "Ask it something you already know."
+   ]
+  ]
+ },
+ "winner": {
+  "t": "The top of the list",
+  "s": 103.83,
+  "date": "2026-12-28",
+  "sha": "c59eae7ed3b394a750e03c5c42c5c92b0955ea5158674b5c5d24671e70162653",
+  "src": [
+   "The competition is simulated by the program of the lesson: 4,000 answers, 1,000 attempts, nothing but chance.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "The winner."
+   ],
+   [
+    4.11,
+    "He knows nothing at all."
+   ],
+   [
+    13.62,
+    "A competition. Four thousand questions, yes or no. Half of them count for a public list. The other half decides, at the end."
+   ],
+   [
+    23.28,
+    "Our player tosses a coin for each answer. He hands it in, and looks at the list."
+   ],
+   [
+    31.38,
+    "Fifty-one percent? He keeps the sheet. Forty-nine? He throws it away. In the end, the sheets he has kept may vote."
+   ],
+   [
+    41.99,
+    "After a hundred attempts, he is at 56 percent. After a thousand, at 66. The top of the list."
+   ],
+   [
+    50.31,
+    "And on the hidden answers? 51. A coin."
+   ],
+   [
+    56.79,
+    "Whoever tries forty settings, and reports the best one, does the same. The winner was also the luckiest."
+   ],
+   [
+    64.44,
+    "In pure noise, he still finds 57 percent."
+   ],
+   [
+    70.87,
+    "So divide the data. Ten parts, and each one is the exam once."
+   ],
+   [
+    76.21,
+    "And if two models are nearly equal, take the simpler one. Degree five wins. Degree three is better."
+   ],
+   [
+    85.95,
+    "The exam is not for practice."
+   ],
+   [
+    88.36,
+    "Look at it once."
+   ]
+  ]
+ },
+ "backprop": {
+  "t": "The blame runs backwards",
+  "s": 113.29,
+  "date": "2026-12-28",
+  "sha": "56792ee87bb71f10c68f53345e8739e06b3f060e38853243e76c6800a8205487",
+  "src": [
+   "The networks are calculated by the programs of the lesson. The clock is an example.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "The hand at the end of this clock is a little wrong."
+   ],
+   [
+    5.52,
+    "How far must you turn the first wheel?"
+   ],
+   [
+    15.32,
+    "You need not try. The first wheel moves the second three times as far. That one moves the hand twice as far."
+   ],
+   [
+    23.31,
+    "The ratios multiply. Six."
+   ],
+   [
+    29.38,
+    "A neural network is such a clock, with very many wheels. An example runs through it, and out comes an answer. At first, nonsense."
+   ],
+   [
+    39.37,
+    "So compare, and pass the blame back. From layer to layer. Until every weight knows its share."
+   ],
+   [
+    47.92,
+    "Then each weight takes a small step against its blame. And again. And again."
+   ],
+   [
+    54.64,
+    "Four cells are enough to learn a ring. No straight line can do that."
+   ],
+   [
+    62.17,
+    "But on its way, the blame is multiplied in every layer. With the old bend, by a quarter at most. After twenty layers, hardly a trillionth is left."
+   ],
+   [
+    72.98,
+    "The first layers learn nothing. And no error message appears."
+   ],
+   [
+    79.54,
+    "With a simpler bend, and weights of size one, a thousandth arrives. With size two, a thousand times too much."
+   ],
+   [
+    87.81,
+    "In between, at the root of two, it arrives unchanged."
+   ],
+   [
+    94.53,
+    "Something is wrong at the end."
+   ],
+   [
+    96.6,
+    "Learning means finding out who can change it."
+   ]
+  ]
  }
 }

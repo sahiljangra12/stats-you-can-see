@@ -1,5 +1,11 @@
 # Changelog
 
+## 28 December 2026, branch `academy-batch-7`
+
+**Added**: five lessons of the Academy: maximum likelihood, potential outcomes, code you can trust, choosing a model honestly, how a network learns. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. One open data set: a job programme with its comparison groups. 54 of 90 lessons are finished.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 28 December 2026, branch `academy-batch-6`
 
 **Added**: five lessons of the Academy: hypothesis tests, power and many tests, experiments, the scientist’s workbench, learning from examples, information, entropy and KL divergence. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Five concept pages. 49 of 90 lessons are finished.

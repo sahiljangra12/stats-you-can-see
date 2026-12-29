@@ -147,7 +147,7 @@ def title(k,t,c,name,sub):
     o=1-ramp(t,c.d-.9,.7); k.text("DATAWISE ACADEMY",98,806,25,OR,"b",ramp(t,.5)*o,tr=5); k.rise(name,96,925,112,.7,t,sh=True,end=c.d-.9); k.text(sub,98,985,31,INK,"m",ramp(t,1.4)*o)
 def closing(a,b,y=500,i=-1):
     """last two lines of a film"""
-    def f(k,t,c): k.rise(a,W/2,y,112,c.q[i]-.1,t,al="c",sh=True,end=c.d-.5); k.rise(b,W/2,y+130,112,(c.q[i]+c.e[i])/2+.1,t,OR,"i",al="c",sh=True,end=c.d-.5)
+    def f(k,t,c): z=min(112,112*1640/max(k.wd(a,112),k.wd(b,112,"i"))); k.rise(a,W/2,y,z,c.q[i]-.1,t,al="c",sh=True,end=c.d-.5); k.rise(b,W/2,y+130,z,(c.q[i]+c.e[i])/2+.1,t,OR,"i",al="c",sh=True,end=c.d-.5)
     return f
 def axis(k,x0,x1,y,ticks,X,a=1,lab=None,f=str,z=25): 
     k.line([(x0,y),(x1,y)],MUT,2.5,a*.8)

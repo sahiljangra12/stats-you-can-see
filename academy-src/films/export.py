@@ -1,5 +1,5 @@
 """Join the scenes, add the sound, write captions, poster and the record for the lesson page.  python3 export.py slug..."""
-import films8 as f,sys,subprocess,json,hashlib,pathlib,re,textwrap,cv2,shutil
+import films9 as f,sys,subprocess,json,hashlib,pathlib,re,textwrap,cv2,shutil
 R=pathlib.Path("/home/claude/stats-you-can-see"); J=R/"academy-src/data/films.json"; STORE=pathlib.Path("/home/claude/datawise-films")
 def run(*a): subprocess.run(["ffmpeg","-y","-loglevel","error",*a],check=True)
 ts=lambda t:f"{int(t)//3600:02d}:{int(t)//60%60:02d}:{t%60:06.3f}"

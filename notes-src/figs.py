@@ -392,6 +392,32 @@ def _(a):
 def _(a):
     n=dict(zip("abcdefghijklmnopqrstuvwxyz",[17027,3238,5472,7836,27684,4574,3534,12133,13188,136,1666,8273,5170,14184,16743,3720,385,12668,15132,20645,5496,2010,5349,704,3868,175])); M=dict(zip(n,".- -... -.-. -.. . ..-. --. .... .. .--- -.- .-.. -- -. --- .--. --.- .-. ... - ..- ...- .-- -..- -.-- --..".split())); L=sorted(n,key=lambda c:-n[c]); T=[sum(1 if x=="." else 3 for x in M[c])+len(M[c])+2 for c in L]; S=sum(n.values())
     a.bar(range(26),[100*n[c]/S for c in L],.7,color=B,alpha=.75); a.scatter(range(26),T,s=26,color=C,zorder=3); a.set_xticks(range(26),L); a.text(10.6,4.4,"share of the letter, %",color=B,weight="bold"); a.text(3.8,14.6,"length of its sign",color=C,weight="bold"); a.set_ylim(0,19); bare(a,None,None,True); a.set_xlim(-.7,25.7)
+@fig("likelihood",h=2.3)
+def _(a):
+    N=np.arange(420,3001,4)
+    for n,k,c,x in((80,8,C,(2350,-1.05)),(320,32,B,(1690,-4.4))): L=st.hypergeom.logpmf(k,N,100,n); a.plot(N,L-st.hypergeom.logpmf(k,np.arange(420,3001),100,n).max(),color=c,lw=2.4); a.text(*x,f"{k} of {n} marked",color=c,weight="bold",ha="center" if n==80 else "left")
+    a.axhline(-1.92,color=MUT,lw=1,ls="--"); a.set_ylim(-6,.5); a.set_xlim(420,3000); a.set_xticks([500,1000,1500,2000,2500,3000],["500","1,000","1,500","2,000","2,500","3,000"]); bare(a,"fish in the lake","below the top",True)
+@fig("counterfactual",h=2.2)
+def _(a):
+    r=R(5); D={}
+    for k in("lot","keen"):
+        v=[]
+        for _ in range(1000): y=r.normal(20,4,100); g=r.random(100).argsort()<50 if k=="lot" else (-(y+r.normal(0,4,100))).argsort().argsort()<50; v.append((y[g]+2).mean()-y[~g].mean())
+        D[k]=v
+    b=np.linspace(-1.5,10,75); a.hist(D["lot"],b,color=B,alpha=.75); a.hist(D["keen"],b,color=C,alpha=.75); a.axvline(2,color=INK,lw=1.4); a.set_ylim(0,112); a.text(1.8,101,"truth",ha="right",color=INK); a.text(4.0,60,"by lot",color=B,weight="bold",ha="center"); a.text(8.6,60,"the keen",color=C,weight="bold",ha="center"); bare(a,"difference that one sees")
+@fig("testing",h=2.2)
+def _(a):
+    n=np.logspace(0,4,200)
+    for q,c,x,t in((.1,B,1.15,"1 of 10"),(.01,Y,22,"1 of 100"),(.001,C,115,"1 of 1,000")): a.plot(n,100*(1-(1-q)**n),color=c,lw=2.4); a.text(x,48,t,color=c,weight="bold")
+    a.set_xscale("log"); a.set_xticks([1,10,100,1000,10000],["1","10","100","1,000","10,000"]); a.minorticks_off(); a.set_xlim(1,1e4); a.set_ylim(0,104); bare(a,"random tests","found, %",True)
+@fig("winner",h=2.3)
+def _(a):
+    r=R(2); M=[1,2,3,5,10,20,40,100,200]
+    for n,c,t,y in((100,C,"100 test cases",61.6),(1000,B,"1,000 test cases",55.0)): V=[100*r.binomial(n,.5,(3000,m)).max(1).mean()/n for m in M]; a.plot(M,V,color=c,lw=2.4,marker="o",ms=4); a.text(190 if n==1000 else 60,y if n==1000 else 63.1,t,color=c,weight="bold",ha="right")
+    a.axhline(50,color=MUT,lw=1,ls="--"); a.set_xscale("log"); a.set_xticks([1,3,10,40,200],["1","3","10","40","200"]); a.minorticks_off(); a.set_ylim(49,66); bare(a,"settings that were tried","score of the best, %",True)
+@fig("backprop",h=2.2)
+def _(a):
+    x=np.linspace(-4,4,401); s=1/(1+np.exp(-x)); a.plot(x,s*(1-s),color=B,lw=2.4); a.plot(x,1-np.tanh(x)**2,color=C,lw=2.4); a.plot(x,np.where(x>0,1,0),color=G,lw=2.4); a.text(-2.9,.17,"sigmoid",color=B,weight="bold",ha="center"); a.text(-1.25,.62,"tanh",color=C,weight="bold",ha="center"); a.text(2.4,.88,"ReLU",color=G,weight="bold",ha="center"); a.set_ylim(-.03,1.1); a.set_xlim(-4,4); bare(a,"sum that enters the cell","slope",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

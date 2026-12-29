@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 49 of 90 lessons are finished, at least two in each school. 41 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 54 of 90 lessons are finished, at least two in each school. 36 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -54,7 +54,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s3 | Random variables and distributions | 2 | s2, m8 | ready |
 | s4 | Large numbers and the bell curve | 2 | s3 | ready |
 | s5 | Sampling and estimation | 2 | s4 | ready |
-| s6 | Maximum likelihood | 3 | s3, m9 | planned |
+| s6 | Maximum likelihood | 3 | s3, m9 | ready |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | ready |
 | s8 | Regression, one family | 3 | s6, m5 | ready |
 | s9 | Bias, variance and regularization | 3 | s8, m11 | planned |
@@ -71,7 +71,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r3 | Reviewing what is known | 3 | r2, s7 | planned |
 | r4 | Observational design and measurement | 2 | r2, s1 | ready |
 | r5 | Experiments | 2 | r4, s7 | ready |
-| r6 | Potential outcomes | 3 | r5, s2 | planned |
+| r6 | Potential outcomes | 3 | r5, s2 | ready |
 | r7 | Causal graphs: when controlling makes things worse | 3 | r4, s8 | ready |
 | r8 | Matching and propensity scores | 4 | r6, r7 | planned |
 | r9 | Accidents that work like experiments | 4 | r7 | planned |
@@ -91,7 +91,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c6 | Numbers inside a machine | 3 | c4, m5 | ready |
 | c7 | Showing data honestly | 1 | s1 | ready |
 | c8 | The scientist’s workbench | 1 | c1 | ready |
-| c9 | Code you can trust | 2 | c8 | planned |
+| c9 | Code you can trust | 2 | c8 | ready |
 | c10 | Speed: C++, parallel work and measurement | 4 | c4, c6 | planned |
 
 ### Data Science and Machine Learning
@@ -106,7 +106,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d6 | Support vector machines | 4 | d4, m11 | planned |
 | d7 | Finding groups and strangers | 3 | d2, m5 | ready |
 | d8 | Fewer dimensions | 3 | m6, s9 | planned |
-| d9 | Choosing a model honestly | 3 | d4 | planned |
+| d9 | Choosing a model honestly | 3 | d4 | ready |
 | d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | planned |
 | d11 | Forecasts and recommendations | 3 | d9, s12 | planned |
 | d12 | When models meet the world | 4 | d10 | planned |
@@ -116,7 +116,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | a1 | Reasoning machines | 2 | c4, m1 | planned |
-| a2 | How a network learns | 3 | m9, d4 | planned |
+| a2 | How a network learns | 3 | m9, d4 | ready |
 | a3 | How machines see | 3 | a2 | planned |
 | a4 | Turning language into numbers | 3 | a2, m5 | ready |
 | a5 | Attention: how a word decides where to look | 3 | a4, m5 | ready |
