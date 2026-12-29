@@ -1,5 +1,5 @@
 /* Runs on every new page: theme, menu, search, shortcuts, onboarding, bookmarks. */
-import * as S from "./store.js";
+import * as S from "./store.js";import "./lab-motion.js";
 export const D=document,root=D.documentElement.dataset.root||"",$=(s,r=D)=>r.querySelector(s),$$=(s,r=D)=>[...r.querySelectorAll(s)];
 export const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 export const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#i-${n}"/></svg>`;
