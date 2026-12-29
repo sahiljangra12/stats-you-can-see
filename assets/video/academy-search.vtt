@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:01.600 --> 00:00:05.603
+Eight tiles and one gap. Push them, until
+the numbers are in order.
+
+2
+00:00:13.458 --> 00:00:19.122
+Only the last two are exchanged. It looks
+like a small thing. In 1880, people all
+
+3
+00:00:19.142 --> 00:00:21.959
+over America tried it. Nobody managed.
+
+4
+00:00:23.209 --> 00:00:27.246
+It cannot be done. Only one half of all
+arrangements can be reached.
+
+5
+00:00:30.875 --> 00:00:34.359
+How does one know that? Draw a
+map. Every arrangement is a
+
+6
+00:00:34.379 --> 00:00:36.462
+place, and every push is a
+road.
+
+7
+00:00:37.712 --> 00:00:46.182
+A computer can visit every place. 181,440
+of them. The exchanged one is not there.
+
+8
+00:00:49.833 --> 00:00:54.837
+A blind search looks everywhere. One step
+away, two steps, three. It finds the
+
+9
+00:00:54.857 --> 00:00:58.098
+shortest way. But it looks at almost
+everything.
+
+10
+00:01:01.750 --> 00:01:05.839
+Now give it a hunch. How far is each tile
+from its place, at least?
+
+11
+00:01:07.489 --> 00:01:12.490
+Go on where the way so far, plus the
+guess, is smallest. The same shortest way.
+
+12
+00:01:12.510 --> 00:01:15.076
+After less than seven thousand places.
+
+13
+00:01:19.517 --> 00:01:26.128
+And whoever only listens to the hunch? He
+is there after 76 places. But he needs 57
+
+14
+00:01:26.148 --> 00:01:27.736
+moves, and not 31.
+
+15
+00:01:31.283 --> 00:01:34.079
+Thinking ahead does not mean trying
+everything.
+
+16
+00:01:34.429 --> 00:01:36.312
+It means knowing where not to look.

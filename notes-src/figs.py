@@ -418,6 +418,27 @@ def _(a):
 @fig("backprop",h=2.2)
 def _(a):
     x=np.linspace(-4,4,401); s=1/(1+np.exp(-x)); a.plot(x,s*(1-s),color=B,lw=2.4); a.plot(x,1-np.tanh(x)**2,color=C,lw=2.4); a.plot(x,np.where(x>0,1,0),color=G,lw=2.4); a.text(-2.9,.17,"sigmoid",color=B,weight="bold",ha="center"); a.text(-1.25,.62,"tanh",color=C,weight="bold",ha="center"); a.text(2.4,.88,"ReLU",color=G,weight="bold",ha="center"); a.set_ylim(-.03,1.1); a.set_xlim(-4,4); bare(a,"sum that enters the cell","slope",True)
+@fig("shrinkage",h=2.4)
+def _(a):
+    P=lambda v:np.vander(v,10,increasing=True); x=np.linspace(-1,1,15); n=np.linspace(-.95,.95,39); S=np.logspace(-4,2,60); Z=[]
+    for s in S: D=s*np.eye(10); D[0,0]=0; H=P(n)@np.linalg.solve(P(x).T@P(x)+D,P(x).T); Z.append((((H@np.sin(3*x)-np.sin(3*n))**2).mean(),.16*(H**2).sum(1).mean()))
+    Z=np.array(Z); a.semilogx(S,Z[:,0],color=B,lw=2.2); a.semilogx(S,Z[:,1],color=C,lw=2.2); a.semilogx(S,Z.sum(1),color=INK,lw=2.6); k=Z.sum(1).argmin(); a.scatter([S[k]],[Z.sum(1)[k]],s=40,color=INK,zorder=4); a.set_ylim(0,.2); a.set_xlim(1e-4,30); a.set_xticks([1e-4,1e-2,1,10],["0.0001","0.01","1","10"]); a.minorticks_off(); a.text(1.5e-4,.052,"scatter",color=C,weight="bold"); a.text(.0011,.012,"bias, squared",color=B,weight="bold"); a.text(.55,.166,"together",color=INK,weight="bold",ha="right"); bare(a,"price for large weights","mean squared error",True)
+@fig("twins",h=2.2)
+def _(a):
+    r=R(2); n=3000; g=r.normal(45,12,n); d=r.exponential(10,n); p=1/(1+np.exp(-(-3+.04*(g-45)+.16*d))); t=r.random(n)<p; b=np.linspace(0,1,31); a.hist(p[~t],b,color=B,alpha=.75); a.hist(p[t],b,color=C,alpha=.75); a.set_yscale("log"); a.set_ylim(1,1500); a.set_yticks([1,10,100,1000],["1","10","100","1,000"]); a.minorticks_off(); a.text(.27,620,"not helped",color=B,weight="bold"); a.text(.98,300,"helped",color=C,weight="bold",ha="right"); a.set_xlim(0,1); bare(a,"score: chance of being helped","people",True)
+@fig("growth",h=2.7)
+def _(a):
+    n=np.logspace(0,6,200)
+    for y,c,t,p in((np.log2(n),B,"halving",(2e4,1.7)),(n,G,"one by one",(6e4,6e3)),(n*np.log2(np.maximum(n,1.01)),Y,"good sorting",(5e5,6e7)),(n*n,C,"each with each",(1.2e3,2.6e8)),(2.**np.minimum(n,60),INK,"all selections",(50,3e11))): a.loglog(n,np.maximum(y,.5),color=c,lw=2.3); a.text(*p,t,color=c,weight="bold",ha="right" if t in("good sorting","each with each") else "left")
+    a.set_ylim(1,1e13); a.set_xlim(1,1e6); a.set_xticks([1,100,1e4,1e6],["1","100","10,000","1 million"]); a.set_yticks([1,1e6,1e12],["1","1 million","1 million million"]); a.minorticks_off(); bare(a,"things","steps",True)
+@fig("seventy",w=4.4,h=3.3)
+def _(a):
+    r=R(4); z=r.normal(-.6,1.3,60000); p=1/(1+np.exp(-z)); y=r.random(60000)<p; q=1/(1+np.exp(-2.5*z)); a.plot([0,100],[0,100],color=MUT,lw=1.2,ls="--")
+    for v,c in((p,B),(q,C)): k=np.minimum((v*10).astype(int),9); a.plot([100*v[k==i].mean() for i in range(10)],[100*y[k==i].mean() for i in range(10)],color=c,lw=2.2,marker="o",ms=5)
+    a.set_xlim(0,100); a.set_ylim(0,100); a.text(74,92,"honest",color=B,weight="bold",ha="right"); a.text(97,58,"loud",color=C,weight="bold",ha="right"); bare(a,"said, %","it rained, %",True)
+@fig("search",h=2.2)
+def _(a):
+    L=[1,2,4,8,16,20,39,62,116,152,286,396,748,1024,1893,2512,4485,5638,9529,10878,16993,17110,23952,20224,24047,15578,14560,6274,3910,760,221,2]; assert sum(L)==181440; a.bar(range(32),L,.8,color=B,alpha=.85); a.set_yticks([0,10000,20000],["0","10,000","20,000"]); a.set_xlim(-.7,31.7); bare(a,"moves from the solution","positions",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

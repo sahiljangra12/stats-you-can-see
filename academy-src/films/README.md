@@ -4,13 +4,13 @@ One film for each finished lesson, two to three minutes, 1920 by 1080, 24 pictur
 
 | File | What it does |
 |---|---|
-| `scripts.py`, `scripts3.py`, `scripts4.py`, `scripts5.py`, `scripts6.py`, `scripts7.py`, `scripts8.py`, `scripts9.py` | the words of all films, sentence by sentence |
+| `scripts.py`, `scripts3.py`, `scripts4.py`, `scripts5.py`, `scripts6.py`, `scripts7.py`, `scripts8.py`, `scripts9.py`, `scripts10.py` | the words of all films, sentence by sentence |
 | `voice.py` | reads them with the computer voice Kokoro (Apache 2.0) |
-| `three.py`, `three2.py`, `three3.py`, `three4.py`, `three5.py`, `three6.py`, `three7.py`, `three8.py`, `three9.py` | the 3D scenes, in Blender (`pip install bpy`) |
+| `three.py`, `three2.py`, `three3.py`, `three4.py`, `three5.py`, `three6.py`, `three7.py`, `three8.py`, `three9.py`, `three10.py` | the 3D scenes, in Blender (`pip install bpy`) |
 | `tx.py`, `tx7.py`, `marstx.py` | pictures that are put on 3D things: the layers of a photograph, the Earth (land from Natural Earth, public domain), the corona of the Sun, an X-ray picture, an invented Mars |
 | `tex.py` | the formulas, with KaTeX |
 | `kit.py` | drawing, timing from the voice, end card, encoding |
-| `films.py`, `films2.py`, `films3.py`, `films4.py`, `films5.py`, `films6.py`, `films7.py`, `films8.py`, `films9.py` | the pictures of the first nine, the second nine, the five foundation films and the later films, five in each file |
+| `films.py`, `films2.py`, `films3.py`, `films4.py`, `films5.py`, `films6.py`, `films7.py`, `films8.py`, `films9.py`, `films10.py` | the pictures of the first nine, the second nine, the five foundation films and the later films, five in each file |
 | `samp.py`, `fine.py`, `music.py` | a different score for each film, played with recorded instruments from VSCO 2 Community Edition (CC0). `samp.py` and `fine.py` measure the pitch of every recording first |
 | `go.py`, `export.py` | render, join, add the sound, write captions, poster and `../data/films.json` |
 

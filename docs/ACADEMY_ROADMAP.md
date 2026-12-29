@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 54 of 90 lessons are finished, at least two in each school. 36 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 59 of 90 lessons are finished, at least two in each school. 31 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -57,7 +57,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s6 | Maximum likelihood | 3 | s3, m9 | ready |
 | s7 | Hypothesis tests, power and many tests | 2 | s5 | ready |
 | s8 | Regression, one family | 3 | s6, m5 | ready |
-| s9 | Bias, variance and regularization | 3 | s8, m11 | planned |
+| s9 | Bias, variance and regularization | 3 | s8, m11 | ready |
 | s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | ready |
 | s11 | Missing data and survival | 4 | s8 | ready |
 | s12 | Data in time and space | 4 | s8 | planned |
@@ -73,7 +73,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r5 | Experiments | 2 | r4, s7 | ready |
 | r6 | Potential outcomes | 3 | r5, s2 | ready |
 | r7 | Causal graphs: when controlling makes things worse | 3 | r4, s8 | ready |
-| r8 | Matching and propensity scores | 4 | r6, r7 | planned |
+| r8 | Matching and propensity scores | 4 | r6, r7 | ready |
 | r9 | Accidents that work like experiments | 4 | r7 | planned |
 | r10 | Before, after and elsewhere | 4 | r6, s8 | ready |
 | r11 | Robust, reproducible, ethical | 3 | r7 | planned |
@@ -86,7 +86,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c1 | Thinking in steps, with Python | 1 |  | ready |
 | c2 | One analysis, six tools | 2 | c1, s1 | planned |
 | c3 | SQL and reshaping data | 1 | c1 | ready |
-| c4 | Data structures, algorithms and cost | 2 | c1, m4 | planned |
+| c4 | Data structures, algorithms and cost | 2 | c1, m4 | ready |
 | c5 | Building with objects and functions | 3 | c4 | planned |
 | c6 | Numbers inside a machine | 3 | c4, m5 | ready |
 | c7 | Showing data honestly | 1 | s1 | ready |
@@ -107,7 +107,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d7 | Finding groups and strangers | 3 | d2, m5 | ready |
 | d8 | Fewer dimensions | 3 | m6, s9 | planned |
 | d9 | Choosing a model honestly | 3 | d4 | ready |
-| d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | planned |
+| d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | ready |
 | d11 | Forecasts and recommendations | 3 | d9, s12 | planned |
 | d12 | When models meet the world | 4 | d10 | planned |
 
@@ -115,7 +115,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
-| a1 | Reasoning machines | 2 | c4, m1 | planned |
+| a1 | Reasoning machines | 2 | c4, m1 | ready |
 | a2 | How a network learns | 3 | m9, d4 | ready |
 | a3 | How machines see | 3 | a2 | planned |
 | a4 | Turning language into numbers | 3 | a2, m5 | ready |
