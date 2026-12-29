@@ -12,6 +12,8 @@ def bare(a,x=None,y=None,yt=False):
     if x: a.set_xlabel(x,color=INK)
     if y: a.set_ylabel(y,color=INK)
 R=lambda s:np.random.default_rng(s)
+import pathlib as _pl
+DATA=_pl.Path(__file__).resolve().parents[1]/"data/academy"
 @fig("1")
 def _(a):
     r=R(3); pop=r.gamma(4,2.5,100000); big=pop[r.random(100000)<np.clip(pop/22,0,1)]; mu=pop.mean()
@@ -439,6 +441,39 @@ def _(a):
 @fig("search",h=2.2)
 def _(a):
     L=[1,2,4,8,16,20,39,62,116,152,286,396,748,1024,1893,2512,4485,5638,9529,10878,16993,17110,23952,20224,24047,15578,14560,6274,3910,760,221,2]; assert sum(L)==181440; a.bar(range(32),L,.8,color=B,alpha=.85); a.set_yticks([0,10000,20000],["0","10,000","20,000"]); a.set_xlim(-.7,31.7); bare(a,"moves from the solution","positions",True)
+@fig("sharks",w=4.6,h=3.0)
+def _(a):
+    f=lambda x,y:np.array([x*(1-.1*y),y*(.02*x-.6)])
+    for w,c in(("e",C),("r",B)):
+        v=np.array([45.,14.]); P=[v]
+        for _ in range(620 if w=="e" else 200):
+            if w=="e": v=v+.05*f(*v)
+            else: k=f(*v); l=f(*(v+.025*k)); m=f(*(v+.025*l)); n=f(*(v+.05*m)); v=v+.05/6*(k+2*l+2*m+n)
+            P.append(v)
+        P=np.array(P); a.plot(P[:,0],P[:,1],color=c,lw=2.4 if w=="r" else 1.3)
+    a.scatter([30],[10],s=36,color=INK,zorder=4); a.text(32,10,"at rest",color=INK,va="center"); a.text(66,21.5,"simple steps",color=C,weight="bold"); a.text(31,12.6,"the true loop",color=B,weight="bold",ha="center"); a.set_xlim(0,95); a.set_ylim(0,25); bare(a,"fish","sharks",True)
+@fig("nile",h=2.3)
+def _(a):
+    d=np.genfromtxt(DATA/"nile.csv",delimiter=",",skip_header=1); t,v=d.T; a.plot(t,v,color=B,lw=1.6,marker="o",ms=2.6); k=t<=1898
+    for s in(k,~k): a.plot([t[s][0],t[s][-1]],[v[s].mean()]*2,color=INK,lw=2.6); a.text(t[s][-1]+(1.5 if s[0] else 1),v[s].mean(),f"{v[s].mean():,.0f}",color=INK,weight="bold",va="center")
+    a.set_ylim(400,1450); a.set_xlim(1869,1977); a.set_yticks([500,1000],["500","1,000"]); bare(a,"year","100 million m³",True)
+@fig("pipes",h=2.5)
+def _(a):
+    r=R(5); x=100*(r.random(700)+r.random(700))/2; y=30+.25*x+6*(x>=60)+10*(r.random(700)+r.random(700)-1); g=x>=60; a.scatter(x[~g],y[~g],s=6,color=B,alpha=.45,lw=0); a.scatter(x[g],y[g],s=6,color=C,alpha=.45,lw=0); a.axvline(60,color=MUT,lw=1.2,ls="--")
+    for s,q in(((x<60)&(x>45),(45,60)),(g&(x<75),(60,75))): p=np.polyfit(x[s],y[s],1); a.plot(q,np.polyval(p,q),color=INK,lw=3)
+    a.set_xlim(5,97); a.text(58.5,64,"without",color=B,weight="bold",ha="right"); a.text(61.5,64,"with a scholarship",color=C,weight="bold"); a.set_ylim(25,68); bare(a,"points","result",True)
+@fig("street",w=4.2,h=3.2)
+def _(a):
+    r=R(3); X=np.vstack([r.normal((-1.6,-.8),.55,(14,2)),r.normal((1.6,.9),.55,(14,2))]); y=np.repeat([-1,1],14); best=(0,)
+    for q in np.linspace(0,np.pi,7201): u=np.array([np.cos(q),np.sin(q)]); p=X@u; w=p[y>0].min()-p[y<0].max(); best=max(best,(w,q),key=lambda v:v[0])
+    w,q=best; u=np.array([np.cos(q),np.sin(q)]); p=X@u; lo,hi=p[y<0].max(),p[y>0].min(); m=(lo+hi)/2; n=np.array([-u[1],u[0]]); L=np.linspace(-6,6,2)[:,None]
+    for c,s in((lo,"--"),(hi,"--"),(m,"-")): Z=c*u+L*n; a.plot(Z[:,0],Z[:,1],color=INK if s=="-" else MUT,lw=2 if s=="-" else 1.3,ls=s)
+    a.fill(*np.vstack([lo*u+L*n,(hi*u+L*n)[::-1]]).T,color=Y,alpha=.14,lw=0); a.scatter(*X[y<0].T,s=26,color=B,zorder=3); a.scatter(*X[y>0].T,s=26,color=C,zorder=3); k=np.minimum(abs(p-lo),abs(p-hi)).argsort()[:3]; a.scatter(*X[k].T,s=110,facecolors="none",edgecolors=INK,lw=1.6,zorder=4); a.set_xlim(-3.3,3.3); a.set_ylim(-2.3,2.4); a.set_aspect("equal"); a.axis("off")
+@fig("shadows",w=4.8,h=3.0)
+def _(a):
+    d=np.genfromtxt(DATA/"wines.csv",delimiter=",",skip_header=1); g,X=d[:,0],d[:,1:]; Z=(X-X.mean(0))/X.std(0); v,w=np.linalg.eigh(np.cov(Z.T)); w=w[:,::-1][:,:2]; w=w*np.sign(w[abs(w).argmax(0),[0,1]]); P=Z@w
+    for k,c,t,q in((1,B,"kind 1",(3.6,3.3)),(2,G,"kind 2",(-1.6,-3.9)),(3,C,"kind 3",(-3.4,3.5))): a.scatter(*P[g==k].T,s=16,color=c,alpha=.85,lw=0); a.text(*q,t,color=c,weight="bold",ha="center")
+    a.set_ylim(-4.4,4.2); bare(a,"first shadow, 36% of the spread","second, 19%",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

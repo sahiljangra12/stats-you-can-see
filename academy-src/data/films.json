@@ -4768,5 +4768,334 @@
     "It means knowing where not to look."
    ]
   ]
+ },
+ "sharks": {
+  "t": "Fewer boats, more sharks",
+  "s": 129.88,
+  "date": "2026-12-29",
+  "sha": "351411a0ccd30c71344fd398f4d1ea9c09eb705fcce0ada8c2438fa10a13a8f3",
+  "src": [
+   "The numbers of fish and sharks come from the model of the lesson. They are no counts from the Adriatic. The two worlds: Lorenz 1963.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "The fishing boats stay in the harbour. Who gains?"
+   ],
+   [
+    12.74,
+    "In the First World War, far fewer boats went out on the Adriatic. And in the fish markets, something strange happened."
+   ],
+   [
+    20.76,
+    "It was the share of sharks that went up."
+   ],
+   [
+    26.41,
+    "A mathematician, Vito Volterra, did not know how many fish there were. But he could say how their number changes."
+   ],
+   [
+    34.67,
+    "Fish multiply. Sharks eat fish. And without fish, sharks starve."
+   ],
+   [
+    43.27,
+    "From these three sentences follows a wave. Many fish. Then many sharks. Then few fish. Then few sharks."
+   ],
+   [
+    54.17,
+    "Now send the boats out. They catch both. But the sharks also lose their food."
+   ],
+   [
+    60.29,
+    "The more fishing, the fewer sharks. And the more fish."
+   ],
+   [
+    67.71,
+    "A computer follows such a rule in steps. If they are too simple, the sharks grow and grow. And nothing in the rule says so."
+   ],
+   [
+    76.79,
+    "Look ahead before each step, and the loop closes."
+   ],
+   [
+    83.78,
+    "But some rules hide a trap. This is a tiny model of the weather. Two worlds, almost the same start. A millionth apart."
+   ],
+   [
+    92.45,
+    "For a while, they walk together. Then each goes its own way."
+   ],
+   [
+    97.04,
+    "Measure ten times as exactly. You gain hardly any time."
+   ],
+   [
+    105.27,
+    "And yet, both draw the same picture."
+   ],
+   [
+    112.16,
+    "The single day cannot be known."
+   ],
+   [
+    114.44,
+    "The climate can."
+   ]
+  ]
+ },
+ "nile": {
+  "t": "The river remembers",
+  "s": 113.0,
+  "date": "2026-12-29",
+  "sha": "97b72f134f1d9ecafe31b2299899f61c247e647a037244963370ab2457107075",
+  "src": [
+   "The Nile at Aswan: Cobb 1978, data set of statsmodels, public domain. Lines and fields are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "A river. And a hundred years of measurements."
+   ],
+   [
+    12.81,
+    "Each bar is one year of the Nile. A hundred numbers. That sounds like a lot."
+   ],
+   [
+    18.98,
+    "But a dry year is often followed by a dry one. The river seems to remember."
+   ],
+   [
+    27.77,
+    "So the second year tells you less that is new. And the third one, too."
+   ],
+   [
+    32.65,
+    "These hundred years are worth only about as much as 33."
+   ],
+   [
+    40.04,
+    "Or does it not remember at all? Perhaps something changed, just once. Around 1898."
+   ],
+   [
+    47.42,
+    "One number cannot tell these two stories apart. The picture can."
+   ],
+   [
+    55.04,
+    "Here are two lines that have nothing in common. Both just wander, step by step."
+   ],
+   [
+    61.43,
+    "The usual test says: related. And with such lines, it says so in 78 of a hundred cases."
+   ],
+   [
+    69.28,
+    "Look at the changes instead, and the nonsense is gone."
+   ],
+   [
+    76.58,
+    "Space remembers, too. Fertile ground comes in patches. Put a useless fertiliser on the left half, and the test is fooled every second time."
+   ],
+   [
+    87.18,
+    "Put it on every second square, and it hardly ever is."
+   ],
+   [
+    93.87,
+    "More numbers are not always more knowledge."
+   ],
+   [
+    96.76,
+    "Ask whether they tell you something new."
+   ]
+  ]
+ },
+ "pipes": {
+  "t": "Two pipes in one street",
+  "s": 118.29,
+  "date": "2026-12-29",
+  "sha": "f661b481a1cf42fe99fd0179c420b4e52f039018669855eba758071f7e479649",
+  "src": [
+   "Deaths in seven weeks: John Snow, On the Mode of Communication of Cholera, 1855. For each 10,000 houses. Scholarship and letters are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "London, 1854. Under this street run two water pipes."
+   ],
+   [
+    13.75,
+    "One belongs to a company that takes its water from the middle of the city. Where the sewage flows in. The other one takes it from further up the river."
+   ],
+   [
+    23.75,
+    "One house has this water, the next one has the other. The same air. The same street. And hardly anybody knew which one he had."
+   ],
+   [
+    35.12,
+    "Then cholera comes. The doctor John Snow goes from door to door, and counts."
+   ],
+   [
+    41.17,
+    "For each ten thousand houses: 38 deaths with the clean water. With the dirty one, 315."
+   ],
+   [
+    52.33,
+    "Nobody had planned this experiment. But one can look for others like it. A scholarship begins at 60 points."
+   ],
+   [
+    60.75,
+    "Who has 59, and who has 60? Almost chance. So look only close to the line. The step is the effect."
+   ],
+   [
+    72.31,
+    "Unless somebody has helped a little. Then count the people. Too few just below. Too many just above."
+   ],
+   [
+    82.08,
+    "Or a lot sends letters: come to the course. Not all obey. The letter moves 30 percent of the people."
+   ],
+   [
+    89.8,
+    "It raises the result by one and a half. So for those who were moved, the course brings five."
+   ],
+   [
+    98.87,
+    "Sometimes, the world has already done the experiment."
+   ],
+   [
+    102.29,
+    "One only has to notice it."
+   ]
+  ]
+ },
+ "street": {
+  "t": "The widest street",
+  "s": 99.67,
+  "date": "2026-12-29",
+  "sha": "f98f4a64d7990b508ecbbba7fbddfd98478ed3721255733a2affff1d12f51c26",
+  "src": [
+   "Points, streets and borders are calculated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.8,
+    "Two villages. And a border between them."
+   ],
+   [
+    12.68,
+    "There are countless lines that separate the two. Which one is the fairest?"
+   ],
+   [
+    19.92,
+    "Do not draw a line. Build a street. Make it wider, until it touches a house. Turn it, until it can grow again."
+   ],
+   [
+    28.48,
+    "In the end there is one widest street."
+   ],
+   [
+    34.74,
+    "And only three points hold it. Take all the others away. The street stays exactly where it is."
+   ],
+   [
+    44.53,
+    "But what if one village lies in the middle of the other? No straight street can separate them."
+   ],
+   [
+    51.32,
+    "So lift the ground. The further out, the higher. Now a flat sheet of glass goes between them."
+   ],
+   [
+    61.12,
+    "One has to say how far each point is felt. Not far enough, and every point gets its own little island."
+   ],
+   [
+    68.93,
+    "All is right that was learned. And of the new points, a third is wrong."
+   ],
+   [
+    74.31,
+    "Somewhere in between, the border finds its shape."
+   ],
+   [
+    80.87,
+    "It does not listen to everybody."
+   ],
+   [
+    83.14,
+    "It listens to those who stand closest."
+   ]
+  ]
+ },
+ "shadows": {
+  "t": "Shadows on the wall",
+  "s": 111.29,
+  "date": "2026-12-29",
+  "sha": "89ae92c40573de0c5215567f4c92bd3973fb9a9a3575fd282cb122336e027f0b",
+  "src": [
+   "Wines: Aeberhard and Forina, UCI Machine Learning Repository, CC BY 4.0. The rolled sheet is simulated by the program of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    2.0,
+    "Look at the shadow. What is it?"
+   ],
+   [
+    12.0,
+    "A table with many columns is a cloud with many directions. Nobody can see it. But one can turn it, and look at its shadow."
+   ],
+   [
+    20.98,
+    "From this side, you see nearly nothing. And from this one, nearly everything."
+   ],
+   [
+    29.82,
+    "Here are 178 wines. 13 things were measured in each of them. This is their widest shadow."
+   ],
+   [
+    38.21,
+    "Three heaps. They were made from three kinds of grapes. Nobody had told the calculation."
+   ],
+   [
+    47.5,
+    "But take care. Leave the numbers in their own units, and the first shadow keeps 99.8 percent."
+   ],
+   [
+    55.22,
+    "A dream? It is just one single column. The one with the largest numbers."
+   ],
+   [
+    63.95,
+    "And sometimes no shadow helps. This is a flat sheet of paper, rolled up. Every straight shadow lays its layers on top of each other."
+   ],
+   [
+    73.71,
+    "So do not look through the air. Walk along the paper, from neighbour to neighbour. And it unrolls."
+   ],
+   [
+    83.62,
+    "But a single wrong step, from one layer to the next, is a short cut. And everything collapses."
+   ],
+   [
+    92.99,
+    "A shadow does not lie."
+   ],
+   [
+    94.91,
+    "But ask from which side it was taken."
+   ]
+  ]
  }
 }

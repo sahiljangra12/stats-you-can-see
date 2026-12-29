@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 59 of 90 lessons are finished, at least two in each school. 31 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 64 of 90 lessons are finished, at least two in each school. 26 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -41,7 +41,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | m7 | Singular value decomposition | 3 | m6 | ready |
 | m8 | Calculus of one variable | 1 | m3 | ready |
 | m9 | Calculus of many variables | 2 | m5, m8 | ready |
-| m10 | Differential equations and mathematical models | 3 | m6, m8 | planned |
+| m10 | Differential equations and mathematical models | 3 | m6, m8 | ready |
 | m11 | Optimization | 3 | m9 | ready |
 | m12 | Information, entropy and KL divergence | 3 | s2, m8 | ready |
 
@@ -60,7 +60,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | s9 | Bias, variance and regularization | 3 | s8, m11 | ready |
 | s10 | Bayesian modelling and Monte Carlo | 4 | s6, s2 | ready |
 | s11 | Missing data and survival | 4 | s8 | ready |
-| s12 | Data in time and space | 4 | s8 | planned |
+| s12 | Data in time and space | 4 | s8 | ready |
 
 ### Scientific Research and Causal Inference
 
@@ -74,7 +74,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r6 | Potential outcomes | 3 | r5, s2 | ready |
 | r7 | Causal graphs: when controlling makes things worse | 3 | r4, s8 | ready |
 | r8 | Matching and propensity scores | 4 | r6, r7 | ready |
-| r9 | Accidents that work like experiments | 4 | r7 | planned |
+| r9 | Accidents that work like experiments | 4 | r7 | ready |
 | r10 | Before, after and elsewhere | 4 | r6, s8 | ready |
 | r11 | Robust, reproducible, ethical | 3 | r7 | planned |
 | r12 | Writing, review and funding | 2 | r2 | planned |
@@ -103,9 +103,9 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | d3 | Features and leaks | 2 | d2 | ready |
 | d4 | Learning from examples | 3 | d3, s9 | ready |
 | d5 | Trees, forests and boosting | 3 | d4 | ready |
-| d6 | Support vector machines | 4 | d4, m11 | planned |
+| d6 | Support vector machines | 4 | d4, m11 | ready |
 | d7 | Finding groups and strangers | 3 | d2, m5 | ready |
-| d8 | Fewer dimensions | 3 | m6, s9 | planned |
+| d8 | Fewer dimensions | 3 | m6, s9 | ready |
 | d9 | Choosing a model honestly | 3 | d4 | ready |
 | d10 | Is it right, and does it know when it is not? | 3 | d9, s2 | ready |
 | d11 | Forecasts and recommendations | 3 | d9, s12 | planned |
