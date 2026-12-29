@@ -706,5 +706,65 @@
  "a1_3": {
   "sha": "9e47a709514fdf7b60f98934b0a1edbd37ee11ca2d5bd1c5cbb76a836cccc995",
   "out": "is a bird, because it has feathers\nis a penguin, because it cannot fly and is a bird and swims\nlives in the south, because it is a penguin\n\nperfect play on both sides: a draw, after 5,478 positions\nX in a corner, O answers beside it: X wins\n"
+ },
+ "m10_1": {
+  "sha": "f49d4e8d7af06c2cbf60ad553543678ca7428bcf2fda75092fee258338741dcf",
+  "out": "after 30 minutes, exactly: 35.619 degrees\n\nstep, minutes    steps    answer     error\n           10        3    28.750    -6.869\n            5        6    32.458    -3.161\n            1       30    35.025    -0.594\n          0.5       60    35.324    -0.295\n          0.1      300    35.560    -0.059\n\nsteps of 50 minutes: [-85, 178, -216, 374, -512, 817]\n"
+ },
+ "m10_2": {
+  "sha": "f49d4e8d7af06c2cbf60ad553543678ca7428bcf2fda75092fee258338741dcf",
+  "out": "most sharks in      years 1 to 20    years 181 to 200\nsimple steps                20.3               213.8\nbetter steps                17.4                17.4\n\nfishing      fish    sharks    share of sharks        (means over 200 years)\n     0%      29.7      10.0              25.2%\n    10%      34.9       9.1              20.6%\n    20%      39.8       8.1              16.8%\n    30%      44.9       7.0              13.4%\n"
+ },
+ "m10_3": {
+  "sha": "f49d4e8d7af06c2cbf60ad553543678ca7428bcf2fda75092fee258338741dcf",
+  "out": "first error      good forecast until time\n      1e-01                    2.0\n      1e-02                    6.3\n      1e-03                    8.6\n      1e-04                   11.9\n      1e-05                   13.2\n      1e-06                   15.0\n      1e-07                   17.8\n      1e-08                   20.1\n      1e-09                   20.3\n\nspread of x: 7.9, share of the time on the right side: 50%\nspread of x: 7.9, share of the time on the right side: 49%\n"
+ },
+ "s12_1": {
+  "sha": "3895364700feef7d7af47dfa3431982b8ac6d9b51666133e0e24090c9798fe04",
+  "out": "The Nile at Aswan, 1871 to 1970: mean 919, standard deviation 169 (100 million cubic metres a year)\n\nyears apart    how alike\n          1         0.50  ####################\n          2         0.38  ###############\n          3         0.33  #############\n          5         0.23  #########\n         10         0.09  ####\n         20         0.11  #####\n\n100 years are worth only 33 independent ones.\nuncertainty of the mean: 16.9 if the years knew nothing of each other, 29.2 as they are\nuntil 1898: 1098   later: 850   how alike neighbours are within the two parts: 0.12 and 0.18\n"
+ },
+ "s12_2": {
+  "sha": "3895364700feef7d7af47dfa3431982b8ac6d9b51666133e0e24090c9798fe04",
+  "out": "memory    false alarms at 5%    typical size of the correlation\n     0               4.4%                       0.07\n   0.5              11.2%                       0.09\n   0.9              50.1%                       0.20\n     1              77.9%                       0.43\n\nthe same walks, but looking at the change from day to day: 4.3% false alarms, typically 0.07\n"
+ },
+ "s12_3": {
+  "sha": "3895364700feef7d7af47dfa3431982b8ac6d9b51666133e0e24090c9798fe04",
+  "out": "patches     how alike neighbours are     false alarms:   half and half    every second square\nnone                          -0.00                             4.7%                   4.8%\nsmall                          0.64                            53.5%                   7.7%\nlarge                          0.93                            74.7%                   0.0%\n\none field: 0.66. In 999 shuffled fields the largest value was 0.10\n"
+ },
+ "r9_1": {
+  "sha": "b0ef9d9494104424f24589c13acceca40bdfddf66b32d15d3e98471669f79c8f",
+  "out": "water from                 houses    deaths    per 10,000 houses\nSouthwark and Vauxhall     40,046     1,263                  315\nLambeth                    26,107        98                   38\nrest of London            256,423     1,422                   55\n\ndirty water: 8.4 times as many deaths. 95% interval 6.8 to 10.3\nwith the water of Lambeth, about 1,113 of the 1,263 would not have died\n"
+ },
+ "r9_2": {
+  "sha": "b0ef9d9494104424f24589c13acceca40bdfddf66b32d15d3e98471669f79c8f",
+  "out": "course against no course:          +11.88\nletter against no letter:          +1.53\nthe letter moves into the course:  30%\nso the course brings 1.53 / 0.30 = +5.12\n\npeople who obey    middle half of the answers in 1,000 studies of 1,000 people\n            80%          4.6 to 5.4\n            30%          3.9 to 6.0\n            10%          1.2 to 7.9\n             3%          0.0 to 16.5\n"
+ },
+ "r9_3": {
+  "sha": "b0ef9d9494104424f24589c13acceca40bdfddf66b32d15d3e98471669f79c8f",
+  "out": "all with against all without: +13.2\n\npoints from the line    people    jump    uncertainty\n              60        4,000      +4.2          0.2\n              20        2,415      +4.0          0.3\n              10        1,308      +3.3          0.4\n               5          672      +3.1          0.5\n               2          248      +2.9          0.9\n\nhonest marks: jump +3.3   people just below 201, just above 179\nlifted marks: jump +5.9   people just below 96, just above 382\n"
+ },
+ "d6_1": {
+  "sha": "55400d1ee64c01c86fbcac61cca54e9c32be365fcbefed3661bf871555e58dd2",
+  "out": "60 points, no mistakes: True\nwidth of the street: 1.069\npoints at the kerb: 3\nonly these 3, and all others thrown away: width 1.069\nthe best of 1,801 directions tried one by one: 1.069\n"
+ },
+ "d6_2": {
+  "sha": "55400d1ee64c01c86fbcac61cca54e9c32be365fcbefed3661bf871555e58dd2",
+  "out": "flat:                         66% right\nwith the height x² + y²:      100% right\nonly with likeness:           100% right, 11 points decide\n\nthe same number in two ways: lift both and multiply 25, or multiply and square 25\n"
+ },
+ "d6_3": {
+  "sha": "55400d1ee64c01c86fbcac61cca54e9c32be365fcbefed3661bf871555e58dd2",
+  "out": "how far a point is felt    cost of a mistake    right, learned    right, new    points that decide\n              3                      1               83%           85%              78\n              1                      1               89%           93%              59\n            0.5                      1               93%           96%              50\n            0.1                      1               97%           92%             128\n           0.03                      1               99%           67%             149\n            0.5                   0.01               88%           90%             150\n            0.5                    100               95%           94%              25\n            0.5                  10000               95%           91%              29\n"
+ },
+ "d8_1": {
+  "sha": "db950bc6a7aa7131459dd50311e6080fec4c8bc9a5d7a779640664281b9c0eca",
+  "out": "178 wines, 13 measurements\n\nshadow    keeps    together\n   1      36.2%     36.2%\n   2      19.2%     55.4%\n   3      11.1%     66.5%\n   4       7.1%     73.6%\n   5       6.6%     80.2%\n\nthe first shadow is mostly flavanoids, phenols, dilution\nvariety 1: centre of the 59 wines at (+2.3, +1.0)\nvariety 2: centre of the 71 wines at (-0.0, -1.6)\nvariety 3: centre of the 48 wines at (-2.7, +1.2)\nnearest centre in the two shadows = the right variety: 173 of 178\n"
+ },
+ "d8_2": {
+  "sha": "db950bc6a7aa7131459dd50311e6080fec4c8bc9a5d7a779640664281b9c0eca",
+  "out": "in the original units, the first shadow keeps 99.8%, and it is almost only proline (1.000)\nproline in grams, ash in milligrams:   99.7%, almost only ash\n\nshadow   wines   shuffled, highest 5%\n   1     36.2%        12.1%   more than luck\n   2     19.2%        10.9%   more than luck\n   3     11.1%        10.3%   more than luck\n   4      7.1%         9.5%   could be luck\n   5      6.6%         9.0%   could be luck\n"
+ },
+ "d8_3": {
+  "sha": "db950bc6a7aa7131459dd50311e6080fec4c8bc9a5d7a779640664281b9c0eca",
+  "out": "straight shadows: the first two keep 74%. Best agreement with the length of the sheet: 0.21\n\nneighbours    agreement with the length\n     6               1.00\n     8               0.76\n    12               0.20\n    30               0.10\n    60               0.11\n"
  }
 }

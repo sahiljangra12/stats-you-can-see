@@ -274,4 +274,32 @@ def eight():
     for i,c in enumerate("12345687"):
         x,y=108+i%3*62,33+i//3*62; hot=c in"78"; o+=[f'<rect x="{x}" y="{y}" width="58" height="58" rx="7" fill="{R if hot else B}" fill-opacity="{1 if hot else .8}"/>',text(x+29,y+41,c,W,34)]
     return o
-COVERS=dict(s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def fishes():
+    o=[]; P=lambda f,ph,A,y0:[(40+i*3.2,y0-A*math.sin(i*.105+ph)-A*.35*math.sin(2*(i*.105+ph))) for i in range(101)]
+    o+=[line(P(0,0,52,118),B,6),line(P(0,-1.25,34,158),R,6)]
+    for x,y,c,s in((158,58,B,1),(214,66,B,1),(330,60,B,1),(140,204,R,1.7),(280,206,R,1.7)):
+        o.append(f'<ellipse cx="{x}" cy="{y}" rx="{13*s}" ry="{6*s}" fill="{c}"/>'); o.append(f'<path d="M{x-11*s} {y}l{-9*s} {-6*s}v{12*s}z" fill="{c}"/>')
+    return o
+def rivers():
+    import random; r=random.Random(5); o=[]; v=0; Y=[]
+    for i in range(60): v=.82*v+r.gauss(0,1); Y.append(v)
+    m=sum(Y)/60; o.append(f'<rect x="40" y="99" width="320" height="52" fill="{G}" fill-opacity=".28"/>'); o.append(f'<rect x="40" y="115" width="320" height="20" fill="{R}" fill-opacity=".55"/>')
+    return o+[line([(40+i*5.42,125-(y-m)*21) for i,y in enumerate(Y)],B,4.5)]
+def pipes():
+    o=[f'<rect x="{62+i*49}" y="{62}" width="38" height="78" rx="3" fill="{S}" fill-opacity=".8"/>' for i in range(6)]
+    for i in range(6): x=81+i*49; c=(R,B,B,R,B,R)[i]; o+=[line([(x,140),(x,186 if c==R else 212)],c,5)]+[f'<rect x="{x-11+k*13}" y="{76+q*22}" width="9" height="12" fill="{c}" fill-opacity=".9"/>' for k in(0,1) for q in(0,1)]
+    return o+[line([(38,186),(362,186)],R,9),line([(38,212),(362,212)],B,9)]
+def road():
+    import random; r=random.Random(8); o=[f'<path d="M112 238L236 10L292 10L168 238z" fill="{K}" fill-opacity=".55"/>',line([(140,238),(264,10)],W,3)]; f=lambda x,y:(x-140)*228+(y-238)*124
+    for i in range(60):
+        x,y=r.uniform(30,370),r.uniform(22,228); d=(228*(x-140)+124*(y-238))/259.5
+        if abs(d)>34: o.append(dot(x,y,6.5,G if d>0 else B,.9))
+    n=(228/259.5,124/259.5)
+    for t,sg in((.22,-1),(.7,-1),(.48,1)): x,y=140+124*t,238-228*t; o+=[dot(x+sg*n[0]*25.5,y+sg*n[1]*25.5,10,W),dot(x+sg*n[0]*25.5,y+sg*n[1]*25.5,7,G if sg>0 else B)]
+    return o
+def shades():
+    import random; r=random.Random(3); o=[f'<path d="M40 214L150 160L360 160L250 214z" fill="{S}" fill-opacity=".6"/>']
+    for c,x,y,h in((B,120,196,70),(G,205,178,104),(R,275,190,52)):
+        for _ in range(16): a,b,e=r.gauss(0,15),r.gauss(0,5),r.gauss(0,15); o+=[f'<ellipse cx="{x+a:.1f}" cy="{y+b:.1f}" rx="5" ry="2.2" fill="{c}" fill-opacity=".55"/>',line([(x+a,y+b),(x+a,y-h+e-10)],c,.7),dot(x+a,y-h+e-10,5.5,c)]
+    return o
+COVERS=dict(m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
