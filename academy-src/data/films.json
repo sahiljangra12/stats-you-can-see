@@ -5992,5 +5992,279 @@
     "The farmer knows hers."
    ]
   ]
+ },
+ "software": {
+  "t": "The second of September",
+  "s": 98.88,
+  "date": "2026-12-30",
+  "sha": "008bba98d2a32f8bb230cfa71d6616baab9e8c84d5d2d015c5082cb5f00b27ab",
+  "src": [
+   "Penguins: Palmer Station, Gorman and others 2014, CC0. The rules were rebuilt from the manuals.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A gene is called SEPT2. A spreadsheet opens the list. And now it is a day in autumn."
+   ],
+   [
+    15.25,
+    "Ten numbers. Where does the upper quarter begin? One program says 19. The next one 21. The third one 24."
+   ],
+   [
+    24.11,
+    "None of them is wrong. The place lies between two numbers. And they have agreed on different things."
+   ],
+   [
+    33.62,
+    "Who is older than sixty-five? One person has not told her age. For one program, she is not there. For another one, a gap is larger than any number. And she is counted."
+   ],
+   [
+    48.67,
+    "How much does the island explain about the weight of a penguin? Ask for the island first, and it is enormous. Ask for the species first, and nothing is left."
+   ],
+   [
+    59.26,
+    "The same data. The same model. Only the order of the questions has changed."
+   ],
+   [
+    67.75,
+    "Fifteen cells. We open the file, and save it again. We have not changed anything."
+   ],
+   [
+    73.69,
+    "But the program has. Eleven of them. Without a word."
+   ],
+   [
+    80.49,
+    "The program knows what you have typed."
+   ],
+   [
+    83.0,
+    "Only you know what you meant."
+   ]
+  ],
+  "own": true
+ },
+ "storage": {
+  "t": "Along or across",
+  "s": 99.25,
+  "date": "2026-12-30",
+  "sha": "bcb8a4c002d516b9a5425a2ff71f9111d1d8e170d04470da9c1922cf8971536d",
+  "src": [
+   "Diamonds: from the R package ggplot2. The shop is simulated. Bytes are counted by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A company knows a thousand things. But can anybody find them?"
+   ],
+   [
+    13.29,
+    "In the middle stand the events. Who, where, when, how much. Around them, a few short lists that say what it means."
+   ],
+   [
+    21.1,
+    "So one can ask tomorrow what nobody has thought of today."
+   ],
+   [
+    28.04,
+    "Now the same table, twice. Once stored in rows. Once in columns. The question needs only two of ten columns."
+   ],
+   [
+    36.61,
+    "In rows, everything has to be read. In columns, only a quarter. And packed, one twentieth."
+   ],
+   [
+    46.29,
+    "Why does a column pack so well? Because similar things lie side by side. Thirteen thousand changes. Now sort it. And only five entries are left."
+   ],
+   [
+    59.75,
+    "But what if two people change the same file, in the same minute? Without a check, both versions count. Nearly everything is there twice."
+   ],
+   [
+    69.05,
+    "So put a book beside the lake. Only what is written in it counts. The second one is told: look again. And then it is right."
+   ],
+   [
+    80.08,
+    "A cellar full of boxes is not knowledge."
+   ],
+   [
+    83.05,
+    "Knowledge is a book that says where."
+   ]
+  ],
+  "own": true
+ },
+ "containers": {
+  "t": "Send the kitchen",
+  "s": 98.21,
+  "date": "2026-12-30",
+  "sha": "52945703affce1c24d2e3a11863a0be3875c1b7401edce551b4572871210605d",
+  "src": [
+   "The versions, times and requests are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Once, ships were loaded sack by sack. Then somebody had the idea of a box."
+   ],
+   [
+    14.46,
+    "The same program. The same four numbers. In January, it stops. In September, the result is six. In November, it is four and a half."
+   ],
+   [
+    24.51,
+    "Nobody has changed a line. Only something underneath has got a new version."
+   ],
+   [
+    32.96,
+    "So one packs the whole kitchen into a box. Layer by layer. What has not changed is not baked again."
+   ],
+   [
+    40.4,
+    "If the program lies on top, a small change takes three seconds. If it lies at the bottom, four minutes."
+   ],
+   [
+    50.62,
+    "And how busy may a server be? Half busy, and you wait as long as you are served. Ninety percent, and it is nine times as long. Then it tips over."
+   ],
+   [
+    63.25,
+    "So one does not give orders. One gives a goal. Keep them sixty percent busy. The crowd comes, and more servers start."
+   ],
+   [
+    72.04,
+    "Six of them fail. Nobody is called. A minute later, they are back."
+   ],
+   [
+    80.12,
+    "Do not say: it works on my machine."
+   ],
+   [
+    82.84,
+    "Send the machine."
+   ]
+  ],
+  "own": true
+ },
+ "policy": {
+  "t": "Yes, no, or nothing",
+  "s": 107.21,
+  "date": "2026-12-30",
+  "sha": "39dee5ab56cc37bfecbac672bd56a2d94386c09dd442b13444f9dc76b26574f4",
+  "src": [
+   "Organ donors: Kessler and Roth 2014, from the collection causaldata. Markets and rules are simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "Every morning the rooster crows. And then the sun rises. Did he do it?"
+   ],
+   [
+    13.62,
+    "California changed a question. Do you want to donate your organs? Until then, one could leave the box empty. Now everybody has to say yes, or no."
+   ],
+   [
+    24.64,
+    "In California, the share falls a little. In twenty-six other states, it rises in the same time. The difference: minus two points."
+   ],
+   [
+    37.04,
+    "Is that a lot? Let us act as if each of the others had made the law. None of them has."
+   ],
+   [
+    43.13,
+    "California is only third from below. Chance alone does this quite often. But the hoped-for rise has not come."
+   ],
+   [
+    53.88,
+    "A man writes to five hundred people: the price will rise. And to another five hundred: it will fall. Then he writes only to those for whom he was right. Again. And again."
+   ],
+   [
+    65.7,
+    "After nine days, two people are left. And they take him for a genius."
+   ],
+   [
+    73.71,
+    "A thousand rules for the stock exchange. All of them throw coins. The best one has won 63 percent in a year."
+   ],
+   [
+    82.23,
+    "And in the next year? Luck does not stay."
+   ],
+   [
+    88.45,
+    "Do not only ask how good the best one is."
+   ],
+   [
+    91.21,
+    "Ask: the best of how many?"
+   ]
+  ],
+  "own": true
+ },
+ "answering": {
+  "t": "What do you owe them?",
+  "s": 94.08,
+  "date": "2026-12-30",
+  "sha": "17a964a8c4947f84f84d08932550c13fab91b56c7fcaa88f4a1922836534e9ef",
+  "src": [
+   "The pill warning of 1995: Gigerenzer and others 2007. Meetings and river: simulated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "You have found something. Now others will have to live with it."
+   ],
+   [
+    12.75,
+    "In 1995, a warning went through the news. This pill doubles the risk. It was true. And many women stopped taking it, in fear."
+   ],
+   [
+    22.72,
+    "One sentence was missing. From one, to two, in seven thousand."
+   ],
+   [
+    30.67,
+    "Nine people decide. Each of them is right in 65 of a hundred cases. The boss speaks first, and most of them agree. The group is right in 65. Exactly like one person alone."
+   ],
+   [
+    44.7,
+    "Now let everybody write it down first. And it is 83."
+   ],
+   [
+    52.21,
+    "A dam. Nine hundred people gain a little. A hundred lose a lot. On average, it is a gain."
+   ],
+   [
+    59.13,
+    "But nobody lives on average. Pay the hundred, and nobody loses."
+   ],
+   [
+    66.96,
+    "Look ahead. Look at yourself. Ask the others, before it is decided. And be ready to change it."
+   ],
+   [
+    76.03,
+    "Who has to live with your result?"
+   ],
+   [
+    78.21,
+    "And has anybody asked them?"
+   ]
+  ],
+  "own": true
  }
 }

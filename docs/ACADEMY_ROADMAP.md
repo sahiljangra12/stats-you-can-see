@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 79 of 90 lessons are finished, at least two in each school. 11 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 84 of 90 lessons are finished, at least two in each school. 6 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -84,7 +84,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | No. | Lesson | Level | Needs | Status |
 |---|---|---|---|---|
 | c1 | Thinking in steps, with Python | 1 |  | ready |
-| c2 | One analysis, six tools | 2 | c1, s1 | planned |
+| c2 | One analysis, six tools | 2 | c1, s1 | ready |
 | c3 | SQL and reshaping data | 1 | c1 | ready |
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | ready |
 | c5 | Building with objects and functions | 3 | c4 | planned |
@@ -132,12 +132,12 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | e1 | Tables that do not contradict themselves | 2 | c3 | ready |
 | e2 | Inside a database | 3 | e1, c4 | ready |
-| e3 | Warehouses, lakes and lakehouses | 3 | e1 | planned |
+| e3 | Warehouses, lakes and lakehouses | 3 | e1 | ready |
 | e4 | Pipelines | 3 | e3, c9 | planned |
 | e5 | One job, a thousand machines | 4 | e2 | ready |
 | e6 | Data that never stops | 4 | e5 | ready |
 | e7 | Data people can rely on | 3 | e4 | ready |
-| e8 | Services, containers, cloud | 3 | c9 | planned |
+| e8 | Services, containers, cloud | 3 | c9 | ready |
 | e9 | Designing for failure | 4 | e8, e5 | planned |
 | e10 | Models in production | 4 | e9, d12 | planned |
 
@@ -148,7 +148,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | p1 | Climate, environment and energy | 3 | s12, r7 | ready |
 | p2 | Health and disease | 3 | r7, s11 | ready |
 | p3 | Bioinformatics | 4 | d8, s7 | planned |
-| p4 | Economics, policy, finance and business | 3 | r10 | planned |
+| p4 | Economics, policy, finance and business | 3 | r10 | ready |
 | p5 | Maps, land and food | 3 | s12 | ready |
 | p6 | People and schools | 3 | r6 | ready |
 
@@ -161,4 +161,4 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | t3 | How we fool ourselves | 1 | t2 | ready |
 | t4 | How knowledge changes | 2 | t2 | ready |
 | t5 | Having ideas worth testing | 2 | t1 | ready |
-| t6 | Explaining, leading, answering for it | 2 | t4 | planned |
+| t6 | Explaining, leading, answering for it | 2 | t4 | ready |

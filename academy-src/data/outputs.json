@@ -946,5 +946,65 @@
  "p5_3": {
   "sha": "766e1c3b3e9c98577b17211749cb4390e4ea9be65c972ecd21e94839bfdecefd",
   "out": "how much of the differences does the map explain?\n\n                              tested at places drawn by lot    tested on strips that it has never seen\nposition                                      70%                                    39%\nposition and brightness                       66%                                    35%\nbrightness alone                              18%                                     4%\n\nseven metres further, corn differs by 2.2 on average. Between low ground and hilltop: 17.8\n"
+ },
+ "c2_1": {
+  "sha": "8b4a16a1b1f01d1ea3acda6ed144365f83f67734508ca32fecfc734360252a3b",
+  "out": "                                       lower quarter    upper quarter\nR, Julia, pandas, Excel QUARTILE.INC            5.00            19.00\nSPSS, Excel QUARTILE.EXC                        4.50            24.25\nStata (summarize), SAS                          5.00            21.00\n\nspread, divided by n - 1 (R, Stata, SPSS, pandas): 16.985     divided by n (NumPy): 16.114\n\nrounding 0.5 1.5 2.5 3.5 \n   to the even one (R, Python, Julia):  0 2 2 4 \n   upwards (Excel, Stata, SPSS):        1 2 3 4\n\nolder than 65:  Python, SPSS: 2     Stata, where a gap counts as larger than any number: 3\n"
+ },
+ "c2_2": {
+  "sha": "8b4a16a1b1f01d1ea3acda6ed144365f83f67734508ca32fecfc734360252a3b",
+  "out": "333 penguins, model: weight ~ island + species + sex\n\n                                          F for island    F for species    F for sex\none after the other, island first (R)            415.3            304.8        368.0\none after the other, species first (R)             0.0            720.1        368.0\neach one as the last (SPSS, Stata)                 0.1            301.1        368.0\n\nlife expectancy, Oceania (2) against Europe (30):  equal spreads assumed (Stata): t = 1.43     not assumed (R): t = 4.10\n"
+ },
+ "c2_3": {
+  "sha": "8b4a16a1b1f01d1ea3acda6ed144365f83f67734508ca32fecfc734360252a3b",
+  "out": "                 SEPT2  ->  2-Sep\n                 00713  ->  713\n                MARCH1  ->  1-Mar\n                   1E5  ->  100000\n   9007199254740993123  ->  9007199254740990000\n                   3-4  ->  4-Mar\n         0012345678905  ->  12345678905\n                  DEC1  ->  1-Dec\n                  2E10  ->  20000000000\n                 10/12  ->  12-Oct\n   1234567890123456789  ->  1234567890123450000\n\n11 of 15 cells have changed. No warning, no message, and the file still looks fine.\ncan one get back what was there? False\nread as text and only then converted by hand: True\n"
+ },
+ "e3_1": {
+  "sha": "a8675849a35e61b91768af0ef0dc1a20fca30436fe6a985931f49e0cc6f73eca",
+  "out": "Question 1: how much did each kind bring in each country?\n\n   Austria    house    109,308 euro from 2,710 sales\n   Austria    paper     59,339 euro from 2,776 sales\n   Austria    food      12,929 euro from 2,654 sales\n   France     house    109,180 euro from 2,695 sales\n   France     paper     55,517 euro from 2,609 sales\n   France     food      13,164 euro from 2,639 sales\n   Portugal   house     53,672 euro from 1,306 sales\n   Portugal   paper     29,000 euro from 1,309 sales\n   Portugal   food       6,720 euro from 1,302 sales\n\nQuestion 2, which nobody had thought of: is Saturday stronger? (0 = Monday)\n\n   0: 63,925 1: 66,304 2: 62,440 3: 64,337 4: 64,062 5: 61,848 6: 65,913\n\nletters for names and towns:  written beside every sale 393,252     written once 107\n"
+ },
+ "e3_2": {
+  "sha": "a8675849a35e61b91768af0ef0dc1a20fca30436fe6a985931f49e0cc6f73eca",
+  "out": "20,000 diamonds, 10 columns\n\nquestion: mean price of each cut. It needs 2 of the 10 columns\n   rows:                955,263 bytes have to be read\n   columns:             245,651\n   columns, packed:      51,144\n\nand one single diamond, with everything about it: rows 1 place, columns 10 places\n\npacked, in bytes     as in the file    sorted by cut, colour, clarity\ncut                           7,534                                46\ncolor                         7,514                                98\nclarity                       7,532                               671\nprice                        43,610                            57,517\n\nthe column cut, as “so many times the same”: 13,095 entries. After sorting: 5\n"
+ },
+ "e3_3": {
+  "sha": "a8675849a35e61b91768af0ef0dc1a20fca30436fe6a985931f49e0cc6f73eca",
+  "out": "without a check           rows at the end: 395     right would be 295     Ben needed 1 try\nwith a check in the log   rows at the end: 295     right would be 295     Ben needed 2 tries\n\nall files in the folder, without a log: 485 rows. Old and new ones, side by side\n\nthe log can also go back:\n   state 0: a, b, c      300 rows\n   state 1: b, c, a2     290 rows\n   state 2: b, c, a3     295 rows\n\n1,000 jobs that break off somewhere: half a result is visible in 877 cases, with a log in 0\n"
+ },
+ "e8_1": {
+  "sha": "56856a3afb084f5a5f4779eabace95bdc86ab142b5a14afd55b1e1a3cdd9ae61",
+  "out": "The same program, the same data [4, 8, nothing, 6]. Only the day of the installation differs.\n\nAda, January           plot 1.0, numbers 1.0      stops with an error\nBen, June              plot 1.1, numbers 1.1      stops with an error\nCem, September         plot 2.0, numbers 2.0      6.00\nthe server, November   plot 2.0, numbers 2.1      4.50\n\nlock file from Cem: plot 2.0, numbers 2.0\nthe server, November   plot 2.0, numbers 2.0      6.00\nin two years           plot 2.0, numbers 2.0      6.00\n"
+ },
+ "e8_2": {
+  "sha": "56856a3afb084f5a5f4779eabace95bdc86ab142b5a14afd55b1e1a3cdd9ae61",
+  "out": "working day: twenty small changes of the program, and one of the packages\n\norder of the layers                          first time    a small change    whole day    sent\nwhat changes often comes last                   283 s               3 s         5 min    1.2 GB\nthe program comes first                         283 s             243 s        85 min   25.2 GB\n\ntwelve services on the same ground: 15.4 GB if each is stored on its own, 1.29 GB in layers\none more space changes the name: 16501cde0810  22d5fdd446b7\n"
+ },
+ "e8_3": {
+  "sha": "56856a3afb084f5a5f4779eabace95bdc86ab142b5a14afd55b1e1a3cdd9ae61",
+  "out": "how busy    waiting, one server    one in twenty waits longer than    four servers, equally busy\n    30%                  42 ms                         252 ms                         2 ms\n    50%                  99 ms                         458 ms                         9 ms\n    80%                 401 ms                        1411 ms                        79 ms\n    90%                 937 ms                        3014 ms                       194 ms\n    95%                1528 ms                        4666 ms                       553 ms\n\nminute    requests a second    servers    busy\n     0                20             4       50%\n     1                20             4       50%\n     2                25             4       62%\n     3                60             5      100%\n     4               120            10      100%\n     5               120            14       86%   six have just failed\n     6               118            20       59%\n     7                60            20       30%\n     8                30            10       30%\n     9                20             5       40%\n"
+ },
+ "p4_1": {
+  "sha": "836f82f533646a148870bacf8b2095fa30e2e171bca79fe0782cba16b26e93e6",
+  "out": "share of people who are registered as organ donors, %\n\n                        2010/4     2011/1     2011/2     2011/3     2011/4     2012/1\nCalifornia                 26.7      27.3      27.4      26.4      26.1      26.4\n26 other states            44.4      44.2      44.9      46.0      45.6      46.1\n\nCalifornia, after minus before:       -0.85 points\nthe others, after minus before:       +1.39\ndifference of the differences:        -2.25\n\nCalifornia against the others, after: -19.6. But that was already so before: -17.4\n"
+ },
+ "p4_2": {
+  "sha": "836f82f533646a148870bacf8b2095fa30e2e171bca79fe0782cba16b26e93e6",
+  "out": "the most negative ones, and the most positive ones:\n\n   New Hampshire -4.7   South Carolina -2.6   California -2.2   Wyoming -1.9   Colorado -1.6\n   Florida +1.4   Virginia +2.1   District of Columbia +6.7   Michigan +12.5\n\nCalifornia is number 3 of 27 from below. 5 of 27 are at least as far from zero\nagainst the middle state in place of the mean: -1.60\nwithout Michigan, where it rose by 13 points: -1.77\n\nbefore the law, quarter 1 to quarter 3:  California +0.8, the others +0.5\n"
+ },
+ "p4_3": {
+  "sha": "836f82f533646a148870bacf8b2095fa30e2e171bca79fe0782cba16b26e93e6",
+  "out": "first year, chosen from so many rules    the best one won    the same rule in the second year\n                       1                        -1%                          -0%\n                      10                       +28%                          -2%\n                     100                       +49%                          +7%\n                   1,000                       +63%                         +11%\n\nthe best of all: +63% in the first year. t = 3.2. In the second year: +11%\nand it changed its mind 116 times. At 0.1% each time, +63% becomes +45%\n"
+ },
+ "t6_1": {
+  "sha": "9793ac41c7538bcd7b1e0b477a410b844c826ed10248d7ee175f2deddede8cfc",
+  "out": "BCG vaccine against tuberculosis, Hart & Sutherland, 1977, Great Britain. Four true sentences:\n   76% fewer cases\n   1.47 points fewer\n   4.6 instead of 19.3 of a thousand people fall ill\n   68 people have to be treated so that one is spared\n\nan invented remedy, the same four sentences:\n   50% fewer cases\n   0.02 points fewer\n   0.2 instead of 0.4 of a thousand people fall ill\n   5000 people have to be treated so that one is spared\n\nversion A: 24.0 words in a sentence, 50% long words\nversion B:  6.2 words in a sentence, 0% long words\n"
+ },
+ "t6_2": {
+  "sha": "9793ac41c7538bcd7b1e0b477a410b844c826ed10248d7ee175f2deddede8cfc",
+  "out": "way of deciding                                      right    all of one opinion\none of them alone                                    65.2%\nall write it down first, then the majority           83.0%             2%\none after the other, half of them join in            80.2%            12%\none after the other, everybody joins in              77.2%            55%\nthe boss speaks first, and 70% agree with him        65.0%            33%\n\npeople    right, if all write first\n     1                  65%\n     3                  72%\n     9                  83%\n    25                  94%\n   101                 100%\n"
+ },
+ "t6_3": {
+  "sha": "9793ac41c7538bcd7b1e0b477a410b844c826ed10248d7ee175f2deddede8cfc",
+  "out": "plan                              mean    the worst off    lose something    the one in the middle    losses count twice\nleave it as it is                    0                0                 0                        0                     0\ndam                                120            -1500               100                      300                   -30\nsmall weirs                         84                0                 0                      120                    84\ndam, and the hundred are paid      115               25                 0                      125                   115\n\nbest plan, if one looks at\n   the mean                   dam\n   the worst off              dam, and the hundred are paid\n   how many lose, then mean   dam, and the hundred are paid\n   the one in the middle      dam\n   losses counted twice       dam, and the hundred are paid\n\nchance that it breaks    dam, mean    for the hundred below\n               0%              120                -1500\n               1%              100                -1700\n               5%               20                -2500\n              10%              -80                -3500\n"
  }
 }

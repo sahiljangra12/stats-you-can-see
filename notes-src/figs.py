@@ -504,7 +504,7 @@ def _(a):
     k=[0,1,2,3,5,7]; a.plot(k,[4.21,3.35,2.54,1.90,1.15,.65],color=B,lw=2.4,marker="o",ms=5); a.plot(k,[4.27,3.35,2.59,2.14,2.09,2.31],color=C,lw=2.4,marker="o",ms=5); a.text(7.12,.65,"in the book",color=B,weight="bold",va="center"); a.text(7.12,2.31,"new pages",color=C,weight="bold",va="center"); a.set_xlim(-.2,8.4); a.set_ylim(0,4.7); a.set_xticks(k); bare(a,"characters it looks back","bits a character",True)
 def _less(c,k):
     """runs the programs 1 to k of a lesson, for a figure"""
-    import io,contextlib,os; o=os.getcwd(); ns={}; os.chdir(DATA)
+    import io,contextlib,os,tempfile; o=os.getcwd(); ns={}; w=tempfile.mkdtemp(); [os.symlink(p,w+"/"+p.name) for p in [*DATA.iterdir(),DATA.parent/"r/penguins.csv",DATA.parent/"episode-1/diamonds.csv",DATA.parent/"python/gapminder.csv"]]; os.chdir(w)
     try:
         with contextlib.redirect_stdout(io.StringIO()): [exec(compile((DATA.parents[1]/f"academy-src/content/code/{c}_{q}.py").read_text(),c,"exec"),ns) for q in range(1,k+1)]
     finally: os.chdir(o)
@@ -546,6 +546,32 @@ def _(a):
 @fig("land",w=6.2,h=2.6)
 def _(a):
     import pandas as pd; d=pd.read_csv(DATA/"corn.csv"); d=d[d.year==1999]; a.scatter(d.east,d.north,c=d.corn,cmap="YlGn",vmin=35,vmax=85,s=9,lw=0); a.set_aspect("equal"); a.axis("off")
+@fig("software",h=2.2)
+def _(a):
+    x=np.array([2,3,5,5,8,9,13,21,34,55.]); R=[("R, Excel INC","linear"),("SPSS","weibull"),("Stata, SAS","averaged_inverted_cdf"),("SQL","inverted_cdf"),("recommended 1996","median_unbiased")]; a.scatter(x,[5]*10,s=26,color=INK,zorder=3); a.axhline(5,color=MUT,lw=1)
+    for i,(n,m) in enumerate(R): v=np.quantile(x,.75,method=m); a.plot([v,v],[4-i-.3,4-i+.3],color=[B,C,Y,B,C][i],lw=4); a.text(v+1.2,4-i-.12,f"{n}: {v:.1f}",fontsize=8.5)
+    a.set_yticks([]); a.set_xlim(0,57); a.set_ylim(-.6,5.5); bare(a,"","",False)
+@fig("storage",h=2.0)
+def _(a):
+    n=_less("e3",2); v=[sum(n["size"].values()),n["size"]["cut"]+n["size"]["price"],n["small"]["cut"][0]+n["small"]["price"][0]]; a.barh([2,1,0],[q/1000 for q in v],color=[C,Y,B],height=.62); [a.text(q/1000+12,2-i,f"{q:,}",va="center",weight="bold") for i,q in enumerate(v)]; a.set_yticks([2,1,0],["rows","columns","columns, packed"]); a.set_xlim(0,1100); bare(a,"thousand bytes to read","",False)
+@fig("containers",h=2.4)
+def _(a):
+    r=np.linspace(0,.955,300); a.plot(r*100,r/(1-r),color=B,lw=2.8); a.scatter([50,90,95],[1,9,19],s=40,color=C,zorder=4); [a.text(p-2,w+.5,s,color=C,weight="bold",ha="right") for p,w,s in((50,1,"once"),(90,9,"9 times"),(95,19,"19 times"))]; a.set_xlim(0,100); a.set_ylim(0,21); bare(a,"busy, %","wait / work",True)
+@fig("policy",h=2.4)
+def _(a):
+    E=_less("p4",2)["E"]; a.bar(range(27),E.values,color=[C if s=="California" else B for s in E.index],width=.72); a.axhline(0,color=INK,lw=1); i=list(E.index).index("California"); a.annotate("California",(i,E.iloc[i]),(i+2.6,-4.4),color=C,weight="bold",arrowprops=dict(arrowstyle="-",color=C)); a.set_xticks([]); bare(a,"27 states","points",True)
+@fig("answering",h=2.4)
+def _(a):
+    from math import comb; g=range(1,26,2); a.plot(g,[100*sum(comb(n,k)*.65**k*.35**(n-k) for k in range(n//2+1,n+1)) for n in g],color=B,lw=2.6,marker="o",ms=4)
+    def j(n):
+        S={0:1.}
+        for _ in range(n):
+            Z={}
+            for l,q in S.items():
+                for d,u in((1,.65),(-1,.35)): u=(1. if (d>0)==(l>0) else 0.) if abs(l)>=2 else u; Z[l+d]=Z.get(l+d,0)+q*u
+            S=Z
+        return 100*sum(q for l,q in S.items() if l>0)
+    a.plot(g,[j(n) for n in g],color=C,lw=2.6,marker="o",ms=4); a.text(12,95,"all write first",color=B,weight="bold",ha="right"); a.text(25,72,"they join in",color=C,weight="bold",ha="right"); a.set_ylim(60,100); a.set_xlim(0,26); bare(a,"people","right, %",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)
