@@ -269,3 +269,63 @@ discover=r'''
 <h2>Your own investigation</h2>
 <ol><li>Look for a news item “gene for … discovered”. How many people were examined? Has it been repeated?</li><li>Whom would you ask before your own genes are read? They tell something about your brothers and sisters, too.</li><li>Take a data set with many columns. Shuffle the answer and run your whole analysis once more. What comes out?</li></ol>''',
 papers=["khan2001","tibshirani2002","venet2011"],film=F("A library in each cell"),quiz="")
+
+L["e10"]=dict(
+lead="The model is finished, there was cake, everybody has gone home. In a year it will be wrong. How does one notice?",
+data=[],
+understand=r'''
+<h2>A garden, not a statue</h2>
+<p>A statue is finished when it is finished. A garden is never finished. If you leave it alone for one summer, you do not find it as you left it. Nobody has done anything to it. That is just why.</p>
+<p>A model is a garden. It has learned from yesterday, and it is asked about tomorrow. Between the two the world goes on: roads are built, prices rise, people change their habits. The model does not notice any of this. It gives the <b>same answers with the same confidence</b>.</p>
+[[sim:launch]]
+<h2>Two kitchens</h2>
+<p>There is a second way to become wrong, and it happens on the first day. In the laboratory a researcher cooks with the good scales. In the restaurant somebody else cooks from the same recipe, with a cup in place of the scales. The program that <b>learns</b> and the program that <b>answers</b> are often two programs, written by two teams. If they calculate the same thing in different ways, the best model is worth nothing.</p>
+<h2>One in twenty first</h2>
+<p>Miners used to take a small bird with them, a canary. It noticed bad air before the people did. When a new model comes, one does not give it to everybody. One gives it to <b>one in twenty</b> and looks. If something goes wrong, it goes wrong for few, and one can go back.</p>
+<h2>Three things people get wrong</h2>
+[[mis:The model is good, we have tested it.||On the day of the test. What is the date today?
+A new model every week, by itself, then nothing can happen.||Then it also learns by itself from a week with wrong numbers.
+It is better on average, so out with it.||Look at whom it has become worse for.]]''',
+master=r'''
+<h2>In the laboratory and at the counter</h2>
+[[code:e10_1||The same recipe, two kitchens]]
+<p>An app says how many minutes the food will take. In the laboratory it is 2.0 minutes off on average. At the counter it is <b>9.7</b>. The model is the same, to the last digit.</p>
+<p>Three small things are to blame. The distance comes in <b>miles</b>, but the model has learned with kilometres. The clock is one hour behind. And the third one is the meanest: in the laboratory one counted <b>all orders of the hour</b>. At the counter one only knows those up to now. The model had learned with a number from the future.</p>
+<p>If the miles are put right, 4.9 minutes are left. Putting the clock right changes nothing, because the number of orders says nearly the same. The rest only goes away if one learns anew, with what one <b>really knows at that moment</b>: 2.3.</p>
+<p>The last line is the remedy, and it takes ten minutes. Send the same 200 orders through both kitchens and compare the numbers. The distance agrees in 0%, the orders in 6%. No statistics are needed to see this.</p>
+<h2>A year</h2>
+[[code:e10_2||Who looks after it?]]
+[[eq:\text{train anew, if}\quad\bar e_{\text{this week}}>1.25\cdot\bar e_{\text{launch}}||Compare the mistake of this week with that of the first day. If it is more than a quarter larger, a new model is made.]]
+<p>If nobody looks, the mistake grows from 1.9 to <b>13.2</b> minutes in a year. That was to be expected. The next lines are more interesting. A new model <b>every week</b> is off by 3.3 minutes on average. That is no better than one every thirteen weeks! How can that be?</p>
+<p>In week 41 a clock ran wrong, and all times in the table were three times too long. The weekly model learned this obediently. Its worst week, 11.3, comes from there, and not from the closed bridge. The last line has <b>two gates</b>: data that look strange do not get in, and a new model does not get out if it is not better than the old one. It trains 10 times in place of 52, and with 2.5 minutes it is the best.</p>
+<h2>How does it answer?</h2>
+<ul><li><b>In advance, at night,</b> for everybody. Cheap and quick to look up, but from yesterday.</li><li><b>When asked.</b> Fresh, but somebody is waiting.</li><li><b>In small groups.</b> A graphics card calculates eight questions nearly as quickly as one. So one collects for a few thousandths of a second and then sends them off together.</li></ul>
+<h2>What you must believe</h2>
+<ul><li><b>The truth arrives some day.</b> Whether the food was late, one knows after an hour. Whether a loan is paid back, after years. Until then one can only watch what goes in.</li><li><b>Somebody is responsible.</b> An alarm that nobody reads is decoration.</li></ul>
+<h2>Exercises</h2>
+[[ex:One answer takes 50 ms, eight together take 120 ms. How many answers a second, one by one and in groups?||20 one by one. 8/0.12 = 67 in groups.]]
+[[ex:On the first day 2.0 minutes, this week 2.4. Is the alarm raised at 25%?||No. The limit is 2.5.]]
+[[ex:1,000 people use it in an hour. The new version harms 4%. How many are harmed in an hour if one in twenty gets it, and how many if all do?||2 and 40.]]''',
+discover=r'''
+<h2>The question</h2>
+<p>A new model makes smaller mistakes. For 4% of the orders, those to the island, it is far off, and nobody knows it. How many people get angry before somebody notices?</p>
+<h2>Decide before you calculate</h2>
+<ol><li><b>Three ways:</b> all at once; one in twenty first, and stop if it cannot be luck; or in the <b>shadow</b>, where the new one calculates along and nobody sees its answers.</li><li><b>Angry</b> is whoever has to wait more than twelve minutes longer than promised.</li><li><b>And a second case:</b> a program that chats with customers. Somebody has improved its instructions. Two hundred questions with known answers are asked before and after.</li></ol>
+[[code:e10_3||The island]]
+<h2>Read the result carefully</h2>
+<p>If all get the new model at once, <b>967</b> people are angry in one day. With one in twenty it is <b>2</b> on average, because after an hour or so it is stopped. In the shadow it is nobody.</p>
+<p>In the first case nobody notices anything, and that is no exaggeration. If all have the new one, <b>there is nobody left to compare with</b>. One only sees many complaints and does not know whether it was the rain.</p>
+<p>Without the island, the new model is better by a quarter: 1.76 minutes in place of 2.39. So the laboratory was not wrong. It had only forgotten to ask about the island.</p>
+<h2>The same questions, every time</h2>
+<p>Now the chat program. Before, it answered 166 of 200 questions rightly, afterwards 171. Better, then? By chance alone such a difference comes about in <b>33%</b> of cases. And below stands what really happened: questions about refunds have fallen from 40 to <b>34</b> of 50. Whoever only reads the sum brings trouble to those who want their money back.</p>
+<p>With large language models one more thing comes in: they often belong to somebody else, and he changes them. Lingjiao Chen, Matei Zaharia and James Zou asked the same service the same questions in March and in June 2023. On one task the share of right answers fell from 84% to 51%. The name on the door was the same. So keep a <b>fixed list of questions</b>, and ask it after every change, also after those that you have not made yourself.</p>
+<h2>A page for the drawer</h2>
+<p>Eric Breck and his colleagues have written down 28 tests for this in 2017. If you only do five things, do these:</p>
+<ol><li>The same rows through both kitchens.</li><li>A border for each number that comes in.</li><li>The mistake over time, for each group, and not only for all.</li><li>One in twenty first.</li><li>The old model in the drawer, and a tried way to go back to it within a minute.</li></ol>
+<h2>Try to break it</h2>
+<ul><li>In the second program, let the truth arrive three weeks late. Which way suffers most?</li><li>Make the island smaller: 0.4% of the orders. How long does it take now until somebody notices?</li><li>The gate only lets in data that look usual. What if the world really changes overnight?</li></ul>
+<h2>Limits</h2>
+<ul><li>The app, the bridge, the clock and the island are invented. We have built the traps ourselves, so we knew where to look.</li><li>Our model is a straight line with two numbers. Large ones break in ways that are harder to see.</li><li>One hour is enough here because a thousand orders come. A small shop has to wait for weeks.</li></ul>
+<h2>Your own investigation</h2>
+<ol><li>Find a forecast that you use every day, weather or travel time. Write down for two weeks what it says and what happens. Does it become worse?</li><li>Write down ten questions for a chat program and the answers that you expect. Ask them again in three months.</li><li>You have now gone through ninety lessons. Take the first one again. What do you read differently?</li></ol>''',
+papers=["breck2017","gama2014","chen2024"],film=F("The morning after"),quiz="")

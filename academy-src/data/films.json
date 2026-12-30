@@ -6528,5 +6528,109 @@
    ]
   ],
   "own": true
+ },
+ "regression": {
+  "t": "Minus ten customers",
+  "s": 107.04,
+  "date": "2026-12-30",
+  "sha": "05dfc5afe12fe50076d5add0bae50dc5df522e9f82f75ce31058da8c12243de3",
+  "src": [
+   "Shuttle: 23 flights before January 1986, after Dalal and others 1989. Nets: Bailey and others 2009. The cart is invented.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "At twenty degrees, twenty customers came to the cart. At thirty degrees, eighty. And at fifteen? The straight line says: minus ten."
+   ],
+   [
+    17.83,
+    "How much? Yes or no? How many? Three questions. Inside, it is always the same straight line. Only the last step bends it, so that nothing impossible comes out."
+   ],
+   [
+    29.63,
+    "Now it says ten customers. Not many. But people."
+   ],
+   [
+    36.58,
+    "Twenty-three flights of the space shuttle. On seven of them, rubber rings were damaged. No start had been colder than fifty-three degrees Fahrenheit. Then came a morning with thirty-one."
+   ],
+   [
+    49.17,
+    "The straight line says 175 percent. The bent one stays possible. But look how wide its band is. Nobody had ever flown in such cold."
+   ],
+   [
+    63.25,
+    "Nets in the deep sea, before and after the year 2000. Where the boats fish, there are forty-four percent fewer. In the zone below, fifty-seven percent fewer."
+   ],
+   [
+    74.58,
+    "And in the deepest one? Nine percent more, says the calculation, and is quite certain. But fish come in swarms. Measured with care, the honest answer is: we do not know."
+   ],
+   [
+    89.03,
+    "The line may be straight."
+   ],
+   [
+    90.86,
+    "The answer has to be possible."
+   ]
+  ],
+  "own": true
+ },
+ "production": {
+  "t": "The morning after",
+  "s": 102.58,
+  "date": "2026-12-30",
+  "sha": "9acd865f74f8ed9b9bc3e553aea58f286ebec2a3c1550a19731f6bfcf68d0797",
+  "src": [
+   "The app, the bridge, the clock and the island are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "The model is finished. There was cake. And everybody has gone home."
+   ],
+   [
+    13.71,
+    "In the laboratory, it is two minutes off. At the counter, nearly ten. It is the same model. But the distance now comes in miles. And it had learned with a number that nobody knows yet."
+   ],
+   [
+    26.64,
+    "So send the same rows through both kitchens. Then you see it at once."
+   ],
+   [
+    34.79,
+    "A year goes by. The traffic grows. A bridge is closed. And nobody looks. Two minutes become thirteen."
+   ],
+   [
+    42.26,
+    "Then train a new one every week, by itself? In week forty-one, a clock runs wrong. And the machine learns that, too."
+   ],
+   [
+    53.21,
+    "Train only when it is needed. And test the data, and the new model, before it goes out. Ten new models in place of fifty-two. And it is the best of all."
+   ],
+   [
+    66.71,
+    "Now a better model comes. But for the island, it is far off. Give it to everybody, and nearly a thousand people are angry. And nobody is left to compare with."
+   ],
+   [
+    78.1,
+    "Give it to one in twenty first. Then it is two."
+   ],
+   [
+    84.41,
+    "A model is not a statue."
+   ],
+   [
+    86.57,
+    "It is a garden."
+   ]
+  ],
+  "own": true
  }
 }

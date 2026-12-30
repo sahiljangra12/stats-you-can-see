@@ -1066,5 +1066,17 @@
  "p3_3": {
   "sha": "839969884db3f89ce3c3ceaec26e0520f9248cc1925ba8c12ed97942d70c7bd3",
   "out": "1. genes drawn by lot, 300 times each\n   genes    right, of 20 (mean)    the best 20 genes:  19\n       1            6.2\n       5            8.4\n      20           11.7\n     100           13.6\n\n2. learn from one half of the samples, then from the other. Of the best 20 genes, 7 are the same\n\n3. the names of the tumours are dealt out like cards. Now there is nothing to find.\n   genes chosen with all samples, then tested:   56% right\n   genes chosen anew without the tested samples: 29% right\n"
+ },
+ "e10_1": {
+  "sha": "5afb59ebfc4833bd20717684bca8c722202e329f4e696365798344db2e2deae1",
+  "out": "in the laboratory: 2.0 minutes off on average\nat the counter:    9.7 minutes off\n\nmiles put right                             4.9\nclock put right                             9.7\nboth put right                              4.9\nand learned only with what one knows then   2.3\n\nthe same 200 orders through both kitchens, share of equal numbers:\n   km 0%   rain 100%   crowd 66%   orders 6%\n"
+ },
+ "e10_2": {
+  "sha": "5afb59ebfc4833bd20717684bca8c722202e329f4e696365798344db2e2deae1",
+  "out": "after the launch                              mean  worst week  week 52  trained\nnobody looks                                   6.6        13.3     13.2        0\na new one every 13 weeks                       3.3         8.9      2.6        4\na new one every week                           3.3        11.3      2.0       52\nonly when it is 25% worse than at the start    3.4        11.3      2.1       15\nthe same, but data and model are tested first   2.5         8.0      2.1       10\n\non the day of the party it was 1.9 minutes\n"
+ },
+ "e10_3": {
+  "sha": "5afb59ebfc4833bd20717684bca8c722202e329f4e696365798344db2e2deae1",
+  "out": "mean mistake: old 2.39 minutes, new 1.76, and with the island 2.70\n\nall at once                                     967 angry people   nobody has noticed it\none in twenty first, mean of 200 such days        2 angry people   noticed on 100% of the days\nin the shadow: it calculates, nobody sees it      0 angry people   after 1 hour: 41 against 0\n\nright before 166 of 200, right after 171. New ones right: 11. No longer right: 6. By chance alone: 33%\n   where is it: 42 -> 48   opening hours: 43 -> 45   refund: 40 -> 34   allergy: 41 -> 44\n"
  }
 }

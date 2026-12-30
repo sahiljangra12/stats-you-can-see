@@ -1067,6 +1067,32 @@ def build(slug,x):
             if i!=1: [m.n("flute" if i<4 else "clar",t+q*b,hi(deg(S,BK_[(k*3+j)%64]+(2 if d in(1,4,5) else 0)),70 if i<4 else 63),b*e*.95,.24*L,.4) for j,(q,e) in enumerate(((0,1.5),(1.5,.5),(2,2)) if k%2==0 else ((0,1),(1,3)))]
             if i in(3,5,last): m.n("violins",t,hi(deg(S,d+2),72),B*1.03,.10*L,.16)
             k%4==3 and [m.n("glock",t+(2+q*.5)*b,hi(deg(S,LT_[q]),84),1,.06*L,.13) for q in range(4)]
+    if slug=="regression":             # G major, a barrel organ on an empty square in the morning: a straight scale that is bent a little at its end, then deep water, then the scale again
+        b,B,nb=bars(100,3); S=sc(43,MAJ); P=[0,3,4,0,5,1,4,0]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); sea=i==4
+            if k>=nb-3:
+                if k==nb-3: [m.n("organ",t,p,B*2.2,.10,.34) for p in(55,59,62,67)]; [m.n("glock",t+q*b,p,1.6,.09,.2) for q,p in enumerate((79,83,86,91))]; m.n("cpizz",t,43,1,.42,.5)
+                continue
+            if sea: m.n("bass",t,lo(deg(S,d),43),B*1.04,.30*L,.42); m.n("cello",t,hi(deg(S,d+4),48),B*1.03,.22*L,.34); [m.n("harp",t+q*b,hi(deg(S,d+v),58),2,.18*L,.44) for q,v in((.5,2),(1.5,6),(2.5,4))]; k%2==0 and m.n("horn",t,hi(deg(S,d+2),52),B*1.9,.17*L,.34)
+            else:
+                m.n("cpizz",t,lo(deg(S,d),48),.6,.40*L,.42); [m.n("organ",t+q*b,hi(deg(S,d+v),60),b*.5,.055*L,.26) for q in(1,2) for v in(2,4)]
+                if i!=1: [m.n("flute" if k%4<2 else "clar",t+q*b/2,hi(deg(S,(k%2)*3+q+(1 if q==5 and k%4==3 else 0)),72 if k%4<2 else 62),b*.48,(.18 if k%4<2 else .25)*L,.36) for q in range(6)]
+            if i in(3,last): m.n("viola",t,hi(deg(S,d+2),55),B*1.03,.17*L,.26); m.n("violins",t,hi(deg(S,d+4),67),B*1.03,.10*L,.16)
+            k%8==7 and m.n("glock",t+2*b,hi(deg(S,4),86),1.4,.08*L,.16)
+    if slug=="production":             # C major, the last film: a waltz of the evening before, thin and tired on the piano; week by week it goes out of tune, then a garden theme that grows by one voice in every eight bars
+        b,B,nb=bars(92,3); S=sc(48,MAJ); P=[0,5,3,4,0,2,3,4]; TH=((0,4,2),(2,2,1)),((0,5,3),),((0,4,1),(1,3,1),(2,1,1)),((0,2,3),),((0,4,2),(2,7,1)),((0,6,1),(1,5,2)),((0,3,1.5),(1.5,4,1.5)),((0,1,3),)
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); old=i==3
+            if k>=nb-4:
+                if k==nb-4: [m.n(q,t+j*.12,p,B*3.1-j*.1,g,.34) for j,(q,p,g) in enumerate((("bass",36,.28),("cello",48,.24),("horn",55,.18),("viola",64,.15),("violins",72,.13),("violins",79,.10),("flute",84,.12)))]; [m.n("harp",t+q*b*.5,p,2.6,.24,.4) for q,p in enumerate((48,55,60,64,67,72,76,84))]; m.n("glock",t+2*B,96,3,.08,.2)
+                continue
+            m.n("piano",t,lo(deg(S,d),50),B*.9,.30*L,.42); [m.n("piano",t+q*b,hi(deg(S,d+v),59)+(-1 if old and k%4==3 and v==4 else 0),b*.8,.15*L,.32) for q in(1,2) for v in(2,4)]
+            if i!=1: [m.n("piano" if i==0 else "oboe" if i<4 else "violins",t+q*b,hi(deg(S,v),71 if i!=2 else 64)+(1 if old and k%4==2 and q==0 else 0),b*e*.97,(.24 if i==0 else .19 if i<4 else .17)*L,.4) for q,v,e in TH[k%8]]
+            if i>=4: m.n("cello",t,hi(deg(S,d),47),B*1.03,.22*L,.32); m.n("bass",t,lo(deg(S,d),43),B,.20*L,.3)
+            if i>=5: m.n("horn",t,hi(deg(S,d+4),53),B*1.02,.17*L,.28); [m.n("harp",t+q*b/2,hi(deg(S,d+q*2),58),1.2,.12*L,.3) for q in range(6)]
+            if i==last: m.n("viola",t,hi(deg(S,d+2),57),B*1.03,.17*L,.26); m.n("flute",t,hi(deg(S,d+7),76),B*.98,.12*L,.28)
+            if old and k%8==5: m.n("timp",t,36,1.2,.24*L,.36)
     return m.done(dict(sql=.16,**{"fool-ourselves":.16,"survival":.34,"health":.38}).get(slug,.28))
 def mix(x,out):
     T=x.D+x.E; n=int(T*SR); mu=build(x.slug if hasattr(x,"slug") else x.k,x)[:n]; v=np.zeros((n,2),np.float32); env=np.zeros(n//480+2)
@@ -1077,7 +1103,7 @@ def mix(x,out):
     y[-int(2.2*SR):]*=np.cos(np.linspace(0,np.pi/2,int(2.2*SR)))[:,None]; y[:int(.3*SR)]*=np.linspace(0,1,int(.3*SR))[:,None]
     sf.write("/tmp/m_%s.wav"%out,y,SR,subtype="FLOAT"); return y
 if __name__=="__main__":
-    import films16 as f,subprocess,re,os
+    import films17 as f,subprocess,re,os
     for k in sys.argv[1:]:
         x=f.make(k); x.slug=k; mix(x,k); os.makedirs(f"out/{k}",exist_ok=True)
         p=subprocess.run(["ffmpeg","-hide_banner","-i",f"/tmp/m_{k}.wav","-af","loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json","-f","null","-"],capture_output=True,text=True).stderr; j=json.loads(p[p.rindex("{"):])

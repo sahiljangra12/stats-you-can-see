@@ -504,7 +504,7 @@ def _(a):
     k=[0,1,2,3,5,7]; a.plot(k,[4.21,3.35,2.54,1.90,1.15,.65],color=B,lw=2.4,marker="o",ms=5); a.plot(k,[4.27,3.35,2.59,2.14,2.09,2.31],color=C,lw=2.4,marker="o",ms=5); a.text(7.12,.65,"in the book",color=B,weight="bold",va="center"); a.text(7.12,2.31,"new pages",color=C,weight="bold",va="center"); a.set_xlim(-.2,8.4); a.set_ylim(0,4.7); a.set_xticks(k); bare(a,"characters it looks back","bits a character",True)
 def _less(c,k):
     """runs the programs 1 to k of a lesson, for a figure"""
-    import io,contextlib,os,tempfile; o=os.getcwd(); ns={}; w=tempfile.mkdtemp(); [os.symlink(p,w+"/"+p.name) for p in [*DATA.iterdir(),DATA.parent/"r/penguins.csv",DATA.parent/"episode-1/diamonds.csv",DATA.parent/"python/gapminder.csv"]]; os.chdir(w)
+    import io,contextlib,os,tempfile; o=os.getcwd(); ns={}; w=tempfile.mkdtemp(); [os.symlink(p,w+"/"+p.name) for p in [*DATA.iterdir(),DATA.parent/"r/penguins.csv",DATA.parent/"episode-1/diamonds.csv",DATA.parent/"python/gapminder.csv",DATA.parent/"episode-26/orings.csv",DATA.parent/"episode-28/fish.csv"]]; os.chdir(w)
     try:
         with contextlib.redirect_stdout(io.StringIO()): [exec(compile((DATA.parents[1]/f"academy-src/content/code/{c}_{q}.py").read_text(),c,"exec"),ns) for q in range(1,k+1)]
     finally: os.chdir(o)
@@ -594,6 +594,12 @@ def _(a):
 @fig("genes",h=2.05)
 def _(a):
     n=_less("p3",2); K=[1,2,5,10,20,50,100,500,2308]; r=np.random.default_rng(7); X,y,L,T,G=n["X"],n["y"],n["learn"],n["test"],n["G"]; f=lambda g:(n["nearest"](X[L],y[L],X[T],g)==y[T]).sum(); a.plot(K,[f(G[:k]) for k in K],color=B,lw=2.6,marker="o",ms=4); a.plot(K,[np.mean([f(np.argsort(r.random(2308))[:k]) for _ in range(100)]) for k in K],color=C,lw=2.6,marker="o",ms=4); a.set_xscale("log"); a.set_xticks([1,10,100,1000],["1","10","100","1,000"]); a.set_ylim(0,21.5); a.text(14,20.2,"the best ones",color=B,weight="bold",ha="right"); a.text(30,8.6,"drawn by lot",color=C,weight="bold"); bare(a,"genes","right, of 20",True)
+@fig("regression",h=2.1)
+def _(a):
+    n=_less("s8",2); d=n["rings"]; t=np.linspace(28,84,200); X=np.column_stack([np.ones(200),t]); e=X@n["bent"]; s=1.96*np.sqrt(np.einsum("ij,jk,ik->i",X,n["V"],X)); f=lambda q:100/(1+np.exp(-q)); a.fill_between(t,f(e-s),f(e+s),color=MUT,alpha=.18,lw=0); a.plot(t,f(e),color=B,lw=2.8); a.plot(t,100*(X@n["straight"]),color=C,lw=2,ls="--"); a.scatter(d.temp_f,100*d.damage,s=26,color=INK,zorder=4,alpha=.75,lw=0); a.axvline(31,color=Y,lw=1.8); a.text(32,8,"31 °F",color=Y,weight="bold"); a.set_ylim(-22,185); a.set_xlim(28,84); a.text(45,150,"straight: 175%",color=C,weight="bold"); a.text(45,68,"bent",color=B,weight="bold"); a.set_yticks([0,50,100,150]); bare(a,"temperature at the start, °F","damage, %",True)
+@fig("production",h=2.05)
+def _(a):
+    n=_less("e10",2); y=n["year"]; f=lambda p,g=0:y(p,g)[0]; w=np.arange(1,53); a.plot(w,f(lambda *_:False),color=C,lw=2.4); a.plot(w,f(lambda *_:True),color=Y,lw=2.2); a.plot(w,f(lambda w,o,s:o>1.25*s,1),color=B,lw=2.6); a.text(24,7.2,"nobody looks",color=C,weight="bold",ha="right"); a.text(51,8.6,"every week",color=Y,weight="bold",ha="right"); a.text(3,.35,"when needed, and tested",color=B,weight="bold"); a.set_ylim(0,14.5); a.set_xlim(1,52); bare(a,"weeks","minutes off",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)
