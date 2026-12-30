@@ -413,4 +413,32 @@ def table9():
     o=[f'<ellipse cx="200" cy="122" rx="118" ry="62" fill="{S}" fill-opacity=".45"/>']
     for i in range(9): a=-math.pi/2+i*2*math.pi/9; o.append(dot(200+158*math.cos(a),122+92*math.sin(a),16,G if i==0 else R if i==4 else B))
     return o
-COVERS=dict(c2=rulers,e3=cellar,e8=boxes,p4=fork,t6=table9,a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def redpen():
+    o=[]
+    for j in range(7):
+        y=42+j*27; w=(300,250,318,276,304,232,190)[j]; o.append(line([(44,y),(44+w,y)],S if j in (1,3,6) else W,7 if j not in (1,3,6) else 5))
+    return o+[line([(150,69),(300,69)],R,3),line([(94,123),(182,123)],R,3),f'<path d="M322 176 C352 160 366 196 336 206 C306 214 300 184 330 174" fill="none" stroke="{G}" stroke-width="5" stroke-linecap="round"/>']
+def rooms():
+    o=[]
+    for k in range(6):
+        a=-math.pi/2+k*math.pi/3; x,y=200+128*math.cos(a),125+80*math.sin(a); P=[(x+24*math.cos(a+i*2*math.pi/5+math.pi),y+24*math.sin(a+i*2*math.pi/5+math.pi)) for i in range(5)]
+        o+=[line([P[0],q],R if k==1 else S,1.6) for q in P[1:]]+[line([P[0],(200,125)],S,1.6)]+[dot(px,py,8 if i==0 else 5.5,G if i==0 else R if k==1 else B) for i,(px,py) in enumerate(P)]
+    return o+[dot(200,125,10,W)]
+def shift():
+    o=[line([(302,22),(302,228)],G,2.5)]
+    for j,(a,b,c) in enumerate(((36,84,B),(84,102,B),(102,132,B),(132,166,R),(174,216,'#4fb286'),(216,240,'#4fb286'),(240,264,'#4fb286'),(264,290,'#4fb286'))): o.append(f'<rect x="{a}" y="{30+j*25}" width="{b-a-3}" height="17" rx="4" fill="{c}"/>')
+    return o+[f'<circle cx="348" cy="58" r="24" fill="{W}"/><circle cx="358" cy="50" r="21" fill="#0a0d13"/>']
+def surge():
+    o=[]
+    for i in range(46):
+        x=28+i*7.5; h=36 if i<9 else 36+min(1,(i-8)/7)*(132+16*math.sin(i*1.7)); o.append(f'<rect x="{x:.1f}" y="{214-h:.1f}" width="6" height="{h:.1f}" fill="{B if i<9 else R}"/>')
+    return o+[line([(24,152),(376,152)],W,2.5)]
+def scraps():
+    import random; r=random.Random(4); o=[f'<rect x="{34+i*17}" y="24" width="14" height="22" rx="3" fill="{W}"/>' for i in range(20)]
+    for j in range(8):
+        s=r.randrange(0,8); n=r.randrange(9,13)
+        if j%2==0: s=min(max(s,12-n),11)
+        for i in range(n):
+            if s+i<20: q=(s+i==11 and j%2==0) or r.random()<.03; o.append(f'<rect x="{34+(s+i)*17}" y="{62+j*20}" width="14" height="13" rx="2" fill="{G if q else B}" fill-opacity="{1 if q else .55}"/>')
+    return o
+COVERS=dict(r12=redpen,c5=rooms,e4=shift,e9=surge,p3=scraps,c2=rulers,e3=cellar,e8=boxes,p4=fork,t6=table9,a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

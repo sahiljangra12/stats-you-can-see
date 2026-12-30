@@ -6266,5 +6266,267 @@
    ]
   ],
   "own": true
+ },
+ "writing": {
+  "t": "The old oak",
+  "s": 94.46,
+  "date": "2026-12-30",
+  "sha": "47adf764ad06bffa0d44e3c03c1e9aee28ce15be73aa47e33b9ce37e63c1d04d",
+  "src": [
+   "Conference: Cortes and Lawrence 2021. Australia: Herbert and others 2013. The nurses are invented.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "You know the wood. You have walked in it for two years. And you write: at the old oak, turn left."
+   ],
+   [
+    15.17,
+    "The same result, told twice. In the first version, nineteen words pass before one hears what has happened. The reader has to carry all of them."
+   ],
+   [
+    25.02,
+    "In the second one, it is three."
+   ],
+   [
+    30.46,
+    "Begin with what he already knows. Put the new thing at the end. Then the next sentence can begin with it. And nobody gets lost."
+   ],
+   [
+    42.04,
+    "2014. A conference lets two committees judge the same papers. The first one accepts forty-three. How many of these does the second one accept, too?"
+   ],
+   [
+    53.66,
+    "Twenty-two. One half."
+   ],
+   [
+    59.04,
+    "Australia, 2012. Nearly four thousand proposals for research money. Thirty-four days of work for each. One in five is funded."
+   ],
+   [
+    68.96,
+    "So for every success, 173 days were written."
+   ],
+   [
+    76.66,
+    "Your wood is not too dark for him."
+   ],
+   [
+    79.12,
+    "Mark the way."
+   ]
+  ],
+  "own": true
+ },
+ "objects": {
+  "t": "Rooms with a counter",
+  "s": 93.58,
+  "date": "2026-12-30",
+  "sha": "2ee46afff1706826a0a93253fa6c6a07f46fd4ed838003a470051459d2c8d09e",
+  "src": [
+   "The museum, the reports and the sixty parts are invented. Everything is counted by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "There are two ways to tidy up a workshop. All hammers together. Or a box for each kind of work."
+   ],
+   [
+    15.33,
+    "A museum sells tickets. Now it wants one for a school class. Arranged by tasks, three old pieces have to be opened. Arranged by things, none."
+   ],
+   [
+    26.51,
+    "But if a new task comes, it is the other way round."
+   ],
+   [
+    33.62,
+    "Four reports use the same list. Each one is right when it runs alone. But one of them turns pounds into euros. Another one throws something away."
+   ],
+   [
+    43.89,
+    "Twenty-four orders. Twelve different results. And not once are all four right. Give each one a copy, and there is only one."
+   ],
+   [
+    55.08,
+    "Sixty parts. Each one uses two others. Now change a single one, and follow the arrows."
+   ],
+   [
+    61.96,
+    "On average, forty-four are reached. Now build six rooms, each with a counter. Nearly as many arrows. And only four or five are reached."
+   ],
+   [
+    74.74,
+    "Next year, somebody will want to change your program."
+   ],
+   [
+    78.06,
+    "Perhaps it is you."
+   ]
+  ],
+  "own": true
+ },
+ "pipelines": {
+  "t": "Three in the morning",
+  "s": 93.25,
+  "date": "2026-12-30",
+  "sha": "dada16b074d8f7a19a6cff7b31346fd661ccfc30770dd76977e0f5dadd9fca70",
+  "src": [
+   "The nine steps, the rows and the two hundred nights are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "While you sleep, nine steps are running. In the morning, a report is to be there."
+   ],
+   [
+    14.29,
+    "Some steps can run side by side. Others have to wait. And the longest chain decides when it is ready."
+   ],
+   [
+    24.77,
+    "Three o’clock. Step four breaks. Everything after it is waiting."
+   ],
+   [
+    29.59,
+    "Begin again from the start, and it is ready at 6:55. Too late. Only do what is missing, and it is there at 5:35."
+   ],
+   [
+    41.83,
+    "But be careful with starting again. A thousand rows are to be loaded. After six hundred, the line goes dead. Once more. And now there are sixteen hundred."
+   ],
+   [
+    52.51,
+    "So clear the day first. Then twice is the same as once."
+   ],
+   [
+    59.83,
+    "Two hundred nights, and the lamp was always green. But in one of them, the prices were in cents."
+   ],
+   [
+    66.58,
+    "The sum is forty-five percent too high. And nobody has complained."
+   ],
+   [
+    74.24,
+    "A green lamp only says that nobody has complained."
+   ],
+   [
+    77.79,
+    "Ask the numbers."
+   ]
+  ],
+  "own": true
+ },
+ "failure": {
+  "t": "Two ropes",
+  "s": 100.96,
+  "date": "2026-12-30",
+  "sha": "baf76bfba269e0837d0ef2160ffc42d5c9606557821490140c02f0d41e315be6",
+  "src": [
+   "The parts, the requests and the slow server are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A climber does not hang on the best rope in the world. He hangs on two good ones."
+   ],
+   [
+    14.17,
+    "A shop needs six parts. Each one works 99.9 percent of the time. Together, they are out of order for fifty-two hours a year."
+   ],
+   [
+    24.7,
+    "Have each one twice, and three minutes are left. Unless both hang over the same sharp edge. Then it is nearly three hours."
+   ],
+   [
+    35.96,
+    "For ten seconds, the server stands still. Everybody asks again. And again. Then it is back. But now six times as many are standing at the door."
+   ],
+   [
+    46.86,
+    "It works at full strength, and answers nobody in time. They have all given up already. The failure keeps itself alive."
+   ],
+   [
+    57.79,
+    "What helps? A server that says no in time. If two hundred are waiting, nobody else gets in. And the queue melts."
+   ],
+   [
+    68.17,
+    "Forty thousand requests. The mean is good. But three in a hundred are slow. Which ones?"
+   ],
+   [
+    74.63,
+    "One version, on one server. Whoever only looks at one column never finds it."
+   ],
+   [
+    83.08,
+    "Do not ask whether it will break."
+   ],
+   [
+    85.22,
+    "Ask what happens then."
+   ]
+  ],
+  "own": true
+ },
+ "genes": {
+  "t": "A library in each cell",
+  "s": 96.5,
+  "date": "2026-12-30",
+  "sha": "eb400e27394e6be7b4a89b2d4c3c0bd3a39dd5a1becdc7cbf54ba8d2bd79c24f",
+  "src": [
+   "Tumour samples: Khan and others 2001, from the collection ISLR. Many are cells grown in the laboratory.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "In nearly every one of your cells lies the same library. Twenty thousand recipes. And each cell only reads some of them."
+   ],
+   [
+    17.08,
+    "A machine reads tiny scraps, and we look for the place of each one. Here, a letter differs. A misprint? A single scrap may be wrong."
+   ],
+   [
+    26.68,
+    "But here, half of them say the same. Everybody has two copies of each book."
+   ],
+   [
+    35.08,
+    "Four tumours of children that look alike under the microscope. But their genes do not. We learn from sixty-three samples. Then come twenty new ones."
+   ],
+   [
+    48.37,
+    "With the ten best genes, nineteen of twenty are right. With all two thousand, only fifteen. Most genes only add noise."
+   ],
+   [
+    60.0,
+    "So have we found the genes? Draw twenty by lot, and nearly twelve are still right."
+   ],
+   [
+    65.96,
+    "And deal out the names like cards. Now there is nothing to find. But a careless calculation still gets more than half of them right."
+   ],
+   [
+    77.87,
+    "Genes can say a lot about a tumour."
+   ],
+   [
+    80.52,
+    "And much less about tomorrow."
+   ]
+  ],
+  "own": true
  }
 }
