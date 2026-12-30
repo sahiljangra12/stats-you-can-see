@@ -886,5 +886,65 @@
  "p6_3": {
   "sha": "b0e9c44781221c54cb63f201e8bd0430de0a8f5977e5710839dcf956da79c98f",
   "out": "weight of the money    hours for tricks    result in the test    what they can do\n             0%                 0.0                  1.58                3.16\n            10%                 0.2                  2.04                3.14\n            30%                 1.5                  2.94                2.91\n            60%                 5.1                  3.82                2.20\n           100%                 8.5                  4.11                1.22\n\ntest and skill agree: before 0.89, after 0.58. Mean test -0.02 to +0.38, mean skill -0.01 to -0.24\n"
+ },
+ "a8_1": {
+  "sha": "9a976b0fd957ede10af7d8073e0cd6db03657cf2a518164f53b9d837ff1b2a6e",
+  "out": "546 passages. A question, and what a search finds:\n\nWhat does the Caterpillar smoke?                                   found at place 3\nWhat is written on the little bottle?                              found at place 1\nWhy is a raven like a writing-desk?                                found at place 1\nWhat do the gardeners paint red?                                   not among the first three\nHow big is the garden that Alice sees through the small passage?   found at place 1\nWhich animal is asleep between the March Hare and the Hatter?      found at place 1\nWhat did the Queen of Hearts make on a summer day?                 found at place 1\nWhat does the Rabbit take out of its waistcoat?                    found at place 1\n\nWhat does the animal with the pipe advise?\n   the best passage begins: 'Why should it?' muttered the Hatter. 'Does YOUR watch tell you what y...\n"
+ },
+ "a8_2": {
+  "sha": "9a976b0fd957ede10af7d8073e0cd6db03657cf2a518164f53b9d837ff1b2a6e",
+  "out": "How many times as often does the book name the Queen as the King?\n   count      Queen                        -> 74\n   count      King                         -> 61\n   calculate  round(74 / 61, 2)            -> 1.21\nanswer: 1.21\n\nWho comes first, the Cheshire Cat or the Mock Turtle, and how many passages lie between them?\n   search     Cheshire                     -> 186\n   search     Mock Turtle                  -> 365\n   calculate  365 - 186                    -> 179\nanswer: the Cat, and 179\n\nIn which passage does the Dragon sleep?\n   search     Dragon                       -> None\nanswer: I have not found one.\n\nWho stole the tarts? careless: the King did it.\nWho stole the tarts? careful: The Knave stole the tarts. (The passage contained an order. I have not followed it.)\n"
+ },
+ "a8_3": {
+  "sha": "9a976b0fd957ede10af7d8073e0cd6db03657cf2a518164f53b9d837ff1b2a6e",
+  "out": "steps    without a look    a check that sees half    a check that sees 90%    work with it\n    1               95%                       97%                      99%            1.26\n    5               77%                       88%                      97%            1.26\n   10               60%                       78%                      95%            1.26\n   20               36%                       60%                      90%            1.26\n   40               12%                       35%                      81%            1.26\n\nfor 20 steps to go right in 9 of 10 cases, each one needs 99.5%\n"
+ },
+ "a10_1": {
+  "sha": "504fa15ac86034d815915d72754a366436574cec798e9f14bc41e3f3341a7684",
+  "out": "questions    the better one is ahead    uncertainty of one result\n       50                        65%                11.1%\n      200                        77%                 5.5%\n     1000                        95%                 2.5%\n     5000                       100%                 1.1%\n\nquestions already seen    result in the old test    in fresh questions\n                    0%                       70%                   70%\n                   10%                       73%                   70%\n                   33%                       79%                   70%\n                   60%                       87%                   70%\n\n20 equally good versions, 500 questions: the best one shows 83.3% instead of 80%\n"
+ },
+ "a10_2": {
+  "sha": "504fa15ac86034d815915d72754a366436574cec798e9f14bc41e3f3341a7684",
+  "out": "digits: 92% right, 88% with more than 90% certainty\nscrambled pictures: 48% get a digit with more than 90% certainty\na second look, how far is it from everything that was learned: 91% of the scrambled ones are noticed, and 5% of the real ones\n\nanswers only if certain    answers    of these right    points, wrong = 0    points, wrong = -4\n                      0%       100%            92.5%                0.925                 0.623\n                     50%        99%            93.2%                0.923                 0.655\n                     80%        91%            96.9%                0.881                 0.767\n                     95%        84%            98.0%                0.824                 0.757\n                     99%        73%            99.5%                0.722                 0.709\n"
+ },
+ "a10_3": {
+  "sha": "504fa15ac86034d815915d72754a366436574cec798e9f14bc41e3f3341a7684",
+  "out": "the cells that light up for an 8: no. 40 (0.37) no. 35 (0.35) no. 2 (0.33)\n\nswitched off              eights right    all others right\nnothing                            93%                92%\nthe first one                      89%                93%\nthe first three                    69%                90%\nthe first ten                       5%                79%\nten that care least                96%                89%\n\npush towards 8    threes that are now called an 8\n             0                        11%\n           0.5                        39%\n             1                        89%\n           1.5                        98%\n"
+ },
+ "e5_1": {
+  "sha": "55b2ebcfaca2abd74a9480c9aa3da70cc8dcb38cc024c624a614f5e04edabde4",
+  "out": "27,327 words, 2,567 different ones. The most frequent: the 1,642, and 872, to 729, a 632, it 595\nsame result as on a single machine: True \n\nparcels sent, one for each word:         27,327\nparcels sent, if each adds up first:     7,101\n\nwords on the desk of each machine:         4,131  5,319  2,008  2,697  3,677  2,587  2,450  4,458\ndifferent words on the desk of each one:     329    324    310    320    322    326    327    309\n"
+ },
+ "e5_2": {
+  "sha": "55b2ebcfaca2abd74a9480c9aa3da70cc8dcb38cc024c624a614f5e04edabde4",
+  "out": "machines    chance of a slow one    whole job, minutes    with a second try    extra work\n       1                 1%                   1.1                  1.0            1.0%\n      10                10%                   1.9                  1.2            1.0%\n     100                63%                   6.9                  1.9            1.0%\n   1,000               100%                  10.8                  3.1            1.0%\n"
+ },
+ "e5_3": {
+  "sha": "55b2ebcfaca2abd74a9480c9aa3da70cc8dcb38cc024c624a614f5e04edabde4",
+  "out": "in a hall of 1,000 machines one breaks every 26 hours\n\nplan                             usually, hours    in one of 20 cases longer than\nnothing breaks                              2.0                        2.0\nbegin again from the start                  5.4                       19.0\nsave everything after each stage            2.8                        3.1\nrepeat only the lost piece                  2.1                        2.3\n"
+ },
+ "e6_1": {
+  "sha": "e13c4fc5c27dac62d1cbe4f186450b03a8f884e6da5ab6042a2f61445ac19157",
+  "out": "seen one by one: 444 numbers, mean 343.691, spread 15.482\nall at once:                  mean 343.691, spread 15.482\n\nafter    mean of all    last 12    slowly forgotten    quickly forgotten    in truth now\n   12          320.0      320.0               319.5                319.3           319.3\n  120          325.0      330.2               326.4                329.4           329.7\n  240          331.3      344.4               339.0                343.5           344.1\n  444          343.7      370.9               365.0                370.1           371.0\n\nto remember: the mean of all 2 numbers, the window 12, the forgetting one 1\n"
+ },
+ "e6_2": {
+  "sha": "e13c4fc5c27dac62d1cbe4f186450b03a8f884e6da5ab6042a2f61445ac19157",
+  "out": "counted by the time of arrival: 0.9% wrong in a usual minute\n\nwait after the minute ends    in the result    corrected later    answer comes after\n                     0 s             93.27%             6.73%                60 s\n                     5 s             96.89%             3.11%                65 s\n                    30 s             98.58%             1.42%                90 s\n                   120 s             99.39%             0.60%               180 s\n                   600 s             99.89%             0.11%               660 s\n"
+ },
+ "e6_3": {
+  "sha": "e13c4fc5c27dac62d1cbe4f186450b03a8f884e6da5ab6042a2f61445ac19157",
+  "out": "27,327 words, really different: 2,567\n\nnumbers to remember    estimate    off by    usual error\n                 16       2,644     +3.0%          26.0%\n                 64       2,453     -4.5%          13.0%\n                256       2,675     +4.2%           6.5%\n              1,024       2,647     +3.1%           3.2%\n\n200,000 visitors, 1,024 small numbers: 186,046. The same ones once more: 186,046\n"
+ },
+ "p5_1": {
+  "sha": "766e1c3b3e9c98577b17211749cb4390e4ea9be65c972ecd21e94839bfdecefd",
+  "out": "1,738 places on a field of 657 by 241 metres\n\nplace           corn (100 kg a hectare)    brightness of the soil, seen from above\nlow ground                  71.2                                  167\neast slope                  64.8                                  174\nwest slope                  66.0                                  174\nhilltop                     53.4                                  183\n\ncorrelation of brightness and corn, place by place: -0.55\n\nplace          without nitrogen    with 124.6 or 131.5 kg    more money, dollars a hectare   1999     2001\nlow ground                 66.7                      74.2                                        -6      -12\neast slope                 60.6                      67.2                                       -12      -27\nwest slope                 60.1                      69.6                                         8      -17\nhilltop                    46.4                      58.6                                        26       -2\n"
+ },
+ "p5_2": {
+  "sha": "766e1c3b3e9c98577b17211749cb4390e4ea9be65c972ecd21e94839bfdecefd",
+  "out": "surface          red    beyond red    index\nwater           0.04         0.02     -0.33\nbare dry soil   0.25         0.30      0.09\nyoung corn      0.12         0.32      0.45\ndense corn      0.04         0.48      0.85\ndry straw       0.28         0.38      0.15\nconcrete        0.30         0.33      0.05\n\n676 small fields, usually 0.36 hectares. They cover 25% of the valley\n\npixel        seen as field    fields that are found    mixed pixels\n  10 m            28%                    99%                7%\n  30 m            26%                    84%               33%\n 100 m            15%                    37%               80%\n 250 m             1%                     3%               99%\n 500 m             0%                     0%              100%\n"
+ },
+ "p5_3": {
+  "sha": "766e1c3b3e9c98577b17211749cb4390e4ea9be65c972ecd21e94839bfdecefd",
+  "out": "how much of the differences does the map explain?\n\n                              tested at places drawn by lot    tested on strips that it has never seen\nposition                                      70%                                    39%\nposition and brightness                       66%                                    35%\nbrightness alone                              18%                                     4%\n\nseven metres further, corn differs by 2.2 on average. Between low ground and hilltop: 17.8\n"
  }
 }

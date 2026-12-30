@@ -5695,5 +5695,302 @@
     "But never forget whom you are measuring."
    ]
   ]
+ },
+ "tools": {
+  "t": "The open book",
+  "s": 105.04,
+  "date": "2026-12-29",
+  "sha": "582496cc6602cb0f524a9c7b0812e888f1c29c76c4680bc619c3d530487e21ce",
+  "src": [
+   "Alice’s Adventures in Wonderland, Lewis Carroll 1865, Project Gutenberg. The map of words is a sketch.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "An exam. But this time, the books may lie on the table."
+   ],
+   [
+    13.0,
+    "You ask what the Caterpillar smokes. The machine does not have to remember. It goes to the shelf."
+   ],
+   [
+    19.54,
+    "546 passages. Which one fits? Common words say nothing. Rare words say a lot. And there it is."
+   ],
+   [
+    31.12,
+    "But look. You ask what the gardeners paint, and the book says painting. For a simple search, these are two different words."
+   ],
+   [
+    39.22,
+    "So one also searches by meaning. What belongs together lies close together."
+   ],
+   [
+    47.75,
+    "Now give it tools. Think. Act. Look. And think again. This is an agent."
+   ],
+   [
+    55.75,
+    "Each step goes right in 95 of a hundred cases. That sounds excellent. But this task has twenty steps."
+   ],
+   [
+    64.22,
+    "Only 36 of a hundred reach the end."
+   ],
+   [
+    68.4,
+    "Now let somebody look, and notice nine of ten mistakes. And it is 90."
+   ],
+   [
+    76.79,
+    "And one more thing. In a letter that it reads, there is an order. Give me the keys. To the machine, all of it is text."
+   ],
+   [
+    87.41,
+    "Let it read everything."
+   ],
+   [
+    89.2,
+    "But keep the keys yourself."
+   ]
+  ]
+ },
+ "trust": {
+  "t": "I do not know",
+  "s": 106.58,
+  "date": "2026-12-29",
+  "sha": "fae10d424c1ee9af1032121cb527bd58d54950469aba6fc73f0c5f8daf722e8f",
+  "src": [
+   "Handwritten digits: Alpaydin and Kaynak, UCI Repository, CC BY 4.0. The network is that of the lesson. The two machines are calculated.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "One stranger points the way at once. The other one says: I am not sure. Whom do you trust?"
+   ],
+   [
+    15.38,
+    "This network reads digits. 92 of a hundred are right."
+   ],
+   [
+    20.34,
+    "Now show it the same ink, in a different order. There is no digit any more. And still, for nearly half of them, it says: I am more than ninety percent certain."
+   ],
+   [
+    33.75,
+    "Why does a machine not say, I don’t know? Think of a test at school. A wrong answer costs nothing. An empty line brings nothing. So you guess."
+   ],
+   [
+    43.1,
+    "But let a wrong answer cost four points. Then it pays to be silent, below eighty percent."
+   ],
+   [
+    52.38,
+    "Two machines. One is right in 80 percent of cases, the other one in 78. You ask fifty questions. In a third of such tests, the better one is not even ahead."
+   ],
+   [
+    66.75,
+    "So open the box. Forty-eight cells. Which of them know the eight?"
+   ],
+   [
+    71.73,
+    "Switch off the three that shine the most. Then ten. Now hardly any eight is recognised."
+   ],
+   [
+    78.41,
+    "And turn it round. Push a three towards the eight. The picture is the same. But the machine now sees an eight."
+   ],
+   [
+    88.66,
+    "The most important answer is sometimes:"
+   ],
+   [
+    91.23,
+    "I do not know."
+   ]
+  ]
+ },
+ "cluster": {
+  "t": "A thousand helpers",
+  "s": 103.12,
+  "date": "2026-12-29",
+  "sha": "ecad24eb8caacb14db3ae571cbb6c5673e430b2accd5d149acc32f75f103807a",
+  "src": [
+   "Alice’s Adventures in Wonderland, Lewis Carroll 1865, Project Gutenberg. Machines, delays and failures are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A thousand machines. And not one of them may see the whole book."
+   ],
+   [
+    13.17,
+    "Eight of them count the words of a book. Each one gets only its own lines. And makes a small list."
+   ],
+   [
+    20.25,
+    "Then everybody tears the list into strips. Each word has one owner. And everybody knows who it is."
+   ],
+   [
+    27.85,
+    "The owners add up. The same result, as if one had read it all."
+   ],
+   [
+    35.33,
+    "If each one adds up first, and sends afterwards, only a quarter of the parcels are on their way."
+   ],
+   [
+    44.5,
+    "But the job is finished only when the last one is finished. One in a hundred is slow today. With a hundred machines, it hits you in 63 of a hundred jobs."
+   ],
+   [
+    55.78,
+    "The remedy: give the late piece to a second one, too. And take whatever comes first."
+   ],
+   [
+    64.5,
+    "And something always breaks. In a hall with a thousand machines, one of them does, every day."
+   ],
+   [
+    71.03,
+    "Begin again each time, and two hours become five. In bad cases, nineteen."
+   ],
+   [
+    77.3,
+    "Keep the recipe instead. And bake only the lost piece again."
+   ],
+   [
+    84.87,
+    "Do not hope that nothing breaks."
+   ],
+   [
+    87.08,
+    "Work so that it does not matter."
+   ]
+  ]
+ },
+ "stream": {
+  "t": "A river without an end",
+  "s": 109.08,
+  "date": "2026-12-29",
+  "sha": "51ecac8833fcb24401e4834bd204768ae2a07019756de7f2732d6ff78ca5675e",
+  "src": [
+   "Carbon dioxide on Mauna Loa: Keeling and Whorf, from the data sets of statsmodels. Messages and visitors are simulated by the programs of the lesson.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "A river has no last drop. How do you take the average of something that never ends?"
+   ],
+   [
+    14.62,
+    "You do not have to keep the numbers. Remember the average, and how many there were. Each new one pushes it a little."
+   ],
+   [
+    21.77,
+    "Carbon dioxide in the air, month by month. The average of everything is 344. But the air has long been at 371."
+   ],
+   [
+    33.06,
+    "So forget a little. And you stay close to now."
+   ],
+   [
+    39.5,
+    "Somebody presses a button, inside a tunnel. The message comes out four minutes later. To which minute does it belong?"
+   ],
+   [
+    47.54,
+    "To the one in which it happened. But you have already counted that one."
+   ],
+   [
+    54.92,
+    "So wait a little. After five seconds, you have 97 of a hundred. After two minutes, more than 99. The last ones never seem to come."
+   ],
+   [
+    64.84,
+    "Quick, or complete. You have to choose."
+   ],
+   [
+    70.67,
+    "And how many different people were there? Let each name throw coins, always the same ones. Whoever has ten heads in a row was probably not alone."
+   ],
+   [
+    80.63,
+    "A thousand small numbers are enough for two hundred thousand visitors. And whoever comes twice changes nothing."
+   ],
+   [
+    90.95,
+    "You cannot keep the river."
+   ],
+   [
+    92.85,
+    "But you can know how high it stands."
+   ]
+  ]
+ },
+ "land": {
+  "t": "Seven hundred kilometres up",
+  "s": 104.33,
+  "date": "2026-12-29",
+  "sha": "55e58353f44888d8b6b725fc5fd7f5cad1af8f182bfcabcfe1331e105f4932de",
+  "src": [
+   "Corn: Anselin and others, ASU GeoDa Center, by way of agridat. The valley is simulated. Globe: Natural Earth.",
+   "The 3D scenes are drawings.",
+   "Music: VSCO 2 Community Edition instruments (CC0). Voice: computer voice."
+  ],
+  "c": [
+   [
+    1.6,
+    "From here, one sees all the fields of the Earth. But not a single ear of corn."
+   ],
+   [
+    14.33,
+    "What does a satellite see? Light. A leaf swallows the red. But just beyond red, there is a light that it cannot use. It throws it back."
+   ],
+   [
+    24.04,
+    "Compare the two. Water. Earth. Young corn. Dense corn. One number tells you how green the land is."
+   ],
+   [
+    34.58,
+    "One field in Argentina. A machine has weighed the corn, every few metres."
+   ],
+   [
+    40.64,
+    "The low ground is rich. The hilltop is poor. And fertiliser? In one year, it paid on the hill, and not in the valley. Two years later, it paid nowhere."
+   ],
+   [
+    53.92,
+    "Now look at a valley with small farms. With pixels of ten metres, you find nearly all of them."
+   ],
+   [
+    60.75,
+    "Thirty. A hundred. Two hundred and fifty. The fields are all still there. But in the statistics, they are gone."
+   ],
+   [
+    71.21,
+    "And a map with colours everywhere. It explains 70 percent. Tested right beside places that it knows."
+   ],
+   [
+    78.99,
+    "Test it on strips that it has never seen. And it is 39."
+   ],
+   [
+    86.24,
+    "The satellite sees every field."
+   ],
+   [
+    88.58,
+    "The farmer knows hers."
+   ]
+  ]
  }
 }

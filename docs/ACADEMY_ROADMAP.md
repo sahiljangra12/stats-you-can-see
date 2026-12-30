@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 74 of 90 lessons are finished, at least two in each school. 16 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 79 of 90 lessons are finished, at least two in each school. 11 are planned and are shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -122,9 +122,9 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | a5 | Attention: how a word decides where to look | 3 | a4, m5 | ready |
 | a6 | Building a language model | 4 | a5, m12 | ready |
 | a7 | Making models fit | 4 | a6, m7 | ready |
-| a8 | Models that look things up and act | 4 | a6 | planned |
+| a8 | Models that look things up and act | 4 | a6 | ready |
 | a9 | Learning by trying, creating from noise | 5 | a2, s10 | ready |
-| a10 | Can we trust it? Evaluation, interpretability, safety | 5 | a6, r11 | planned |
+| a10 | Can we trust it? Evaluation, interpretability, safety | 5 | a6, r11 | ready |
 
 ### Data Engineering and AI Systems
 
@@ -134,8 +134,8 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | e2 | Inside a database | 3 | e1, c4 | ready |
 | e3 | Warehouses, lakes and lakehouses | 3 | e1 | planned |
 | e4 | Pipelines | 3 | e3, c9 | planned |
-| e5 | One job, a thousand machines | 4 | e2 | planned |
-| e6 | Data that never stops | 4 | e5 | planned |
+| e5 | One job, a thousand machines | 4 | e2 | ready |
+| e6 | Data that never stops | 4 | e5 | ready |
 | e7 | Data people can rely on | 3 | e4 | ready |
 | e8 | Services, containers, cloud | 3 | c9 | planned |
 | e9 | Designing for failure | 4 | e8, e5 | planned |
@@ -149,7 +149,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | p2 | Health and disease | 3 | r7, s11 | ready |
 | p3 | Bioinformatics | 4 | d8, s7 | planned |
 | p4 | Economics, policy, finance and business | 3 | r10 | planned |
-| p5 | Maps, land and food | 3 | s12 | planned |
+| p5 | Maps, land and food | 3 | s12 | ready |
 | p6 | People and schools | 3 | r6 | ready |
 
 ### The Scientific Mind

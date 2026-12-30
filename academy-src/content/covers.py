@@ -354,4 +354,38 @@ def marks():
         t=r.gauss(0,1); s=t+r.gauss(0,.75); x,y=200+t*62,122-s*42
         if 34<x<366 and 14<y<228: bad=(x>150)!=(y<140); o.append(dot(x,y,6 if bad else 4.4,R if bad else B,1 if bad else .7))
     return o
-COVERS=dict(r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def library():
+    import random; r=random.Random(4); o=[]
+    for q in range(3):
+        x=36; y=34+q*68; o.append(line([(28,y+56),(372,y+56)],S,3))
+        while x<356:
+            w=r.choice((11,14,17)); h=r.randint(38,54); hit=(q==1 and 196<x<212); o.append(f'<rect x="{x}" y="{y+56-h-(12 if hit else 0)}" width="{w-2}" height="{h}" rx="2" fill="{G if hit else B}" fill-opacity="{1 if hit else r.uniform(.28,.7):.2f}"/>'); x+=w
+    return o
+def unknown():
+    o=[]; H=[1,2,2,3,4,5,7,9,12,16]; E=[1,1.4,1.5,1.7,1.8,1.8,1.8,1.6,1.2,.8]
+    for i,(a,b) in enumerate(zip(H,E)): x=44+i*32; a*=9; b*=9; f=.25 if i<6 else 1; o+=[f'<rect x="{x}" y="{204-b:.1f}" width="26" height="{b:.1f}" rx="2" fill="{R}" fill-opacity="{f}"/>',f'<rect x="{x}" y="{202-b-a:.1f}" width="26" height="{a:.1f}" rx="2" fill="{B}" fill-opacity="{f}"/>']
+    return o+[line([(233,24),(233,214)],G,3)]
+def towers():
+    import random; r=random.Random(3); o=[line([(28,214),(372,214)],S,2.5)]
+    for i in range(20): h=34+r.uniform(-4,4); h=176 if i==13 else 88 if i==0 else h; o.append(f'<rect x="{32+i*17}" y="{214-h:.1f}" width="13" height="{h:.1f}" rx="3" fill="{R if i==13 else G if i==0 else B}"/>')
+    return o+[line([(28,38),(372,38)],W,2)]
+def tunnel():
+    import random; r=random.Random(5); o=[line([(40,212),(360,52)],S,2)]
+    for k in range(4): x=40+k*80; y=212-(k+1)*40-10; o.append(line([(x,y),(x+80,y)],G,3.5))
+    for _ in range(110):
+        t=r.uniform(0,320); late=r.random()<.13; d=r.expovariate(1/45) if late else r.uniform(1,7); y=212-t*.5-d; bad=y<212-(int(t//80)+1)*40-10
+        if y>14: o.append(dot(40+t,y,5.2 if bad else 3.8,R if bad else B,1 if bad else .8))
+    return o
+def fields():
+    import random; r=random.Random(8); o=[f'<rect x="30" y="30" width="180" height="180" fill="{S}" fill-opacity=".35"/>',f'<rect x="220" y="30" width="150" height="180" fill="{S}" fill-opacity=".35"/>']; M=[[0]*34 for _ in range(18)]
+    for _ in range(38):
+        w,h=r.randint(3,5),r.randint(2,4); x,y=r.randint(0,34-w),r.randint(0,18-h)
+        for i in range(y,y+h):
+            for j in range(x,x+w): M[i][j]=1
+    for i in range(18):
+        for j in range(18):
+            if M[i][j]: o.append(f'<rect x="{30+j*10}" y="{30+i*10}" width="9.4" height="9.4" fill="#4fb286"/>')
+    for a in range(6):
+        for b in range(5): s=sum(M[a*3+i][18+b*3+j] for i in range(3) for j in range(3))/9; o.append(f'<rect x="{220+b*30}" y="{30+a*30}" width="28.5" height="28.5" fill="#4fb286" fill-opacity="{1 if s>.6 else .10+s*.5:.2f}"/>')
+    return o
+COVERS=dict(a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
