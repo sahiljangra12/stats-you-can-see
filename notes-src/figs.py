@@ -531,6 +531,21 @@ def _(a):
     n=_less("p6",2); z=np.linspace(30,400,200); a.scatter(n["size"],n["gain"],s=13,color=B,alpha=.7,lw=0); T=list(n["top"](n["gain"])); a.scatter(n["size"][T],n["gain"][T],s=17,color=C,lw=0)
     for q in(-1,1): a.plot(z,q*1.96*np.sqrt(2/z),color=INK,lw=1.6)
     a.axhline(0,color=MUT,lw=1,ls="--"); a.set_xlim(20,405); a.text(400,.62,"the 30 best of the list",color=C,weight="bold",ha="right"); bare(a,"pupils in the school","gain",True)
+@fig("tools",h=2.4)
+def _(a):
+    n=np.arange(1,41); g=lambda c:(.95*sum((.05*c)**k for k in range(4)))**n*100; [a.plot(n,g(c),color=q,lw=2.6) for c,q in((0,C),(.5,Y),(.9,B))]; a.text(4,18,"nobody looks",color=C,weight="bold"); a.text(24,70,"half are noticed",color=Y,weight="bold"); a.text(39.5,88,"90% are noticed",color=B,weight="bold",ha="right"); a.set_ylim(0,104); a.set_xlim(1,40); bare(a,"steps in the task","tasks that go right, %",True)
+@fig("trust",h=2.4)
+def _(a):
+    n=_less("a10",2); s,k=n["sure"],n["ok"]; x=np.linspace(0,.995,200); f=lambda w:[(k&(s>=c)).mean()-w*(~k&(s>=c)).mean() for c in x]; a.plot(x*100,f(0),color=B,lw=2.6); a.plot(x*100,f(4),color=C,lw=2.6); a.text(4,.96,"a wrong answer costs nothing",color=B,weight="bold"); a.text(4,.67,"it costs 4 points",color=C,weight="bold"); a.set_ylim(.5,1.05); a.set_xlim(0,100); bare(a,"answers only if so certain, %","points a question",True)
+@fig("cluster",h=2.3)
+def _(a):
+    m=np.logspace(0,3,200); a.fill_between(m,(1-.99**m)*100,color=B,alpha=.14); a.plot(m,(1-.99**m)*100,color=B,lw=2.8); a.set_xscale("log"); a.set_xticks([1,10,100,1000],["1","10","100","1,000"]); a.scatter([100],[63.4],s=46,color=C,zorder=4); a.text(88,68,"100 machines: 63%",color=C,weight="bold",ha="right"); a.set_ylim(0,104); a.set_xlim(1,1000); bare(a,"machines","at least one is slow, %",True)
+@fig("stream",h=2.3)
+def _(a):
+    n=_less("e6",2); d=n["comes"]-(n["when"]//60+1)*60; w=np.arange(0,601,5); a.plot(w,[(d<=q).mean()*100 for q in w],color=B,lw=2.8); a.axhline(100,color=MUT,lw=1.2,ls="--"); a.set_ylim(93,100.5); a.set_xlim(0,600); a.text(590,99.15,"one in a thousand is still missing",color=C,weight="bold",ha="right"); bare(a,"seconds of waiting","messages counted, %",True)
+@fig("land",w=6.2,h=2.6)
+def _(a):
+    import pandas as pd; d=pd.read_csv(DATA/"corn.csv"); d=d[d.year==1999]; a.scatter(d.east,d.north,c=d.corn,cmap="YlGn",vmin=35,vmax=85,s=9,lw=0); a.set_aspect("equal"); a.axis("off")
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

@@ -1,5 +1,11 @@
 # Changelog
 
+## 29 December 2026, branch `academy-batch-12`
+
+**Added**: five lessons of the Academy: models that look things up and act, trust in machines, one job on a thousand machines, data that never stops, maps, land and food. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Eleven concepts and one data file (corn on one field in Argentina, place by place, from the collection agridat). 79 of 90 lessons are finished.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 29 December 2026, branch `academy-batch-11`
 
 **Added**: five lessons of the Academy: attacking your own result, making models fit, learning by trying and creating from noise, speed, people and schools. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Ten concepts. 74 of 90 lessons are finished.
