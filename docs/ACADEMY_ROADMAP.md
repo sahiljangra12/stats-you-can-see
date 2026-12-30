@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 84 of 90 lessons are finished, at least two in each school. 6 are planned and are shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. 89 of 90 lessons are finished, at least two in each school. One is planned and is shown as planned.
 
 ## Where the subjects of the brief live
 
@@ -77,7 +77,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | r9 | Accidents that work like experiments | 4 | r7 | ready |
 | r10 | Before, after and elsewhere | 4 | r6, s8 | ready |
 | r11 | Robust, reproducible, ethical | 3 | r7 | ready |
-| r12 | Writing, review and funding | 2 | r2 | planned |
+| r12 | Writing, review and funding | 2 | r2 | ready |
 
 ### Computer Science and Scientific Programming
 
@@ -87,7 +87,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | c2 | One analysis, six tools | 2 | c1, s1 | ready |
 | c3 | SQL and reshaping data | 1 | c1 | ready |
 | c4 | Data structures, algorithms and cost | 2 | c1, m4 | ready |
-| c5 | Building with objects and functions | 3 | c4 | planned |
+| c5 | Building with objects and functions | 3 | c4 | ready |
 | c6 | Numbers inside a machine | 3 | c4, m5 | ready |
 | c7 | Showing data honestly | 1 | s1 | ready |
 | c8 | The scientist’s workbench | 1 | c1 | ready |
@@ -133,12 +133,12 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | e1 | Tables that do not contradict themselves | 2 | c3 | ready |
 | e2 | Inside a database | 3 | e1, c4 | ready |
 | e3 | Warehouses, lakes and lakehouses | 3 | e1 | ready |
-| e4 | Pipelines | 3 | e3, c9 | planned |
+| e4 | Pipelines | 3 | e3, c9 | ready |
 | e5 | One job, a thousand machines | 4 | e2 | ready |
 | e6 | Data that never stops | 4 | e5 | ready |
 | e7 | Data people can rely on | 3 | e4 | ready |
 | e8 | Services, containers, cloud | 3 | c9 | ready |
-| e9 | Designing for failure | 4 | e8, e5 | planned |
+| e9 | Designing for failure | 4 | e8, e5 | ready |
 | e10 | Models in production | 4 | e9, d12 | planned |
 
 ### Applied Scientific Research
@@ -147,7 +147,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 |---|---|---|---|---|
 | p1 | Climate, environment and energy | 3 | s12, r7 | ready |
 | p2 | Health and disease | 3 | r7, s11 | ready |
-| p3 | Bioinformatics | 4 | d8, s7 | planned |
+| p3 | Bioinformatics | 4 | d8, s7 | ready |
 | p4 | Economics, policy, finance and business | 3 | r10 | ready |
 | p5 | Maps, land and food | 3 | s12 | ready |
 | p6 | People and schools | 3 | r6 | ready |

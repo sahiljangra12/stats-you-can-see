@@ -572,6 +572,28 @@ def _(a):
             S=Z
         return 100*sum(q for l,q in S.items() if l>0)
     a.plot(g,[j(n) for n in g],color=C,lw=2.6,marker="o",ms=4); a.text(12,95,"all write first",color=B,weight="bold",ha="right"); a.text(25,72,"they join in",color=C,weight="bold",ha="right"); a.set_ylim(60,100); a.set_xlim(0,26); bare(a,"people","right, %",True)
+@fig("writing",h=2.4)
+def _(a):
+    n=_less("r12",2); K=[1,2,3,4,6,9,12,20,30]; v=[]
+    for k in K: p,q=n["committee"](k,.25),n["committee"](k,.25); v.append(100*(p&q).sum()/p.sum())
+    a.plot(K,v,color=B,lw=2.6,marker="o",ms=4); a.scatter([3],[51],s=60,color=C,zorder=5); a.text(3.8,44,"2014: 51%",color=C,weight="bold"); a.axhline(25,color=MUT,lw=1.2,ls="--"); a.text(30,27,"lots",color=MUT,weight="bold",ha="right"); a.set_ylim(15,100); a.set_xlim(0,31); bare(a,"reviewers for each paper","agree, %",True)
+@fig("objects",h=2.2)
+def _(a):
+    n=_less("c5",3); v=[100*np.mean([n["reach"](n["build"]("everybody uses everybody",k=k,seed=s)).mean() for s in range(8)]) for k in (1,2,3,4)]; a.bar([1,2,3,4],v,color=[B,C,C,C],width=.6); [a.text(i+1,q+3,f"{q:.0f}%",ha="center",weight="bold") for i,q in enumerate(v)]; a.set_xticks([1,2,3,4]); a.set_ylim(0,112); bare(a,"arrows for each part","reached, %",True)
+@fig("pipelines",h=2.3)
+def _(a):
+    n=_less("e4",1); P=n["night"](70); br=180
+    for k,(s,e) in P.items():
+        if s<br: a.barh(2,min(e,br)-s-2,left=s,color=C if k==4 else B,height=.5); a.text((s+min(e,br))/2,2,str(k),ha="center",va="center",color="white",weight="bold",fontsize=8)
+    for y,d in((1,()),(0,(1,2,3))):
+        for k,(s,e) in n["night"](br,d).items(): a.barh(y,e-s-2,left=s,color=Y if k<4 else "#4fb286",height=.5); a.text((s+e)/2,y,str(k) if e-s>9 else "",ha="center",va="center",color="white",weight="bold",fontsize=8)
+    a.axvline(360,color=INK,lw=1.6,ls="--"); a.set_yticks([2,1,0],["until 3:00","all again","what is missing"]); a.set_xticks([60,120,180,240,300,360,420],["1:00","2:00","3:00","4:00","5:00","6:00","7:00"]); bare(a,"","",False)
+@fig("failure",h=2.4)
+def _(a):
+    n=_less("e9",2); f=lambda **k:n["storm"](5,lambda k_:0,T=120,**k)[0]; a.plot(f(),color=C,lw=2.4); a.plot(f(limit=200),color=B,lw=2.4); a.axhline(120,color=INK,lw=1.3,ls="--"); a.set_xlim(0,119); a.set_ylim(0,690); a.text(118,490,"all ask again",color=C,weight="bold",ha="right"); a.text(118,165,"the server says no in time",color=B,weight="bold",ha="right"); bare(a,"seconds","requests",True)
+@fig("genes",h=2.05)
+def _(a):
+    n=_less("p3",2); K=[1,2,5,10,20,50,100,500,2308]; r=np.random.default_rng(7); X,y,L,T,G=n["X"],n["y"],n["learn"],n["test"],n["G"]; f=lambda g:(n["nearest"](X[L],y[L],X[T],g)==y[T]).sum(); a.plot(K,[f(G[:k]) for k in K],color=B,lw=2.6,marker="o",ms=4); a.plot(K,[np.mean([f(np.argsort(r.random(2308))[:k]) for _ in range(100)]) for k in K],color=C,lw=2.6,marker="o",ms=4); a.set_xscale("log"); a.set_xticks([1,10,100,1000],["1","10","100","1,000"]); a.set_ylim(0,21.5); a.text(14,20.2,"the best ones",color=B,weight="bold",ha="right"); a.text(30,8.6,"drawn by lot",color=C,weight="bold"); bare(a,"genes","right, of 20",True)
 @fig("sample",h=2.3)
 def _(a):
     r=np.random.default_rng(5); q=.61*.3/(.61*.3+.39*.5)

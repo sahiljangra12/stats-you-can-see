@@ -1006,5 +1006,65 @@
  "t6_3": {
   "sha": "9793ac41c7538bcd7b1e0b477a410b844c826ed10248d7ee175f2deddede8cfc",
   "out": "plan                              mean    the worst off    lose something    the one in the middle    losses count twice\nleave it as it is                    0                0                 0                        0                     0\ndam                                120            -1500               100                      300                   -30\nsmall weirs                         84                0                 0                      120                    84\ndam, and the hundred are paid      115               25                 0                      125                   115\n\nbest plan, if one looks at\n   the mean                   dam\n   the worst off              dam, and the hundred are paid\n   how many lose, then mean   dam, and the hundred are paid\n   the one in the middle      dam\n   losses counted twice       dam, and the hundred are paid\n\nchance that it breaks    dam, mean    for the hundred below\n               0%              120                -1500\n               1%              100                -1700\n               5%               20                -2500\n              10%              -80                -3500\n"
+ },
+ "r12_1": {
+  "sha": "a16425e5746ef74e96fa4361d770ca5d912fca455cf4c6633d873acadb7d83be",
+  "out": "                                                   version A   version B\nwords in all                                              64          42\nwords in a sentence                                     21.3        10.5\nwords until the verb comes, at worst                      20           5\nwords until the verb comes, on average                  19.0         3.2\nsentences that begin with something known             0 of 2      3 of 3\n\nHow large was the effect?   A: not said   B: ['40 minutes']\n"
+ },
+ "r12_2": {
+  "sha": "a16425e5746ef74e96fa4361d770ca5d912fca455cf4c6633d873acadb7d83be",
+  "out": "166 papers. The two committees disagreed on 43, that is 26%\nof the 43 papers that committee 1 accepted, committee 2 accepted 22: 51%   with a coin it would be 27%\n\none reviewer agrees with another one only with 0.29\n\nreviewers    the other committee agrees    the best tenth of the papers is rejected\n        1                        38%                               37%\n        3                        52%                               19%\n        6                        62%                                9%\n       12                        71%                                3%\n       50                        85%                                0%\n"
+ },
+ "r12_3": {
+  "sha": "a16425e5746ef74e96fa4361d770ca5d912fca455cf4c6633d873acadb7d83be",
+  "out": "3,727 proposals of 34 days each: 126,718 days, or 551 working years\nfor each proposal that was funded, 173 days were written\nwhoever hands in one every year has got nothing after 3 years with a chance of 52%\n\nway of choosing                                     merit   best tenth funded      days\ndraw lots among all                                 -0.00                 20%     3,727\nlong proposal, three reviewers, ranked               1.04                 72%   126,718\nshort proposal, seen less clearly, ranked            0.96                 66%    29,816\nshort proposal, weak half out, then lots             0.54                 37%    29,816\n"
+ },
+ "c5_1": {
+  "sha": "496359e3ba02ad5846a59ef7d434f26d827d7e3bea5841dc4cceaeecbd0428c1",
+  "out": "functions: [15, 2, '3 x child, with an adult']\nobjects:   [15, 2, '3 x child, with an adult'] \n\nwish                        arranged by     old pieces to open  new pieces\na new kind of ticket        functions                        3           0\na new kind of ticket        objects                          0           1\na new task                  functions                        0           1\na new task                  objects                          2           0\n"
+ },
+ "c5_2": {
+  "sha": "496359e3ba02ad5846a59ef7d434f26d827d7e3bea5841dc4cceaeecbd0428c1",
+  "out": "all write into the same list: 24 orders give 12 different results. All four reports right: in 0 orders\n      {'euros': 20.88, 'spread': 21.6, 'over10': 3, 'first': 14.4}   in 3 orders\n      {'euros': 17.6, 'spread': 18.0, 'over10': 2, 'first': 8.4}   in 3 orders\n      {'euros': 17.6, 'spread': 18.0, 'over10': 2, 'first': 7.0}   in 3 orders\neach one gets a copy: 24 orders give 1 different result. All four reports right: in 24 orders\n      {'euros': 20.88, 'spread': 18.0, 'over10': 3, 'first': 12.0}   in 24 orders\n\n10,000 movements. Open drawer: at worst -6,346.   Account: never below 0, 101 times it said no\n"
+ },
+ "c5_3": {
+  "sha": "496359e3ba02ad5846a59ef7d434f26d827d7e3bea5841dc4cceaeecbd0428c1",
+  "out": "arrangement                         arrows  a change reaches, on average  at worst  in circles\neverybody uses everybody               117                    44.4 parts        60          44\nonly downwards, never up               112                    11.8 parts        60           0\nsix rooms, each with a counter         100                     4.5 parts        59           0\n\none more arrow for each part, everybody uses everybody:\n  arrows for each part       1     2     3     4\n  a change reaches         14%   81%   93%   96%\n"
+ },
+ "e4_1": {
+  "sha": "af5900e4384a329f91a105fb9e433a991db8c04e3ee1f9875756c609478e0f7c",
+  "out": "   1 fetch sales   1:10 - 1:50   needs nothing\n   2 fetch weather 1:50 - 2:05   needs nothing\n   3 fetch stock   2:05 - 2:30   needs nothing\n   4 clean sales   2:30 - 3:05   needs [1]\n   5 clean stock   3:05 - 3:25   needs [3]\n   6 join          3:25 - 3:55   needs [4, 5, 2]\n   7 totals        3:55 - 4:15   needs [6]\n   8 forecast      4:15 - 5:00   needs [6]\n   9 report        5:00 - 5:05   needs [7, 8]\n\nall goes well, one hand: ready at 5:05     two hands: 3:45     nobody can be quicker than 3:45, that is the longest chain\n\nstep 4 breaks at 3:00. Finished until then: 1, 2 and 3. Everything after it is waiting: [6, 7, 8, 9]\n   nobody notices it before 8:00, then all from the beginning   ready at 11:55   too late\n   noticed at once, all from the beginning                      ready at  6:55   too late\n   noticed at once, only what is missing                        ready at  5:35   in time\n"
+ },
+ "e4_2": {
+  "sha": "af5900e4384a329f91a105fb9e433a991db8c04e3ee1f9875756c609478e0f7c",
+  "out": "the truth: 30,000 sales, 736,072 pounds\n\nappend    32,400 sales,   795,090 pounds   +8.0%\n         day 5 and 6 once more, to be safe: 34,400 sales\nreplace   30,000 sales,   736,072 pounds   +0.0%\n         day 5 and 6 once more, to be safe: 30,000 sales\n\ntable in euros so far 920,090. It should be 803,282\nraw rows kept: change one line, calculate 30 days again, done.   raw rows thrown away: 19,000 rows can no longer be checked\n"
+ },
+ "e4_3": {
+  "sha": "af5900e4384a329f91a105fb9e433a991db8c04e3ee1f9875756c609478e0f7c",
+  "out": "are there any rows at all?             night 40\nabout as many as a week ago?           night 40, 47, 77, 84\nis less than 5% missing?               night 160\nis the mean price between 30 and 50?   night 120\nis it a new file?                      night 77\n\nnight 40: empty file                   found by 2 of 5\nnight 77: yesterday's file again       found by 2 of 5\nnight 120: cents in place of euros      found by 1 of 5\nnight 160: 40% of the prices missing    found by 1 of 5\nfalse alarms: [47, 84]\n\nsum of all nights, true: 8.50 million.   with a green lamp: 12.29 million (+45%)\nwith the tests, 6 nights are held back, and somebody looks\n"
+ },
+ "e9_1": {
+  "sha": "102a702a2659182706b82c13ab032d03956e4eea10c9dc1586d449d81c317eab",
+  "out": "one part                           99.9000%      8.76 hours a year\nsix parts, all needed              99.4015%     52.43 hours a year\nsix parts, each one there twice    99.9994%      0.05 hours a year\nthe same, but 5% of all failures\n   hit both at once                99.9695%      2.68 hours a year \n\ntried out, with parts that are 20 times worse: 0.134% of the time both are gone. By the formula: 0.136%\n\nThe shop needs the strength of 100. It should survive the loss of one machine.\n\nmachines    each one    bought in all    paid for nothing    to survive two, buy\n       2         100              200             100%                 300\n       3          50              150              50%                 200\n       5          25              125              25%                 150\n      11          10              110              10%                 120\n"
+ },
+ "e9_2": {
+  "sha": "102a702a2659182706b82c13ab032d03956e4eea10c9dc1586d449d81c317eab",
+  "out": "after ten seconds of standstill                  most in a second  later answered in time  well again after\nnobody asks again                                              90                    100%              24 s\nall ask again at once, up to 5 times                          540                      0%             never\nthey wait 1, 2, 4, 8, 16 seconds in between                   591                      0%             never\nthe server says no if 200 are waiting                         630                    100%               0 s\nboth together                                                 364                    100%               0 s\n\nthe second row again, but the standstill is shorter:\n   1 s: well again after 0 s\n   2 s: never well again\n   3 s: never well again\n   4 s: never well again\n   5 s: never well again\n"
+ },
+ "e9_3": {
+  "sha": "102a702a2659182706b82c13ab032d03956e4eea10c9dc1586d449d81c317eab",
+  "out": "all requests: mean   165 ms   middle   115 ms   one in a hundred waits longer than  1627 ms\nslower than one second: 3.0% of the requests. Of people with 20 requests a day, 46% meet one\n\nshare of slow ones, one question at a time:\n   place    Delhi 2.7%  Lagos 3.1%  Lima 2.9%  Oslo 3.2%\n   device   laptop 3.0%  phone 2.9%\n   version  v8 0.0%  v9 12.1%\n   server   s1 0.0%  s2 0.0%  s3 0.0%  s4 0.0%  s5 0.0%  s6 24.1%  s7 0.0%  s8 0.0%\n\ntwo questions at once: s6 with v9 100%, all others 0%\nthe trace of one of them, in ms:  counter 16  search 44  prices 1516  stock 10\n\npromised    may be out of order in 30 days\n  99.00%          432 minutes\n  99.90%           43 minutes\n  99.99%            4 minutes\n"
+ },
+ "p3_1": {
+  "sha": "839969884db3f89ce3c3ceaec26e0520f9248cc1925ba8c12ed97942d70c7bd3",
+  "out": "placed: 100.0%, of these at the right spot: 100.0%\n\ngene   letters    scraps    scraps for each 1,000 letters\n  A       300       427              1,423\n  B       600     3,679              6,132\n  C       200     1,513              7,565\n  D       500       380                760\n\nplaces where at least one scrap says something else than the book: 1,034\nplaces where at least a fifth of the scraps does:\n   letter 1234: G in the book, A in 162 of 322 scraps\n"
+ },
+ "p3_2": {
+  "sha": "839969884db3f89ce3c3ceaec26e0520f9248cc1925ba8c12ed97942d70c7bd3",
+  "out": "63 samples to learn from: {'EWS': 23, 'RMS': 20, 'NB': 12, 'BL': 8}\n20 samples that the program has not seen: {'NB': 6, 'EWS': 6, 'RMS': 5, 'BL': 3}\n\ngenes used    right, of 20\n         1          8\n         2         13\n         5         16\n        10         19\n        20         19\n       100         20\n      2308         15\n\nthe best single gene, g1389, mean in each kind:  BL -1.7  EWS +1.2  NB -1.1  RMS -0.6\n"
+ },
+ "p3_3": {
+  "sha": "839969884db3f89ce3c3ceaec26e0520f9248cc1925ba8c12ed97942d70c7bd3",
+  "out": "1. genes drawn by lot, 300 times each\n   genes    right, of 20 (mean)    the best 20 genes:  19\n       1            6.2\n       5            8.4\n      20           11.7\n     100           13.6\n\n2. learn from one half of the samples, then from the other. Of the best 20 genes, 7 are the same\n\n3. the names of the tumours are dealt out like cards. Now there is nothing to find.\n   genes chosen with all samples, then tested:   56% right\n   genes chosen anew without the tested samples: 29% right\n"
  }
 }
