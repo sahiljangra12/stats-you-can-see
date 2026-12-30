@@ -388,4 +388,29 @@ def fields():
     for a in range(6):
         for b in range(5): s=sum(M[a*3+i][18+b*3+j] for i in range(3) for j in range(3))/9; o.append(f'<rect x="{220+b*30}" y="{30+a*30}" width="28.5" height="28.5" fill="#4fb286" fill-opacity="{1 if s>.6 else .10+s*.5:.2f}"/>')
     return o
-COVERS=dict(a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def rulers():
+    o=[line([(34,52),(366,52)],S,2.5)]+[dot(x,52,6,W) for x in (44,62,70,92,108,140,214,352)]
+    for k,(x,c) in enumerate(((196,B),(246,G),(222,R),(214,'#4fb286'))): y=92+k*34; o+=[line([(34,y+12),(366,y+12)],S,1.4),line([(x,y-4),(x,y+24)],c,6)]
+    return o
+def cellar():
+    return [f'<rect x="{52+x*19}" y="{26+y*15.5:.1f}" width="16" height="12.5" rx="2" fill="{B if x in (3,9) else S}" fill-opacity="{1 if x in (3,9) else .42}"/>' for y in range(12) for x in range(16)]
+def boxes():
+    o=[f'<rect x="36" y="196" width="328" height="12" rx="4" fill="{S}"/>']
+    for i,(x,y,c) in enumerate(((52,146,B),(134,146,B),(216,146,G),(298,146,B),(93,96,B),(175,96,R),(257,96,B),(134,46,G),(216,46,B))): o+=[f'<rect x="{x}" y="{y}" width="68" height="44" rx="4" fill="{c}"/>']+[line([(x+12+j*11,y+9),(x+12+j*11,y+35)],"#000000",1.6) for j in range(5)]
+    return o
+def fork():
+    import random; r=random.Random(9); o=[]
+    for _ in range(34):
+        P=[(30,125)]; v=0
+        for i in range(1,25): v+=r.gauss(0,8.4); P.append((30+i*8.6,max(16,min(224,125-v))))
+        o.append(line(P,S,1.3))
+    P=[(30,125)]; v=0
+    for i in range(1,25): v+=4.1+r.gauss(0,3.2); P.append((30+i*8.6,125-v))
+    q=[P[-1]]
+    for i in range(1,17): q.append((P[-1][0]+i*8.2,P[-1][1]+i*1.9+r.gauss(0,5)))
+    return o+[line([(236,16),(236,224)],W,1.6),line(P,"#4fb286",4.5),line(q,R,4.5)]
+def table9():
+    o=[f'<ellipse cx="200" cy="122" rx="118" ry="62" fill="{S}" fill-opacity=".45"/>']
+    for i in range(9): a=-math.pi/2+i*2*math.pi/9; o.append(dot(200+158*math.cos(a),122+92*math.sin(a),16,G if i==0 else R if i==4 else B))
+    return o
+COVERS=dict(c2=rulers,e3=cellar,e8=boxes,p4=fork,t6=table9,a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

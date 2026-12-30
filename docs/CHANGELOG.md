@@ -1,5 +1,13 @@
 # Changelog
 
+## 30 December 2026, branch `academy-batch-13`
+
+**Added**: five lessons of the Academy: one analysis in six tools, warehouses and lakes, services and containers, policy and markets, explaining and answering for it. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Thirteen concepts and one data file (organ donors in 27 states by quarter, from the collection causaldata). 84 of 90 lessons are finished.
+
+**Changed**: the repository `datawise-films` is nearly full. Films from this batch on lie in `assets/video/` of this site, which has room for them. The older ones stay where they are.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress.
+
 ## 29 December 2026, branch `academy-batch-12`
 
 **Added**: five lessons of the Academy: models that look things up and act, trust in machines, one job on a thousand machines, data that never stops, maps, land and food. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Eleven concepts and one data file (corn on one field in Argentina, place by place, from the collection agridat). 79 of 90 lessons are finished.

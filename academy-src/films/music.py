@@ -951,6 +951,61 @@ def build(slug,x):
                 [m.n("vpizz",t+q*b/2,hi(deg(S,d+(0,4,2,4,7,4,2,4)[q]),62),.25,(.24 if q%2==0 else .14)*L,.32) for q in range(8)]; m.n("cpizz",t,lo(deg(S,d),50),.5,.34*L,.48); m.n("cpizz",t+2*b,lo(deg(S,d+4),52),.4,.24*L,.38)
                 [m.n("oboe",t+q*b,hi(deg(S,v),67),b*e*.95,.27*L,.35) for q,v,e in(((0,4,1),(1,5,.5),(1.5,4,.5),(2,2,2)),((0,1,1),(1,2,1),(2,4,2)),((0,7,1.5),(1.5,6,.5),(2,4,2)),((0,2,1),(1,1,1),(2,0,1.8)))[k%4]]
             if i in(3,4,last): k%4==0 and m.n("roll",t,33,B,.06*L,.12); m.n("cello",t,hi(deg(S,d),45),B*1.02,.20*L,.28)
+    if slug=="software":               # C major in 6/8: the same small tune in six instruments, each one a little differently, and never quite together; at the end they agree
+        b,B,nb=bars(150,6); S=sc(48,MAJ); P=[0,3,4,0,5,3,4,0]; TU=((0,4,1),(1,2,1),(2,4,1),(3,7,2),(5,5,1)); OR_=(("piano",64),("clar",64),("vpizz",67),("oboe",67),("xylo",76),("bassoon",50))
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); n_,o_=OR_[k%6]; late=0 if i>=last-1 else (0,.12,-.0,.2,.06,.26)[k%6]*b
+            if k>=nb-3:
+                if k==nb-3: [m.n(q,t+j*.01,p,1.6,.24,.34) for j,(q,p) in enumerate((("piano",60),("clar",67),("vpizz",72),("oboe",76),("xylo",84),("bassoon",48)))]; m.n("cpizz",t+3*b,48,1.4,.4,.52)
+                continue
+            m.n("cpizz",t,lo(deg(S,d),48),.5,.38*L,.54); m.n("cpizz",t+3*b,lo(deg(S,d+4),50),.4,.26*L,.4); [m.n("piano",t+q*b,hi(deg(S,d+v),55),.6,.14*L,.28) for q,v in((1,2),(2,4),(4,2),(5,4))]
+            if i!=1: [m.n(n_,t+q*b+late,hi(deg(S,d+v),o_),b*e*.92,(.15 if n_=="xylo" else .28)*L,.36 if n_!="xylo" else .24) for q,v,e in TU]
+            if i in(4,5,last-1,last): m.n("viola",t,hi(deg(S,d+2),55),B*1.02,.17*L,.24)
+    if slug=="storage":                # G minor, a slow lift in a high hall: bass and bassoon carry the boxes, a chain of plucked notes climbs shelf by shelf, horns mark the floors
+        b,B,nb=bars(104,4); S=sc(43,MIN); P=[0,0,5,5,3,3,4,4]
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-2:
+                if k==nb-2: [m.n("vpizz" if p>60 else "cpizz",t+q*b/2,p,.5,.32,.44) for q,p in enumerate((43,50,55,58,62,67,70,74))]; m.n("horn",t+4*b,55,3,.22,.3); m.n("bass",t+4*b,43,3,.3,.4)
+                continue
+            m.n("bass",t,lo(deg(S,d),44),B*.9,.30*L,.4); k%2==0 and m.n("timp",t,43,.9,.18*L,.28)
+            [m.n("vpizz",t+q*b/2,hi(deg(S,d+(k%4)*2+(0,1,2,4,2,4,5,7)[q]),55),.2,(.23 if q%2==0 else .15)*L,.32) for q in range(8) if i!=1 or q%2==0]
+            if i!=1: [m.n("bassoon",t+q*b,hi(deg(S,v),46),b*e*.9,.30*L,.38) for q,v,e in(((0,0,1.5),(1.5,1,.5),(2,2,2)),((0,4,2),(2,3,1),(3,2,1)))[k%2]]
+            if k%4==0 and i>0: m.n("horn",t,hi(deg(S,d+4),53),B*1.8,.21*L,.28)
+            if i in(3,4,5,last): m.n("cello",t,hi(deg(S,d+2),48),B*1.02,.20*L,.28); m.n("glock",t+3.5*b,hi(deg(S,d+4),81),1,.07*L,.12)
+    if slug=="containers":             # D major, a harbour in the evening: a broad horn theme over rocking strings, hammering marimba on the off beat, and a steady beat that comes back whenever it is lost
+        b,B,nb=bars(108,3); S=sc(50,MAJ); P=[0,0,3,3,4,4,5,4]; H_=(((0,0,2),(2,2,1)),((0,4,3),),((0,5,2),(2,4,1)),((0,3,3),),((0,4,2),(2,6,1)),((0,7,3),),((0,5,1),(1,4,1),(2,2,1)),((0,1,3),))
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); gone=i==5 and k%8 in(4,5)
+            if k>=nb-3:
+                if k==nb-3: [m.n(q,t,p,B*2.6,g,.3) for q,p,g in(("horn",57,.22),("horn",66,.18),("cello",50,.24),("violins",74,.13))]; m.n("timp",t,38,2,.3,.38)
+                continue
+            m.n("bass",t,lo(deg(S,d),45),B*1.02,.28*L,.38); m.n("cello",t+(b if k%2 else 0),hi(deg(S,d+(4 if k%2 else 0)),47),2*b,.22*L,.3); m.n("viola",t,hi(deg(S,d+2),57),B*1.03,.16*L,.24)
+            if not gone: [m.n("marimba",t+q*b,hi(deg(S,d+v),60),.25,.22*L,.34) for q,v in((.5,4),(1.5,2),(2.5,4))]
+            if i!=1: [m.n("horn",t+q*b,hi(deg(S,v),50),b*e*.96,.31*L,.4) for q,v,e in H_[k%8]]
+            if i in(4,5,last): m.n("violins",t,hi(deg(S,d+4),69),B*1.02,.12*L,.18); k%4==0 and m.n("timp",t,38,.8,.22*L,.3)
+    if slug=="policy":                 # F sharp minor, a tango with a doubt: pizzicato and piano strike the rhythm, violins and clarinet argue, and a coin falls now and then
+        b,B,nb=bars(120,4); S=sc(42,MIN); P=[0,0,3,4,0,5,4,0]; r5=np.random.default_rng(17)
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t)
+            if k>=nb-2:
+                if k==nb-2: [m.n("piano",t+q*b,p,.8,.34,.5) for q,p in((0,54),(0,61),(1.5,66),(2,69),(3,73))]; m.n("piano",t+4*b,42,2,.4,.55); m.n("glock",t+4*b,90,2,.1,.16)
+                continue
+            [m.n("cpizz",t+q*b,lo(deg(S,d+v),50),.4,g*L,.56) for q,v,g in((0,0,.44),(1.5,4,.32),(2,0,.36),(3,4,.32))]; [m.n("piano",t+q*b,hi(deg(S,d+v),57),.3,.17*L,.32) for q in((0,1.5,3) if k%2 else (0,1.5,2.5)) for v in(2,4)]
+            if i!=1: A_,o_=(("violins",68),("clar",62))[(k//2)%2]; [m.n(A_,t+q*b,hi(deg(S,v),o_),b*e*.9,(.20 if A_=="violins" else .30)*L,.38) for q,v,e in(((0,4,1.5),(1.5,3,.5),(2,2,1),(3,1,1)),((0,2,.5),(.5,1,.5),(1,0,2.5)),((0,7,1.5),(1.5,6,.5),(2,5,2)),((0,4,1),(1,2,1),(2,0,1.8)))[k%4]]
+            r5.random()<(.55 if i in(4,5) else .2) and m.n("glock",t+int(r5.integers(0,8))*b/2,hi(deg(S,int(r5.integers(0,7))),86),1,.07*L,.12)
+            if i in(3,5,last): m.n("viola",t,hi(deg(S,d+2),55),B*1.02,.17*L,.24)
+    if slug=="answering":              # B flat major, a chorale for a table with nine chairs: voices come in one after the other, every one with its own line, until all of them sound
+        b,B,nb=bars(72,4); S=sc(46,MAJ); P=[0,4,5,2,3,0,1,4]; VO=(("cello",0,45,.28),("viola",2,53,.21),("clar",4,62,.21),("bassoon",0,46,.20),("violins",7,65,.14),("horn",4,53,.17),("oboe",9,70,.15))
+        for k in range(nb):
+            t=k*B; d=P[k%8]; i=sec(t); L=lvl(t); V_=min(len(VO),2+i+(k%8)//4)
+            if k>=nb-2:
+                if k==nb-2: [m.n(n_,t,hi(deg(S,v),o_),B*1.4,g_*.9,.28) for n_,v,o_,g_ in VO]; m.n("piano",t+2*b,58,2.6,.28,.4); m.n("piano",t+3*b,70,2.6,.22,.32)
+                continue
+            for j,(n_,v,o_,g_) in enumerate(VO[:V_]):
+                if j%2==0 or i>=last-1: m.n(n_,t+(j%3)*.03,hi(deg(S,d+v),o_),B*1.04,g_*L,.30)
+                else: m.n(n_,t,hi(deg(S,d+v),o_),2*b,g_*L,.30); m.n(n_,t+2*b,hi(deg(S,d+v+(1 if k%2 else -1)),o_),2*b,g_*.92*L,.28)
+            [m.n("piano",t+q*b,hi(deg(S,d+v),58),1.6,.17*L,.3) for q,v in(((.5,4),(1.5,7),(3,9)) if i!=1 else ((2,4),))]; m.n("bass",t,lo(deg(S,d),44),B*1.02,.24*L,.34)
     return m.done(dict(sql=.16,**{"fool-ourselves":.16,"survival":.34,"health":.38}).get(slug,.28))
 def mix(x,out):
     T=x.D+x.E; n=int(T*SR); mu=build(x.slug if hasattr(x,"slug") else x.k,x)[:n]; v=np.zeros((n,2),np.float32); env=np.zeros(n//480+2)
@@ -961,7 +1016,7 @@ def mix(x,out):
     y[-int(2.2*SR):]*=np.cos(np.linspace(0,np.pi/2,int(2.2*SR)))[:,None]; y[:int(.3*SR)]*=np.linspace(0,1,int(.3*SR))[:,None]
     sf.write("/tmp/m_%s.wav"%out,y,SR,subtype="FLOAT"); return y
 if __name__=="__main__":
-    import films14 as f,subprocess,re,os
+    import films15 as f,subprocess,re,os
     for k in sys.argv[1:]:
         x=f.make(k); x.slug=k; mix(x,k); os.makedirs(f"out/{k}",exist_ok=True)
         p=subprocess.run(["ffmpeg","-hide_banner","-i",f"/tmp/m_{k}.wav","-af","loudnorm=I=-15:TP=-1.5:LRA=11:print_format=json","-f","null","-"],capture_output=True,text=True).stderr; j=json.loads(p[p.rindex("{"):])
