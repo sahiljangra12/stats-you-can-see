@@ -1,6 +1,6 @@
 # Academy roadmap
 
-The nine schools, their names and their order were kept. The plan is public on the site. 89 of 90 lessons are finished, at least two in each school. One is planned and is shown as planned.
+The nine schools, their names and their order were kept. The plan is public on the site. All 90 lessons are finished. Each has its own film, notes and practice sheet.
 
 ## Where the subjects of the brief live
 
@@ -139,7 +139,7 @@ The order follows the prerequisites in `academy-src/content/curriculum.py`. Sugg
 | e7 | Data people can rely on | 3 | e4 | ready |
 | e8 | Services, containers, cloud | 3 | c9 | ready |
 | e9 | Designing for failure | 4 | e8, e5 | ready |
-| e10 | Models in production | 4 | e9, d12 | planned |
+| e10 | Models in production | 4 | e9, d12 | ready |
 
 ### Applied Scientific Research
 

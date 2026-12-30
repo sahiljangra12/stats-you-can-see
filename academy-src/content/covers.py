@@ -441,4 +441,9 @@ def scraps():
         for i in range(n):
             if s+i<20: q=(s+i==11 and j%2==0) or r.random()<.03; o.append(f'<rect x="{34+(s+i)*17}" y="{62+j*20}" width="14" height="13" rx="2" fill="{G if q else B}" fill-opacity="{1 if q else .55}"/>')
     return o
-COVERS=dict(r12=redpen,c5=rooms,e4=shift,e9=surge,p3=scraps,c2=rulers,e3=cellar,e8=boxes,p4=fork,t6=table9,a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)
+def saw():
+    o=[line([(28,196),(372,196)],'#4fb286',2.5)]; P=[(28,190)]; 
+    for k in range(5): x=28+k*50; P+=[(x+46,190-34-k*9),(x+50,190)]
+    P+=[(300,150),(330,96),(372,30)]
+    return o+[line(P,B,4.5),line(P[-4:],R,4.5)]+[dot(78+k*50,214,5.5,G) for k in range(5)]
+COVERS=dict(e10=saw,r12=redpen,c5=rooms,e4=shift,e9=surge,p3=scraps,c2=rulers,e3=cellar,e8=boxes,p4=fork,t6=table9,a8=library,a10=unknown,e5=towers,e6=tunnel,p5=fields,r11=manyways,a7=slip,a9=spiral,c10=lanes,p6=marks,r3=drawer,a3=pane,d11=songs,d12=towns,a6=nextup,m10=fishes,s12=rivers,r9=pipes,d6=road,d8=shades,s9=archer,r8=pairs,c4=board8,d10=percent,a1=eight,s6=lakehill,r6=tracks,c9=mutgrid,d9=climb,a2=cogs,s7=cups,r5=envelopes,c8=chain,d4=wavemap,m12=drawers,s5=fences,r4=bedside,d3=noise,c7=cutaxis,m11=corners,s4=funnel,r2=horse,d2=gaps,t5=coasts,e1=streets,s3=machines,m9=downhill,r1=doors,t2=digits1,d1=loaves,m8=zoom,s1=quartet,s2=seamap,c1=path,t1=flash,m1=cards,m2=angles,m3=pairing,m4=bridges,m5=moved,m7=svd,s10=walk,r10=did,c6=digits,d5=forest,a4=words,e7=people,p1=warm,t4=orbit)

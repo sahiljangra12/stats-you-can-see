@@ -6,7 +6,8 @@ def run(ok):
     (t/"e.mjs").write_text('import {rng} from "./stats.mjs";const fmt=(v,d=2)=>isFinite(v)?v.toFixed(d):"–",pct=(v,d=0)=>isFinite(v)?(v*100).toFixed(d)+"%":"–";\n'+q[q.index("/* ---------- calculations"):])
     (t/"go.mjs").write_text('''import * as S from "./e.mjs";const T=S.MORE16,o={},P=(k,x={})=>{const D={};T[k].ctl.forEach(c=>D[c[0]]=c[5]);(T[k].ck||[]).forEach(c=>D[c[0]]=c[2]);if(T[k].seed)D.seed=T[k].seed;return Object.assign(D,x);},g=(k,i,x)=>!!T[k].goals[i][1](P(k,x),T[k].calc(P(k,x))),any=(k,i,L)=>L.some(x=>g(k,i,x)),N=(a,b)=>[...Array(b-a+1)].map((_,i)=>a+i),se=N(1,25).map(seed=>({seed}));
 o.start=Object.keys(T).map(k=>T[k].goals.map((_,i)=>g(k,i,{})));
-o.goals={panel:[any("panel",0,se.map(x=>({k:30,c:.95,...x}))),any("panel",1,se.map(x=>({k:1,c:.05,a:.1,...x}))),any("panel",2,se.map(x=>({k:1,c:.05,a:.1,...x})))],ripple:[any("ripple",0,se.map(x=>({r:1,...x}))),any("ripple",1,se.map(x=>({k:4,...x}))),any("ripple",2,N(1,40).map(c=>({c})))],night:[any("night",0,[{f:8,h:3,m:0,b:1}]),any("night",1,[{f:0,h:2}]),any("night",2,[{f:9,m:300}])],storm:[any("storm",0,[{n:1}]),any("storm",1,[{l:40,d:20,t:6}]),any("storm",2,[{l:118,t:6}])],pileup:[any("pileup",0,[{n:60,g:.25}]),any("pileup",1,se.map(x=>({n:6,g:.4,...x}))),any("pileup",2,se.map(x=>({n:5,e:.2,g:.2,v:0,...x})))]};
+o.goals={panel:[any("panel",0,se.map(x=>({k:30,c:.95,...x}))),any("panel",1,se.map(x=>({k:1,c:.05,a:.1,...x}))),any("panel",2,se.map(x=>({k:1,c:.05,a:.1,...x})))],ripple:[any("ripple",0,se.map(x=>({r:1,...x}))),any("ripple",1,se.map(x=>({k:4,...x}))),any("ripple",2,N(1,40).map(c=>({c})))],night:[any("night",0,[{f:8,h:3,m:0,b:1}]),any("night",1,[{f:0,h:2}]),any("night",2,[{f:9,m:300}])],storm:[any("storm",0,[{n:1}]),any("storm",1,[{l:40,d:20,t:6}]),any("storm",2,[{l:118,t:6}])],pileup:[any("pileup",0,[{n:60,g:.25}]),any("pileup",1,se.map(x=>({n:6,g:.4,...x}))),any("pileup",2,se.map(x=>({n:5,e:.2,g:.2,v:0,...x})))],launch:[any("launch",0,se.map(x=>({v:8,n:2,l:0,...x}))),any("launch",1,[{v:0,n:4,b:1}]),any("launch",2,se.map(x=>({v:4,n:2,l:0,b:1,t:1,...x})))]};
+o.la=[];for(const a of [[6,0,1,0,0],[8,2,3,0,0],[5,3,1,1,0],[5,3,1,1,1]]){const v=S.launch(...a,4);o.la.push([a,v.E,v.R,v.trained,v.refused,v.D.map(d=>[d.X,d.T,d.Y])]);}
 o.pa=[];for(const a of [[3,.3,.25],[1,.3,.1],[12,.5,.5]]){const v=S.panel(...a,3,60000);o.pa.push([a,v.agree,v.quarrel/60000,v.out/v.nb]);}o.pp=(()=>{const v=S.panel(3,.3,.25,5);return [v.P,v.m,v.both,v.out,v.nb,v.quarrel];})();
 o.ri=[];for(const a of [[40,2,5,0],[64,3,9,1],[8,1,3,0],[48,4,1,1]]){const v=S.ripple(...a,6);o.ri.push([a,v.U.map(s=>[...s]),v.hit,v.avg,v.worst,v.arrows,Array.from(v.D),v.g]);}
 o.ni=[];for(let f=0;f<=9;f++)for(const h of [1,2,3])for(const b of [0,1]){const v=S.night(f,60,h,b);o.ni.push([f,h,b,v.A,v.B,v.ready,v.twice,v.broke,v.again]);}o.st=S.STEPS;
@@ -61,6 +62,18 @@ console.log(JSON.stringify(o));''')
     for (n,k,p_),v in o["ta"]: ok(f"tail {n} {k}",abs(v-sum(math.comb(n,i)*p_**i*(1-p_)**(n-i) for i in range(k,n+1)))<1e-9)
     for (n,e,g,v),B,R_,D,k,calls,wrong,fa,miss in o["pi"]: X=(np.array(R_)!=np.array(B)).sum(0); ok(f"pileup {n} {e}",X.tolist()==D and k==max(1,math.ceil(g*n-1e-9)) and [bool(x>=k) for x in X]==calls and wrong==sum(c for i,c in enumerate(calls) if i!=10))
     a,b,miss,fa=o["pm"]; ok("pileup: the chances are right",abs(a-miss)<.025 and abs(b-fa)<.006,o["pm"])
+    for (v,n,l,b,t_),E,R_,tr,ref,D in o["la"]:
+        X=np.array([d[0] for d in D]); T_=np.array([d[1] for d in D]); Y=np.array([d[2] for d in D]); m=None; ok(f"launch {v} {n} {b}{t_}: the world",abs(np.polyfit(X[40:].ravel(),T_[40:].ravel(),1)[0]-(4+.016*v*45.5))<.35 and np.array_equal(np.flatnonzero((Y!=T_).any(1)),[30] if b else []))
+        good=True; rel=dict(R_)
+        for w in range(52):
+            if m is not None: good&=abs(abs(np.polyval(m,X[w])-T_[w]).mean()-E[w])<1e-6
+            if n and (w+1)%n==0 and w-l-3>=0:
+                S=[s for s in range(w-l-3,w-l+1)]
+                if t_: g=np.median(Y[max(0,w-l-8):w-l+1].mean(1)); S=[s for s in S if g/2<Y[s].mean()<2*g] if w-l>=8 else S
+                q=np.polyfit(X[S].ravel(),Y[S].ravel(),1)
+                if rel[w]: m=q
+                if t_ and w-l>=8 and m is not None: good&=not (rel[w]==0 and abs(np.polyval(q,X[S[-1]])-Y[S[-1]]).mean()<abs(np.polyval(m,X[S[-1]])-Y[S[-1]]).mean()-1e-9)
+        ok(f"launch {v} {n} {b}{t_}: each week calculated again",good and tr==sum(r for _,r in R_) and tr+ref==len(R_)==(52//n if n else 0))
     ok("q is fast enough",max(o["ms"].values())<400,o["ms"]); ok("q: every button changes the readings",all(b for *_,b in o["press"]),o["press"]); ok("q: the arrow key changes the readings",all(b for _,b in o["key"]),o["key"])
     for k,v,r_,w in o["reads"]: ok(f"q: {k} {v} reads well",len(w)>30 and not any(x in json.dumps([r_,w],ensure_ascii=False) for x in ("NaN","undefined","Infinity","null","–")),(r_,w))
 if __name__=="__main__":

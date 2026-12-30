@@ -1,5 +1,13 @@
 # Changelog
 
+## 30 December 2026, branch `academy-batch-15`
+
+**Added**: the last lesson of the Academy, models in production, with three programs, an experiment, four questions, three papers, four concepts, notes, a practice sheet, a card picture and a film with its own score. The regression lesson now has its film, its notes and its practice sheet, too. All 90 lessons are finished.
+
+**Corrected**: at the end of a lesson on which no other lesson builds, the heading “Where this leads” stood above an empty list. It now says that this is the end of the path.
+
+**Not changed**: 29 original films, captions, lesson texts, data files, quizzes, addresses, logos, learner progress. The text of the regression lesson.
+
 ## 30 December 2026, branch `academy-batch-14`
 
 **Added**: five lessons of the Academy: writing, review and funding, building with objects and functions, pipelines, designing for failure, bioinformatics. Each has three programs, an experiment, four questions, three papers, notes, a practice sheet, a card picture and a film with its own score. Fifteen concepts and one data file (gene expression of 83 samples of four childhood tumours, Khan and others 2001, from the Python package ISLP). 89 of 90 lessons are finished.
